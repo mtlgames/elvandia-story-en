@@ -23,6 +23,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| グラセウム | Glaesum | | official in-game spelling in `status/g_cmp00.tm2` | Graceum |
 
 ## Decisions from earlier batches
 - none yet
