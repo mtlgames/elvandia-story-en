@@ -1,2 +1,2 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+34c73a4259d87b899bfac23539e7053120e520eb  rom/Elvandia Story (Japan).iso
