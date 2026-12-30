@@ -17,3 +17,4 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | `text.md` | Shift-JIS encoding, Ratonga `.rtb` bytecode format (167/167 exact EOF), ELF & `.rtb` text ranges, control codes (`\n`, `@ 0..9`) | verified |
 | `font.md` | `SYSTEM` font files (`kanji.dat`, `kantable.dat`, `eng.dat`, `eng_pro.dat`), built-in proportional English VWF (`font_id=5`) | verified |
 | `graphics.md` | TIM2 format, full graphics-text survey (152 Japanese TIM2s + `s02.ipu` credits roll + clean assets list) | verified |
+| `debug.md` | Phase 2 state machine, warp hooks (`warp.lua`/`scenes.tsv`), string viewer (`strview.lua`), PS2 MC save editor (`save.py`) | verified |

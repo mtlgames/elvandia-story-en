@@ -6,7 +6,9 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Build:    `python -X utf8 tools/build.py`  -> build/elvandia_en.iso (planned, phase 3; checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/elvandia_en.iso`  (no argument: the original disc)
-- Warp:     planned, phase 2 (`tools/debug/`); never ask the user for a save or to play to a scene
+- Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Elvandia Story (Japan).iso" --warp tools/debug/warp.lua --out work/states --jobs 3 --resume --sav-cases "work/saves/test_*.ps2" --sav-route "780 -;8 start;90 -;8 circle;150 -;8 circle;240 -;8 circle;90 -;8 left;30 -;8 circle;450 -" --sav-flag 0x0046D508=2D` (never ask the user for a save or to play to a scene)
+- Viewer:   `python -X utf8 tools/debug/strview.py --out work/qa/strview [--tsv FILE | --rtb fk0100.rtb]` (any string ID in the game's dialogue box)
+- Save:     `python -X utf8 tools/debug/save.py info|verify|edit work/saves/base.ps2 ...` (`tools/debug/save_layout.md`)
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned, phase 9; never publish without the user)
 - Disc:     `python -X utf8 tools/disc.py ls|hex|text`  (read-only look at the original's files)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)

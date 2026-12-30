@@ -1,0 +1,46 @@
+# Elvandia Story (SLPM-66585) debug warp scene list for scene_states.py regen.
+# Format: scene<TAB>addr=val[<TAB>frames]  (addr and val are hex; EE bus RAM addresses)
+#
+# Verified RAM flags:
+#   0x0046D508 = Top-level game mode (0x28 Title, 0x2D World Map, 0x0B Tactical Map/Event/Battle)
+#   0x0046D50C = Mode sub-state (Mode 11: 0x06 = active map/event/battle)
+#   0x0036A2EE = Active chapter number (hex: 0x02=2, 0x0A=10, 0x1C=28)
+#   0x0046F3DC = Movie player index (0x02 = movie/s02.ipu Ending Staff Roll)
+
+# Title & system menus
+title	0x0046D508=28	680
+title_menu	0x0046D508=28	760
+title_options	0x0046D508=28	680
+title_load	0x0046D508=28	760
+
+# World Map across routes and chapters
+worldmap_ch2	0x0036A2EE=02	860
+worldmap_ch10_true	0x0036A2EE=0A	860
+worldmap_ch10_shine	0x0036A2EE=0A	860
+worldmap_ch10_dark	0x0036A2EE=0A	860
+worldmap_ch28_true	0x0036A2EE=1C	860
+
+# World Map submenus (each opens an entry / list where applicable)
+wmap_status	0x0046D508=2D	960
+wmap_codex	0x0046D508=2D	980
+wmap_dictionary	0x0046D508=2D	980
+wmap_options	0x0046D508=2D	920
+wmap_save	0x0046D508=2D	960
+wmap_upgrade	0x0046D508=2D	960
+wmap_shop	0x0046D508=2D	960
+wmap_shop_buy	0x0046D508=2D	1120
+
+# Chapter intros, story dialogue, tactical battle maps & unit screens
+ch1_intro_telop	0x0046D508=2D	1100
+ch1_dialogue	0x0046D50C=06	1350
+ch1_battle_prep	0x0046D50C=06	1500
+ch1_battle_map	0x0046D50C=06	1650
+ch1_battle_status	0x0046D50C=06	1780
+ch1_battle_menu	0x0046D50C=06	1780
+ch10_dark_map	0x0046D50C=06	1450
+ch10_shine_map	0x0046D50C=06	1450
+ch28_true_map	0x0046D50C=06	1450
+battle_test_map	0x0046D50C=06	1350
+
+# Ending & credits staff roll (movie/s02.ipu)
+ending_staffroll	0x0046F3DC=02	1200
