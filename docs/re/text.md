@@ -47,6 +47,14 @@ All player-visible text lives in **two binary sources** (plus graphics text in `
   - `DATA/SYSTEM.DAT`: `system/us/name.db` and `system/us/pmsg.db` are unused leftovers from *Cowboy Bebop*.
   - `DATA/DMAP.DAT`: `dmap/startmap.txt` is the developer map list (debug only); `DI` (90), `.scp` (636), `.dat` (`MINFO*`, 81), `.upm`/`.upl`/`.ups`/`.uad` contain no game dialogue.
 
+## Extraction (`tools/extract.py` -> `script/`, proof `tests/test_extract.py`)
+
+- `script/elf.json` 1,682 ELF strings, `script/rtb/*.json` 4,392 lines in 155 scripts, `script/names.json` 80 nameplates. Re-running keeps the English.
+- Exact ELF ranges are `elftext.RANGES` (they add, to the lists below: help bars `0x0037B720`, `ＣＬＥＡＲ` `0x00449DB8`, `%-4s %s→` `0x004444D0`, full-width digits `0x004702C8`/`0x00471568`, `ＨＰ` `0x00471788`, `未使用` `0x00473B20`); developer-only Japanese is `elftext.DEBUG`.
+- `msg(nameplate, body)` is always two literals (4,172 calls). `evsprt(image, nameplate)` carries the same Japanese name, so both take their English from `names.json`: insert them identically.
+- `print` literals are the developers' log, not extracted. Full-width digits in `fh2200`/`fy2000` are box `digit` (number built by concatenation); two `easy_msg` calls concatenate fragments around a variable.
+- ELF multi-line blocks (class descriptions, memory card messages) are consecutive NUL-terminated strings where only some lines have a pointer; their entries share `dup` so one translator gets the block. Relocating an unreferenced line needs the code that steps to it (check in phase 5).
+
 ## Ratonga `.rtb` binary format (verified: 167/167 files parsed to exact EOF)
 
 Deserialized sequentially from a memory stream by `0x00255A78` → `0x00256168` + `0x00251650`.

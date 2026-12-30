@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/elvandia_en.iso (Japanese identity build, checks `rom.sha1` first)
 - Identity: `python -X utf8 -m pytest -q -m dvd tests/test_identity.py` (full rebuild in a temporary directory)
+- Extract:  `python -X utf8 tools/extract.py`  (original disc -> `script/`, keeps existing English)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)
 - Smoke:    `python -X utf8 tools/smoke.py build/elvandia_en.iso`  (no argument: the original disc)
 - Warp:     `python -X utf8 tools/skill.py scene_states.py regen tools/debug/scenes.tsv --rom "rom/Elvandia Story (Japan).iso" --warp tools/debug/warp.lua --out work/states --jobs 3 --resume --sav-cases "work/saves/test_*.ps2" --sav-route "780 -;8 start;90 -;8 circle;150 -;8 circle;240 -;8 circle;90 -;8 left;30 -;8 circle;450 -" --sav-flag 0x0046D508=2D` (never ask the user for a save or to play to a scene)
