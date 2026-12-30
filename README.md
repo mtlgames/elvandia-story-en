@@ -27,14 +27,14 @@ Progress: [docs/status.md](docs/status.md).
 | `script/` | Every text block: original Japanese and English (from phase 4). Translation fixes go here. |
 | `glossary.md` | Binding names, terms and style rules. |
 | `tools/` | Python build chain: extract, insert, lint, release. |
-| `tests/` | pytest suite (ROM-dependent tests skip when the ROM is absent). |
+| `tests/` | pytest suite. The full DVD test requires the supported dump. |
 | `docs/re/` | Reverse-engineering notes. |
 | `docs/decisions.md`, `docs/status.md`, `docs/status.json` | Rulings with their reasons; current progress and open bugs; each phase's check and whether it passed. |
 | `docs/fonts.md` | Fonts used and their licences. |
 | `AGENTS.md` | Instructions for coding agents (`CLAUDE.md` points to it). |
 | `.codex/agents/`, `.opencode/agents/` | Subagent types (translator, reviewer, visual QA, playtester, graphics) for Codex and opencode; Claude Code gets them from the plugin. |
 
-## Build your own patched disc
+## Rebuild the Japanese disc
 
 Needs Python 3.12+ and your own dump of the Japanese game (SLPM-66585), copied to `rom/Elvandia Story (Japan).iso`:
 
@@ -51,7 +51,18 @@ python -X utf8 tools/check_rom.py                      # is this the supported d
 python -X utf8 tools/check.py                          # tests + text lint
 ```
 
-The build command is added with the identity build (phase 3).
+The current build reproduces the original Japanese disc byte for byte. Install
+[mkps2iso v1.1.1](https://github.com/N4gtan/mkps2iso/releases/tag/v1.1.1) with both
+`dumps2iso` and `mkps2iso` under `tools/mkps2iso/`. Allow about 7 GB of free space
+for the extracted files and new image, plus any existing build you keep.
+
+```sh
+python -X utf8 tools/build.py                          # build/elvandia_en.iso
+python -X utf8 -m pytest -q -m dvd tests/test_identity.py  # independent temporary rebuild
+```
+
+The second command requires pytest and runs separately from the quick checks.
+See [disc layout and rebuild notes](docs/re/disc.md) for the archive format.
 
 ## Support
 

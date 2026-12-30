@@ -48,3 +48,25 @@ Verification across all 7 archives (`ROOT`, `SYSTEM`, `STATUS`, `DMAP`, `SOUND`,
 
 - **Archives, scripts (`.rtb`), fonts, and TIM2 textures are all uncompressed.**
 - Only **3 `.vly` files** (`status/copyright.vly`, `status/nload_00.vly`, `dmap/eff/flare.vly`) use Spike's `VLZ3` bitstream-compressed texture format (loader at `0x001F8600`, bitstream reader at `0x001F8CB8`, `VLZ2`/`VLZ3` magic strings at `0x00472A28`/`0x00472A30`). None of the 3 contains Japanese text needing translation (`copyright.vly` is the Spike boot logo; see `graphics.md`).
+
+## Identity rebuild
+
+`python -X utf8 tools/build.py` checks the base SHA-1, then runs `dumps2iso -l`
+from mkps2iso v1.1.1 in a fresh staging directory. The UDF dump preserves
+the original timestamps, directory order, forced LBAs and 696,631 dummy sectors.
+
+`tools/archives.py` resolves all paths in each HED listed by `data/subdir.hed`.
+File records occur in DAT order across all seven archives. The packer streams
+each payload into a new DAT, regenerates zero padding and encodes every record
+with fresh file offsets and sizes. Directory indices and timestamps stay intact.
+Member edits can change size. If a DAT grows, check the forced LBAs in the XML
+for overlap before building an edited disc.
+
+The uncorrected mkps2iso output differed in only sector 261. The 128-byte
+end marker is named `DI` in UDF and `DI.;1` in ISO9660. The tool emits `DI;1`
+in ISO9660. At sector 261 byte 354 the builder checks the identifier, then
+restores its length and dot using the record's padding byte. The UDF name stays
+unchanged. The build only installs the image after a full byte comparison.
+
+`python -X utf8 -m pytest -q -m dvd tests/test_identity.py` repeats this
+in isolation, checks all seven member counts and verifies the resulting SHA-1.
