@@ -8,6 +8,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 - Smoke:    `python -X utf8 tools/smoke.py build/elvandia_en.iso`  (no argument: the original disc)
 - Warp:     planned, phase 2 (`tools/debug/`); never ask the user for a save or to play to a scene
 - Release:  `python -X utf8 tools/release.py --version X.Y`  (planned, phase 9; never publish without the user)
+- Disc:     `python -X utf8 tools/disc.py ls|hex|text`  (read-only look at the original's files)
 - Clean:    `python -X utf8 tools/skill.py clean.py`  (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

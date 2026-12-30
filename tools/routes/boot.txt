@@ -1,2 +1,3 @@
-# Cold boot with no input.
-1600 -
+# Cold boot with no input. The intro movie fills the screen from about frame 1300 to 1800; before that are logo cards
+# with black fades between them, so ending earlier can fail --smoke on a healthy build.
+1500 -
