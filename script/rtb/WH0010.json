@@ -45,7 +45,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「よしッ！」",
-  "en": "Right!"
+  "en": "All right, here goes!"
  },
  {
   "id": "WH0010.55",
@@ -164,7 +164,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そうだ！！」",
-  "en": "I’ve got it!!"
+  "en": "Oh, I know!!"
  },
  {
   "id": "WH0010.111",
@@ -227,7 +227,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「イーティアは、\\nオーランドやルネたちがしっかり守ってくれる。\\n遺跡までの長い往復の間ならね…」",
-  "en": "Orlando, Renée and the others will keep Etia safe. For as long as\\nmy trip to the ruins and back takes, that is… and it’s a long one."
+  "en": "Orlando, Renée and the others can keep Etia safe.\\nAt least for the long trip to the ruins and back…"
  },
  {
   "id": "WH0010.129",

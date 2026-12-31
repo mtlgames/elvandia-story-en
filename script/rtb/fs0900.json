@@ -67,7 +67,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうしてだ…この殺し屋を倒して、\\nトリンガーの奴を追わないと\\nグラセウムが取り返せないぞ！」",
-  "en": "How come…? We gotta take this killer down and go after\\nTringer, or we ain’t ever gettin’ the Glaesum back!"
+  "en": "Why…? We gotta take this killer down and go after\\nTringer, or we ain’t ever gettin’ the Glaesum back!"
  },
  {
   "id": "fs0900.97",
@@ -193,6 +193,6 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "トリンガー…シャルル様の仇とは言え、\\n深追いはいけません！\\nルシッドの弓に期待しましょう",
-  "en": "Tringer… He may be the man who killed Charles-sama, but we\\nmust not chase him too far! Let us put our hopes in Lucid’s bow."
+  "en": "Even if Tringer is the one who took Charles-sama from us, we\\nmust not chase him too far! Let us put our hopes in Lucid’s bow."
  }
 ]

@@ -39,7 +39,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あっ、ああ、ごめん、ちょっとボーッとしてた」",
-  "en": "Oh… Yeah, sorry. I was just daydreaming a little."
+  "en": "Oh… Yeah, sorry. My mind was somewhere else."
  },
  {
   "id": "fh2300.64",
@@ -81,7 +81,7 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ほんと、やっぱり少し休んだほうが…」",
-  "en": "Really? Then maybe you should rest for a while after all…"
+  "en": "Honestly, I really think you should get some rest…"
  },
  {
   "id": "fh2300.76",
@@ -116,7 +116,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あーあー、本当にホッとしたぜ。\\nン？どうしたんだ、ハイタワー」",
-  "en": "Ahh, what a load off my mind. Hm? What’s up, Hightower?"
+  "en": "Man, am I ever relieved. Hm? What’s up, Hightower?"
  },
  {
   "id": "fh2300.86",
@@ -375,7 +375,7 @@
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「でも最後に師匠に会えてよかったぜ…」",
-  "en": "Still, I’m glad I got to see ya one last time, Master…"
+  "en": "Still, I’m glad I got to see you one last time, Master…"
  },
  {
   "id": "fh2300.178",
@@ -389,7 +389,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「また犠牲者を出してしまったな…」",
-  "en": "So there’s been one more victim…"
+  "en": "So we’ve claimed yet another victim…"
  },
  {
   "id": "fh2300.182",

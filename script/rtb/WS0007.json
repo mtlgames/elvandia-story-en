@@ -58,7 +58,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エミリア、余計なこと言うなよ」",
-  "en": "Emilia, don’t say things like that."
+  "en": "Emilia, did you have to bring that up?"
  },
  {
   "id": "WS0007.54",
@@ -142,7 +142,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そんなことないよッ！！　行くよ」",
-  "en": "I am not!! Come on, let’s go!"
+  "en": "I am not!! Watch, I’ll go!"
  },
  {
   "id": "WS0007.78",
@@ -289,7 +289,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「なぜ、そんなにお詳しいのですか？」",
-  "en": "How come you know so much about him?"
+  "en": "How is it that you know so much about him?"
  },
  {
   "id": "WS0007.139",

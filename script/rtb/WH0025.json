@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「かなりお疲れなのでは？\\nこの辺りで休みましょう」",
-  "en": "You must be exhausted. Let’s rest around here for a while."
+  "en": "You must be exhausted. Let us rest here a while."
  },
  {
   "id": "WH0025.67",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「すまぬ…。\\n時にカイ、アシュレイから目を離すでない…」",
-  "en": "Thank you… By the way, Kai, do not take your eyes off Ashley…"
+  "en": "Thank you… And Kai, do not take your eyes off Ashley…"
  },
  {
   "id": "WH0025.73",
@@ -290,7 +290,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「無念だ、アシュレイ、後を頼む…」",
-  "en": "A bitter end, this… Ashley, I leave the rest to you…"
+  "en": "How bitter, to end here… Ashley, I leave the rest to you…"
  },
  {
   "id": "WH0025.139",

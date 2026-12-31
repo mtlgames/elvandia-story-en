@@ -381,7 +381,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……。\\n思い出した！あのセドリックさんか！？」",
-  "en": "…… I remember now! You’re the Cedric-san from back then!?"
+  "en": "…… Now I remember! You’re Cedric-san, from back then!?"
  },
  {
   "id": "WS0012.171",
@@ -409,14 +409,14 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ワイツ先生のことは聞いています。\\n残念なことでしたが、すべてはゲネスを\\n倒すために犠牲になったと思っています」",
-  "en": "I have heard about Master Weitz. It is a great pity, but I\\nbelieve he gave his life so that Genes could be defeated."
+  "en": "I have heard about Master Weitz. It is a grievous loss, but\\nI believe he gave his life so that Genes could be defeated."
  },
  {
   "id": "WS0012.179",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当に残念なことだ。ときにセドリック、\\n確か君は、ロイシュナー公付きの\\n武官じゃなかったのか…」",
-  "en": "It truly is. By the way, Cedric, weren’t you\\nan officer attached to King Leuschner…?"
+  "en": "Yes, it is a terrible loss. By the way, Cedric, weren’t\\nyou an officer attached to King Leuschner…?"
  },
  {
   "id": "WS0012.181",

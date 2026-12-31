@@ -23,5 +23,9 @@ if __name__ == "__main__":
         sys.exit("no tests found in tests/")
     steps = [(t, ["-m", "pytest", "-q", "-m", "not dvd", t]) for t in tests]
     steps += [("lint", ["tools/batches.py", "lint"]), ("fit", ["tools/fit.py"]), ("movies", ["tools/movies.py"])]
+    if "--disc" in sys.argv[1:]:
+        steps += [("verify_disc", ["tools/verify_disc.py"]),
+                  ("story_polish", ["tools/skill.py", "qa_gate.py", "check", "work/qa/story/manifest.tsv",
+                                    "work/qa/story/verdicts", "--polish", "docs/polish.md"])]
     with ThreadPoolExecutor(4) as pool:
         sys.exit(int(any(list(pool.map(run, steps)))))

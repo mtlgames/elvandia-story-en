@@ -289,7 +289,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そのうちの一つ、\\n心臓の一部分がギアランの杖となったのじゃ…」",
-  "en": "Gialan was shattered too, and one of those pieces,\\npart of the heart, became the Staff of Gialan…"
+  "en": "As for Gialan, one of that god’s pieces, part\\nof the heart, became the Staff of Gialan…"
  },
  {
   "id": "WH0007.142",
@@ -303,7 +303,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「では、ギアランの杖には勝てないのですか？」",
-  "en": "Then we can’t win against the Staff of Gialan?"
+  "en": "Then we cannot win against the Staff of Gialan?"
  },
  {
   "id": "WH0007.146",
@@ -408,7 +408,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そのグラセウムは、どこにあるんですか？」",
-  "en": "So this Glaesum, where do we find it?"
+  "en": "Um, please, where can we find this Glaesum?"
  },
  {
   "id": "WH0007.176",

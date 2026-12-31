@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「…ということは、ゲネスの連中が持っている\\nグラセウムはここから\\n産出されたもんってことかもしれないな」",
-  "en": "…Which means the Glaesum that the men of Genes\\ncarry may well have come from this very place."
+  "en": "…Which means the Glaesum that the men of\\nGenes carry may well have come from there."
  },
  {
   "id": "WS0020.111",
@@ -199,7 +199,7 @@
   "box": "msg",
   "speaker": "テス",
   "jp": "「何がですか？」",
-  "en": "What is, if I may ask?"
+  "en": "What is strange, if I may ask?"
  },
  {
   "id": "WS0020.119",

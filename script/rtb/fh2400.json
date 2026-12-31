@@ -88,7 +88,7 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレははからずもここで終わるが、\\nおまえの力は本物のようだな…。\\n最後に戦えてくいはない…」",
-  "en": "I did not think to meet my end here, yet so it is.\\nYour strength seems to be the real thing… To\\nhave fought you at the last… I have no regrets…"
+  "en": "I did not think to meet my end here, yet so it\\nis. Your strength is true, it seems… To have\\nfought you at the last… I have no regrets…"
  },
  {
   "id": "fh2400.107",
@@ -137,7 +137,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「でも、こいつがっ！こいつがっ！！\\n…クソッ、クソッ！！」",
-  "en": "But it was him! It was him!! …Damn him! Damn him!!"
+  "en": "But this bastard! This bastard!! …Damn him! Damn him!!"
  },
  {
   "id": "fh2400.121",

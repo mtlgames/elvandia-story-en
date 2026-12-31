@@ -136,14 +136,14 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「決まったな…行ってみるか…」",
-  "en": "That settles it… Let’s go have a look…"
+  "en": "Guess that’s that, then… Let’s go have us a look…"
  },
  {
   "id": "WY0020.100",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「奴らの動きはどうだ？」",
-  "en": "What are they up to?"
+  "en": "And what of our friends’ movements?"
  },
  {
   "id": "WY0020.102",
@@ -206,7 +206,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そろそろ良さそうだぜ、シーワード！」",
-  "en": "I’d say that about does it, Seward!"
+  "en": "We’ve held them long enough, Seward!"
  },
  {
   "id": "WY0020.131",

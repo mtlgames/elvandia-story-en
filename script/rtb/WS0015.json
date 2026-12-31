@@ -9,7 +9,7 @@
   "id": "WS0015.31",
   "box": "title",
   "jp": "四天王・タイロン",
-  "en": "Four Heavenly Kings: Tyrone"
+  "en": "Heavenly King Tyrone"
  },
  {
   "id": "WS0015.38",
@@ -93,7 +93,7 @@
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「事実、今日も\\n屋敷で飲んだくれてたらしいじゃない？」",
-  "en": "Well, it’s true, isn’t it? I hear you were drinking\\nyourself silly at your mansion again today."
+  "en": "But you don’t, my dear, do you? I hear you were\\ndrinking yourself silly at your mansion again today."
  },
  {
   "id": "WS0015.79",
@@ -191,7 +191,7 @@
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「大方、アルガントが\\n功を焦ったんだとは思うけど…」",
-  "en": "I imagine Argant was simply in too\\nmuch of a hurry for glory, though…"
+  "en": "Oh, I expect poor Argant was simply too eager for glory…"
  },
  {
   "id": "WS0015.107",

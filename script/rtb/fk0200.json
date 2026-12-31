@@ -122,7 +122,7 @@
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「アシュレイか！！\\nよくぞ戻ってきてくれた！」",
-  "en": "Ashley, is it you!? How good of you to come back!"
+  "en": "Ashley, is it you!? Thank heaven you’ve come back!"
  },
  {
   "id": "fk0200.102",
@@ -191,7 +191,7 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「国王の命は奪った…。\\n皇太子はまたの機会にするか…。\\nそれよりも市街の制圧が先決…」",
-  "en": "The king’s life is ours… The crown prince can wait\\nfor another day… Securing the city comes first…"
+  "en": "We have taken the king’s life… The crown prince can\\nwait for another day… Securing the city comes first…"
  },
  {
   "id": "fk0200.129",
@@ -324,7 +324,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それは名案！！\\nカストールにはモルデン様もおられるし、\\n何か対策を考え付くかもしれません」",
-  "en": "Great idea!! Morden-sama is there in Kastol\\ntoo. He might come up with some plan for us."
+  "en": "Great idea!! Morden-sama is there in Kastol too.\\nMight be he can come up with some plan for us."
  },
  {
   "id": "fk0200.185",

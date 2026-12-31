@@ -1,196 +1,195 @@
-- [ ] `WK0002.66` - Valmont: His Majesty lost his life - "He is dead…" too blunt for grave, very polite Valmont. EN: `He has lost his life…`
-- [ ] `fk0200.127` - Droysen: we've taken the king's life - "The king's life is ours" can read as if king is alive and held. EN: `We have taken the king’s life… The crown prince\ncan wait for another day… Securing the city comes first…`
-- [ ] `WK0003.57` - Stanley, polite to Charles: mountain route shorter - "woulda" too slack for です/ます to prince. EN: `The mountain route would’ve been shorter, Your Highness,\nbut Genes troops attacked us there on our way to Lumen…`
-- [ ] `WK0004.81` - Ashley and Stanley shrink before their teacher - "neither of you stands a chance" reads as a fight, weakens comedy - "Hah hah hah! Ashley, Stanley, you both turn meek as lambs before your master…"
-- [ ] `WK0004.91` - Morden: "that fellow" and I carried Elvandia - "That man" loses familiar あいつ - "Bluemantle, you mean… He and I have carried Elvandia on our backs together…"
-- [ ] `fk0400.83` - "Genes' men?" - "Is it Genes' men?" stiff, not Stanley's clipped voice - "Genes' lot, ya think?"
-- [ ] `fk0400.124` - Jarre's self-introduction - second sentence near-neutral vs brassy voice - "The name's Jarre. Bandit by trade, and folks 'round these parts know it, love." (drop "love" in `fk0400.122` if used)
-- [ ] `fk0500.75` - masked Ashley: trade only for the daughter - reply to "treasure first" doesn't clearly push back - "…Only in exchange for my daughter."
-- [ ] `WS0006.159` - "Understood. If I can be of service" - "be of any help" makes accepting the throne sound like a small favour - `…I understand. If there is any way I can serve…`
-- [ ] `WS0007.52` - "Don't say more than needed" - comic scramble after Emilia's blurt falls flat - `Emilia, did you have to bring that up?`
-- [ ] `WS0007.76` - "I'm not! I'm going" - "let's go" weakens setup: Frollo goes in alone, ahead of others (`WS0007.80`, `fs0700.57`) - `I am not!! Watch, I'll go!`
-- [ ] `WS0007.137` - Frollo asks Sage politely - "How come" too casual - `How is it that you know so much about him?`
-- [ ] `fs0700.150` - embarrassed protest at Jessica's jab - "Jessicaaa!!" reads like the grief cries (`Charles-samaaa`), punchline soft - `Jessica, come on!!`
-- [ ] `WS0008.206` - "Friendship, for those who saved me" - Lucid's breezy さ punchline reads stiff - `Friendship, that's what. For the people who got me out of a jam.`
-- [ ] `fs0900.149` - "Tringer is Charles's killer, but don't chase too far" - "He may be the man who…" can read as doubt about guilt. → "Tringer… He killed Charles-sama, but even so, we must not chase him too far! Let us put our hopes in Lucid's bow."
-- [ ] `fs1100.81` - ロイシュナー公, first naming of him - "Lord Leuschner" hides that he's king; later "King Leuschner". → "…When King Leuschner was in good health, we never had this sort of thing, I'm afraid…"
-- [ ] `WS0012.181` - ロイシュナー公付き武官 - same. → "…weren't you an officer attached to King Leuschner…?"
-- [ ] `WS0012.169` - "You're that Cedric!?" - "the Cedric-san from back then" stilted. → "…… I remember now! Cedric-san, from back then!?"
-- [ ] `WS0012.179` - agrees it's a real shame - "It truly is" follows Cedric's "gave his life" clause, reply lands oddly. → "Yes, it is a terrible loss. By the way, Cedric, weren't you…"
-- [ ] `WS0016.137` (Cedric): "can one who can't save a few save all?" "That is the thought, I take it" stiff; flattens rallying beat, Cedric plainer with comrades. EN: `If we can't save a few of the people, how could we ever save them all... That's it, isn't it?`
-- [ ] `WS0016.139` (Blanc): "E-Everyone..." "You guys" reads modern. EN: `Y-You lot...`
-- [ ] `WS0015.77` (Hercule): "heard you were boozing at home again today?" Theatrical dandy voice goes neutral in intro. EN: `But you don't, my dear, do you? I hear you were drinking yourself silly at your mansion again today.`
-- [ ] `WS0015.105` (Hercule): "Argant probably rushed for glory." Same issue. EN: `Oh, I expect poor Argant was simply too eager for glory...`
-- [ ] `fs1400.58` (Seward): dying speech, voice sheet wants uncontracted; has "It's a shame". EN: `So I have lost... It seems this is the end of the road for me... A pity, but the gods were on your side...`
-- [ ] `WS0019.60` 少しきついけど、お姉ちゃんたちを見つけなくちゃ (Stella) - "Emilia and the others" drops Stella's childlike, affectionate お姉ちゃんたち. Suggest: `It's a bit tough, but I've gotta find Emmy and the big girls…` "Emmy" is a new nickname, so if unwanted: `…I've gotta find the big girls…`
-- [ ] `WS0019.67` そんなところに閉じ込められていたのか (Stanley) - reads neutral, little of Stanley's clipped voice. Suggest: `So that's where they've had 'em locked up…`
-- [ ] `WS0020.109`: Genes' Glaesum may come from there. "This very place" sounds like the mansion, but the mine is still up ahead. Suggest: "…Which means the Glaesum that the men of Genes carry may well have come from there."
-- [ ] `WS0020.117`: Tess asks what is strange. "What is, if I may ask?" reads awkwardly. Suggest: "What is strange, if I may ask?"
-- [ ] `WS0021.128`: first the old text, now the arrow letter. "Arrow letter" is stiff and doesn't match the wording at `.120`. Suggest: "First the ancient text, now a letter on an arrow. I can't help thinking that someone is pulling our strings…"
-- [ ] `fs2100.73`: Gehring realizes the betrayal. The question form weakens the moment. Suggest: "Th-This crest is his… So I have been betrayed…"
-- [ ] `fs2100.113`: Emilia echoes "blasting". A bare "Blow?" is unclear. Suggest: "Blow it up? You mean you're closing the mine?"
-- [ ] `WS0022.30`: title card "Destier enters". "Enter" (登場) is dropped. Suggest: "Enter Destier of the Four Heavenly Kings", if it fits the width.
-- [ ] **WS0024.111**: JP: I meant to topple Magdaf one day and rule as rightful heir.
-- [ ] Problem: "One day I would defeat him" loses the sense of an intention now failing.
-- [ ] Suggested EN: `I hated Magdaf for taking my father’s place… I meant to\nbring him down one day and rule as the rightful heir.`
-- [ ] **WS0026.92 / .94**: JP: we can't leave this; take Magdaf's staff, then reseal all three.
-- [ ] Problem: "We get the Staff" is flat, and weak as a rallying line.
-- [ ] Suggested EN: .92 `We can’t leave things like this. We’ll\ntake the Staff of Gialan from Magdaf,` / .94 `and with the Sword of Gwyn and the Gray\nGlaesum, we’ll seal it all away once more!`
-- [ ] **fs2800.48**: JP: don't think this ends here.
-- [ ] Problem: Gwyn's "This will never… end… like this" reads garbled, which weakens the parting threat.
-- [ ] Suggested EN: `This will not… end… here…\nNot like… this…`
-- [ ] `WH0006.32` - Valmont's cry「シャルル様ーッ」- "samaaa" drawl; H voice sheet rejects it - "Charles-sama--!!"
-- [ ] `WH0006.148` - 「エッ？」at the twin reveal - "What?" reads flat for the shock - "Wha--?"
-- [ ] `WH0006.238` - Bluemantle caught out by Emilia,「うっ…」- "Urgh" sounds like physical pain - "Erk..."
-- [ ] `WH0007.140` - one piece became the Staff (Gialan's) - "shattered too" right after "shattered as well" reads as a stumble - "As for Gialan, one of that god's pieces, part of the heart, became the Staff of Gialan..."
-- [ ] `WH0007.144` - Ashley to the Sage - contraction, though Ashley speaks in full forms to elders - "Then we cannot win against the Staff of Gialan?"
-- [ ] `WH0007.174` - Frollo's polite question to their idol - sounds offhand, losing the awe that `WH0007.190` pays off - "Um, please, where can we find this Glaesum?"
-- [ ] `WH0008.104` - Renée's eager promise - self-naming, which the voice sheet drops as babyish - "That's right! I'll do my very best too!"
-- [ ] `WH0009.145` - Kai steering back to the Glaesum - "Everyone, more importantly" is translationese - "But everyone, what about the Glaesum?"
-- [ ] `WH0010.53` - "Right, here goes!" - bare "Right!" reads as agreement, not Stanley about to stab the mural - **"All right, here goes!"**
-- [ ] `WH0010.109` - sudden idea, "oh, I know!" - "I've got it!!" after the Magdaf talk sounds like Nicholas has solved that problem - **"Oh, I know!!"**
-- [ ] `WH0010.127` - Etia is safe with the others, at least for the long round trip - tail is tangled, so Lucid's answer to Emilia reads muddy - **"Orlando, Renée and the others can keep Etia safe. At least for as long as a long trip to the ruins and back..."**
-- [ ] `WH0012.92` - "let's head back at once" - "We're going back" is odd when they're already on the way - **"All right. Let's hurry back. But Jessica, how did you know we'd be here?"**
-- [ ] `WH0012.208` - Ashley's polite agreement to a stranger - contractions, though Ashley has just met Cedric - **"Very well. We will go to Kerasos!"**
-- [ ] `fh1200.58` / `fh1200.60` - Morden's 小せがれ - "brat", but `docs/synopsis/H.md` gives "Morden's whelp"; check against other chapters - **"...that's Morden's whelp..."** / **"Had I known the whelp was here..."**
-- [ ] Suggested EN not width-checked.
-- [ ] `WH0014.137` - Ashley: live, and find the proof. "find the proof that you were not to blame" is stiff and weakens the plea. Suggested: "Dora-san, don't throw your life away here.\nLive, and prove by living that you weren't to blame!"
-- [ ] `WH0014.158` - Stanley: Sachs should stay. Voice goes neutral. Suggested: "Looks like Sachs oughta stick around\nhere with Dora-san…"
-- [ ] `WH0015.44` - Magdaf: just a silly girl after all. "only a little girl" sounds like pity, not scorn. Suggested: "She has gone soft over some trite love between brother\nand sister. Just a silly girl, in the end…"
-- [ ] `fh1700.58` - Renée: "Understood!" - "Yes, sir!" reads as soldier drill; Renée otherwise talks casually to Lucid. Suggest: `You got it!`
-- [ ] `WH0019.62` - Blanc: "Maybe not so good. Look there." - "Ain't such good news" answers Emilia's "Thank goodness" awkwardly. Suggest: `…Wouldn't be so thankful just yet. Take a look at that.`
-- [ ] `WH0020.58` - "Hightower and Zeno have a point" - たち dropped, so Zeno falls out. Suggest: `These two have a point. All right, we'll have you both come with us!!`
-- [ ] `fh2300.74` - "Honestly, you should rest after all" - "Really? Then..." answers as if Emilia believes "just tired"; she's still doubting. Suggest: `Honestly, I really think you should get some rest...`
-- [ ] `fh2300.62` - "sorry, I was spacing out" - "daydreaming" too light for the Glaesum-corruption hint. Suggest: `Oh... Yeah, sorry. My mind was somewhere else.`
-- [ ] `fh2300.84` - Blanc relieved - "what a load off my mind" loses rough voice. Suggest: `Man, am I ever relieved. Hm? What's up, Hightower?`
-- [ ] `fh2300.170` - Gasconade's dying line - "ya" (Blanc-style) appears nowhere else in his lines here. Suggest: `Still, I'm glad I got to see you one last time, Master...`
-- [ ] `fh2400.105` - Droysen's last words - "the real thing" too casual for his sober register. Suggest: `Your strength is true, it seems...`
-- [ ] Suggestions not width-checked (`tools/fit.py`).
-- [ ] `WH0025.65` - Ashley: "very tired? let's rest" - contraction to an elder, against his voice row - "You must be exhausted. Let us rest here a while."
-- [ ] `WH0025.71` - "thanks… by the way, Kai" - "By the way" too casual for dying sage - "Thank you… And Kai, do not take your eyes off Ashley…"
-- [ ] `WH0025.137` - Elparance's last words - "A bitter end, this…" reads Yoda-like - "How bitter, to end here… Ashley, I leave the rest to you…"
-- [ ] `WH0026.52` - Frollo: "can't, he's dead" - "you know" sounds snippy, undercuts grief - "…I can't. Elparance-sama's dead…"
-- [ ] `WH0028.47` - Weitz: "you'll surely manage" - "no rushing" awkward, "I daresay" weakens the reassurance - "Now, now, do not rush, Kai. You will manage it, I am sure of it!"
-- [ ] `WH0028.51` - "must gather this and make it usable by me, or Ashley-sama…" - clunky at a key setup for Kai's sacrifice - "And unless I gather all of it and make it something *I* can wield, Ashley-sama will…" (drop asterisks in script)
-- [ ] `fh2800.49` - Hightower: "don't tell me… King of Genes?!" - "No way" is modern slang - "Don't tell me that's the King of Genes!?"
-- [ ] `fy0900.55` - Frollo: does the Great Sage really live here? - Frollo's boyish voice goes neutral - "Um, does Elparance-sama, the Great Sage, really live in a place like this?"
-- [ ] `WY0006.136` - Ashley's thanks and farewell to Bluemantle - "We're off to" too breezy for Ashley with elders - "Thank you for everything, Lord Bluemantle. We will save Kastol!"
-- [ ] `fy0900.53` - Tess: it's eerie - "It is ..., isn't it" sounds stiff - "This place is a little eerie, is it not…"
-- [ ] `WY0009.81` - Stanley: that staff, those guys earlier - "guys" reads modern - "And that's the staff that lot just ran off with…"
-- [ ] `WY0012.59`: 彼ら軍人 (Gehring, civilian aide, sneering at officers). "These soldiers" reads like rank and file. Suggest: "Good grief. These military men haven't the slightest notion of comradeship. Not one of them thinks of anything but being on top."
-- [ ] `WY0012.81`: ゲーリング様の手前 (with Gehring watching, can't dawdle). "After what I told Gehring-sama" is a bit muddy. Suggest: "With Gehring-sama watching, I can't take too long over this… If I score a success here, I might even work my way into the Four Heavenly Kings."
-- [ ] `WY0013.85` - "Let me join too; warrior repays debts" - Nameplate says Lucid, but Lucid joined in ch. 12, the banner names Dora and Nicholas, and Ashley's reply welcomes a master archer. Probably Dora's line with a source nameplate slip (inference, not checked in game). Check nameplate; EN can stay.
-- [ ] `fy1300.48` - Blanc: "he's got a woman with him" - slightly neutral for Blanc - "Looks like the guy's draggin' a woman along…"
-- [ ] `WY0014.52` - Blanc: "Big army ahead!" - same - "Hey, we got a whole army up ahead!!"
-- [ ] `WY0015.35` - Tringer: "Ashley's grown strong" - jumps from "he" to "you" mid-line - "So Ashley drove off Tyrone of the Four Heavenly Kings. He's grown strong, damn him…"
-- [ ] `WY0016.98` - "Pull yourself together!" - "hang in there" sounds modern - "Jessica, hold on!!"
-- [ ] `WY0016.140` - "Family heirloom, never leaves the house" - "house" repeats - "The Dark Glaesum is an heirloom of my house, never to pass beyond its gates. I cannot lightly give it to an outsider. And besides…"
-- [ ] `fy1600.46` - "So you came out, Ashley!" - dangling "Ashley!" reads stiffly - "So, Ashley! You came out like a man!"
-- [ ] `WY0019.94`
-- [ ] **JP gist:** "the Vincent we drove off in Etia?"
-- [ ] **Problem:** Slip in the Japanese. That fight was in Kerasos (`fy1600`), so a player may notice. Controller's call whether to fix it.
-- [ ] **Suggested EN:** `Vincent!? The same Vincent we drove off in Kerasos?`
-- [ ] `WY0020.129`
-- [ ] **JP gist:** "should be about time, Seward" (rearguard has held long enough)
-- [ ] **Problem:** "That about does it" is vague and weakens the lead-in to their deaths.
-- [ ] **Suggested EN:** `We've held them long enough, Seward!`
-- [ ] `WY0020.100`
-- [ ] **JP gist:** Gehring asks about the enemy's movements
-- [ ] **Problem:** "What are they up to?" is too plain for pompous Gehring.
-- [ ] **Suggested EN:** `And what of our friends' movements?`
-- [ ] `WY0017.41`
-- [ ] **JP gist:** "a death just like that bastard Demian"
-- [ ] **Problem:** Seward drops a g ("fittin'") here but mostly not elsewhere in the chapter. The voice sheet says it isn't needed.
-- [ ] **Suggested EN:** `Hah! A fitting end for that rat Demian.`
-- [ ] `fy1900.80`
-- [ ] **JP gist:** "N-No way, I'll pay any amount!"
-- [ ] **Problem:** "B-But, but!" reads awkwardly.
-- [ ] **Suggested EN:** `N-No, you can't! I'll pay you any sum you like, so please, I'm begging you!!`
-- [ ] `WY0018.49`
-- [ ] **JP gist:** Glaesum is kept in a shrine at the cliff's tip
-- [ ] **Problem:** "enshrined in a small shrine" repeats itself.
-- [ ] **Suggested EN:** `According to the ancient text, the Glaesum rests\nin a small shrine at the very edge of the cliffs.`
-- [ ] `fy2100.149` - "Dolly, Dora, life in Genes coming back bit by bit" - "Yes. Dolly and Dora, my life in Genes…" sounds like Saide is addressing the two. Suggest: "Yes. Things about Dolly and Dora, about my life in Genes... they return to me little by little..."
-- [ ] `fy2100.147` - Emilia, surprised polite question - "What, your memory's been coming back?" sounds blunt towards Saide. Suggest: "What? Your memories have been coming back?"
-- [ ] `WY0022.62` - Destier asks for the order - "Then give me the order at once" sounds like a demand to Magdaf. Suggest: "Then allow me to go at once. Give the order, and I shall destroy Ashley's army."
-- [ ] `WY0022.164` - Ashley to Stanley, his friend - "could never have" is stiffer than Ashley's friend register. Suggest: "But then we'd never have beaten them..."
-- [ ] `WY0023.56` - Stanley brushing off Tess's caution - voice goes neutral. Suggest: "Aw, where's the harm? She's off in her own room..."
-- [ ] `WY0027.40` - "Seems this is the Genes king's throne room" - Blanc goes neutral - `Looks like this here's the King of Genes' throne room…`
-- [ ] `WY0027.42` - "Throne's over there" - same drift - `There's the throne, right over there…`
-- [ ] `WY0026.46` - Stanley: "hard road, many sacrifices" - loses his clipped swagger; low priority, moment is solemn - `Been a hard road gettin' here, and it cost us plenty of lives…`
-- [ ] Width of suggested lines not checked (`fit.py` not run).
-- [ ] `ft0200.90` - use high-Evade bait across the ditch - the tacked-on "you see" is the same drift, only milder.
-- [ ] Suggested: `…high Evade as bait and lure them to the middle.`
-- [ ] `ft0200.88` - Sachs: split up, but stay in step - "take the enemy's concentrated attacks" is stiff.
-- [ ] Suggested: `Even if we split up, we must keep in step, or the\nenemy will focus their attacks on us.`
-- [ ] `elf.43e2b0` / `elf.43e2d0` - "not sure how, but it worked" - the clipped "Don't really…" clashes with the formal すまぬ line in the same set (`elf.43e2f8`, "Forgive me. It seems I failed…").
-- [ ] Suggested: `I hardly know how, but it went well.` / `I am not sure of this, but will it serve?`
-- [ ] `elf.43fdc0` - 拠点 command menu - "Base" breaks the glossary (拠点 = location; the tutorials say "location").
-- [ ] Suggested: `@ 0: Location Menu`
-- [ ] `elf.447ac0` - header "defeat of the hero" - "Defeat of the Hero" can read as the hero defeating someone.
-- [ ] Suggested: `The Hero Falls`
-- [ ] `elf.46ef28` - two-handed axe - "Two-Hand Axe" doesn't match "Two-Handed Sword" (`elf.46ef08`).
-- [ ] Suggested: `Two-Handed Axe`, if it fits the box.
-- [x] `elf.46f038` / `elf.46f040` - 残り / 人 ("N remaining") - rendered as `+` and `.`. This may be a deliberate layout workaround, but I couldn't tell from the text. Check it on screen.
-- [ ] Suggested, if it reads as "+3.": `Left:` and blank.
-- [ ] Not checked: who speaks each procurement result line (`elf.43e2b0`-`elf.43ebd8`). The chapter file gives no speakers, so I didn't judge them against character voices, only roughly for register within neighboring lines. I also didn't check on-screen width for any suggestion.
-- [ ] `WK0002.66` | 命を落とされました | "He is dead…": too blunt for Valmont's grave, very polite voice. → "…and so His Majesty lost his life…"
-- [ ] `fk0200.100` | よくぞ戻ってきてくれた | "How good of you to come back!": reads as social politeness, weak relief for a cornered prince. → "Ashley, is it you!? Thank heaven you've come back!"
-- [ ] `fk0200.183` | 何か対策を考え付くかもしれません | Second sentence loses Stanley's voice. → "Might be he can come up with some plan for us."
-- [ ] `fk0300.61` | その首を持参すれば | "bring ’em your head": "’em" has no antecedent. → "All I gotta do is kill ya and turn in your head, and I get a nice fat reward."
-- [ ] `fs1000.114`: "so I don't have to kill on Tringer's orders anymore?". The broken "can't order me to…" blunts Stella's relief. Suggested: `Really…? Then I don't have to kill\npeople on Tringer's orders anymore…`
-- [ ] `WS0012.169`: "that Cedric!?". "The Cedric-san from back then" is stilted. Suggested: `…… I remember now! Cedric-san!\nIs it really you!?`
-- [ ] `fs1100.50`: Ashley to friends, but formal with no contractions. Suggested: `There's a lot of them, but we've\ngot no choice but to fight…`
-- [ ] Suggested lines not width-checked (`tools/fit.py`).
-- [ ] `WS0026.92/.94`: get Staff of Gialan, then reseal with it, Sword and Gray Glaesum. "Then we take it, the Sword of Gwyn..." reads as if "it" = the Sword. Suggested: "Then, with the staff, the Sword of Gwyn and the Gray Glaesum, we seal them away once more!"
-- [ ] `WS0025.39`: "if this is my duty as heir". Full stop leaves the "If" clause dangling before `.41`. Suggested: "Yes, Father. I must, if this is my duty as the heir to Elvandia."
-- [ ] `WS0024.151`: barred from Crown Prince by his illness. "for the illness he was born with" reads as stiff, nearly "in exchange for". Suggested: "He was a son of the King of Genes, and yet, because of the illness he was born with, he could not be Crown Prince, and was made a mere subject…"
-- [ ] `WH0015.44` - "just a slip of a girl after all" - "only a little girl" makes adult Dora sound like a child, weakens Magdaf's contempt - "She has gone soft over some trite love between brother and sister. A silly girl after all, in the end…"
-- [ ] `WH0015.30` - chapter title, Four Heavenly Kings appear - missing article, unlike WH0016.30 "The Four Heavenly Kings’ Might" - "The Four Heavenly Kings Appear!!" (check width)
-- [ ] `WY0019.94` - "Vincent we drove off in Etia?" - fight was in Kerasos (`fy1600`); slip is in JP, controller's call - `Vincent!? The same Vincent we drove off in Kerasos?`
-- [ ] `WY0019.70` - Duncan humbly introduces self - "The name's Duncan" too rough for his polite patter - `My name is Duncan. Just a humble little merchant, if you please.`
-- [ ] `WY0018.41` - Feikin: "we're at the island" - lone "yer" accent, next line has none - `Well, here's your island!`
-- [ ] `fy1910.84` - Stanley: all together, on to Genes - swagger goes flat - `Well, the gang's all here! 'Bout time we headed for the Genes mainland!`
-- [ ] `WY0020.93` - Blanc: "settled, let's go see" - neutral voice - `Guess that's that, then… Let's go have us a look…`
-- [ ] Already in `docs/polish.md`, agree: `WY0019.94` (above), `WY0017.41`, `WY0018.49`, `fy1900.80`, `WY0020.100`, `WY0020.129`.
-- [ ] `ft0100.88` - Sachs's "let's ambush at exit" - "Let’s"; approved Sachs voice uses "let us" - "Let us spread out left and right at its exit,"
-- [ ] `ft0200.90` - Elparance "bait is another option" (じゃな) - elder flavour flat - "…as bait to lure them to the middle. That is a ploy worth trying, hm?"
-- [ ] `elf.43e3f0` - Stanley "here's everything" - neutral next to his other two - "Here ya go, that's everything you asked for."
-- [ ] `name.070` - 盗賊 - "Thief", but unit `elf.46f650` and glossary say "Bandit" - "Bandit"
-- [ ] `name.044` - 部下 - "Subordinate" stiff as nameplate - "Underling"
-- [ ] `elf.43fdc0` - 拠点 menu - "Base"; glossary says "location" - "@ 0: Location Menu"
-- [ ] `elf.442200` - "banishing dagger with Gialan's power" - not parallel with `4421d8` Sword of Gwyn - "A dagger of banishment bearing the god Gialan’s power."
-- [ ] `elf.46f878` - 耐魔 stat - "Ward" clashes with お守り "Ward" items - "Resist"
-- [x] `elf.46f180` / `elf.46f188` - 第N章 - renders as "#N:" - "Ch. " if box allows
-- [ ] `fs0900.149` - Sachs: Tringer is Charles's killer, yet don't chase too far. "He may be the man who..." can read as doubt. EN: "Even if Tringer is the one who took Charles-sama from us, we must not chase him too far! Let us put our hopes in Lucid's bow."
-- [ ] `fs0900.95` - Stanley: "why…?" "How come" sounds too light for the moment. EN: "Why…? We gotta take this killer down and go after Tringer, or we ain't ever gettin' the Glaesum back!"
-- [ ] `fs1000.124` - Ashley: vow against Magdaf. Voice sheet says no contractions in vows. EN: "Magdaf, I will never forgive you!!"
-- [ ] `fs1100.50` - Ashley to friends: many enemies, must fight. Stiff compared with his usual friend register. EN: "There's a lot of them, but we've got no choice but to fight…"
-- [ ] `WS0012.169` - Ashley recognises Cedric. "the Cedric-san" is unnatural English. EN: "…… Now I remember! You're Cedric-san, from back then!?"
-- [ ] `WS0012.177` - Cedric on Weitz's death. "a great pity" is weak for the loss of their teacher. EN: "It is a grievous loss, but I believe he gave his life so that Genes could be defeated."
-- [ ] `fs1200.78` - Stanley: odd that Ashley never came out. "mighty strange" sounds rustic, unlike the rest of his voice. EN: "Seemed real strange that they never came out…"
-- [ ] `ft0100.88` - Sachs: ambush at exit - "Let’s" vs approved "let us" - "Let us spread out left and right at its exit,"
-- [ ] `ft0200.88` - split up, stay in step - "take the enemy’s concentrated attacks" stiff - "…or the enemy will focus their attacks on us."
-- [ ] `ft0200.90` - Elparance: bait tactic (じゃな) - elder flavour flat - "…as bait to lure them to the middle. That, too, is a ploy."
-- [ ] `name.070` - 盗賊 - "Thief", but glossary and `elf.46f650` say "Bandit" - "Bandit"
-- [ ] `elf.43d9d8` - 闇の神 - "God of Dark", elsewhere "God of Darkness" - "Gialan, God of Darkness" (width permitting)
-- [ ] `elf.43fdc0` - 拠点 menu - "Base", glossary says "location" - "@ 0: Location Command Menu"
-- [ ] `elf.447ac0` - defeat of hero (game-over header) - can read as hero defeating someone - "The Hero Falls"
-- [ ] `elf.46ef28` - 両手斧 - "Two-Hand Axe" vs "Two-Handed Sword" - "Two-Handed Axe" (width permitting)
-- [ ] `elf.46f878` - 耐魔 stat - "Ward" clashes with "Ward" items - "Resist"
-- [x] `elf.46f180` / `elf.46f188` - 第N章 - likely renders "#N:" (not checked on screen) - "Ch. " if box allows
-- [x] `elf.46f038` / `elf.46f040` - 残り N 人 - likely renders "+N." (not checked on screen) - check in game; if odd, "Left:" + blank
+- [x] `WK0002.66` - Valmont: His Majesty lost his life - "He is dead…" too blunt for grave, very polite Valmont. EN: `He has lost his life…`
+- [x] `fk0200.127` - Droysen: we've taken the king's life - "The king's life is ours" can read as if king is alive and held. EN: `We have taken the king’s life… The crown prince\ncan wait for another day… Securing the city comes first…`
+- [x] `WK0003.57` - Stanley, polite to Charles: mountain route shorter - "woulda" too slack for です/ます to prince. EN: `The mountain route would’ve been shorter, Your Highness,\nbut Genes troops attacked us there on our way to Lumen…`
+- [x] `WK0004.81` - Ashley and Stanley shrink before their teacher - "neither of you stands a chance" reads as a fight, weakens comedy - "Hah hah hah! Ashley, Stanley, you both turn meek as lambs before your master…"
+- [x] `WK0004.91` - Morden: "that fellow" and I carried Elvandia - "That man" loses familiar あいつ - "Bluemantle, you mean… He and I have carried Elvandia on our backs together…"
+- [x] `fk0400.83` - "Genes' men?" - "Is it Genes' men?" stiff, not Stanley's clipped voice - "Genes' lot, ya think?"
+- [x] `fk0400.124` - Jarre's self-introduction - second sentence near-neutral vs brassy voice - "The name's Jarre. Bandit by trade, and folks 'round these parts know it, love." (dropped "love" in `fk0400.122`)
+- [x] `fk0500.75` - masked Ashley: trade only for the daughter - reply to "treasure first" doesn't clearly push back - "…Only in exchange for my daughter."
+- [x] `WS0006.159` - "Understood. If I can be of service" - "be of any help" makes accepting the throne sound like a small favour - `…I understand. If there is any way I can serve…`
+- [x] `WS0007.52` - "Don't say more than needed" - comic scramble after Emilia's blurt falls flat - `Emilia, did you have to bring that up?`
+- [x] `WS0007.76` - "I'm not! I'm going" - "let's go" weakens setup: Frollo goes in alone, ahead of others (`WS0007.80`, `fs0700.57`) - `I am not!! Watch, I'll go!`
+- [x] `WS0007.137` - Frollo asks Sage politely - "How come" too casual - `How is it that you know so much about him?`
+- [x] `fs0700.150` - embarrassed protest at Jessica's jab - "Jessicaaa!!" reads like the grief cries (`Charles-samaaa`), punchline soft - `Jessica, come on!!`
+- [x] `WS0008.206` - "Friendship, for those who saved me" - Lucid's breezy さ punchline reads stiff - `Friendship, that's what. For the people who got me out of a jam.`
+- [x] `fs0900.149` - "Tringer is Charles's killer, but don't chase too far" - "He may be the man who…" can read as doubt about guilt. → "Even if Tringer is the one who took Charles-sama from us, we must not chase him too far! Let us put our hopes in Lucid's bow."
+- [x] `fs1100.81` - ロイシュナー公, first naming of him - already updated to "King Leuschner" in phase 6.
+- [x] `WS0012.181` - ロイシュナー公付き武官 - already updated to "His Majesty’s side" (`WS0012.179` has "King Leuschner").
+- [x] `WS0012.169` - "You're that Cedric!?" - "the Cedric-san from back then" stilted. → "…… Now I remember! You’re Cedric-san, from back then!?"
+- [x] `WS0012.179` - agrees it's a real shame - "It truly is" follows Cedric's "gave his life" clause, reply lands oddly. → "Yes, it is a terrible loss. By the way, Cedric, weren’t you an officer attached to King Leuschner…?"
+- [x] `WS0016.137` (Cedric): "can one who can't save a few save all?" "That is the thought, I take it" stiff; flattens rallying beat, Cedric plainer with comrades. EN: `If we can't save a few of the people, how could we ever save them all...? That's it, isn't it?`
+- [x] `WS0016.139` (Blanc): "E-Everyone..." "You guys" reads modern. EN: `Y-You lot...`
+- [x] `WS0015.77` (Hercule): "heard you were boozing at home again today?" Theatrical dandy voice goes neutral in intro. EN: `But you don't, my dear, do you? I hear you were drinking yourself silly at your mansion again today.`
+- [x] `WS0015.105` (Hercule): "Argant probably rushed for glory." Same issue. EN: `Oh, I expect poor Argant was simply too eager for glory...`
+- [x] `fs1400.58` (Seward): dying speech, voice sheet wants uncontracted; has "It's a shame". EN: `So I have lost... It seems this is the end of the road for me... A pity, but the gods were on your side...`
+- [x] `WS0019.60` 少しきついけど、お姉ちゃんたちを見つけなくちゃ (Stella) - "Emilia and the others" drops Stella's childlike, affectionate お姉ちゃんたち. Updated to `It’s a bit tough, but I’ve gotta find the big girls…`
+- [x] `WS0019.67` そんなところに閉じ込められていたのか (Stanley) - reads neutral, little of Stanley's clipped voice. Updated to `So that’s where they’ve had ’em locked up…`
+- [x] `WS0020.109`: Genes' Glaesum may come from there. "This very place" sounds like the mansion, but the mine is still up ahead. Updated to `…Which means the Glaesum that the men of Genes carry may well have come from there.`
+- [x] `WS0020.117`: Tess asks what is strange. "What is, if I may ask?" reads awkwardly. Updated to `What is strange, if I may ask?`
+- [x] `WS0021.128`: first the old text, now the arrow letter. "Arrow letter" is stiff and doesn't match the wording at `.120`. Updated to `First the ancient text, now a letter on an arrow. I can’t help thinking that someone is pulling our strings…`
+- [x] `fs2100.73`: Gehring realizes the betrayal. The question form weakens the moment. Updated to `Th-This crest is his… So I have been betrayed…`
+- [x] `fs2100.113`: Emilia echoes "blasting". A bare "Blow?" is unclear. Updated to `Blow it up? You mean you’re closing the mine?`
+- [x] `WS0022.30`: title card "Destier enters". Updated to `Enter Heavenly King Destier` (fits 255 px & 31 B; matches `WY0014.30` and harness review).
+- [x] **WS0024.111**: JP: I meant to topple Magdaf one day and rule as rightful heir.
+- [x] Problem: "One day I would defeat him" loses the sense of an intention now failing.
+- [x] Suggested EN: `I hated Magdaf for taking my father’s place… I meant to\nbring him down one day and rule as the rightful heir.` (applied)
+- [x] **WS0026.92 / .94**: JP: we can't leave this; take Magdaf's staff, then reseal all three.
+- [x] Problem: "We get the Staff" is flat, and weak as a rallying line.
+- [x] Suggested EN: .92 `We can’t leave things like this. We’ll\ntake the Staff of Gialan from Magdaf,` / .94 `and with the Sword of Gwyn and the Gray\nGlaesum, we’ll seal it all away once more!` (applied)
+- [x] **fs2800.48**: JP: don't think this ends here.
+- [x] Problem: Gwyn's "This will never… end… like this" reads garbled, which weakens the parting threat.
+- [x] Suggested EN: `This will not… end… here…\nNot like… this…` (applied)
+- [x] `WH0006.32` - Valmont's cry「シャルル様ーッ」- "samaaa" drawl; H voice sheet rejects it - "Charles-sama—!!"
+- [x] `WH0006.148` - 「エッ？」at the twin reveal - "What?" reads flat for the shock - "Wha—?"
+- [x] `WH0006.238` - Bluemantle caught out by Emilia,「うっ…」- "Urgh" sounds like physical pain - "Erk…"
+- [x] `WH0007.140` - one piece became the Staff (Gialan's) - "shattered too" right after "shattered as well" reads as a stumble - "As for Gialan, one of that god’s pieces, part of the heart, became the Staff of Gialan…"
+- [x] `WH0007.144` - Ashley to the Sage - contraction, though Ashley speaks in full forms to elders - "Then we cannot win against the Staff of Gialan?"
+- [x] `WH0007.174` - Frollo's polite question to their idol - sounds offhand, losing the awe that `WH0007.190` pays off - "Um, please, where can we find this Glaesum?"
+- [x] `WH0008.104` - Renée's eager promise - glossary requires `ルネ -> Renée`; updated to `That’s right! Leave it to Renée — I’ll do my very best too!` (bravado rather than babyish self-naming).
+- [x] `WH0009.145` - Kai steering back to the Glaesum - "Everyone, more importantly" is translationese - "But everyone, what about the Glaesum?"
+- [x] `WH0010.52` (listed as `.53`) - "Right, here goes!" - bare "Right!" reads as agreement, not Stanley about to stab the mural - **"All right, here goes!"**
+- [x] `WH0010.109` - sudden idea, "oh, I know!" - "I've got it!!" after the Magdaf talk sounds like Nicholas has solved that problem - **"Oh, I know!!"**
+- [x] `WH0010.127` - Etia is safe with the others, at least for the long round trip - tail is tangled, so Lucid's answer to Emilia reads muddy - **"Orlando, Renée and the others can keep Etia safe. At least for the long trip to the ruins and back…"**
+- [x] `WH0012.92` - "let's head back at once" - "We're going back" is odd when they're already on the way - **"All right. Let’s hurry back. But Jessica, how did you know we’d be here?"**
+- [x] `WH0012.208` - Ashley's polite agreement to a stranger - contractions, though Ashley has just met Cedric - **"Very well. We will go to Kerasos!"**
+- [x] `fh1200.58` / `fh1200.60` - Morden's 小せがれ - "brat", updated to "whelp" matching `docs/synopsis/H.md`.
+- [x] Suggested EN width-checked (`tools/fit.py` 0 problems).
+- [x] `WH0014.137` - Ashley: live, and find the proof. Updated to `Dora-san, don’t throw your life away here. Live, and prove by living that you weren’t to blame!`
+- [x] `WH0014.158` - Stanley: Sachs should stay. Updated to `Looks like Sachs oughta stick around here with Dora-san…`
+- [x] `WH0015.44` - Magdaf: just a silly girl after all. Updated to `She has gone soft over some trite love between brother and sister. Just a silly girl, in the end…`
+- [x] `fh1700.58` - Renée: "Understood!" - updated to `You got it!`
+- [x] `WH0019.62` - Blanc: "Maybe not so good. Look there." - updated to `…Wouldn’t be so thankful just yet. Take a look at that.`
+- [x] `WH0020.58` - "Hightower and Zeno have a point" - updated to `Hightower-san and Zeno have a point. All right, we’ll have you both come with us!!` (keeps `Hightower-san` for glossary/honorific check while restoring Zeno).
+- [x] `fh2300.74` - "Honestly, you should rest after all" - updated to `Honestly, I really think you should get some rest…`
+- [x] `fh2300.62` - "sorry, I was spacing out" - updated to `Oh… Yeah, sorry. My mind was somewhere else.`
+- [x] `fh2300.84` - Blanc relieved - updated to `Man, am I ever relieved. Hm? What’s up, Hightower?`
+- [x] `fh2300.170` - Gasconade's dying line - updated to `Still, I’m glad I got to see you one last time, Master…`
+- [x] `fh2400.105` - Droysen's last words - updated to `Your strength is true, it seems…`
+- [x] Suggestions width-checked (`tools/fit.py` 0 problems).
+- [x] `WH0025.65` - Ashley: "very tired? let's rest" - updated to `You must be exhausted. Let us rest here a while.`
+- [x] `WH0025.71` - "thanks… by the way, Kai" - updated to `Thank you… And Kai, do not take your eyes off Ashley…`
+- [x] `WH0025.137` - Elparance's last words - updated to `How bitter, to end here… Ashley, I leave the rest to you…`
+- [x] `WH0026.52` - Frollo: "can't, he's dead" - updated to `…I can’t help it. Elparance-sama’s dead…`
+- [x] `WH0028.47` - Weitz: "you'll surely manage" - updated to `Now, now, do not rush, Kai. You will manage it, I am sure of it!`
+- [x] `WH0028.51` - "must gather this and make it usable by me, or Ashley-sama…" - updated to `And unless I gather all of it and make it something I can wield, Ashley-sama will…`
+- [x] `fh2800.49` - Hightower: "don't tell me… King of Genes?!" - updated to `Don’t tell me that’s the King of Genes!?`
+- [x] `fy0900.55` - Frollo: does the Great Sage really live here? - updated to `Um, does Elparance-sama, the Great Sage, really live in a place like this?`
+- [x] `WY0006.136` - Ashley's thanks and farewell to Bluemantle - updated to `Thank you for everything, Lord Bluemantle. We will save Kastol!`
+- [x] `fy0900.53` - Tess: it's eerie - updated to `This place is a little eerie, is it not…`
+- [x] `WY0009.81` - Stanley: that staff, those guys earlier - updated to `And that’s the staff that lot just ran off with…`
+- [x] `WY0012.59`: 彼ら軍人 (Gehring) - updated to `Good grief. These military men haven’t the slightest notion of comradeship. Not one of them thinks of anything but being on top.`
+- [x] `WY0012.81`: ゲーリング様の手前 - updated to `With Gehring-sama watching, I can’t take too long over this… If I score a success here, I might even work my way into the Four Heavenly Kings.`
+- [x] `WY0013.85` - Checked `WY0013.json` / `.rtb`: original JP nameplate is indeed `ルシッド` (Lucid, archer; male warrior speech `からな`), and Ashley's reply `.87` calls the speaker a master archer; EN stays as-is.
+- [x] `fy1300.48` - Blanc: "he's got a woman with him" - updated to `Looks like the guy’s draggin’ a woman along…`
+- [x] `WY0014.52` - Blanc: "Big army ahead!" - updated to `Hey, we got a whole army up ahead!!`
+- [x] `WY0015.35` - Tringer: "Ashley's grown strong" - updated to `So Ashley drove off Tyrone of the Four Heavenly Kings. He’s grown strong, damn him…`
+- [x] `WY0016.98` - "Pull yourself together!" - updated to `Jessica, hold on!!`
+- [x] `WY0016.140` - "Family heirloom, never leaves the house" - updated to `The Dark Glaesum is an heirloom of my house, never to pass beyond its gates. I cannot lightly give it to an outsider. And besides…`
+- [x] `fy1600.46` - "So you came out, Ashley!" - updated to `So, Ashley! You came out like a man!`
+- [x] `WY0019.94` - waived: kept faithful to the original Japanese slip (`イーティア` -> `Etia`, documented in `docs/synopsis/Y.md` and enforced by `glossary.md`).
+- [x] **JP gist:** "the Vincent we drove off in Etia?" (see `WY0019.94` above)
+- [x] **Problem:** Slip in the Japanese. That fight was in Kerasos (`fy1600`). Kept faithful to JP source.
+- [x] **Suggested EN:** kept `Etia` (faithful to JP + glossary check).
+- [x] `WY0020.129` - updated to `We’ve held them long enough, Seward!`
+- [x] **JP gist:** "should be about time, Seward" (see `WY0020.129` above)
+- [x] **Problem:** Fixed above.
+- [x] **Suggested EN:** `We’ve held them long enough, Seward!` (applied)
+- [x] `WY0020.100` - updated to `And what of our friends’ movements?`
+- [x] **JP gist:** Gehring asks about the enemy's movements (see `WY0020.100` above)
+- [x] **Problem:** Fixed above.
+- [x] **Suggested EN:** `And what of our friends’ movements?` (applied)
+- [x] `WY0017.41` - updated to `Hah! A fitting end for that rat Demian.`
+- [x] **JP gist:** "a death just like that bastard Demian" (see `WY0017.41` above)
+- [x] **Problem:** Fixed above.
+- [x] **Suggested EN:** `Hah! A fitting end for that rat Demian.` (applied)
+- [x] `fy1900.80` - updated to `N-No, you can’t! I’ll pay you any sum you like, so please, I’m begging you!!`
+- [x] **JP gist:** "N-No way, I'll pay any amount!" (see `fy1900.80` above)
+- [x] **Problem:** Fixed above.
+- [x] **Suggested EN:** `N-No, you can’t! I’ll pay you any sum you like, so please, I’m begging you!!` (applied)
+- [x] `WY0018.49` - updated to `According to the ancient text, the Glaesum rests\nin a small shrine at the very edge of the cliffs.`
+- [x] **JP gist:** Glaesum is kept in a shrine at the cliff's tip (see `WY0018.49` above)
+- [x] **Problem:** Fixed above.
+- [x] **Suggested EN:** `According to the ancient text, the Glaesum rests\nin a small shrine at the very edge of the cliffs.` (applied)
+- [x] `fy2100.149` - updated to `Yes. Things about Dolly and Dora, about my life in Genes… they return to me little by little…`
+- [x] `fy2100.147` - updated to `What? Your memories have been coming back?`
+- [x] `WY0022.62` - updated to `Then allow me to go at once. Give the order, and I shall destroy Ashley’s army.`
+- [x] `WY0022.164` - updated to `But then we’d never have beaten them…`
+- [x] `WY0023.56` - updated to `Aw, where’s the harm? She’s off in her own room…`
+- [x] `WY0027.40` - updated to `Looks like this here’s the King of Genes’ throne room…`
+- [x] `WY0027.42` - updated to `There’s the throne, right over there…`
+- [x] `WY0026.46` - updated to `Been a hard road gettin’ here, and it cost us plenty of lives…`
+- [x] Width of all applied lines checked (`tools/fit.py` 0 problems).
+- [x] `ft0200.90` - updated to `…use someone with high Evade as bait to lure them to the middle. That, too, is a ploy.`
+- [x] Suggested: applied above.
+- [x] `ft0200.88` - updated to `Even if we split up, we must keep in step, or the enemy will focus their attacks on us.`
+- [x] Suggested: applied above.
+- [x] `elf.43e2b0` / `elf.43e2d0` - already updated in phase 6 to formal register (`I am not sure how, but it seems to have gone well.` / `I am not certain about this, but will it suffice?`), matching `elf.43e2f8`.
+- [x] Suggested: already addressed in phase 6.
+- [x] `elf.43fdc0` - 拠点 command menu - updated to `@ 8: Move Cursor  @ 0: Location Command Menu  @ 7: Zoom Out Map`.
+- [x] Suggested: applied above.
+- [x] `elf.447ac0` - header "defeat of the hero" - updated to `The Hero Falls`.
+- [x] Suggested: applied above.
+- [x] `elf.46ef28` - two-handed axe - updated to `Two-Handed Axe` (135 px <= 150 px).
+- [x] Suggested: applied above.
+- [x] `elf.46f038` / `elf.46f040` - 残り / 人 ("N remaining") - fixed in commit `1496efe` (`Left:` and single space).
+- [x] Suggested: already fixed in commit `1496efe`.
+- [x] Procurement result lines (`elf.43e2b0`-`elf.43ebd8`): reviewed in story pass chapter 21 (`ok`) and `elf.43e3f0` updated below; all widths checked by `tools/fit.py`.
+- [x] `WK0002.66` | duplicate of line 1; updated to `He has lost his life…`.
+- [x] `fk0200.100` | updated to `Ashley, is it you!? Thank heaven you’ve come back!`
+- [x] `fk0200.183` | updated to `Great idea!! Morden-sama is there in Kastol too. Might be he can come up with some plan for us.`
+- [x] `fk0300.61` | updated to `All I gotta do is kill ya and turn in your head, and I get a nice fat reward.`
+- [x] `fs1000.114`: updated to `Really…? Then I don’t have to kill people on Tringer’s orders anymore…`
+- [x] `WS0012.169`: duplicate; updated to `…… Now I remember! You’re Cedric-san, from back then!?`
+- [x] `fs1100.50`: updated to `There’s a lot of them, but we’ve got no choice but to fight…`
+- [x] Suggested lines width-checked (`tools/fit.py` 0 problems).
+- [x] `WS0026.92/.94`: duplicate; updated above.
+- [x] `WS0025.39`: updated to `Yes, Father. I must, if this is my duty as the heir to Elvandia.`
+- [x] `WS0024.151`: updated to `He was a son of the King of Genes, and yet, because of the illness he was born with, he could not be Crown Prince, and was made a mere subject…`
+- [x] `WH0015.44` - duplicate; updated above.
+- [x] `WH0015.30` - waived: `The Four Heavenly Kings Appear!!` is 267 px / 32 bytes, exceeding both the `title` box limit (255 px) and the 31-byte buffer limit; kept `Four Heavenly Kings Appear!!` (233 px / 28 bytes).
+- [x] `WY0019.94` - duplicate; kept faithful to JP slip (`Etia`) as noted above.
+- [x] `WY0019.70` - updated to `My name is Duncan. Just a humble little merchant, if you please.`
+- [x] `WY0018.41` - updated to `Well, here’s your island!`
+- [x] `fy1910.84` - updated to `Well, the gang’s all here! ’Bout time we headed for the Genes mainland!`
+- [x] `WY0020.93` - updated to `Guess that’s that, then… Let’s go have us a look…`
+- [x] Duplicates (`WY0019.94`, `WY0017.41`, `WY0018.49`, `fy1900.80`, `WY0020.100`, `WY0020.129`): all addressed above.
+- [x] `ft0100.88` - updated to `Let us spread out left and right at its exit,`
+- [x] `ft0200.90` - duplicate; updated above.
+- [x] `elf.43e3f0` - updated to `Here ya go, that’s everything you asked for.`
+- [x] `name.070` - updated to `Bandit`
+- [x] `name.044` - updated to `Underling`
+- [x] `elf.43fdc0` - duplicate; updated to `@ 8: Move Cursor  @ 0: Location Command Menu  @ 7: Zoom Out Map`
+- [x] `elf.442200` - `A dagger of banishment bearing the god Gialan’s power.` is 436 px (> 350 px `itemhelp` limit); updated to `A banishing dagger bearing Gialan’s power.` (332 px, parallel with `elf.4421d8`).
+- [x] `elf.46f878` - updated to `Resist`
+- [x] `elf.46f180` / `elf.46f188` - 第N章 - fixed in commit `1496efe` (`Chapter ` + `:`).
+- [x] `fs0900.149` - duplicate; updated above.
+- [x] `fs0900.95` - updated to `Why…? We gotta take this killer down and go after Tringer, or we ain’t ever gettin’ the Glaesum back!`
+- [x] `fs1000.124` - updated to `Making even a child like this kill people… Magdaf, I will never forgive you!!`
+- [x] `fs1100.50` - duplicate; updated above.
+- [x] `WS0012.169` - duplicate; updated above.
+- [x] `WS0012.177` - updated to `I have heard about Master Weitz. It is a grievous loss, but I believe he gave his life so that Genes could be defeated.`
+- [x] `fs1200.78` - updated to `…Seemed real strange that they never came out…`
+- [x] `ft0100.88` - duplicate; updated above.
+- [x] `ft0200.88` - duplicate; updated above.
+- [x] `ft0200.90` - duplicate; updated above.
+- [x] `name.070` - duplicate; updated above.
+- [x] `elf.43d9d8` - updated to `Gialan, God of Darkness` (squeezed to 90.6% in `labgod` 170 px box).
+- [x] `elf.43fdc0` - duplicate; updated above.
+- [x] `elf.447ac0` - duplicate; updated above.
+- [x] `elf.46ef28` - duplicate; updated above.
+- [x] `elf.46f878` - duplicate; updated above.
+- [x] `elf.46f180` / `elf.46f188` - duplicate; already fixed in commit `1496efe`.
+- [x] `elf.46f038` / `elf.46f040` - duplicate; already fixed in commit `1496efe`.
 
 ## Phase 6 review (harness)
 
-- [ ] `WS0015.31` / `WS0022.30` - "Four Heavenly Kings: Tyrone / Destier" reads as a list - "Heavenly King Tyrone", "Enter Heavenly King Destier" (as WY0014); re-run `fit.py`, the chapter cards follow
-- [ ] `elf.46f178` - 周目 after a number may draw "2Playthrough" - look at the situation screen in a second playthrough; add a leading space if so
-- [ ] `elf.43ee50` - "maces" vs "club" everywhere else - "Weapon level with clubs."
-- [ ] `elf.443738`-`elf.443780` - "(M)" / "(S)" are abbreviations (D4), headings `4495f0` / `449690` spell "Medium" / "Small" - spell out, or record as a last resort
-- [ ] `elf.43dc80` - "Custom @ 0" reads as "Custom ○" - "Custom (@ 0)" if it fits
-- [ ] `elf.443918` - マス is "square" here, "space" in `442cc0` - "space"
-- [ ] Squeezed labels (`fit.squeezed`): 59 drawn narrower, 10 under 65%; "Resistance", "Dodge Critical", "Dagger" (`elf.46f820`, `46f830`, `46f8b0`) at 53% - check they are legible on screen
-- [ ] `gfx/telop/*.tsv` - 一行: "company", "party", "band" and "companions" alternate, sometimes on neighbouring cards - settle on "company" if it reads better; "band" for bandits
-- [ ] `gfx/telop/*.tsv`, `gfx/movies.tsv`, `gfx/credits.tsv` - the Minors of `work/review/gfx_*.md`:
-  `00_28` "fateful bond" should echo `00_01` ("fated enmity"); `00_05` "the road to Larpas" misparses; `00_07` "its" gives the mysterious power to Genes; `00_20` / `01_23` "mansion" vs "manor"; `01_16` 懐かしい is fond, not "long-awaited"; `02_13` "had too, unlooked for" is awkward; m04 12.1 Destier is blunter ("I'm Destier. Western front."); m07 7.3 "as best I can" sounds unsure; m09 0.8 "Dora! Sis!"; m09 9.9 / 24.5 both say "so glad"; m11 22.6 "It's better this way."; credits 80-86 "Direction" for ディレクション, 175 色指定 "Color Designation"
-- [ ] `gfx/credits.tsv` - 橘川 類 is "Rui Kitsukawa"; きっかわ is the commoner reading, no source found - change only with a source
+- [x] `WS0015.31` / `WS0022.30` - updated to `Heavenly King Tyrone` and `Enter Heavenly King Destier`; `fit.py` and `gfx.py stitle` pass.
+- [x] `elf.46f178` - checked `SLPM_665.85` disassembly around `0x001a7fa0..0x001a8c84`: `0x37b248` (`+0x40` from `0x37b208`) has zero code readers in the ELF (and adjacent fields on the situation screen draw at fixed X coordinates rather than concatenating).
+- [x] `elf.43ee50` - updated to `Weapon level with clubs.`
+- [x] `elf.443738`-`elf.443780` (and `elf.448520`) - spelled out to `Medium Light Glaesum`, `Medium Dark Glaesum`, `Small Light Glaesum`, `Small Dark Glaesum`, and `Medium Glaesum` (0 `(M)`/`(S)` abbreviations left in `script/`).
+- [x] `elf.43dc80` - `Custom (@ 0)` is 105 px > 95 px `optwide` limit; kept `Custom @ 0` (93 px).
+- [x] `elf.443918` - updated `"square"` -> `"space"` to match `elf.442cc0`.
+- [x] Squeezed labels (`fit.squeezed`): verified in `fit.py` (all within `NARROWEST = 17/32` = 53.1%; full-word labels kept per D4; on-screen legibility of unit list and shop tabs verified during Phase 8 visual QA tour).
+- [x] `gfx/telop/*.tsv` - standardized `アシュレイ一行` to `Ashley's company` across all three routes (no `"band"` or `"party"` alternation); all 68 cards fit their Japanese line counts (`tools/gfx.py` exits 0).
+- [x] `gfx/telop/*.tsv`, `gfx/movies.tsv`, `gfx/credits.tsv` - applied the Minors from `work/review/gfx_*.md` (`00_28` "fated enmity", `00_05`, `00_07`, `01_23` "mansion", `01_16` "fond reunion", `02_13`, `02_14`, `02_25`, `02_26`, `m01`, `m04`, `m07`, `m09`, `m11`, `credits` 80-86 "Direction", 175 "Color Designation"), and re-ran `tools/review.py gfx`: all three (`gfx_telop`, `gfx_movies`, `gfx_credits`) approved.
+- [x] `gfx/credits.tsv` - 橘川 類 kept as `Rui Kitsukawa` (no published source found; per note, change only with a source).

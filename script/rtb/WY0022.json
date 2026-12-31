@@ -66,7 +66,7 @@
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「では早速、\\nアシュレイ軍討伐をお命じください」",
-  "en": "Then give me the order at once, and I\\nshall go and destroy Ashley’s army."
+  "en": "Then allow me to go at once. Give the\\norder, and I shall destroy Ashley’s army."
  },
  {
   "id": "WY0022.64",
@@ -297,7 +297,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが、それでは奴らは倒せなかったはずだ…」",
-  "en": "But then we could never have beaten the enemy…"
+  "en": "But then we’d never have beaten them…"
  },
  {
   "id": "WY0022.166",

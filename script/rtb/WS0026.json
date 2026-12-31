@@ -136,14 +136,14 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままにしておくわけにはいかない。\\nマグダフから、ギアランの杖を手に入れ」",
-  "en": "We can’t leave things like this. We\\nget the Staff of Gialan from Magdaf."
+  "en": "We can’t leave things like this. We’ll\\ntake the Staff of Gialan from Magdaf,"
  },
  {
   "id": "WS0026.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「グウィンの剣と灰色のグラセウムを持って、\\nもう一度、封印をする！」",
-  "en": "Then we take it, the Sword of Gwyn and the Gray\\nGlaesum, and we seal them away once more!"
+  "en": "and with the Sword of Gwyn and the Gray\\nGlaesum, we’ll seal it all away once more!"
  },
  {
   "id": "WS0026.96",

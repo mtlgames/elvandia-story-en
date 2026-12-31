@@ -60,7 +60,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「こ、この紋章は、奴のもの…。\\n裏切られたか…」",
-  "en": "Th-This crest is his… Have I been betrayed…?"
+  "en": "Th-This crest is his… So I have been betrayed…"
  },
  {
   "id": "fs2100.75",
@@ -144,7 +144,7 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「爆破って、鉱山を閉鎖するの？」",
-  "en": "Blow? You mean you’re closing the mine?"
+  "en": "Blow it up? You mean you’re closing the mine?"
  },
  {
   "id": "fs2100.115",

@@ -102,7 +102,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネスの手のものか？」",
-  "en": "Is it Genes’ men?"
+  "en": "Genes’ lot, ya think?"
  },
  {
   "id": "fk0400.85",
@@ -213,14 +213,14 @@
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「ゲネス？？\\nいったい、何の事だい？」",
-  "en": "Genes?? What in the world are you on about, love?"
+  "en": "Genes?? What in the world are you on about?"
  },
  {
   "id": "fk0400.124",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「あたしの名前はジャー。\\nこの辺じゃちっとは名の知れた盗賊だよ」",
-  "en": "The name’s Jarre. I’m a bandit, and I’ve made\\na bit of a name for myself in these parts."
+  "en": "The name’s Jarre. Bandit by trade, and\\nfolks ’round these parts know it, love."
  },
  {
   "id": "fk0400.126",

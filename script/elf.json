@@ -1485,7 +1485,7 @@
   "room": 16,
   "dup": "elf.43d9d8",
   "jp": "闇の神ギアラン",
-  "en": "Gialan, God of Dark"
+  "en": "Gialan, God of Darkness"
  },
  {
   "id": "elf.43d9e8",
@@ -2237,7 +2237,7 @@
   "room": 33,
   "dup": "elf.43e3f0",
   "jp": "ほら、頼まれたものはこれで全部だ",
-  "en": "Here, that’s everything you asked me for."
+  "en": "Here ya go, that’s everything you asked for."
  },
  {
   "id": "elf.43e418",
@@ -2973,7 +2973,7 @@
   "room": 24,
   "dup": "elf.43ee50",
   "jp": "棍系の武器レベルです",
-  "en": "Weapon level with maces."
+  "en": "Weapon level with clubs."
  },
  {
   "id": "elf.43ee68",
@@ -3773,7 +3773,7 @@
   "room": 64,
   "dup": "elf.43fdc0",
   "jp": "@ 8：カーソル移動　@ 0：拠点コマンドメニュー　@ 7：マップ縮小",
-  "en": "@ 8: Move Cursor  @ 0: Base Command Menu  @ 7: Zoom Out Map"
+  "en": "@ 8: Move Cursor  @ 0: Location Command Menu  @ 7: Zoom Out Map"
  },
  {
   "id": "elf.43fe00",
@@ -5917,7 +5917,7 @@
   "room": 40,
   "dup": "elf.442200",
   "jp": "ギアラン神の力を宿した破魔の短剣です",
-  "en": "A dagger with Gialan’s power to banish evil."
+  "en": "A banishing dagger bearing Gialan’s power."
  },
  {
   "id": "elf.442228",
@@ -7661,7 +7661,7 @@
   "room": 17,
   "dup": "elf.443738",
   "jp": "光グラセウム・中",
-  "en": "Light Glaesum (M)"
+  "en": "Medium Light Glaesum"
  },
  {
   "id": "elf.443750",
@@ -7669,7 +7669,7 @@
   "room": 17,
   "dup": "elf.443750",
   "jp": "闇グラセウム・中",
-  "en": "Dark Glaesum (M)"
+  "en": "Medium Dark Glaesum"
  },
  {
   "id": "elf.443768",
@@ -7677,7 +7677,7 @@
   "room": 17,
   "dup": "elf.443768",
   "jp": "光グラセウム・小",
-  "en": "Light Glaesum (S)"
+  "en": "Small Light Glaesum"
  },
  {
   "id": "elf.443780",
@@ -7685,7 +7685,7 @@
   "room": 17,
   "dup": "elf.443780",
   "jp": "闇グラセウム・小",
-  "en": "Dark Glaesum (S)"
+  "en": "Small Dark Glaesum"
  },
  {
   "id": "elf.443798",
@@ -7773,7 +7773,7 @@
   "room": 56,
   "dup": "elf.443918",
   "jp": "指定したマスに罠を設置し\\n進入した者にダメージを与えます",
-  "en": "Sets a trap on the chosen square that\\ndamages anyone who enters it."
+  "en": "Sets a trap on the chosen space that\\ndamages anyone who enters it."
  },
  {
   "id": "elf.443950",
@@ -8549,7 +8549,7 @@
   "room": 16,
   "dup": "elf.447ac0",
   "jp": "主人公の撃破",
-  "en": "Defeat of the Hero"
+  "en": "The Hero Falls"
  },
  {
   "id": "elf.447ad0",
@@ -8837,7 +8837,7 @@
   "room": 280,
   "dup": "elf.448520",
   "jp": "レベルが１０以上のユニットに\\nグラセウム・中を使用することで、上級職に\\nクラスチェンジさせることができます。\\nクラスチェンジを行うことで、\\nユニットの能力が大きくアップします。\\nまた、上級職には光と闇の２種類があり、\\n使用するグラセウムによって、\\nクラスチェンジの内容も変化します。",
-  "en": "By using a Glaesum (M) on a unit of level 10 or higher,\\nyou can have it change class to an advanced class. A Class\\nChange greatly improves the unit’s abilities. There are\\ntwo kinds of advanced class, light and dark, and the result\\nof the Class Change depends on which Glaesum you use."
+  "en": "By using a Medium Glaesum on a unit of level 10 or higher,\\nyou can have it change class to an advanced class. A Class\\nChange greatly improves the unit’s abilities. There are\\ntwo kinds of advanced class, light and dark, and the result\\nof the Class Change depends on which Glaesum you use."
  },
  {
   "id": "elf.448b18",
@@ -11309,7 +11309,7 @@
   "room": 8,
   "dup": "elf.46ef28",
   "jp": "両手斧",
-  "en": "Two-Hand Axe"
+  "en": "Two-Handed Axe"
  },
  {
   "id": "elf.46ef30",
@@ -12565,7 +12565,7 @@
   "room": 8,
   "dup": "elf.46f878",
   "jp": "耐魔",
-  "en": "Ward"
+  "en": "Resist"
  },
  {
   "id": "elf.46f880",

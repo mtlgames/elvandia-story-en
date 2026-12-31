@@ -59,9 +59,9 @@ start	end	kind	jp	en
 70	79	role	アートディレクション	Art Direction
 71	79	name	井上 辰徳	Tatsunori Inoue
 79	84	company	株式会社アロド	Arod Co., Ltd.
-80	85	role	企画／統括ディレクション	Planning / General Director
+80	85	role	企画／統括ディレクション	Planning / General Direction
 80	85	name	ヒラサワヒサヨシ	Hisayoshi Hirasawa
-81	86	role	企画ディレクション	Planning Director
+81	86	role	企画ディレクション	Planning Direction
 81	87	name	福川 摂	Setsu Fukukawa
 83	88	role	制作進行	Production Coordination
 83	88	name	あべき正博	Masahiro Abeki
@@ -195,7 +195,7 @@ start	end	kind	jp	en
 173	179	name	Gim Soo-Kyong	Gim Soo-Kyong
 173	179	name	Hyang Boo-Young	Hyang Boo-Young
 174	180	name	Lee Mi-Sook	Lee Mi-Sook
-175	181	role	色指定	Color Design
+175	181	role	色指定	Color Designation
 175	181	name	Yang Min-A	Yang Min-A
 177	183	role	撮影	Photography
 177	183	name	Jang Dong-Hui	Jang Dong-Hui
