@@ -32,7 +32,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「まだ生きておったのかエルパランス、\\nその老骨にムチうってこんな所まで来るとは、\\n褒めてやろう」",
-  "en": "So you are still alive, Elparance. You whipped those old\\nbones of yours all the way out here? I commend you."
+  "en": "So you are still alive, Elparance. To drag those\\nold bones all the way out here… I commend you."
  },
  {
   "id": "fh2500.62",
@@ -46,7 +46,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ほざいたことを！！\\nおまえとワシの力の差、\\nとくと見せてくれよう！」",
-  "en": "Bold talk!! Then let me show you, very thoroughly,\\nthe difference between your power and mine!"
+  "en": "Bold talk!! Then take a good look at the\\ngulf between your power and mine!"
  },
  {
   "id": "fh2500.66",
@@ -179,7 +179,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「こい、マグダフ、ワシが相手だ！」",
-  "en": "Come, Magdaf! I am your opponent!"
+  "en": "Come, Magdaf! It is me you will face!"
  },
  {
   "id": "fh2500.104",

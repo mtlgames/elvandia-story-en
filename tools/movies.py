@@ -15,12 +15,14 @@ import font
 from insert import CAPTIONS, SEG_END as CAPTIONS_END
 
 ROOT = Path(__file__).resolve().parents[1]
-ROW = struct.Struct("<4H2I4f")  # movie, first and last frame, 0; colour, text; x, y, z, 1
+ROW = struct.Struct("<4H2I4f")  # movie, first and last frame, style; colour, text; x, y, z, 1
 FPS = 24.0          # pictures the player shows in a second (docs/re/movies.md)
 SHEET_FPS = 25.0    # of the frames gfx/credits.tsv was timed on
-WHITE, GOLD = 0x80808080, 0x80406880
+WHITE, GOLD, BLACK = 0x80808080, 0x80406880, 0x80000000
+OUTLINE = [(-2, 0), (2, 0), (0, -2), (0, 2), (-1.5, -1.5), (1.5, -1.5), (-1.5, 1.5), (1.5, 1.5)]
+DEPTH = 16368       # the front one of the game's 16 depths (0x003AA654); movies are drawn one behind it
 WIDTH, LINE = 560, 24
-SUB_BOTTOM = 408    # last subtitle line
+SUB_SCALE, SUB_LINE, SUB_BOTTOM = 1.3, 30, 390  # subtitles: caption_styles in hooks.asm; line height; last line
 BAND = 330          # first line under the shrunk staff roll
 PAGE = 4
 
@@ -46,15 +48,16 @@ def subtitles():
     out = []
     for r in rows("movies.tsv"):
         words = batches.typeset(r["en"]).split(" ")
-        lines = wrapped(words, WIDTH)
+        room = int(WIDTH / SUB_SCALE)
+        lines = wrapped(words, room)
         if len(lines) == 2:  # even halves read better than a full line and a stub
-            lines = min((wrapped(words, w) for w in range(200, WIDTH + 1, 10)),
+            lines = min((wrapped(words, w) for w in range(200, room + 1, 10)),
                         key=lambda x: (len(x) != 2, max(map(fit.width, x))))
         if len(lines) > 2:
             raise ValueError(f"{r['movie']} {r['start']}: {len(lines)} lines")
         for n, line in enumerate(lines):
             out.append((r["movie"], round(float(r["start"]) * FPS), round(float(r["end"]) * FPS),
-                        SUB_BOTTOM - LINE * (len(lines) - 1 - n), [(line, WHITE)]))
+                        SUB_BOTTOM - SUB_LINE * (len(lines) - 1 - n), [(line, WHITE)]))
     return out
 
 
@@ -134,17 +137,24 @@ def table():
     captions = []
     for movie, first, last, y, line in subtitles() + credits():
         x = (640 - sum(fit.width(t) for t, _ in line)) // 2
+        if movie != "s02":  # over a picture: larger, with a dark outline so that bright shots don't swallow the text
+            text, x = line[0][0], (640 - SUB_SCALE * fit.width(line[0][0])) / 2
+            captions += [(movie, first, last, 1, x + dx, y + dy, BLACK, text) for dx, dy in OUTLINE]
+            captions.append((movie, first, last, 1, x, y, WHITE, text))
+            continue
         for text, colour in line:
             if text:
-                captions.append((movie, first, last, x, y, colour, text))
+                captions.append((movie, first, last, 0, x, y, colour, text))
                 x += fit.width(text)
     at = CAPTIONS + ROW.size * (len(captions) + 1)
-    head, texts = bytearray(), bytearray()
-    for movie, first, last, x, y, colour, text in captions:
+    head, texts, where = bytearray(), bytearray(), {}
+    for movie, first, last, style, x, y, colour, text in captions:
         if "%" in text:
             raise ValueError(f"{text!r}: the text is drawn as a format string")
-        head += ROW.pack(ord(movie[0]) << 8 | int(movie[1:]), first, last, 0, colour, at + len(texts), x, y, 0, 1)
-        texts += font.encode(text) + b"\0"
+        if text not in where:
+            where[text] = at + len(texts)
+            texts += font.encode(text) + b"\0"
+        head += ROW.pack(ord(movie[0]) << 8 | int(movie[1:]), first, last, style, colour, where[text], x, y, DEPTH, 1)
     data = bytes(head) + bytes(ROW.size) + bytes(texts)
     if len(data) > CAPTIONS_END - CAPTIONS:
         raise ValueError(f"captions: {len(data)} bytes, room for {CAPTIONS_END - CAPTIONS}")

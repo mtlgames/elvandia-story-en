@@ -59,7 +59,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「いくらワシが側近とはいえ、\\nそろそろ手柄を立てねば、\\n地位も危うくなるというものだ…」",
-  "en": "I may be his closest aide, but if I don’t distinguish myself\\nbefore long, even my own position will be in danger…"
+  "en": "I may be a close aide of his, but if I don’t distinguish myself\\nbefore long, even my own position will be in danger…"
  },
  {
   "id": "WY0012.53",
@@ -115,7 +115,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「うまく地下にもぐっていたようだが、\\nこの俺が来たからにはそうはいかぬ。\\nさあ、仲間の居場所を吐いてもらおうか！」",
-  "en": "You did well to stay underground, but that ends now that I’m\\nhere. Come, why don’t you tell me where your friends are?"
+  "en": "You did well to stay underground, but that ends now that\\nI’m here. Now cough it up! Where are your friends hiding!?"
  },
  {
   "id": "WY0012.77",
@@ -136,7 +136,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ゲーリング様の手前、あまり時間は\\nかけられぬというのに…。ここで手柄をあげれば、\\nあるいは四天王の一角に食い込めるやもしれん」",
-  "en": "With Gehring-sama watching, I can’t take too\\nlong over this… If I score a success here, I might\\neven work my way into the Four Heavenly Kings."
+  "en": "After what I told Gehring-sama, I can’t take too\\nlong over this… If I score a success here, I might\\neven work my way into the Four Heavenly Kings."
  },
  {
   "id": "WY0012.83",
@@ -178,7 +178,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「イーティアの忠臣だった奴なら、\\n反乱を起して殺されたかもしれねーな…」",
-  "en": "If he was loyal to Etia, he might’ve\\nstarted a revolt and got himself killed…"
+  "en": "If he was loyal to Etia, he mighta started\\na revolt and gotten himself killed…"
  },
  {
   "id": "WY0012.103",
@@ -304,7 +304,7 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「まだ未熟とはいえ、\\nボクも魔法使いのはしくれです」",
-  "en": "I may still have a lot to learn, but I’m\\na mage too, even if only a small one!"
+  "en": "I may still have a lot to learn, but I’m a mage too, if only just!"
  },
  {
   "id": "WY0012.147",

@@ -38,7 +38,7 @@
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「それはひどい…\\nすぐにみんなを解放しなくては…」",
-  "en": "That is terrible… We must free them all at once…"
+  "en": "That is terrible… We must free every one of them without delay…"
  },
  {
   "id": "WY0013.63",
@@ -233,14 +233,14 @@
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「このタイロンは\\nどうも遠ざけられている気がしてならん！」",
-  "en": "I, Tyrone, can’t shake the feeling I’m being\\nkept at arm’s length, and I won’t stand for it!"
+  "en": "I, Tyrone, can’t shake the feeling\\nthat I’m being kept at arm’s length!"
  },
  {
   "id": "WY0013.129",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そんなことはない、\\nワシにとって四天王の面々は大事な両翼だ」",
-  "en": "That is not so. To me, every one of the\\nFour Heavenly Kings is a precious wing."
+  "en": "That is not so. To me, the Four Heavenly\\nKings are the very wings that bear me up."
  },
  {
   "id": "WY0013.131",

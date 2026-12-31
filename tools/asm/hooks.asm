@@ -31,6 +31,9 @@ HEAP equ 0x00594000
 	bnez  t7, 0x00200C7C
 .org 0x00200C1C
 	bnez  t7, 0x00200C7C
+.org 0x0020166C
+	j     squeeze_ctl
+	slti  t7, t5, 0x20
 .org 0x00201EF0
 	j     str_width
 	nop
@@ -149,16 +152,20 @@ LOG_BODY equ 0x30
 ; int str_width(const char *s): pixels of the widest line, as draw_str and the "@ n" icon drawer advance
 str_width:
 	move  v0, zero
+	move  t0, zero              ; of this line, in 1/32 px
 	beqz  a0, @@done
-	move  t0, zero
+	addiu t5, zero, 32          ; squeeze
 @@next:
 	lbu   t1, 0(a0)
 	beqz  t1, @@done
 	addiu a0, a0, 1
 	addiu t2, zero, 0x0A
 	beq   t1, t2, @@newline
-	slti  t2, t1, 0x20
+	slti  t2, t1, 0x10
 	bnez  t2, @@next
+	slti  t2, t1, 0x20
+	bnezl t2, @@next
+	addiu t5, t1, 1             ; 0x10..0x1F: as squeeze_ctl
 	slti  t2, t1, 0x80
 	beqz  t2, @@wide
 	addiu t2, zero, 0x40
@@ -172,33 +179,69 @@ str_width:
 	nop
 	addiu a0, a0, 2
 	b     @@next
-	addiu t0, t0, 30            ; icon
+	addiu t0, t0, 30 * 32       ; icon
 @@ascii:
 	lw    t2, -0x28FC(gp)       ; eng_pro.dat
 	addu  t2, t2, t1
 	lbu   t2, -0x20(t2)
+@@add:
+	mult  t2, t5
+	mflo  t2
 	b     @@next
 	addu  t0, t0, t2
 @@wide:
 	addiu t2, t1, -0xA0
 	sltiu t2, t2, 0x40
-	bnez  t2, @@next
-	addiu t0, t0, 10            ; half-width kana
-	lbu   t2, 0(a0)
-	beqz  t2, @@next
+	bnez  t2, @@add
+	addiu t2, zero, 10          ; half-width kana
+	lbu   t3, 0(a0)
+	beqz  t3, @@add
 	nop
 	addiu a0, a0, 1
-	b     @@next
-	addiu t0, t0, 10            ; Shift-JIS pair: 20 in all
+	b     @@add
+	addiu t2, zero, 20          ; Shift-JIS pair
 @@newline:
 	slt   t2, v0, t0
 	movn  v0, t0, t2
+	addiu t5, zero, 32
 	b     @@next
 	move  t0, zero
 @@done:
 	slt   t2, v0, t0
-	jr    ra
 	movn  v0, t0, t2
+	addiu v0, v0, 31
+	jr    ra
+	sra   v0, v0, 5
+
+; draw_str's step on a control byte (t5, t7 = below 0x20): 0x10..0x1F squeeze the text that follows to (c + 1) / 32 of
+; its width, 0x1F ends that; fit.squeezed puts them around labels wider than their box. The rest draw a blank as before
+squeeze_ctl:
+	bnez  t7, @@control
+	sltiu t6, t5, 0x10
+	j     0x00201950
+	nop
+@@control:
+	bnez  t6, @@blank
+	lui   t7, 0x54
+	addiu t5, t5, 1
+	mtc1  t5, f0
+	lui   t6, 0x3D00            ; 1/32
+	mtc1  t6, f1
+	cvt.s.w f0, f0
+	lwc1  f2, 4(s3)             ; the style's scale
+	mul.s f0, f0, f1
+	lwc1  f1, -0x4110(t7)       ; the screen's
+	mul.s f0, f0, f2
+	lwc1  f2, 0x20(s2)          ; glyph scale
+	mul.s f0, f0, f1
+	mul.s f2, f2, f0
+	div.s f2, f2, f23
+	mov.s f23, f0               ; advance scale
+	j     0x0020165C            ; next character
+	swc1  f2, 0x20(s2)
+@@blank:
+	j     0x00201674
+	nop
 
 ; stand-ins for strlen where the code turns bytes into pixels at 10 a byte (half a kanji)
 str_cells:                      ; width / 10, rounded
@@ -299,8 +342,16 @@ pad_like:
 
 ; draws one picture of a movie, then the captions of that picture (tools/movies.py): the arguments of draw_movie
 ; (layer a0, position a1, scale a2, colour a3, 0, 0, 0)
-CAPTIONS   equ 0x0058E000       ; rows of 32: u16 movie, first, last, 0; u32 colour, text; f32 x, y, z, 1
+CAPTIONS   equ 0x0058C000       ; rows of 32: u16 movie, first, last, style; u32 colour, text; f32 x, y, z, 1
 STAFF_ROLL equ 0x7302           ; 's' << 8 | 2
+.align 16
+caption_styles:                 ; the game's normal one (0x003AB030), and the same larger for the subtitles
+	.byte 0, 1, 0, 1
+	.float 1.0, 1.0
+	.word 0
+	.byte 0, 1, 0, 1
+	.float 1.3, 1.3
+	.word 0
 movie_frame:
 	addiu sp, sp, -0x30
 	sd    ra, 0(sp)
@@ -343,8 +394,14 @@ movie_frame:
 	move  a0, s0
 	addiu a1, s3, 0x10
 	addiu a2, s3, 8
-	jal   0x00200F50            ; draw_fmt(layer, position, colour, text)
-	lw    a3, 0x0C(s3)
+	lhu   t4, 6(s3)
+	sll   t4, t4, 4
+	lui   a3, hi(caption_styles)
+	addiu a3, a3, lo(caption_styles)
+	addu  a3, a3, t4
+	lw    t0, -0x290C(gp)       ; what draw_fmt passes
+	jal   0x00201A68            ; draw_styled(layer, position, colour, style, .., text)
+	lw    t1, 0x0C(s3)
 @@next:
 	b     @@row
 	addiu s3, s3, 0x20

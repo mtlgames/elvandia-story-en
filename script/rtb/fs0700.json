@@ -136,7 +136,7 @@
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「水晶はない？\\n水晶の放つ光によって、霊の心は癒されるはずよ！？」",
-  "en": "No crystal? The light a crystal gives\\noff should heal the hearts of spirits!"
+  "en": "Don’t you have a crystal? The light it\\ngives off should heal the hearts of spirits!"
  },
  {
   "id": "fs0700.100",
@@ -206,7 +206,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「甘ったれてんじゃねーぞ、\\nこの見習い魔法使い」",
-  "en": "Quit whinin’ like a baby, you apprentice wizard."
+  "en": "Quit whinin’ like a baby. Some apprentice mage you are!"
  },
  {
   "id": "fs0700.132",
@@ -220,7 +220,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえがちゃんとやってるかどうか心配で、\\n急いで戻ってきたんだ！！」",
-  "en": "I was so worried whether you were doin’\\nyour job right, I came rushin’ back!!"
+  "en": "I was so worried you’d be botchin’ your job, I came rushin’ back!!"
  },
  {
   "id": "fs0700.136",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「そうよね、\\nフロロももう一人前の魔法使いだもんね」",
-  "en": "That’s right. Frollo’s a full-fledged wizard now, isn’t he?"
+  "en": "That’s right. Frollo’s a full-fledged mage now, isn’t he?"
  },
  {
   "id": "fs0700.140",
@@ -309,6 +309,6 @@
   "id": "fs0700.162",
   "box": "lose",
   "jp": "アシュレイの死亡\\nエミリアの死亡",
-  "en": "Ashley is defeated\\nEmilia is defeated"
+  "en": "Ashley or Emilia is defeated"
  }
 ]

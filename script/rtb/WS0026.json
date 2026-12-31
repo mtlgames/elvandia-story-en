@@ -31,14 +31,14 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「マグダフが平和を望んでいるだと、笑わせるぜ…」",
-  "en": "Magdaf wants peace, he says. Don’t make me laugh…"
+  "en": "Magdaf wants peace? Heh, don’t make me laugh…"
  },
  {
   "id": "WS0026.64",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「果たしてそうなんだろうか…」",
-  "en": "I wonder if it’s really so laughable…"
+  "en": "I wonder… Is it really so laughable…?"
  },
  {
   "id": "WS0026.66",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「…ここは、グウィンとギアランの争いし地なり。\\n再びここを訪れるもの、その禁を犯さん」",
-  "en": "“…This is the land where Gwyn and Gialan strove.\\nWhosoever comes here again shall break its ban.”"
+  "en": "“…This is the land where Gwyn and Gialan strove.\\nLet none who come here again break its ban.”"
  },
  {
   "id": "WS0026.76",
@@ -129,7 +129,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする、ここから」",
-  "en": "So what do we do from here?"
+  "en": "So what’re we gonna do now?"
  },
  {
   "id": "WS0026.92",

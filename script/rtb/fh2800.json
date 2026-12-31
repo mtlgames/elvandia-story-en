@@ -186,7 +186,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「量はすでに\\nお前の闇のグラセウムに勝っているはずだ！！\\n最後だ！！　マグダフ！！」",
-  "en": "There’s already more of it than you have\\nDark Glaesum!! This is the end!! Magdaf!!"
+  "en": "By now it must outweigh all your Dark\\nGlaesum!! This is the end!! Magdaf!!"
  },
  {
   "id": "fh2800.115",
@@ -256,14 +256,14 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「所詮は、未熟な男よ、\\nそのまま滅びるがいい！」",
-  "en": "You were never more than an immature man. Perish as you are!"
+  "en": "You were never more than a callow boy. Now perish!"
  },
  {
   "id": "fh2800.143",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「カ、カイが…」",
-  "en": "K-Kai’s…"
+  "en": "K-Kai…!"
  },
  {
   "id": "fh2800.145",
@@ -277,7 +277,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイよ、\\nカイの気持ちを無駄にするでない！！」",
-  "en": "Ashley! Do not let what Kai felt be in vain!!"
+  "en": "Ashley! Do not let Kai’s sacrifice be in vain!!"
  },
  {
   "id": "fh2800.149",

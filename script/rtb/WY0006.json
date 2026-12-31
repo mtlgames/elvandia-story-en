@@ -74,7 +74,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「許さない。\\n許さないぞ！」",
-  "en": "I won’t forgive you. I’ll never forgive you!"
+  "en": "You’ll pay for this. I’ll never forgive you!"
  },
  {
   "id": "WY0006.72",
@@ -200,14 +200,14 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「でしょ？　お父様」",
-  "en": "Can I, Father?"
+  "en": "Right, Father?"
  },
  {
   "id": "WY0006.124",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「むむむ…。確かに…」",
-  "en": "Hrrrm… No, I suppose not…"
+  "en": "Hrrrm… I cannot deny it…"
  },
  {
   "id": "WY0006.126",

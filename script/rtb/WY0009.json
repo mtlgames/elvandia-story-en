@@ -52,7 +52,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「お主たちが、わざわざワシの元を訪ねてきた\\n理由はわかっていた…」",
-  "en": "I knew why you had come all this way to see me…"
+  "en": "I knew well enough why you young\\nones had come all this way to see me…"
  },
  {
   "id": "WY0009.48",
@@ -66,7 +66,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシの持っている物が役立つと思い、\\n結界を解き、\\n準備をしておいたのだが…」",
-  "en": "I thought that a thing in my possession might be of\\nuse to you, so I lowered the barrier and made ready…"
+  "en": "I thought something I possess might serve you,\\nso I lowered the barrier and made ready…"
  },
  {
   "id": "WY0009.52",
@@ -87,7 +87,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「あやつが世界を手中に収めるために\\n起こしたのが今回の戦争じゃ…」",
-  "en": "It was he who started this war, so that he\\nmight hold the whole world in his hands…"
+  "en": "It was he who started this war, you see, so that\\nhe might hold the whole world in his hands…"
  },
  {
   "id": "WY0009.58",
@@ -157,7 +157,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その杖をさっきの奴らが…」",
-  "en": "And those guys just now made off with that staff…"
+  "en": "And that’s the staff those guys just ran off with…"
  },
  {
   "id": "WY0009.83",
@@ -220,7 +220,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシは疲れた…\\nいささか、長生きをしすぎたようじゃ…」",
-  "en": "I am weary… I have lived a little too long, it seems…"
+  "en": "Ah, I am weary… I have lived a little too long, I daresay…"
  },
  {
   "id": "WY0009.101",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「この役目、お主たちに託すしかないようだ…」",
-  "en": "I have no choice but to entrust this task to you…"
+  "en": "It seems I must entrust this task to you, young ones…"
  },
  {
   "id": "WY0009.115",
@@ -248,7 +248,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「頼んだぞ、少し休ませてくれ…」",
-  "en": "I am counting on you. Now, let me rest a little…"
+  "en": "I am counting on you. Now, let an old man rest a little…"
  },
  {
   "id": "WY0009.119",
@@ -269,7 +269,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「世界を救うか…大変な役目になったな…」",
-  "en": "Saving the world, huh… That’s one\\nheck of a job we’ve been handed…"
+  "en": "Savin’ the world, huh… That’s one\\nheck of a job we’ve been handed…"
  },
  {
   "id": "WY0009.125",

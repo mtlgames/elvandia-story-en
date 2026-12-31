@@ -108,7 +108,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「どうやら、\\n我ら老いぼれが最後の砦となりそうだな…」",
-  "en": "It looks as if we two old dotards will be the last bastion…"
+  "en": "It looks as if we two old relics will be the last bastion…"
  },
  {
   "id": "WS0024.70",
@@ -129,7 +129,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「これでマグダフたちの持つグラセウムに\\n勝つことはないかもしれんが、\\n一矢報いるくらいのことは出来よう…」",
-  "en": "We may not beat the Glaesum that Magdaf and his men\\nhold with these, but we can at least get in one good blow…"
+  "en": "Even with these, we may not beat the Glaesum that Magdaf\\nand his men hold, but we can at least get in one good blow…"
  },
  {
   "id": "WS0024.76",
@@ -241,21 +241,21 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「だが、\\n悲しいかな、病は、また息を吹き返した…」",
-  "en": "But, sad to say, the disease has come back to life…"
+  "en": "But, sad to say, my illness has returned…"
  },
  {
   "id": "WS0024.115",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレには時間が無い、\\n利用できる力をすべて利用して、\\nマグダフを倒すつもりだった…」",
-  "en": "I have no time. I meant to use every\\npower I could use, and defeat Magdaf…"
+  "en": "I have no time. I meant to use every power\\nwithin my reach to defeat Magdaf…"
  },
  {
   "id": "WS0024.117",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「だが、その計画も寸前に失敗したようだ、\\n残るカストールとラーパスのグラセウムを手に入れ、\\n対抗しようと思ったが…」",
-  "en": "But it seems that plan has failed at the last\\nmoment. I had hoped to get the last Glaesum, those\\nof Kastol and Larpas, and stand against him…"
+  "en": "But it seems that plan has failed at the last moment.\\nI had hoped to get the remaining Glaesum, Kastol’s\\nand Larpas’s, and stand against him…"
  },
  {
   "id": "WS0024.119",
@@ -318,7 +318,7 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「頼む、マグダフを…」",
-  "en": "Please. Magdaf must be…"
+  "en": "Please. Magdaf… You must…"
  },
  {
   "id": "WS0024.137",

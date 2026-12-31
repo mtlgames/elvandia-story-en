@@ -23,6 +23,7 @@ ICON = 30  # "@ n"
 NAME = 150  # %s: a name or an item, at its widest
 BYTES = {"title": 31, "clear": 32}  # most bytes in one line: the game copies these into 32-byte fields
 RANK = {"itemstat": 12, "compare": 12}  # %s is one rank letter there
+NARROWEST = 17 # /32: the least a label may be squeezed to
 
 
 @lru_cache
@@ -68,6 +69,17 @@ def width(line, group=""):
     return font.width(font.encode(line), advances()) + icons * ICON + names * RANK.get(group, NAME)
 
 
+def squeezed(entry):
+    """The English as the build writes it: a one-line label of the executable that is wider than its box is drawn
+    narrower (squeeze_ctl in tools/asm/hooks.asm), down to NARROWEST."""
+    en = entry["en"]
+    if not entry["id"].startswith("elf.") or not en or re.search(r"[%@]|\\n", en) or not of(entry):
+        return en
+    px, wide = limits(entry)[0], width(en)
+    scale = px * 32 // wide if wide > px and of(entry)[0].group != "-" else 32
+    return f"{chr(scale - 1)}{en}\x1f" if NARROWEST <= scale < 32 else en
+
+
 def entries():
     for path in [extract.SCRIPT / "elf.json", extract.SCRIPT / "names.json", *sorted((extract.SCRIPT / "rtb").glob("*.json"))]:
         yield from json.loads(path.read_text(encoding="utf-8"))
@@ -81,7 +93,7 @@ def problems(items):
         if not e["en"] or of(e)[0].group == "-":
             continue
         px, count = limits(e)
-        lines = e["en"].split("\\n")
+        lines = squeezed(e).split("\\n")
         if len(lines) > count:
             yield f"{e['id']}: {len(lines)} lines, the {of(e)[0].group} box takes {count}"
         for line in lines:

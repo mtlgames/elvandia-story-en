@@ -101,7 +101,7 @@
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ゲネスなんて知らねーよ！」",
-  "en": "I don’t know anything about any Genes!"
+  "en": "I dunno anything about any Genes!"
  },
  {
   "id": "WS0016.91",
@@ -248,7 +248,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんだよ、カッコつけやがって…」",
-  "en": "Oh, come on, quit tryin’ to look cool…"
+  "en": "Oh, come off it, quit playin’ the hero…"
  },
  {
   "id": "WS0016.133",
@@ -269,7 +269,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「一部の民を救えない奴が\\n国中の領民を救えるか…だな」",
-  "en": "If a man cannot save even a few of the people, how can\\nhe save the people of a whole country…? Is that it?"
+  "en": "If a man cannot save a few of his people, how will\\nhe save them all…? That is the thought, I take it."
  },
  {
   "id": "WS0016.139",
@@ -303,7 +303,7 @@
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ごらんの通りだ、\\n奴らは収穫のこの時期を狙ってくる。\\nなんとか守りたいんだ」",
-  "en": "It’s just like you see. They come for us now, at\\nharvest time. I want to protect this place somehow."
+  "en": "You can see for yourselves. They come for us now, at\\nharvest time. I want to protect this place somehow."
  },
  {
   "id": "WS0016.154",

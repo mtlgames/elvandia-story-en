@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「あっ、これはヴァンサン様」",
-  "en": "Oh, if it isn’t Vincent-sama."
+  "en": "Oh! Vincent-sama, sir!"
  },
  {
   "id": "WY0019.94",
@@ -199,7 +199,7 @@
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！」",
-  "en": "Sir!"
+  "en": "Yes, sir!"
  },
  {
   "id": "WY0019.108",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえたちが、ここに囚われているのを\\n聞いて助けにきたんだ。早くしろ！」",
-  "en": "I heard you were locked up in here,\\nso I came to get you out. Hurry it up!"
+  "en": "Heard you lot were locked up in here,\\nso I came to bust you out. Hurry it up!"
  },
  {
   "id": "WY0019.118",

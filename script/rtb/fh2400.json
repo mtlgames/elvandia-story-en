@@ -18,14 +18,14 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「誠の騎士道精神の持ち主と見た。\\nここは力と力の勝負じゃな」",
-  "en": "I take him for a man with the true spirit of chivalry.\\nThis will be a contest of strength against strength, eh?"
+  "en": "I take him for a man with the true spirit of chivalry.\\nThis will be strength against strength, I daresay."
  },
  {
   "id": "fh2400.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、出撃だ！！」",
-  "en": "All right, we attack!!"
+  "en": "All right, move out!!"
  },
  {
   "id": "fh2400.64",
@@ -39,7 +39,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「強えぇ！なんて硬い鎧なんだ！！」",
-  "en": "He’s strong! How can armor be that damn hard!?"
+  "en": "Damn, he’s strong! How can armor be that hard!?"
  },
  {
   "id": "fh2400.68",
@@ -88,7 +88,7 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレははからずもここで終わるが、\\nおまえの力は本物のようだな…。\\n最後に戦えてくいはない…」",
-  "en": "I did not think to meet my end here, yet so it\\nis. Your strength seems to be the real thing… I\\ngot to fight you at the last. I have no regrets…"
+  "en": "I did not think to meet my end here, yet so it is.\\nYour strength seems to be the real thing… To\\nhave fought you at the last… I have no regrets…"
  },
  {
   "id": "fh2400.107",
@@ -137,7 +137,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「でも、こいつがっ！こいつがっ！！\\n…クソッ、クソッ！！」",
-  "en": "But this bastard…! This bastard…!! …Damn him! Damn him!!"
+  "en": "But it was him! It was him!! …Damn him! Damn him!!"
  },
  {
   "id": "fh2400.121",
@@ -235,7 +235,7 @@
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「もしかしたら、\\nあそこにあるのかもしれない」",
-  "en": "You know, there just might be some at that place…"
+  "en": "You know, there’s one place that just might have some…"
  },
  {
   "id": "fh2400.149",
@@ -256,7 +256,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「どうします？」",
-  "en": "So what do we do?"
+  "en": "What should we do?"
  },
  {
   "id": "fh2400.155",

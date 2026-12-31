@@ -18,14 +18,14 @@
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「ケラソスの奴らのことなんか、知ったことか！\\nいずれは、ゲネスの植民地となる身、\\nしれたことよ」",
-  "en": "What do I care about the people of Kerasos! They’ll be\\na colony of Genes sooner or later. They don’t matter!"
+  "en": "What do I care about the people of Kerasos! They’ll be a\\ncolony of Genes sooner or later. That much is obvious!"
  },
  {
   "id": "fy1600.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんて奴だ！」",
-  "en": "How can you say that!"
+  "en": "You monster!"
  },
  {
   "id": "fy1600.54",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「オレが倒れても、\\nゲネスとケラソスとの同盟は残るぞ…。\\nここ、ケラソスには闇のグラセウムもあるからな…」",
-  "en": "Even if I fall, the alliance between Genes and Kerasos will\\nremain… And here in Kerasos, there’s Dark Glaesum too…"
+  "en": "Even if I fall, the alliance between Genes and Kerasos will\\nremain… And here in Kerasos, there’s the Dark Glaesum too…"
  },
  {
   "id": "fy1600.73",

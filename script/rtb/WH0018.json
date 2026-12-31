@@ -150,7 +150,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「はい、大丈夫ですじゃ。\\nまだ神はこのおいぼれに『生きよ』と\\n申されるのですな…」",
-  "en": "Yes, I am quite all right. It seems the gods\\nare still telling this old man to “live”…"
+  "en": "Yes, I am quite all right. It seems the\\ngods still bid this old man, “Live”…"
  },
  {
   "id": "WH0018.111",
@@ -164,7 +164,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「ああ、あそこです。\\nあの祠に祭られているはずです！」",
-  "en": "Ah, over there. It should be enshrined in that little shrine!"
+  "en": "Ah, over there. It should be housed in that little shrine!"
  },
  {
   "id": "WH0018.120",

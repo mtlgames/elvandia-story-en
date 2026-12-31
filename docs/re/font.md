@@ -40,6 +40,7 @@ Everything is in `tools/asm/hooks.asm`; `tools/font.py` draws PT Serif into the 
 - **Glyphs**: `0x00200B48` hands every ASCII byte of the normal font to the proportional glyph table at `0x003C4D50`. Shift-JIS and the `@ n` button icons still work. `“ ” — … ’ é` sit on ASCII codes the game never prints (`font.SLOTS`).
 - **Blanks**: `0x7F` is a blank as wide as a digit (10 px), used by printf's padding so number columns line up; `0x7E` is a 1 px blank.
 - **Widths**: `str_width` replaces `0x00201EF0` (icons count 30 px).
+- **Squeezed labels**: control bytes `0x10..0x1F` draw the text after them at (c + 1)/32 of its width, `0x1F` ends that (`squeeze_ctl`, hooked at `0x0020166C`). The build puts them around one-line executable labels wider than their box (`fit.squeezed`, never under 17/32), so names stay whole instead of being abbreviated (D4). Seen working in the weapon shop's tabs.
 - **Byte counts used as widths.** The Japanese code takes 10 px a byte, which is wrong for proportional text. Fixed places:
   - `0x001789E0(str, *cells, *lines)`, 7 callers: windows that size themselves (system messages, item help, articles). Unfixed, a 67-byte message slid off the left edge.
   - `strlen` at `0x00161884`, `0x001618D8`, `0x0016A42C`, `0x0017D7F8`: centred banners, list rows, the item message window.

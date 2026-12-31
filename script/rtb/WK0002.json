@@ -59,7 +59,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「君こそ、でグットウッド陛下は？」",
-  "en": "And you. But what of His Majesty King Goodwood?"
+  "en": "I could say the same to you. But what\\nof His Majesty King Goodwood?"
  },
  {
   "id": "WK0002.60",
@@ -87,7 +87,7 @@
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「命を落とされました…」",
-  "en": "He has lost his life…"
+  "en": "He is dead…"
  },
  {
   "id": "WK0002.68",
@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、いまはシャルル様を探し出すんだ！\\n心当たりはないか？」",
-  "en": "All right. Right now, we have to find Charles-sama!\\nDo you have any idea where he might be?"
+  "en": "All right. For now, we have to find Charles-sama!\\nDo you have any idea where he might be?"
  },
  {
   "id": "WK0002.100",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「確かに…。シャルル様の部屋からなら、\\n薪小屋は、身を隠しやすいはずです」",
-  "en": "Indeed… From Charles-sama’s chambers, the\\nwoodshed would be an easy place to hide."
+  "en": "Indeed… From his chambers, Charles-sama\\ncould easily slip out to the woodshed and hide."
  },
  {
   "id": "WK0002.118",

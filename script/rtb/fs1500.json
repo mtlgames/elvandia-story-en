@@ -11,7 +11,7 @@
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「オレ様は、ゲネス四天王の一人・タイロン、\\nまたの名を地獄の剛力王・タイロン様だ！！」",
-  "en": "I’m Tyrone, one of the Four Heavenly Kings of Genes!\\nAlso known as the Strongman King of Hell, Tyrone-sama!!"
+  "en": "I’m the great Tyrone, one of the Four Heavenly Kings of Genes!\\nAlso known as the Strongman King of Hell, Tyrone-sama!!"
  },
  {
   "id": "fs1500.48",
@@ -39,7 +39,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さすがに、\\nゲネス最強軍の四天王だけのことはあるぜ、\\nそう簡単には勝たせてもらえない」",
-  "en": "That’s one of the Four Heavenly Kings for ya, the\\nstrongest army in Genes. They don’t let you win easy."
+  "en": "That’s one of the Four Heavenly Kings of the strongest\\narmy in Genes for ya. They don’t let you win easy."
  },
  {
   "id": "fs1500.64",
@@ -60,13 +60,13 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、一刻も早くハイタイドへ！！」",
-  "en": "Yes. We must get to Hightide as fast as we can!!"
+  "en": "Yeah. We’ve got to get to Hightide as fast as we can!!"
  },
  {
   "id": "fs1500.74",
   "box": "msg",
   "speaker": "サックス",
   "jp": "四天王タイロン…　さすがに隙の無い布陣ですね\\n平原の真ん中では集中攻撃を受けます　ここは\\n思い切って敵の一翼を突破し、分断しましょう",
-  "en": "Tyrone of the Four Heavenly Kings… His formation has\\nno gaps. In mid-plain they will all attack us at once. Let\\nus boldly break through one wing and split them!"
+  "en": "Tyrone of the Four Heavenly Kings… His formation has no\\ngaps. Out on the open plain, they would all converge on\\nus. Let us boldly break through one wing and split them!"
  }
 ]

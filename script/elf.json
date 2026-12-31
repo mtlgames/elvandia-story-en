@@ -13,7 +13,7 @@
   "room": 56,
   "dup": "elf.37a9c0",
   "jp": "コントローラ端子1 にアナログコントローラ(DUALSHOCK 2)を",
-  "en": "Please connect an analog controller (DUALSHOCK 2)"
+  "en": "Please reconnect an analog controller (DUALSHOCK 2)"
  },
  {
   "id": "elf.37aa30",
@@ -21,7 +21,7 @@
   "room": 32,
   "dup": "elf.37a9c0",
   "jp": "正しく接続しなおしてください。",
-  "en": "to controller port 1."
+  "en": "to controller port 1 correctly."
  },
  {
   "id": "elf.37b720",
@@ -37,7 +37,7 @@
   "room": 64,
   "dup": "elf.37b830",
   "jp": "@ 8：選択　@ 0：決定　@ 1：戻る　@ 2：アイテム説明 ON/OFF",
-  "en": "@ 8: Select  @ 0: Confirm  @ 1: Back  @ 2: Item Help ON/OFF"
+  "en": "@ 8: Select  @ 0: Confirm  @ 1: Back  @ 2: Item Description ON/OFF"
  },
  {
   "id": "elf.384aa0",
@@ -237,7 +237,7 @@
   "room": 40,
   "dup": "elf.43ce30",
   "jp": "設定の内容を変更します\\nよろしいですか？",
-  "en": "Your settings will be changed.\\nIs that all right?"
+  "en": "Your settings will be changed.\\nAre you sure?"
  },
  {
   "id": "elf.43ce58",
@@ -245,7 +245,7 @@
   "room": 48,
   "dup": "elf.43ce58",
   "jp": "変更した内容を破棄します\\nよろしいですか？",
-  "en": "Your changes will be discarded.\\nIs that all right?"
+  "en": "Your changes will be discarded.\\nAre you sure?"
  },
  {
   "id": "elf.43ce88",
@@ -317,7 +317,7 @@
   "room": 9,
   "dup": "elf.43cf08",
   "jp": "投石攻撃",
-  "en": "Hurl Stones"
+  "en": "Catapult Attack"
  },
  {
   "id": "elf.43cf18",
@@ -485,7 +485,7 @@
   "room": 17,
   "dup": "elf.43d070",
   "jp": "モスカ西の大平原",
-  "en": "Plains West of Mosca"
+  "en": "Great Plains West of Mosca"
  },
  {
   "id": "elf.43d088",
@@ -573,7 +573,7 @@
   "room": 9,
   "dup": "elf.43d148",
   "jp": "帝都国境",
-  "en": "Imperial Capital Border"
+  "en": "Capital Border"
  },
  {
   "id": "elf.43d158",
@@ -613,7 +613,7 @@
   "room": 40,
   "dup": "elf.43d1a8",
   "jp": "戦闘を開始します。よろしいですか？",
-  "en": "The battle will now begin. Is that all right?"
+  "en": "The battle will now begin. Are you ready?"
  },
  {
   "id": "elf.43d1d0",
@@ -1157,7 +1157,7 @@
   "room": 16,
   "dup": "elf.43d660",
   "jp": "妨害魔法回避",
-  "en": "Evade Hindrance"
+  "en": "Evade Hindrance Magic"
  },
  {
   "id": "elf.43d670",
@@ -1277,7 +1277,7 @@
   "room": 16,
   "dup": "elf.43d750",
   "jp": "魔法封じ無効",
-  "en": "Block Magic Seal"
+  "en": "Block Seal Magic"
  },
  {
   "id": "elf.43d760",
@@ -1325,7 +1325,7 @@
   "room": 16,
   "dup": "elf.43d7b0",
   "jp": "移動力低下無効",
-  "en": "Block Move Down"
+  "en": "Block Movement Down"
  },
  {
   "id": "elf.43d7c0",
@@ -1413,7 +1413,7 @@
   "room": 16,
   "dup": "elf.43d898",
   "jp": "説明を聞く",
-  "en": "Hear an Explanation"
+  "en": "Hear Explanations"
  },
  {
   "id": "elf.43d8a8",
@@ -1509,7 +1509,7 @@
   "room": 56,
   "dup": "elf.43da20",
   "jp": "まだ実験段階じゃないんだ、\\nもう少し待ってくれますか？",
-  "en": "It’s not at the testing stage yet.\\nCould you wait a little longer?"
+  "en": "It’s not at the experiment stage yet.\\nCould you wait a little longer?"
  },
  {
   "id": "elf.43da58",
@@ -1637,7 +1637,7 @@
   "room": 16,
   "dup": "elf.43dbf8",
   "jp": "方向キーの挙動",
-  "en": "Directional Buttons"
+  "en": "Directional Button Behavior"
  },
  {
   "id": "elf.43dc08",
@@ -1701,7 +1701,7 @@
   "room": 16,
   "dup": "elf.43dc90",
   "jp": "(@ 0設定)",
-  "en": "(@ 0 Set)"
+  "en": "(@ 0: Set)"
  },
  {
   "id": "elf.43dca0",
@@ -1789,7 +1789,7 @@
   "room": 40,
   "dup": "elf.43ddd8",
   "jp": "画面下の操作ヘルプ表示を設定します",
-  "en": "Set the control help at the bottom of the screen."
+  "en": "Set how the control help below is shown."
  },
  {
   "id": "elf.43de00",
@@ -1797,7 +1797,7 @@
   "room": 48,
   "dup": "elf.43de00",
   "jp": "方向キー上を押した際の移動方向を設定します",
-  "en": "Set which way pressing up moves you."
+  "en": "Set which way the cursor moves when you press Up."
  },
  {
   "id": "elf.43de30",
@@ -1901,7 +1901,7 @@
   "room": 40,
   "dup": "elf.43dfb0",
   "jp": "変更は反映されませんがよろしいですか？",
-  "en": "Your changes won’t be applied. Is that all right?"
+  "en": "Your changes won’t be applied. Are you sure?"
  },
  {
   "id": "elf.43dfd8",
@@ -1997,7 +1997,7 @@
   "room": 24,
   "dup": "elf.43e090",
   "jp": "持ち物がいっぱいです",
-  "en": "Your items are full."
+  "en": "You can’t carry any more items."
  },
  {
   "id": "elf.43e0a8",
@@ -2013,7 +2013,7 @@
   "room": 9,
   "dup": "elf.43e0b8",
   "jp": "装備交換",
-  "en": "Swap Equip"
+  "en": "Swap Equipment"
  },
  {
   "id": "elf.43e0c8",
@@ -2125,7 +2125,7 @@
   "room": 72,
   "dup": "elf.43e230",
   "jp": "調達に向かうキャラクターは戦闘に\\n参加できませんがよろしいですか？",
-  "en": "The character sent to procure items can’t\\ntake part in the battle. Is that all right?"
+  "en": "The character sent to procure items can’t\\ntake part in the battle. Are you sure?"
  },
  {
   "id": "elf.43e278",
@@ -2181,7 +2181,7 @@
   "room": 24,
   "dup": "elf.43e318",
   "jp": "うまく調達できました",
-  "en": "I was able to procure everything nicely."
+  "en": "The procurement went smoothly."
  },
  {
   "id": "elf.43e330",
@@ -2229,7 +2229,7 @@
   "room": 32,
   "dup": "elf.43e3d0",
   "jp": "どうよ、これが俺の実力だぜ",
-  "en": "How’s that? That’s what I can do!"
+  "en": "How ’bout that? That’s just how good I am!"
  },
  {
   "id": "elf.43e3f0",
@@ -2333,7 +2333,7 @@
   "room": 16,
   "dup": "elf.43e548",
   "jp": "調達完了したぞ",
-  "en": "All bought and done."
+  "en": "Shopping’s all done."
  },
  {
   "id": "elf.43e558",
@@ -2357,7 +2357,7 @@
   "room": 33,
   "dup": "elf.43e598",
   "jp": "申し訳ありません、失敗です・・・",
-  "en": "My apologies. It was a failure…"
+  "en": "My apologies. I have failed…"
  },
  {
   "id": "elf.43e5c0",
@@ -2533,7 +2533,7 @@
   "room": 41,
   "dup": "elf.43e820",
   "jp": "ごめんなさい、今度は失敗しないから・・・",
-  "en": "I’m sorry! I won’t mess up next time…"
+  "en": "I’m sorry… I won’t mess up next time…"
  },
  {
   "id": "elf.43e850",
@@ -2557,7 +2557,7 @@
   "room": 33,
   "dup": "elf.43e890",
   "jp": "ううっ・・・、ごめんなさい・・・",
-  "en": "Uuu… I’m sorry…"
+  "en": "Ohhh… I’m sorry…"
  },
  {
   "id": "elf.43e8b8",
@@ -2565,7 +2565,7 @@
   "room": 32,
   "dup": "elf.43e8b8",
   "jp": "効率よく、そろえられたわい",
-  "en": "Got the lot, and wasted nothin’ doin’ it."
+  "en": "Gathered the lot, and most efficiently too, I daresay."
  },
  {
   "id": "elf.43e8d8",
@@ -2573,7 +2573,7 @@
   "room": 32,
   "dup": "elf.43e8d8",
   "jp": "やれやれ、こんなもんじゃろう",
-  "en": "Well, well. I s’pose that’ll have to do."
+  "en": "Well, well. I suppose that will have to do."
  },
  {
   "id": "elf.43e8f8",
@@ -2581,7 +2581,7 @@
   "room": 33,
   "dup": "elf.43e8f8",
   "jp": "安ければ良いという訳ではあるまい",
-  "en": "Cheap ain’t the same as good, I’d wager."
+  "en": "Cheap does not always mean good, you know."
  },
  {
   "id": "elf.43e920",
@@ -2661,7 +2661,7 @@
   "room": 25,
   "dup": "elf.43ea28",
   "jp": "父は偉大なり、ってことだ",
-  "en": "A father is a great man, and there’s your proof."
+  "en": "That’s a father for you!"
  },
  {
   "id": "elf.43ea48",
@@ -2741,7 +2741,7 @@
   "room": 32,
   "dup": "elf.43eb38",
   "jp": "私には向かない仕事だったわ",
-  "en": "This was no work for me."
+  "en": "I’m simply not cut out for this job."
  },
  {
   "id": "elf.43eb58",
@@ -2853,7 +2853,7 @@
   "room": 25,
   "dup": "elf.43ecf0",
   "jp": "%sの入手をあきらめました",
-  "en": "Gave up on obtaining %s."
+  "en": "Left %s behind."
  },
  {
   "id": "elf.43ed10",
@@ -2901,7 +2901,7 @@
   "room": 9,
   "dup": "elf.43ed60",
   "jp": "特殊効果",
-  "en": "Effect"
+  "en": "Special Effect"
  },
  {
   "id": "elf.43ed70",
@@ -2941,7 +2941,7 @@
   "room": 25,
   "dup": "elf.43ede8",
   "jp": "ユニットのＨＰの状態です",
-  "en": "The state of the unit’s HP."
+  "en": "The unit’s current HP."
  },
  {
   "id": "elf.43ee08",
@@ -2997,7 +2997,7 @@
   "room": 24,
   "dup": "elf.43ee98",
   "jp": "光系の魔法レベルです",
-  "en": "Magic level with light magic."
+  "en": "Light magic level."
  },
  {
   "id": "elf.43eeb0",
@@ -3005,7 +3005,7 @@
   "room": 24,
   "dup": "elf.43eeb0",
   "jp": "闇系の魔法レベルです",
-  "en": "Magic level with dark magic."
+  "en": "Dark magic level."
  },
  {
   "id": "elf.43eec8",
@@ -3069,7 +3069,7 @@
   "room": 72,
   "dup": "elf.43f060",
   "jp": "ユニットの魔法防御を表します\\n魔法攻撃によってうける効果に影響します",
-  "en": "The unit’s Resistance.\\nAffects the effect of magic attacks it suffers."
+  "en": "The unit’s Resistance.\\nAffects how strongly magic attacks take effect."
  },
  {
   "id": "elf.43f0a8",
@@ -3429,7 +3429,7 @@
   "room": 47,
   "dup": "elf.43f620",
   "jp": "一撃必殺を得意とする攻撃は敵に大ダメージを与え",
-  "en": "Specializes in one-hit kills that deal enemies heavy damage,"
+  "en": "Excels at one-hit kills that deal enemies heavy damage,"
  },
  {
   "id": "elf.43f672",
@@ -3541,7 +3541,7 @@
   "room": 57,
   "dup": "elf.43f800",
   "jp": "手持ちもアイテムボックスもいっぱいです!!入手できません!!",
-  "en": "Your items and the item box are both full!! Can’t obtain this item!!"
+  "en": "Your inventory and the item box are both full!! Can’t obtain this item!!"
  },
  {
   "id": "elf.43f840",
@@ -4373,7 +4373,7 @@
   "room": 16,
   "dup": "elf.440a38",
   "jp": "帝国軽歩兵",
-  "en": "Imperial Light Foot"
+  "en": "Imperial Light Infantry"
  },
  {
   "id": "elf.440a48",
@@ -4397,7 +4397,7 @@
   "room": 16,
   "dup": "elf.440a68",
   "jp": "帝国傭兵山賊団",
-  "en": "Mercenary Bandits"
+  "en": "Imperial Mercenary Bandits"
  },
  {
   "id": "elf.440a78",
@@ -4405,7 +4405,7 @@
   "room": 16,
   "dup": "elf.440a78",
   "jp": "帝国海兵歩兵隊",
-  "en": "Marine Infantry"
+  "en": "Imperial Marine Infantry"
  },
  {
   "id": "elf.440a88",
@@ -4429,7 +4429,7 @@
   "room": 16,
   "dup": "elf.440aa8",
   "jp": "帝国海兵騎兵隊",
-  "en": "Marine Cavalry"
+  "en": "Imperial Marine Cavalry"
  },
  {
   "id": "elf.440ab8",
@@ -4445,7 +4445,7 @@
   "room": 16,
   "dup": "elf.440ac8",
   "jp": "帝国傭兵剣士団",
-  "en": "Mercenary Blades"
+  "en": "Imperial Mercenary Swordsmen"
  },
  {
   "id": "elf.440ad8",
@@ -4453,7 +4453,7 @@
   "room": 16,
   "dup": "elf.440ad8",
   "jp": "帝国傭兵暗殺団",
-  "en": "Mercenary Killers"
+  "en": "Imperial Mercenary Assassins"
  },
  {
   "id": "elf.440ae8",
@@ -4461,7 +4461,7 @@
   "room": 16,
   "dup": "elf.440ae8",
   "jp": "帝国重歩兵",
-  "en": "Imperial Heavies"
+  "en": "Imperial Heavy Infantry"
  },
  {
   "id": "elf.440af8",
@@ -4469,7 +4469,7 @@
   "room": 16,
   "dup": "elf.440af8",
   "jp": "帝国重騎士団",
-  "en": "Imperial Ironclads"
+  "en": "Imperial Heavy Knights"
  },
  {
   "id": "elf.440b08",
@@ -4477,7 +4477,7 @@
   "room": 16,
   "dup": "elf.440b08",
   "jp": "帝国海兵重歩兵",
-  "en": "Marine Heavies"
+  "en": "Imperial Marine Heavy Infantry"
  },
  {
   "id": "elf.440b18",
@@ -4493,7 +4493,7 @@
   "room": 16,
   "dup": "elf.440b28",
   "jp": "帝国海兵弓兵隊",
-  "en": "Marine Archers"
+  "en": "Imperial Marine Archers"
  },
  {
   "id": "elf.440b38",
@@ -4565,7 +4565,7 @@
   "room": 16,
   "dup": "elf.440bb8",
   "jp": "帝国カイト兵",
-  "en": "Imperial Kite Unit"
+  "en": "Imperial Kite Trooper"
  },
  {
   "id": "elf.440bc8",
@@ -4629,7 +4629,7 @@
   "room": 16,
   "dup": "elf.440c38",
   "jp": "帝国私掠船海兵",
-  "en": "Imperial Privateer"
+  "en": "Imperial Privateer Marine"
  },
  {
   "id": "elf.440c48",
@@ -4757,7 +4757,7 @@
   "room": 16,
   "dup": "elf.441100",
   "jp": "武器レベル",
-  "en": "Weapon Rank"
+  "en": "Weapon Level"
  },
  {
   "id": "elf.4412a0",
@@ -5397,7 +5397,7 @@
   "room": 32,
   "dup": "elf.4418e8",
   "jp": "矛の部分が三角錐状の長槍です",
-  "en": "A long spear with a pyramid-shaped head."
+  "en": "A long spear with a three-sided head."
  },
  {
   "id": "elf.441908",
@@ -5565,7 +5565,7 @@
   "room": 40,
   "dup": "elf.441bc8",
   "jp": "被ダメージを敵に与え必殺で反撃します",
-  "en": "Returns damage taken with a Critical."
+  "en": "Returns damage taken in a Critical counter."
  },
  {
   "id": "elf.441bf0",
@@ -5605,7 +5605,7 @@
   "room": 33,
   "dup": "elf.441c88",
   "jp": "敵の攻撃力を一定の間低下させます",
-  "en": "Lowers enemy attack power for a time."
+  "en": "Lowers enemy Attack for a time."
  },
  {
   "id": "elf.441cb0",
@@ -5765,7 +5765,7 @@
   "room": 33,
   "dup": "elf.441f58",
   "jp": "長大で担いで振り回す程の大剣です",
-  "en": "A greatsword so long it rests on a shoulder."
+  "en": "A long greatsword swung from the shoulder."
  },
  {
   "id": "elf.441f80",
@@ -5773,7 +5773,7 @@
   "room": 40,
   "dup": "elf.441f80",
   "jp": "装甲を施した馬の足をも断つ刀剣です",
-  "en": "A sword that cuts an armored horse’s legs."
+  "en": "A sword that cuts even armored horses’ legs."
  },
  {
   "id": "elf.441fa8",
@@ -5917,7 +5917,7 @@
   "room": 40,
   "dup": "elf.442200",
   "jp": "ギアラン神の力を宿した破魔の短剣です",
-  "en": "Banishes evil with the god Gialan’s power."
+  "en": "A dagger with Gialan’s power to banish evil."
  },
  {
   "id": "elf.442228",
@@ -5957,7 +5957,7 @@
   "room": 16,
   "dup": "elf.442268",
   "jp": "浄化の白光",
-  "en": "Pure White Light"
+  "en": "Purifying White Light"
  },
  {
   "id": "elf.442278",
@@ -6445,7 +6445,7 @@
   "room": 40,
   "dup": "elf.4426d8",
   "jp": "味方の攻撃力を\\n一定の間アップさせます",
-  "en": "Raises an ally’s attack power for a time."
+  "en": "Raises an ally’s Attack for a time."
  },
  {
   "id": "elf.442700",
@@ -6637,7 +6637,7 @@
   "room": 40,
   "dup": "elf.442aa8",
   "jp": "敵の攻撃力を一定の間\\n低下させます",
-  "en": "Lowers enemy attack power for a time."
+  "en": "Lowers enemy Attack for a time."
  },
  {
   "id": "elf.442ad0",
@@ -6973,7 +6973,7 @@
   "room": 16,
   "dup": "elf.442f00",
   "jp": "必中の騎士盾",
-  "en": "Sure Knight Shield"
+  "en": "Sure-Hit Knight Shield"
  },
  {
   "id": "elf.442f10",
@@ -6981,7 +6981,7 @@
   "room": 16,
   "dup": "elf.442f10",
   "jp": "足長き大盾",
-  "en": "Long-Legged Shield"
+  "en": "Long-Legged Greatshield"
  },
  {
   "id": "elf.442f20",
@@ -6989,7 +6989,7 @@
   "room": 16,
   "dup": "elf.442f20",
   "jp": "腕長き大盾",
-  "en": "Long-Armed Shield"
+  "en": "Long-Armed Greatshield"
  },
  {
   "id": "elf.442f30",
@@ -7021,7 +7021,7 @@
   "room": 16,
   "dup": "elf.442f70",
   "jp": "帝国制式大盾",
-  "en": "Imperial War Shield"
+  "en": "Imperial Greatshield"
  },
  {
   "id": "elf.442f80",
@@ -7197,7 +7197,7 @@
   "room": 33,
   "dup": "elf.443268",
   "jp": "背丈ほどの大きさの長方形の盾です",
-  "en": "A rectangular shield as tall as a man."
+  "en": "A rectangular shield as tall as its bearer."
  },
  {
   "id": "elf.443290",
@@ -7317,7 +7317,7 @@
   "room": 32,
   "dup": "elf.4433f0",
   "jp": "神々の力をもさえぎる盾です",
-  "en": "Even the power of the gods cannot pierce it."
+  "en": "A shield that blocks even the gods’ power."
  },
  {
   "id": "elf.443410",
@@ -7341,7 +7341,7 @@
   "room": 48,
   "dup": "elf.443458",
   "jp": "帝国軍重装歩兵部隊で\\n正式採用された大盾です",
-  "en": "The great shield officially adopted by\\nthe Imperial Army’s heavy infantry."
+  "en": "The great shield officially adopted by\\nthe heavy infantry of the Genes army."
  },
  {
   "id": "elf.443488",
@@ -7733,7 +7733,7 @@
   "room": 33,
   "dup": "elf.443850",
   "jp": "自身の攻撃力を一定の間強化します",
-  "en": "Boosts your attack for a while."
+  "en": "Boosts your Attack for a while."
  },
  {
   "id": "elf.443878",
@@ -7741,7 +7741,7 @@
   "room": 33,
   "dup": "elf.443878",
   "jp": "自身の防御力を一定の間強化します",
-  "en": "Boosts your defense for a while."
+  "en": "Boosts your Defense for a while."
  },
  {
   "id": "elf.4438a0",
@@ -7981,7 +7981,7 @@
   "room": 33,
   "dup": "elf.443d28",
   "jp": "光上級職へクラスチェンジできます",
-  "en": "Class Change to a light advanced class."
+  "en": "For Class Change to a light advanced class."
  },
  {
   "id": "elf.443d50",
@@ -7989,7 +7989,7 @@
   "room": 33,
   "dup": "elf.443d50",
   "jp": "闇上級職へクラスチェンジできます",
-  "en": "Class Change to a dark advanced class."
+  "en": "For Class Change to a dark advanced class."
  },
  {
   "id": "elf.443d78",
@@ -8389,7 +8389,7 @@
   "room": 72,
   "dup": "elf.447398",
   "jp": "移動コストが高く進みにくい地形ですが、\\n回避や防御に修正が入ります。",
-  "en": "This terrain has a high movement cost and is hard\\nto cross, but it modifies evasion and defense."
+  "en": "This terrain has a high movement cost and is\\nhard to cross, but it affects Evade and Defense."
  },
  {
   "id": "elf.4473e0",
@@ -8405,7 +8405,7 @@
   "room": 96,
   "dup": "elf.4473f8",
   "jp": "重武装のユニットにとって、\\n移動コストが高く進みにくい地形です。\\n回避や防御に修正は入りません。",
-  "en": "For heavily armed units, this terrain has a\\nhigh movement cost and is hard to cross.\\nIt does not modify evasion or defense."
+  "en": "For heavily armed units, this terrain has a\\nhigh movement cost and is hard to cross.\\nIt does not affect Evade or Defense."
  },
  {
   "id": "elf.447458",
@@ -8485,7 +8485,7 @@
   "room": 160,
   "dup": "elf.4477d8",
   "jp": "仲間ユニットは、戦闘中にHPが\\n「０」になると、マップ上から撤退します。\\nなお、撤退したユニットは、基本的に\\n次の戦闘マップでは、\\n戦闘に参加することができません。",
-  "en": "When an allied unit’s HP falls to 0 during a battle, it\\nretreats from the map. As a rule, a unit that has retreated\\ncannot take part in the battle on the next battle map."
+  "en": "When an allied unit’s HP falls to 0 during a battle, it\\nretreats from the map. As a rule, a unit that has\\nretreated cannot take part on the next battle map."
  },
  {
   "id": "elf.447878",
@@ -8557,7 +8557,7 @@
   "room": 73,
   "dup": "elf.447ad0",
   "jp": "主人公のアシュレイの\\nHPが「０」になった場合、\\nゲームオーバーとなります。",
-  "en": "The game is over if the HP of Ashley, the hero, falls to 0."
+  "en": "If the hero Ashley’s HP falls to 0, the game is over."
  },
  {
   "id": "elf.447b20",
@@ -8589,7 +8589,7 @@
   "room": 64,
   "dup": "elf.447bb8",
   "jp": "勝利条件の防衛に失敗した場合、\\nゲームオーバーとなります。",
-  "en": "The game is over if you fail to defend\\nwhat the victory conditions tell you to."
+  "en": "The game is over if you fail the defense\\nrequired by the victory conditions."
  },
  {
   "id": "elf.447bf8",
@@ -8677,7 +8677,7 @@
   "room": 16,
   "dup": "elf.447f20",
   "jp": "持ち物の整理",
-  "en": "Organize Items"
+  "en": "Manage Items"
  },
  {
   "id": "elf.447f30",
@@ -8685,7 +8685,7 @@
   "room": 209,
   "dup": "elf.447f30",
   "jp": "保持しているアイテムを整理します。\\nユニットの持っているアイテムを\\nアイテム欄に戻したり、逆に\\nアイテム欄からユニットにアイテムを\\n持たせたりすることができます。\\nまた、不要なアイテムなどを\\n捨てることもできます。",
-  "en": "Organizes the items you hold. You can return\\nitems carried by units to the item list or, the other\\nway round, give units items from the item list.\\nYou can also throw away items you do not need."
+  "en": "Organizes the items you hold. You can return\\nitems carried by units to the item list or, the other\\nway around, give units items from the item list.\\nYou can also throw away items you do not need."
  },
  {
   "id": "elf.448008",
@@ -8701,7 +8701,7 @@
   "room": 9,
   "dup": "elf.4480a0",
   "jp": "像を確認",
-  "en": "View the Statues"
+  "en": "Check the Statues"
  },
  {
   "id": "elf.4480b0",
@@ -8733,7 +8733,7 @@
   "room": 16,
   "dup": "elf.4481e0",
   "jp": "説明を聞く",
-  "en": "Hear an Explanation"
+  "en": "Hear Explanations"
  },
  {
   "id": "elf.4481f0",
@@ -8741,7 +8741,7 @@
   "room": 56,
   "dup": "elf.4481f0",
   "jp": "グラセウムや歴史に関する\\n情報を聞くことができます。",
-  "en": "You can hear information about Glaesum and history."
+  "en": "You can hear about Glaesum and history."
  },
  {
   "id": "elf.448228",
@@ -8901,7 +8901,7 @@
   "room": 136,
   "dup": "elf.448da8",
   "jp": "光の神は、その名をグウィンと呼ばれ、\\n太陽に照らされた南部の大陸を管理し、\\n穏やかな海辺や草原などは\\nこの光の神によって作られたという。",
-  "en": "The god of light was called Gwyn. He watched over the\\nsunlit continent of the south, and it is said that its gentle\\nseashores and grasslands were made by this god of light."
+  "en": "The god of light was called Gwyn and watched over the\\nsunlit continent of the south. It is said that its gentle\\nseashores and grasslands were made by this god of light."
  },
  {
   "id": "elf.448e30",
@@ -8933,7 +8933,7 @@
   "room": 160,
   "dup": "elf.448f28",
   "jp": "天地を揺るがした神々の戦いにより、\\nそれぞれが管理していた領地は入り混じり、\\n孤立した海は川や湖となり、山は断崖と化し、\\n大地は今の状態へと変化したのだった。",
-  "en": "The battle of the gods shook heaven and earth and\\nthrew the lands they had ruled together. Cut-off\\nseas became rivers and lakes, mountains turned into\\ncliffs, and the land changed into what it is today."
+  "en": "The battle of the gods shook heaven and earth and\\njumbled together the lands each had ruled. Cut-off\\nseas became rivers and lakes, mountains turned into\\ncliffs, and the land changed into what it is today."
  },
  {
   "id": "elf.448fc8",
@@ -8981,7 +8981,7 @@
   "room": 216,
   "dup": "elf.449260",
   "jp": "グラセウムによる奇跡の力は、\\n口コミや噂でその効力が伝わり、\\nいつしか「ご神体」として崇め奉られていった。\\nしかし、そのたび重なる奇跡の力は、\\n時の権力者や野心家の耳に入り、\\n権力の道具として、使用され始めたのだった。",
-  "en": "Word of the miraculous power of Glaesum spread by\\nrumor and from mouth to mouth, and before long it was\\nworshipped as a sacred object. But its repeated miracles\\nalso reached the ears of the rulers and the ambitious men\\nof the day, and it began to be used as a tool of power."
+  "en": "Word of the miraculous power of Glaesum spread by\\nrumor and from mouth to mouth, and before long it was\\nworshipped as a sacred object. But its repeated miracles\\nalso reached the ears of the rulers and the ambitious of\\nthe day, and it began to be used as a tool of power."
  },
  {
   "id": "elf.449338",
@@ -9045,7 +9045,7 @@
   "room": 184,
   "dup": "elf.4496a8",
   "jp": "強力な力を秘めたグラセウムで、\\nその大きさに比例するかのように\\n強力な力を宿している。\\nこのグラセウムを身につけた者は、\\n秘めたる力が解放され、超人的な\\n力を手にするといわれている。",
-  "en": "A Glaesum with mighty power hidden inside it, a\\npower as great as its size. It is said that whoever\\nwears this Glaesum will have their hidden\\npowers released and gain superhuman strength."
+  "en": "A Glaesum holding mighty power, as if in\\nproportion to its size. It is said that whoever\\nwears this Glaesum will have their hidden\\npowers released and gain superhuman strength."
  },
  {
   "id": "elf.449760",
@@ -9061,7 +9061,7 @@
   "room": 168,
   "dup": "elf.449770",
   "jp": "最大級のグラセウムを使用して\\n作られたといわれる伝説の剣と杖があり、\\nそれを手に入れたものは、神に等しい力を得て\\n世界を手にすると言われるほど、強大な\\n力を発するという。",
-  "en": "There are said to be a legendary sword and staff made\\nwith the largest Glaesum of all. So mighty is the power\\nthey give off, it is said, that whoever obtains them gains\\npower equal to a god’s and takes the world in hand."
+  "en": "There are said to be a legendary sword and staff made\\nwith the largest Glaesum of all. So mighty is the power\\nthey give off, it is said, that whoever obtains them\\ngains power equal to a god’s and can seize the world."
  },
  {
   "id": "elf.449818",
@@ -9109,7 +9109,7 @@
   "room": 216,
   "dup": "elf.449968",
   "jp": "光のグラセウム、闇のグラセウム共に、\\n個数を集めることで、その集めた個数に\\nによって、神の力を抑える力を持つという。\\nグウィンは光のグラセウムの数、\\nギアランは闇のグラセウムの数によって、\\n戦闘時の力が弱まるらしい。",
-  "en": "Both Light Glaesum and Dark Glaesum, when collected, are\\nsaid to hold the power to suppress the might of the gods,\\naccording to the number collected. It seems that Gwyn’s\\nstrength in battle is weakened by the number of Light\\nGlaesum, and Gialan’s by the number of Dark Glaesum."
+  "en": "Both Light Glaesum and Dark Glaesum, when collected,\\nare said to hold the power to suppress the might of the\\ngods, according to the number collected. It seems the\\nmore Light Glaesum you hold, the weaker Gwyn is in\\nbattle, and the more Dark Glaesum, the weaker Gialan."
  },
  {
   "id": "elf.449c58",
@@ -11269,7 +11269,7 @@
   "room": 8,
   "dup": "elf.46ef00",
   "jp": "片手剣",
-  "en": "One-Hand Sword"
+  "en": "One-Handed Sword"
  },
  {
   "id": "elf.46ef08",
@@ -11277,7 +11277,7 @@
   "room": 8,
   "dup": "elf.46ef08",
   "jp": "両手剣",
-  "en": "Two-Hand Sword"
+  "en": "Two-Handed Sword"
  },
  {
   "id": "elf.46ef10",
@@ -11293,7 +11293,7 @@
   "room": 8,
   "dup": "elf.46ef18",
   "jp": "槍",
-  "en": "Spr"
+  "en": "Spear"
  },
  {
   "id": "elf.46ef20",
@@ -11317,7 +11317,7 @@
   "room": 8,
   "dup": "elf.46ef30",
   "jp": "短剣",
-  "en": "Dirk"
+  "en": "Dagger"
  },
  {
   "id": "elf.46ef38",
@@ -11389,7 +11389,7 @@
   "room": 8,
   "dup": "elf.46ef78",
   "jp": "盾",
-  "en": "Shld"
+  "en": "Shield"
  },
  {
   "id": "elf.46ef80",
@@ -11669,7 +11669,7 @@
   "room": 8,
   "dup": "elf.46f0b8",
   "jp": "普通",
-  "en": "Usual"
+  "en": "Normal"
  },
  {
   "id": "elf.46f0c0",
@@ -11685,7 +11685,7 @@
   "room": 8,
   "dup": "elf.46f0c8",
   "jp": "薄い",
-  "en": "Faint"
+  "en": "Light"
  },
  {
   "id": "elf.46f0d0",
@@ -11693,7 +11693,7 @@
   "room": 8,
   "dup": "elf.46f0d0",
   "jp": "濃い",
-  "en": "Bold"
+  "en": "Dark"
  },
  {
   "id": "elf.46f0d8",
@@ -11701,7 +11701,7 @@
   "room": 8,
   "dup": "elf.46f0d8",
   "jp": "右上",
-  "en": "Right"
+  "en": "Up-Right"
  },
  {
   "id": "elf.46f0e0",
@@ -11709,7 +11709,7 @@
   "room": 8,
   "dup": "elf.46f0e0",
   "jp": "左上",
-  "en": "Left"
+  "en": "Up-Left"
  },
  {
   "id": "elf.46f0e8",
@@ -11717,7 +11717,7 @@
   "room": 8,
   "dup": "elf.46f0e8",
   "jp": "最小",
-  "en": "Low"
+  "en": "Lowest"
  },
  {
   "id": "elf.46f0f0",
@@ -11725,7 +11725,7 @@
   "room": 8,
   "dup": "elf.46f0f0",
   "jp": "最大",
-  "en": "High"
+  "en": "Highest"
  },
  {
   "id": "elf.46f0f8",
@@ -11845,7 +11845,7 @@
   "room": 8,
   "dup": "elf.46f168",
   "jp": "移動",
-  "en": "Move"
+  "en": "Movement"
  },
  {
   "id": "elf.46f170",
@@ -11917,7 +11917,7 @@
   "room": 8,
   "dup": "elf.46f1c8",
   "jp": "剣",
-  "en": "Sw."
+  "en": "Sword"
  },
  {
   "id": "elf.46f1d0",
@@ -11925,7 +11925,7 @@
   "room": 8,
   "dup": "elf.46f1d0",
   "jp": "棍",
-  "en": "Clb"
+  "en": "Club"
  },
  {
   "id": "elf.46f1d8",
@@ -11933,7 +11933,7 @@
   "room": 8,
   "dup": "elf.46f1d8",
   "jp": "鎧",
-  "en": "Suit"
+  "en": "Armor"
  },
  {
   "id": "elf.46f1e0",
@@ -12005,7 +12005,7 @@
   "room": 8,
   "dup": "elf.46f230",
   "jp": "防具",
-  "en": "Gear"
+  "en": "Armor"
  },
  {
   "id": "elf.46f238",
@@ -12181,7 +12181,7 @@
   "room": 8,
   "dup": "elf.46f2f8",
   "jp": "見切",
-  "en": "Dodge"
+  "en": "Dodge Critical"
  },
  {
   "id": "elf.46f300",
@@ -12357,7 +12357,7 @@
   "room": 8,
   "dup": "elf.46f650",
   "jp": "盗賊",
-  "en": "Thief"
+  "en": "Bandit"
  },
  {
   "id": "elf.46f658",
@@ -12429,7 +12429,7 @@
   "room": 8,
   "dup": "elf.46f7f0",
   "jp": "体力",
-  "en": "Str"
+  "en": "Strength"
  },
  {
   "id": "elf.46f7f8",
@@ -12437,7 +12437,7 @@
   "room": 8,
   "dup": "elf.46f7f8",
   "jp": "魔力",
-  "en": "Mag"
+  "en": "Magic"
  },
  {
   "id": "elf.46f800",
@@ -12453,7 +12453,7 @@
   "room": 8,
   "dup": "elf.46f808",
   "jp": "敏捷",
-  "en": "Agi"
+  "en": "Agility"
  },
  {
   "id": "elf.46f810",
@@ -12469,7 +12469,7 @@
   "room": 8,
   "dup": "elf.46f818",
   "jp": "物防",
-  "en": "Def"
+  "en": "Defense"
  },
  {
   "id": "elf.46f820",
@@ -12477,7 +12477,7 @@
   "room": 8,
   "dup": "elf.46f820",
   "jp": "魔防",
-  "en": "Res"
+  "en": "Resistance"
  },
  {
   "id": "elf.46f828",
@@ -12493,7 +12493,7 @@
   "room": 8,
   "dup": "elf.46f830",
   "jp": "見切",
-  "en": "Dodge"
+  "en": "Dodge Critical"
  },
  {
   "id": "elf.46f838",
@@ -12501,7 +12501,7 @@
   "room": 8,
   "dup": "elf.46f838",
   "jp": "移動",
-  "en": "Move"
+  "en": "Movement"
  },
  {
   "id": "elf.46f840",
@@ -12517,7 +12517,7 @@
   "room": 8,
   "dup": "elf.46f848",
   "jp": "武器",
-  "en": "Arms"
+  "en": "Weapon"
  },
  {
   "id": "elf.46f850",
@@ -12525,7 +12525,7 @@
   "room": 8,
   "dup": "elf.46f850",
   "jp": "攻撃",
-  "en": "Might"
+  "en": "Attack"
  },
  {
   "id": "elf.46f858",
@@ -12557,7 +12557,7 @@
   "room": 8,
   "dup": "elf.46f870",
   "jp": "防御",
-  "en": "Guard"
+  "en": "Defense"
  },
  {
   "id": "elf.46f878",
@@ -12589,7 +12589,7 @@
   "room": 8,
   "dup": "elf.46f890",
   "jp": "剣",
-  "en": "swd"
+  "en": "Sword"
  },
  {
   "id": "elf.46f898",
@@ -12597,7 +12597,7 @@
   "room": 8,
   "dup": "elf.46f898",
   "jp": "槍",
-  "en": "spr"
+  "en": "Spear"
  },
  {
   "id": "elf.46f8a0",
@@ -12605,7 +12605,7 @@
   "room": 8,
   "dup": "elf.46f8a0",
   "jp": "斧",
-  "en": "axe"
+  "en": "Axe"
  },
  {
   "id": "elf.46f8a8",
@@ -12613,7 +12613,7 @@
   "room": 8,
   "dup": "elf.46f8a8",
   "jp": "棍",
-  "en": "clb"
+  "en": "Club"
  },
  {
   "id": "elf.46f8b0",
@@ -12621,7 +12621,7 @@
   "room": 8,
   "dup": "elf.46f8b0",
   "jp": "短剣",
-  "en": "dgr"
+  "en": "Dagger"
  },
  {
   "id": "elf.46f8b8",
@@ -12629,7 +12629,7 @@
   "room": 8,
   "dup": "elf.46f8b8",
   "jp": "弓",
-  "en": "bow"
+  "en": "Bow"
  },
  {
   "id": "elf.46f8c0",
@@ -12637,7 +12637,7 @@
   "room": 8,
   "dup": "elf.46f8c0",
   "jp": "光",
-  "en": "lgt"
+  "en": "Light"
  },
  {
   "id": "elf.46f8c8",
@@ -12645,7 +12645,7 @@
   "room": 8,
   "dup": "elf.46f8c8",
   "jp": "闇",
-  "en": "drk"
+  "en": "Dark"
  },
  {
   "id": "elf.46f8d0",
@@ -12653,7 +12653,7 @@
   "room": 6,
   "dup": "elf.46f8d0",
   "jp": "他",
-  "en": "etc."
+  "en": "Other"
  },
  {
   "id": "elf.46f900",
@@ -13389,7 +13389,7 @@
   "room": 8,
   "dup": "elf.4717b8",
   "jp": "移動",
-  "en": "Move"
+  "en": "Movement"
  },
  {
   "id": "elf.471988",

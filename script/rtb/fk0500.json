@@ -32,7 +32,7 @@
   "box": "msg",
   "speaker": "ゲオープ",
   "jp": "「待たせたな、約束通り、白旗を掲げて、\\n一人できたってわけだ…」",
-  "en": "Kept ya waitin’, did I? White flag and\\nall alone, just like we agreed, huh…"
+  "en": "Kept ya waitin’, did I? So ya came alone with\\na white flag, just like we agreed, huh…"
  },
  {
   "id": "fk0500.69",
@@ -60,7 +60,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…娘と交換だ」",
-  "en": "…I’ll trade it for the girl."
+  "en": "…In exchange for my daughter."
  },
  {
   "id": "fk0500.77",
@@ -185,7 +185,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「行っちまった…」",
-  "en": "They’re gone…"
+  "en": "They up and left…"
  },
  {
   "id": "fk0500.130",

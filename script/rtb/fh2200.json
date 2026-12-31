@@ -131,7 +131,7 @@
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「いやだね。\\n命令に背いた罰だ！」",
-  "en": "No, thanks. That’s what you get for disobeying orders!"
+  "en": "Not a chance. That’s what you get for disobeying orders!"
  },
  {
   "id": "fh2200.88",
@@ -166,7 +166,7 @@
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「甘いな、\\nオレがそう簡単に見逃すと思うか！」",
-  "en": "Too easy. You think I’d let you go just like that!?"
+  "en": "How naive. Did you think I’d let you off that easily!?"
  },
  {
   "id": "fh2200.98",
@@ -180,7 +180,7 @@
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「爆薬を仕掛けておいた、\\nもうすぐこの坑道はつぶれる！！」",
-  "en": "I’ve planted explosives. These tunnels\\ncome down any moment now!!"
+  "en": "I’ve planted explosives. These tunnels\\nwill come down any moment now!!"
  },
  {
   "id": "fh2200.102",
@@ -222,7 +222,7 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵は魔術師と重騎士の混成部隊です\\nさすが四天王、隙の無い布陣ですね\\nですがアシュレイ様は休んでいてください",
-  "en": "The enemy is a mixed force of mages and heavy knights.\\nA flawless formation, as one expects of the Four\\nHeavenly Kings. But please, Ashley-sama, you must rest."
+  "en": "The enemy is a mixed force of mages and heavy knights.\\nA flawless formation, as one expects of a Heavenly King.\\nBut please, Ashley-sama, you must rest."
  },
  {
   "id": "fh2200.118",

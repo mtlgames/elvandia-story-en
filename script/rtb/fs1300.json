@@ -72,7 +72,7 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ\\n待たせたな、我がケラソス軍は健在じゃ！」",
-  "en": "Ashley, forgive the wait! The army of Kerasos is alive and well!"
+  "en": "Ashley, forgive the wait! The army of Kerasos still stands strong!"
  },
  {
   "id": "fs1300.82",
@@ -121,7 +121,7 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ、そしてお仲間の方々、\\nこの度は大変世話になった」",
-  "en": "Ashley, and all you good companions of\\nhis, you have done us a very great service."
+  "en": "Ashley, and all of your good companions,\\nyou have done us a very great service."
  },
  {
   "id": "fs1300.116",
@@ -184,7 +184,7 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「わかった。その力思う存分使うが良い…」",
-  "en": "Very well. Use that strength of yours to your heart’s content…"
+  "en": "Very well. Go, and use that strength of yours to the full…"
  },
  {
   "id": "fs1300.134",
@@ -212,7 +212,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「知っています。太古の昔、白い神グウィンと\\n黒い神ギアランが戦ったと言われる地ですね」",
-  "en": "I know of it. They say it’s where the white god Gwyn and\\nthe black god Gialan fought in ancient times, you see."
+  "en": "I know of it. That is where the white god Gwyn and the black\\ngod Gialan are said to have fought in ancient times, is it not?"
  },
  {
   "id": "fs1300.142",
@@ -275,7 +275,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい！！」",
-  "en": "Thank you, Your Majesty!!"
+  "en": "Yes, Your Majesty!!"
  },
  {
   "id": "fs1300.159",

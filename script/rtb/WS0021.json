@@ -24,7 +24,7 @@
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はい、次々とグラセウムを掘り出しています」",
-  "en": "Yes, sir. We are digging up one Glaesum after another."
+  "en": "Yes, sir. We are digging up piece after piece of Glaesum."
  },
  {
   "id": "WS0021.45",
@@ -45,7 +45,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「このままの調子でグラセウムが産出されれば、\\nエルヴァンディアの残党どもなど、\\n赤子の手をひねるようなものだ」",
-  "en": "If the Glaesum keeps coming out at this rate, dealing with\\nthe remnants of Elvandia will be like twisting a baby’s arm."
+  "en": "If the Glaesum keeps coming out at this rate, crushing\\nthe remnants of Elvandia will be child’s play."
  },
  {
   "id": "WS0021.51",
@@ -101,7 +101,7 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「マグダフ様は、\\nゲーリング様のことを側近中の側近とお考えです」",
-  "en": "Magdaf-sama regards you as the closest\\nof all his close aides, Gehring-sama."
+  "en": "Magdaf-sama regards you as his closest aide of all, Gehring-sama."
  },
  {
   "id": "WS0021.67",
@@ -122,7 +122,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様がまだ、ゲネスに来たての頃、\\nまだ一地方官吏だった我輩とともに、手を取り合い、\\nゲネスの改革を夢見て、共に歩んできた仲だ」",
-  "en": "When Magdaf-sama was new to Genes and I, Gehring,\\na mere local official, we joined hands, dreamed of\\nreforming Genes, and walked that road together."
+  "en": "When Magdaf-sama was new to Genes, and I, Gehring, was still\\na mere local official, we joined hands and dreamed of reforming\\nGenes. We have walked that road together ever since."
  },
  {
   "id": "WS0021.73",
@@ -157,7 +157,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ワ、ワシの直轄軍をか？」",
-  "en": "M-My own personal troops?"
+  "en": "M-My personal troops?"
  },
  {
   "id": "WS0021.83",
@@ -192,7 +192,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「任務ご苦労…」",
-  "en": "Good work…"
+  "en": "You have done your duty well…"
  },
  {
   "id": "WS0021.93",
@@ -339,14 +339,14 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ハッ、私が立ち去ったすぐ後に、\\nアシュレイらに攻め込まれ、あえなく…」",
-  "en": "Yes, my lord. Soon after I left, Ashley and\\nhis men attacked, and he fell without…"
+  "en": "Yes, my lord. Soon after I left, Ashley and\\nhis men attacked, and he fell all too easily…"
  },
  {
   "id": "WS0021.163",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そ、そうか、あのゲーリングが…」",
-  "en": "I-I see. So Gehring, of all men…"
+  "en": "I-I see. So even Gehring…"
  },
  {
   "id": "WS0021.165",

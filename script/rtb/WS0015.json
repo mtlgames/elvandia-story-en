@@ -44,7 +44,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「四天王をとうとう…」",
-  "en": "The Four Heavenly Kings, at last…"
+  "en": "So it’s the Four Heavenly Kings, at long last…"
  },
  {
   "id": "WS0015.48",
@@ -93,7 +93,7 @@
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「事実、今日も\\n屋敷で飲んだくれてたらしいじゃない？」",
-  "en": "Well, is it not a fact? I hear you were drinking\\nyourself silly at your mansion again today."
+  "en": "Well, it’s true, isn’t it? I hear you were drinking\\nyourself silly at your mansion again today."
  },
  {
   "id": "WS0015.79",
@@ -142,14 +142,14 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「エルヴァンディアのカストールの皇子が、\\n我がゲネスに反旗を翻している」",
-  "en": "The young lord of Kastol, in Elvandia, has\\nraised the banner of revolt against our Genes."
+  "en": "The Prince of Kastol, in Elvandia, has raised\\nthe banner of revolt against our Genes."
  },
  {
   "id": "WS0015.93",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「早い話、\\nソイツを我々に始末してこいという訳ですか…」",
-  "en": "In short, you would like us to go and dispose of the fellow…"
+  "en": "So, in short, you’d have us go and tidy the fellow away, is that it?"
  },
  {
   "id": "WS0015.95",
@@ -191,7 +191,7 @@
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「大方、アルガントが\\n功を焦ったんだとは思うけど…」",
-  "en": "I imagine Argant was simply in too much\\nof a hurry for glory, my dear fellow…"
+  "en": "I imagine Argant was simply in too\\nmuch of a hurry for glory, though…"
  },
  {
   "id": "WS0015.107",

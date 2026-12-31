@@ -51,14 +51,14 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「な、なんと！！」",
-  "en": "Wh-What is this!?"
+  "en": "Wh-What!?"
  },
  {
   "id": "fy2800.57",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「彼らは、私の方針に従わなかったんだ。\\n私の理想の邪魔をする者は断じて許さない！！」",
-  "en": "They did not follow my policy. I will not forgive\\nanyone who stands in the way of my ideal!!"
+  "en": "They did not follow my policy. I will never forgive\\nanyone who stands in the way of my ideal!!"
  },
  {
   "id": "fy2800.59",
@@ -72,7 +72,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「この世界を守ることが私の使命だ、\\nそれは親よりも重い！！」",
-  "en": "To protect this world is my mission. It weighs more than a parent!!"
+  "en": "To protect this world is my mission. That outweighs any parent!!"
  },
  {
   "id": "fy2800.63",
@@ -100,7 +100,7 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様、私は哀しいです…」",
-  "en": "Ashley-sama, this makes me so sad…"
+  "en": "Ashley-sama, it grieves me so…"
  },
  {
   "id": "fy2800.76",
@@ -121,7 +121,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もはや、ワシがおまえを\\n止めるしかないようじゃ…」",
-  "en": "It seems there is no one left to stop you now but me…"
+  "en": "It seems I have no choice now but to stop you myself…"
  },
  {
   "id": "fy2800.82",
@@ -170,6 +170,6 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "私の理想の邪魔をする者は断じて許さない！！\\n断じて許さない！！断じて許さない！！\\nユルサナイユルサナイユルサナイ…",
-  "en": "I will not forgive anyone who stands in the way of my ideal!!\\nI will not forgive!! I will not forgive!! WILLNOTFORGIVE\\nWILLNOTFORGIVE WILLNOTFORGIVE…"
+  "en": "I will never forgive anyone who stands in the way of\\nmy ideal!! I will never forgive!! I will never forgive!!\\nNEVERFORGIVE NEVERFORGIVE NEVERFORGIVE…"
  }
 ]

@@ -45,7 +45,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「なに！！あのグラセウムは、\\nギアランの杖ほどではないにしろ、\\n雑魚では倒せん、何か対策を打たねばならぬ」",
-  "en": "What!? That Glaesum may be no equal to the\\nStaff of Gialan, but mere rabble will never defeat\\nit. We must take some measure against them."
+  "en": "What!? That Glaesum may be no equal to the\\nStaff of Gialan, but mere rabble will never bring\\nits bearers down. We must take some measure."
  },
  {
   "id": "WS0014.49",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「奴ならば、アシュレイ一行の命、\\n見事に奪ってくれるでしょう…」",
-  "en": "He is just the man to take the lives of Ashley\\nand his party, and take them splendidly…"
+  "en": "With a man like that, the lives of Ashley\\nand his party are as good as ours…"
  },
  {
   "id": "WS0014.57",
@@ -129,7 +129,7 @@
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「まだ、息があるわ、蘇生処置をしてみる！」",
-  "en": "Still breathing! I’ll try to bring her round!"
+  "en": "Still breathing! I’ll try to revive her!"
  },
  {
   "id": "WS0014.94",
@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「知り合いも何も…。\\nオレが弓を教えた子供だ！！」",
-  "en": "Know her? I’ll say I do… This is the child I taught to use a bow!!"
+  "en": "Know her? I’ll say I do… She’s the kid I taught to shoot a bow!!"
  },
  {
   "id": "WS0014.106",

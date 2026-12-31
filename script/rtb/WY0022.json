@@ -143,7 +143,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「今度は誰だ？　残りの四天王か？」",
-  "en": "Who is it this time? One of the Four Heavenly Kings we have left?"
+  "en": "Who is it this time? One of the other Heavenly Kings?"
  },
  {
   "id": "WY0022.108",
@@ -157,14 +157,14 @@
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「エルグラン、機甲旅団だ！」",
-  "en": "Elgran. It’s the Armored Brigade!"
+  "en": "It’s Elgran! The Armored Brigade!"
  },
  {
   "id": "WY0022.112",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「機甲旅団ってのは強いのかい？」",
-  "en": "This Armored Brigade, are they strong?"
+  "en": "So this Armored Brigade, they tough?"
  },
  {
   "id": "WY0022.114",
@@ -297,7 +297,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが、それでは奴らは倒せなかったはずだ…」",
-  "en": "But then we wouldn’t have beaten the enemy…"
+  "en": "But then we could never have beaten the enemy…"
  },
  {
   "id": "WY0022.166",

@@ -17,7 +17,7 @@
   "box": "msg",
   "speaker": "リギア",
   "jp": "「この辺じゃ、\\n泣く子も黙る女盗賊のリギア様って\\nちょっとは有名なんだけどね…」",
-  "en": "I’m Ligia-sama, the lady bandit who scares crying babies\\nquiet. I’m a bit of a name in these parts, you know…"
+  "en": "I’m Ligia-sama, the lady bandit so fearsome even bawling\\nbrats hush up. I’m a bit of a name in these parts, you know…"
  },
  {
   "id": "WH0011.43",
@@ -108,7 +108,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「見れば、女子供ばかりの旅。\\nなのに何故このような険しい道を\\n選ばれたのじゃ？」",
-  "en": "I see that you are traveling with only women and\\nchildren. Why choose a road as harsh as this, then?"
+  "en": "I see that you are traveling with only women and\\nchildren. Why did you choose so harsh a road?"
  },
  {
   "id": "WH0011.92",
@@ -297,21 +297,21 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「あれほどエルパランス様に\\n認められた父ですが、ギアランの杖を\\n手に入れてから、人が変わってしまいました」",
-  "en": "Even Elparance-sama thought so highly of my father. But\\nonce he had the Staff of Gialan, he became a different person."
+  "en": "Elparance-sama thought so highly of my father. But after he\\ngained the Staff of Gialan, my father became a different person."
  },
  {
   "id": "WH0011.146",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「私は父の野望を危惧し、\\nそれを止めるために修道院で\\n修行に入りました‥‥」",
-  "en": "I feared my father’s ambition, so I entered\\na convent to train, in order to stop him…"
+  "en": "I feared my father’s ambition, so I entered\\na monastery to train, in order to stop him…"
  },
  {
   "id": "WH0011.148",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「でも、父は私の成長など待つわけがない。\\n意を決した私は修道院を飛び出しました」",
-  "en": "But my father would never wait for me to grow strong.\\nI made up my mind and ran away from the convent."
+  "en": "But my father would never wait for me to grow strong.\\nI made up my mind and ran away from the monastery."
  },
  {
   "id": "WH0011.150",
@@ -332,7 +332,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その旅の途中で、\\n俺たちに出会ったという訳か…」",
-  "en": "And on the way, you ran into us…"
+  "en": "So that’s how you came to run into us, on the way…"
  },
  {
   "id": "WH0011.156",

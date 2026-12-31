@@ -6,6 +6,7 @@ narration, transcribed from the pictures), the chapter titles in script/rtb/W*.j
 import json
 import re
 import sys
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -239,9 +240,16 @@ def redraw(files):
     return out
 
 
-def textures(files):
-    """{path: new file}"""
+def encoded(files):
     return {path: tim2.encode(files[path], im) for path, im in redraw(files).items()}
+
+
+def textures(files):
+    """{path: new file}, drawn in 6 processes; the _a and _b pictures of a narration card stay together."""
+    pairs = sorted({path[:-5] for path in files})
+    parts = [{p: d for p, d in files.items() if p[:-5] in set(pairs[i::6])} for i in range(min(6, len(pairs)))]
+    with ProcessPoolExecutor(6) as pool:
+        return {path: data for part in pool.map(encoded, parts) for path, data in part.items()}
 
 
 def main():

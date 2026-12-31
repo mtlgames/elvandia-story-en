@@ -108,7 +108,7 @@
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ここにフェイキンというものが\\n捕まっていると聞いたのですが…」",
-  "en": "I’m told that a man named Feikin is being held here, if I may…"
+  "en": "I was told that a man by the name of Feikin is being held here…"
  },
  {
   "id": "WS0017.82",
@@ -192,7 +192,7 @@
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「いいってことよ、善は急げだ、\\n役人がこないうちに早いとこ出航しようぜ」",
-  "en": "No sweat! Strike while the iron’s hot, I say.\\nLet’s set sail quick, before the officials show up."
+  "en": "Think nothin’ of it! Strike while the iron’s hot, I say.\\nLet’s set sail quick, before the officials show up."
  },
  {
   "id": "WS0017.113",
@@ -220,7 +220,7 @@
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「いいってことよ、\\n船がつけられる場所があれば\\n俺たち船乗りはどこでも母港だからよ」",
-  "en": "No sweat! So long as there’s a place to tie\\nup a ship, us sailors can call any port home."
+  "en": "Think nothin’ of it! So long as there’s a place to\\ntie up a ship, us sailors can call any port home."
  },
  {
   "id": "WS0017.121",

@@ -52,7 +52,7 @@
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「がんばってね、アシュレイ」",
-  "en": "Good luck, Ashley. Do your best, all right?"
+  "en": "Good luck, Ashley!"
  },
  {
   "id": "WS0028.65",
@@ -66,7 +66,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ここまでよく頑張った。\\nだが、これから、大変だぞ！！」",
-  "en": "You’ve done well to come this far. But\\nthe hard part starts now, you know!!"
+  "en": "You’ve done well to come this far. But the hard part starts now!!"
  },
  {
   "id": "WS0028.69",
@@ -87,7 +87,7 @@
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「よくぞきた、アシュレイよ、さあ、\\n私の化身・グウィンの剣を返しておくれ」",
-  "en": "You have done well to come, Ashley. Now, give\\nme back the Sword of Gwyn, my own incarnation."
+  "en": "You have done well to come, Ashley. Come now, will you not\\ngive back to me my own incarnation, the Sword of Gwyn?"
  },
  {
   "id": "WS0028.79",
@@ -129,7 +129,7 @@
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「ならば問う。人間どもがすべて善ならば、\\n醜い争いや差など起こらないのではないか」",
-  "en": "Then I ask you this. If humans were all good, would\\nthere not be an end to ugly conflict and inequality?"
+  "en": "Then I ask you this. If humans were all good, would\\nugly conflict and inequality ever arise at all?"
  },
  {
   "id": "WS0028.91",
@@ -213,7 +213,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが、その生き方のどこに不足があろう！\\nこの世界を作りあげるのは私たち、\\n人間なんだ！」",
-  "en": "But what is lacking in the way we live!? The\\nones who build this world are us, the humans!"
+  "en": "But what is lacking in the way we live!?\\nIt is we humans who build this world!"
  },
  {
   "id": "WS0028.115",

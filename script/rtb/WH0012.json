@@ -24,7 +24,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ここは、自分たちの国だからな、\\n斥候も必要ないだろう」",
-  "en": "This is our own country, so I guess we won’t need any scouts."
+  "en": "This is our own country. Guess we won’t be needin’ any scouts."
  },
  {
   "id": "WH0012.50",
@@ -247,7 +247,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「強を誇ったケラソスもあっと言う間に\\n我がゲネスに下りおったわ…」",
-  "en": "Kerasos boasted of its might, and yet it bowed\\nto us, to Genes, in the blink of an eye…"
+  "en": "Kerasos boasted of its might, and yet it\\nbowed to Genes in the blink of an eye…"
  },
  {
   "id": "WH0012.131",
@@ -268,7 +268,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「わかっております。\\n私はただゲネスの繁栄のみを願っておる者。\\n自身の功名など‥‥」",
-  "en": "I am well aware, my lord. I wish for nothing but the\\nprosperity of Genes. My own glory is no more than…"
+  "en": "I am well aware, my lord. I wish for nothing but the\\nprosperity of Genes. As for my own glory, I care nothing…"
  },
  {
   "id": "WH0012.137",
@@ -282,7 +282,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「カストールを落とせば、\\nその方が願わずとも、\\n栄達は思いのままのはず…」",
-  "en": "If you take Kastol, you will be able to rise as high\\nas you please, whether you wish for it or not…"
+  "en": "If you bring down Kastol, you will be able to rise as\\nhigh as you please, without even having to ask…"
  },
  {
   "id": "WH0012.141",
@@ -296,7 +296,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「承知。なあに、\\n２日もあれば陥落させてみせましょう」",
-  "en": "Understood. Why, give me two days, and I will have it fall for you."
+  "en": "Understood. Why, give me two days,\\nand I shall bring it to its knees."
  },
  {
   "id": "WH0012.145",
@@ -310,7 +310,7 @@
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ゲーリング閣下も心配性だな、\\nワシも見くびられたもんだ…」",
-  "en": "His Excellency Gehring is such a worrier.\\nTo think how little he makes of me…"
+  "en": "His Excellency Gehring is such a worrier.\\nWhat a low opinion he must have of me…"
  },
  {
   "id": "WH0012.151",
@@ -422,7 +422,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「稀代の賢王と謳われたロイシュナー王が\\nそんなことになっていようとは‥‥。\\nおいたわしや」",
-  "en": "King Leuschner, praised as the wisest king of his\\nage, brought to such a state… The poor man."
+  "en": "King Leuschner, praised as the wisest king of his\\nage, brought to such a state… It pains me to hear it."
  },
  {
   "id": "WH0012.200",

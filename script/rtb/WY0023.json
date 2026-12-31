@@ -44,7 +44,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「いいじゃないか、部屋も別なんだし…」",
-  "en": "What’s the harm? They’ve got a separate room…"
+  "en": "What’s the harm? She’s got her own room…"
  },
  {
   "id": "WY0023.58",
@@ -58,7 +58,7 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「この間もゲーリングのことを知ってたし…」",
-  "en": "She knew who Gehring was the other day, too…"
+  "en": "And the other day, she knew about Gehring, too…"
  },
  {
   "id": "WY0023.62",
@@ -184,7 +184,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「脱出した形跡が無いところを見ると…\\nそうだろう、\\n持ち主のダンカンの姿もみえないし…」",
-  "en": "No sign that they got out, so… I guess so. No\\nsign of Duncan either, and it’s his house…"
+  "en": "Don’t look like anyone made it out, so… yeah, I reckon\\nthey were. Ain’t seen Duncan neither, and it’s his house…"
  },
  {
   "id": "WY0023.119",
@@ -198,7 +198,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「確かに悲しい出来事だ、\\nでも私たちは前に向かって、\\n進むしかないんだ！」",
-  "en": "It is sad, yes. But all we can do is keep moving forward!"
+  "en": "It’s sad, yes. But all we can do is keep moving forward!"
  },
  {
   "id": "WY0023.123",

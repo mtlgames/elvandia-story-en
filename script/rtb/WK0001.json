@@ -59,14 +59,14 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「シャルル様も、アシュレイも、\\n私の剣術の教え子だ、頼もしくおもうぞ」",
-  "en": "Charles-sama and you, Ashley, both learned the sword\\nfrom me. I daresay I can count on the pair of you, eh?"
+  "en": "Charles-sama and you, Ashley, both learned the sword\\nfrom me. You do an old teacher proud, the pair of you."
  },
  {
   "id": "WK0001.57",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「オレだってそうですよ、ワイツ先生！！」",
-  "en": "Hey, so did I, Master Weitz!!"
+  "en": "Hey, I learned from you too, Master Weitz!!"
  },
  {
   "id": "WK0001.59",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「はい、おかげさまで…\\nアシュレイ様の久しぶりのご帰還です。\\nカストールの民も朝から大騒ぎです」",
-  "en": "Very well, thank you, sir… You are home at\\nlast after so long, Ashley-sama. The people of\\nKastol have been in an uproar since morning."
+  "en": "Very well, thank you, sir… It has been so long since\\nyou last came home, Ashley-sama. The people of\\nKastol have been in an uproar since morning."
  },
  {
   "id": "WK0001.67",
@@ -178,7 +178,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「すくなくとも首都ルーメンは平穏でしたが…」",
-  "en": "The capital, at least, was peaceful. I saw no trouble in Lumen…"
+  "en": "Lumen, at least, was peaceful when I left the capital…"
  },
  {
   "id": "WK0001.93",
@@ -220,7 +220,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「失礼…。首都ルーメンにゲネス軍が侵攻、\\n王宮を占拠、国王、皇太子の消息は不明」",
-  "en": "Pardon me… “Genes army has invaded the capital,\\nLumen. Royal palace occupied. Whereabouts of the\\nking and the crown prince unknown.”"
+  "en": "Pardon me… “The Genes army has invaded the capital,\\nLumen, and occupied the royal palace. The whereabouts\\nof the king and the crown prince are unknown.”"
  },
  {
   "id": "WK0001.116",
@@ -241,7 +241,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「この文面は第１報だろう、追って詳細が判るはずだ」",
-  "en": "This will be only the first report. The\\ndetails should follow before long."
+  "en": "This’ll only be the first report, my boy.\\nThe details should follow before long."
  },
  {
   "id": "WK0001.122",
@@ -311,7 +311,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「黙って、カストールを去るアシュレイをどうか、\\nお許しください…」",
-  "en": "Please forgive your Ashley for leaving Kastol without a word…"
+  "en": "Please forgive your son Ashley for leaving Kastol without a word…"
  },
  {
   "id": "WK0001.152",

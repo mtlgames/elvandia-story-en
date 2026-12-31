@@ -108,7 +108,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった、ここは私たちに任せろッ！」",
-  "en": "I understand. Leave this to us!"
+  "en": "All right, leave this to us!"
  },
  {
   "id": "WS0008.85",
@@ -150,7 +150,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「行っちまったぜ、もう大丈夫だ」",
-  "en": "They’re gone. You’re safe now."
+  "en": "There they go. Ya can relax now."
  },
  {
   "id": "WS0008.103",
@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッドとは、エルヴァンディアの武術大会で\\n知り合ったんだ」",
-  "en": "Lucid and I met at the martial arts tournament in Elvandia."
+  "en": "Me an’ Lucid met at the martial arts tournament in Elvandia."
  },
  {
   "id": "WS0008.109",
@@ -213,7 +213,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「実は、その施政官・コランタンは、\\nとんでもない奴でした」",
-  "en": "And this Governor Corentin turned out to be an outrageous man."
+  "en": "And this Governor Corentin turned out to be a monster."
  },
  {
   "id": "WS0008.121",
@@ -283,7 +283,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアの人々も\\nエルヴァンディアの民であることには変わりはない」",
-  "en": "The people of Etia are people of Elvandia too. That hasn’t changed."
+  "en": "The people of Etia are still people of Elvandia."
  },
  {
   "id": "WS0008.146",
@@ -366,7 +366,7 @@
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「誰かが防犯の仕掛けにひっかかったようだぞ、\\n明かりをつけろッ！」",
-  "en": "Looks like somebody’s tripped one of\\nour burglar traps. Light the lamps!"
+  "en": "Looks like somebody’s set off one of our alarms. Light the lamps!"
  },
  {
   "id": "WS0008.188",

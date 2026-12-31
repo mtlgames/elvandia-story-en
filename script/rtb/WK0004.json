@@ -10,7 +10,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイよ、よくぞ戻ってきた。\\nシャルル様もご無事でなによりです」",
-  "en": "Ashley, my boy, you’ve done well to come back.\\nAnd Charles-sama, I am most glad to see you safe."
+  "en": "Ashley, you have done well to return. And\\nCharles-sama, I am most glad to see you safe."
  },
  {
   "id": "WK0004.49",
@@ -38,7 +38,7 @@
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「…。その通りだ、世話をかける」",
-  "en": "… You are quite right. I am sorry to trouble you."
+  "en": "… You are quite right. You have my thanks."
  },
  {
   "id": "WK0004.57",
@@ -101,7 +101,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえよりは、\\n一つ年上だし、腕も立つぜ」",
-  "en": "I’m a year older than you, and I’m better with a blade too."
+  "en": "I’ve got a year on ya, and I’m better with a blade, too."
  },
  {
   "id": "WK0004.75",
@@ -164,7 +164,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ブルーマントルのところか…。\\nあいつはワシと共にエルヴァンディアを\\n背負ってきた男だ…」",
-  "en": "To Bluemantle, you mean… He and I have carried\\nElvandia on our backs together, that man…"
+  "en": "To Bluemantle, you mean… That man has\\nborne the weight of Elvandia alongside me…"
  },
  {
   "id": "WK0004.93",
@@ -213,7 +213,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「だが、おまえのような子供で、\\nブルーマントルが説得できるのか？」",
-  "en": "But can a child like you talk Bluemantle round?"
+  "en": "But can a child like you persuade Bluemantle?"
  },
  {
   "id": "WK0004.107",

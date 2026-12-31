@@ -4,7 +4,7 @@
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「さすがは、エルヴァンディアの王都だけある、\\n家具も調度品も超一流、\\n食い物も贅沢三昧だ…」",
-  "en": "Just what you’d expect of Elvandia’s royal capital! The finest\\nfurniture, the finest furnishings, and all the rich food I can eat…"
+  "en": "Just what you’d expect of Elvandia’s royal capital! The furniture,\\nthe ornaments, all top class, and all the rich food I can eat…"
  },
  {
   "id": "fy1000.49",
@@ -32,7 +32,7 @@
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！！コランタン様」",
-  "en": "Yes, sir!! Corentin-sama!"
+  "en": "Yes, sir, Corentin-sama!!"
  },
  {
   "id": "fy1000.57",
@@ -319,7 +319,7 @@
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「わ、わしの宝には指一本触れさせぬぞ！」",
-  "en": "Th-They won’t lay one finger on my treasure!"
+  "en": "I-I won’t let them lay one finger on my treasure!"
  },
  {
   "id": "fy1000.178",
@@ -382,7 +382,7 @@
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「あった、ここだ！」",
-  "en": "Found it. Here!"
+  "en": "There! Found it!"
  },
  {
   "id": "fy1000.195",
@@ -500,7 +500,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「まぁ、待て、奴らは\\nまだそう遠くへは行っていないはずだ…」",
-  "en": "Hey, hold on. They can’t have got too far yet…"
+  "en": "Hey, hold on. They can’t have gotten too far yet…"
  },
  {
   "id": "fy1000.233",

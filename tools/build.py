@@ -15,6 +15,7 @@ from pathlib import Path
 import archives
 import check_rom
 import extract
+import fit
 import font
 import gfx
 import insert
@@ -189,7 +190,7 @@ def build(output, text):
 
 
 def english(entry):
-    return entry["en"] or None
+    return fit.squeezed(entry) or None
 
 
 if __name__ == "__main__":

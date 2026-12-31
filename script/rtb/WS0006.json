@@ -74,7 +74,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あ、あれ…。エミリア、\\nなんでここで寝ているんだ…」",
-  "en": "H-Huh…? Emilia, why am I asleep here…?"
+  "en": "H-Huh…? Emilia, what am I doing asleep here…?"
  },
  {
   "id": "WS0006.72",
@@ -88,7 +88,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「エミリア、アシュレイは意識を取り戻したか？」",
-  "en": "Emilia, has Ashley come round?"
+  "en": "Emilia, has Ashley come to?"
  },
  {
   "id": "WS0006.76",
@@ -193,7 +193,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「こんな事態だからということではないが、\\n君に打ちあけておかねばならないことがある。\\n君の出生についてだ…」",
-  "en": "It is not only because matters have come to this, but there\\nis something I must confide in you. It concerns your birth…"
+  "en": "I do not say this merely because of what has happened, but there\\nis something I must confide in you. It concerns your birth…"
  },
  {
   "id": "WS0006.119",
@@ -249,7 +249,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「一体なぜ、そんなことに…」",
-  "en": "Why in the world would you do a thing like that…?"
+  "en": "How in the world did it come to that…?"
  },
  {
   "id": "WS0006.135",
@@ -284,7 +284,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「そこで、私はモルデンと一計を案じ、\\n君をモルデンが引き取り、実の子として、\\n育てる決意をしたのだ」",
-  "en": "And so Morden and I devised a plan. Morden would\\ntake you in, and he resolved to raise you as his own son."
+  "en": "And so Morden and I devised a plan, and he resolved\\nto take you in and raise you as his own son."
  },
  {
   "id": "WS0006.145",
@@ -368,7 +368,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「もしかして、世紀の大魔法使いの…」",
-  "en": "You don’t mean… the greatest wizard of the century…?"
+  "en": "You don’t mean… the greatest mage of the century…?"
  },
  {
   "id": "WS0006.169",

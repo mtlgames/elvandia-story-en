@@ -59,7 +59,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「それは四天王かもしれませんな」",
-  "en": "That may well be the Four Heavenly Kings."
+  "en": "That may well be one of the Four Heavenly Kings."
  },
  {
   "id": "WH0016.67",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「さあな。俺はやつらを知らんからな。\\nしかし、今まで戦ったやつ等とは\\n明らかに違う何かを感じたぞ」",
-  "en": "Who knows? I’ve never met them. But I did sense something,\\nand it was clearly different from anyone we’ve fought so far."
+  "en": "Couldn’t tell you. I’ve never met them. But I did sense something,\\nand it was clearly different from anyone we’ve fought so far."
  },
  {
   "id": "WH0016.77",
@@ -108,7 +108,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました！\\nみんな、そういうことだ。\\n先を急ぐぞ！！」",
-  "en": "Yes, sir! You heard him, everyone. We press on, fast!!"
+  "en": "Yes, sir! You heard him, everyone. Let’s get moving, and fast!!"
  },
  {
   "id": "WH0016.81",
@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「ほう！なかなか統制がとれているな。\\nこれではモルセーゴが苦労したはずだ」",
-  "en": "Well, now! They’re a pretty disciplined bunch.\\nNo wonder Morcego had such a hard time."
+  "en": "Well, now! They’re a pretty disciplined bunch.\\nNo wonder the Morcego had such a hard time."
  },
  {
   "id": "WH0016.115",
@@ -192,6 +192,6 @@
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「今度こそ、逃がしはしないぞ！！」",
-  "en": "Next time, they’re not getting away!!"
+  "en": "This time, they’re not getting away!!"
  }
 ]

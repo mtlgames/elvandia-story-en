@@ -17,7 +17,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「焦るなカイ、おまえならきっとうまくいく！」",
-  "en": "Do not rush, Kai. I am sure you will manage it!"
+  "en": "Now, now, no rushing, Kai. You will manage it, I daresay!"
  },
  {
   "id": "WH0028.49",
@@ -31,7 +31,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「それにこれを集めて私が\\n使えるようにしないと、アシュレイさまが…」",
-  "en": "And unless I gather this and make it so\\nthat I can use it, Ashley-sama will…"
+  "en": "And unless I gather all this and make it\\nso that I can use it, Ashley-sama will…"
  },
  {
   "id": "WH0028.53",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「アシュレイは、相変わらずか…」",
-  "en": "Ashley is still the same as ever, I see…"
+  "en": "So there is still no change in Ashley…"
  },
  {
   "id": "WH0028.73",
@@ -150,7 +150,7 @@
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「いや、そうでもないかもしれん…」",
-  "en": "No, perhaps it is not as bad as that…"
+  "en": "No, perhaps we did, after all…"
  },
  {
   "id": "WH0028.95",

@@ -52,7 +52,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何も食べてないのか？……ム？\\nおまえ、フロロじゃないか！！」",
-  "en": "Haven’t you had anything to eat…? Hm? Hey, you’re Frollo!!"
+  "en": "Ain’t you had anything to eat…? Hm? Hey, you’re Frollo!!"
  },
  {
   "id": "WK0005.58",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「スタンリー、アシュレイ\\n良かった、やっと会えたーっ！！」",
-  "en": "Stanley! Ashley! Oh, thank goodness, I finally found youuu!!"
+  "en": "Stanley! Ashley! Oh, thank goodness, you’re finally heeere!!"
  },
  {
   "id": "WK0005.70",
@@ -143,7 +143,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当だよ、\\n頼もしい仲間が加わってくれた…」",
-  "en": "It really does. We’ve gained a friend we can count on…"
+  "en": "He’s right. We’ve gained a friend we can count on…"
  },
  {
   "id": "WK0005.84",
@@ -254,7 +254,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「頼む」",
-  "en": "Please do."
+  "en": "Thanks. Go ahead."
  },
  {
   "id": "WK0005.123",

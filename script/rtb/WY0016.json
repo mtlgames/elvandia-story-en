@@ -17,14 +17,14 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「いつも行商で来ている街だったんで、\\n顔見知りの役人がいてくれて助かりました…」",
-  "en": "We always used to come to this city to peddle our wares,\\nso I’m glad there was an official here who knew me…"
+  "en": "I come to this city all the time to peddle our wares,\\nso luckily there was an official here who knows me…"
  },
  {
   "id": "WY0016.52",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ところで、ニコラスさん、\\nその顔見知りの知人というのは、\\nどんな方なんですか？」",
-  "en": "By the way, Nicholas-san, this acquaintance\\nof yours… What sort of person is it?"
+  "en": "By the way, Nicholas-san, this acquaintance\\nof yours… What are they like?"
  },
  {
   "id": "WY0016.54",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「元気だった？」",
-  "en": "Have you been well?"
+  "en": "How’ve you been?"
  },
  {
   "id": "WY0016.86",
@@ -262,7 +262,7 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「闇のグラセウムは、\\n我が一族の門外不出の家宝。\\nおいそれと他人に渡す訳にはいかん、それに…」",
-  "en": "The Dark Glaesum is an heirloom of my house,\\nand it must never leave our hands. I cannot\\nlightly give it to an outsider. And besides…"
+  "en": "The Dark Glaesum is an heirloom of my house,\\nand it must never leave this house. I cannot\\nlightly give it to an outsider. And besides…"
  },
  {
   "id": "WY0016.142",
@@ -325,7 +325,7 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「これでよかったのだな…」",
-  "en": "So this was for the best…"
+  "en": "This was for the best, then…?"
  },
  {
   "id": "WY0016.164",
@@ -346,7 +346,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「これも我がケラソスの繁栄のためです。\\nご辛抱ください…」",
-  "en": "This too is for the prosperity of our Kerasos. Please, bear with it…"
+  "en": "This too is for the prosperity of our Kerasos. Please, endure it…"
  },
  {
   "id": "WY0016.170",
@@ -409,7 +409,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「大変だよ、宿屋の周りを敵が囲んでいる！」",
-  "en": "We’re in trouble! There are enemies all around the inn!"
+  "en": "Oh no, this is bad! There’s enemies all around the inn!"
  },
  {
   "id": "WY0016.194",

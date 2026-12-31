@@ -37,7 +37,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何を気をつけろって言うんだ。\\n大賢者とやらは俺たちの味方じゃないのかよ！」",
-  "en": "Careful of what? I thought this Great\\nSage was supposed to be on our side!"
+  "en": "Careful of what? Ain’t this Great Sage supposed to be on our side!?"
  },
  {
   "id": "WH0007.52",
@@ -93,7 +93,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「アシュレイと申します。\\n祖国カストールをゲネスの侵攻から\\n守らんとする者です」",
-  "en": "My name is Ashley. I am one who seeks to defend\\nhis homeland, Kastol, from the Genes invasion."
+  "en": "My name is Ashley. I seek to defend my\\nhomeland, Kastol, from the Genes invasion."
  },
  {
   "id": "WH0007.86",
@@ -107,7 +107,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「エルパランス様！\\n私がこの人たちを案内したのです。\\nあのマグダフの野望を食い止めるために！！」",
-  "en": "Elparance-sama! It was I who led these people\\nhere. We have to stop Magdaf’s ambitions!!"
+  "en": "Elparance-sama! It was I who led these people\\nhere, to put a stop to Magdaf’s ambitions!!"
  },
  {
   "id": "WH0007.90",
@@ -289,14 +289,14 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そのうちの一つ、\\n心臓の一部分がギアランの杖となったのじゃ…」",
-  "en": "It was one such fragment, a piece of the\\nheart, that became the Staff of Gialan…"
+  "en": "Gialan was shattered too, and one of those pieces,\\npart of the heart, became the Staff of Gialan…"
  },
  {
   "id": "WH0007.142",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖の力は強大、残念ながら、\\nその力を打ち負かす程の力を持つ、グウィンの肉体、\\n光のグラセウムは見つかっておらぬ」",
-  "en": "The Staff of Gialan is immensely powerful. Alas,\\nno Light Glaesum, no part of the body of Gwyn,\\nhas been found with the might to overcome it."
+  "en": "The Staff of Gialan is immensely powerful. Alas, no\\npart of the body of Gwyn, no Light Glaesum\\nmighty enough to overcome it, has yet been found."
  },
  {
   "id": "WH0007.144",

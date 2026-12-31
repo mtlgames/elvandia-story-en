@@ -18,7 +18,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「敵だーっ！！」",
-  "en": "Enemies!!"
+  "en": "Enemiiies!!"
  },
  {
   "id": "fy2300.68",
@@ -67,7 +67,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「自爆する気だ、ヤバイ、逃げろッ！」",
-  "en": "They’re gonna blow themselves up! This is bad! Run!"
+  "en": "He’s gonna blow himself up! This is bad! Run!"
  },
  {
   "id": "fy2300.88",
@@ -88,6 +88,6 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "夜襲をかけられましたね\\n合流していない仲間は大丈夫でしょうか…\\nともかく、この場を切り抜けましょう！",
-  "en": "A night attack… I hope our friends who have not joined us\\nyet are all right… In any case, let’s get through this first!"
+  "en": "A night attack… I hope our friends who have not regrouped\\nwith us are all right… In any case, let’s get through this first!"
  }
 ]

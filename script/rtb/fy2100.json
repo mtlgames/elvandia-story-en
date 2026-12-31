@@ -25,7 +25,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「どういうことなんだ？\\nやっぱり罠だったじゃねーか、\\nだから守銭奴は信用できねーんだ」",
-  "en": "What the hell’s going on? It was a trap after all!\\nThat’s why you can’t trust a damn penny-pincher!"
+  "en": "What the hell’s going on? It was a trap after all!\\nThat’s why ya can’t trust a damn penny-pincher!"
  },
  {
   "id": "fy2100.58",
@@ -123,7 +123,7 @@
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「わかりました。\\nわたくしにお任せください」",
-  "en": "Understood. Kindly leave it to me."
+  "en": "Understood. Please leave it to me."
  },
  {
   "id": "fy2100.90",
@@ -290,7 +290,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「少しでいいから、話してくれないかな？」",
-  "en": "Could you tell us about it? Even just a little?"
+  "en": "Can you tell us about it? Even just a teeny bit?"
  },
  {
   "id": "fy2100.153",

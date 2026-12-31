@@ -24,7 +24,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「旅には慣れてるさ、ところで、\\nその女狐の正体はどんな奴なんだ？」",
-  "en": "We’re used to traveling. So, this vixen, who is she really?"
+  "en": "We’re used to bein’ on the road. So, who’s this vixen, really?"
  },
  {
   "id": "WH0013.58",
@@ -80,7 +80,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「マグダフは、大魔法使いです。\\n多くの手下も育てているんです」",
-  "en": "Magdaf is a great wizard. He has\\ntrained a good many followers as well."
+  "en": "Magdaf is a great mage. He has\\ntrained a good many followers as well."
  },
  {
   "id": "WH0013.74",
@@ -108,14 +108,14 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「か、体が動かん…」",
-  "en": "M-My body… It will not move…"
+  "en": "M-My body… I cannot move…"
  },
  {
   "id": "WH0013.82",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「お、おれもだ…」",
-  "en": "M-Mine neither…"
+  "en": "M-Me neither…"
  },
  {
   "id": "WH0013.86",
@@ -192,7 +192,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「妹も元から悪の世界に\\n手を染めた訳ではあるまい。\\nすべてはマグダフの仕業と諦めよ」",
-  "en": "Your sister would not have set foot in the world of evil of\\nher own accord. Accept that all of this was Magdaf’s doing."
+  "en": "I doubt your sister ever meant to turn to evil.\\nLay it all at Magdaf’s door, and let it rest."
  },
  {
   "id": "WH0013.121",

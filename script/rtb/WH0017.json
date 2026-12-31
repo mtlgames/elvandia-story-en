@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「う～ん！またお会いできた！！\\n伝説の大賢者様に」",
-  "en": "Mmm! I got to meet him again!! The legendary Great Sage-sama!"
+  "en": "Ohhh! I got to meet him again!! The\\nGreat Sage of legend, Elparance-sama!"
  },
  {
   "id": "WH0017.75",
@@ -185,7 +185,7 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あこがれのエルパランス様に\\n指一本ふれさせまいと思いましたからね」",
-  "en": "Well, I wasn’t gonna let them lay one\\nfinger on Elparance-sama, my hero!"
+  "en": "Well, I wasn’t gonna let them lay a\\nfinger on Elparance-sama, my hero!"
  },
  {
   "id": "WH0017.128",
@@ -289,7 +289,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ジュメ島じゃ」",
-  "en": "Go to Jume Island."
+  "en": "To Jume Island."
  },
  {
   "id": "WH0017.157",
@@ -324,7 +324,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「遠回りだがこの近くの港から\\n船でいった方が安全だと思うぜ」",
-  "en": "It’s the long way round, but I reckon it’s\\nsafer to go by ship from a port near here."
+  "en": "It’s the long way around, but I reckon it’s\\nsafer to go by ship from a port near here."
  },
  {
   "id": "WH0017.167",
@@ -401,7 +401,7 @@
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オイラは行きますぜ。\\nもっと大きい仕事がしたいんだ」",
-  "en": "Then count me in. I’ve been wanting to do something bigger."
+  "en": "Me, I’m coming, you bet! I’ve been itching to do something bigger."
  },
  {
   "id": "WH0017.189",

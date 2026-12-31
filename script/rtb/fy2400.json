@@ -177,7 +177,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今、懸命に生きている者たちが、\\n存在を否定されるのか！\\n生きる価値がないのか！」",
-  "en": "What about the people who are living right\\nnow, with all their might? Do you deny that\\nthey exist? Are their lives worth nothing!?"
+  "en": "What of those who are striving to live, here and now? Is their\\nvery existence to be denied? Are their lives worth nothing!?"
  },
  {
   "id": "fy2400.104",
@@ -198,7 +198,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アシュレイよ、おまえのような平等主義は、\\nやがて世界を滅ぼすぞ…。\\nまぁよい、その前にここで滅ぶがよい…」",
-  "en": "Ashley, this belief of yours that all are equal will one day\\ndestroy the world… Ah, well. Before that, you may perish here…"
+  "en": "Ashley, this belief of yours that all are equal will one day destroy\\nthe world… Ah, well. Before that day comes, perish here…"
  },
  {
   "id": "fy2400.110",
@@ -219,7 +219,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「この者たちも未来の礎にしてしまえ！！」",
-  "en": "Make these people, too, a cornerstone of the future!!"
+  "en": "Make these people into cornerstones of the future, too!!"
  },
  {
   "id": "fy2400.116",
@@ -233,7 +233,7 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ぼくの魔法が歯が立たない…」",
-  "en": "My magic doesn’t do a thing to them…"
+  "en": "My magic can’t even scratch them…"
  },
  {
   "id": "fy2400.120",
@@ -302,6 +302,6 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "相手は魔術師であり四天王です\\n強力な魔法に耐えられるよう、\\n十分準備していきましょう！",
-  "en": "Our opponent is a mage, and one of the Four Heavenly Kings. Let’s\\nprepare thoroughly, so that we can withstand powerful magic!"
+  "en": "Our opponent is a mage, and one of the Four Heavenly Kings. Let\\nus prepare thoroughly, so that we can withstand powerful magic!"
  }
 ]

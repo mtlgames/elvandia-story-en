@@ -92,7 +92,7 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「申し訳ありません。\\n何分、四天王の二人の将軍を失い、\\n他の軍も各方面に散らばっておりまして…」",
-  "en": "My deepest apologies. We have lost two generals\\nof the Four Heavenly Kings, you see, and our\\nother armies are scattered on every front…"
+  "en": "My deepest apologies. With two of the Four Heavenly\\nKings lost, and our other armies scattered on every front…"
  },
  {
   "id": "WH0020.71",
@@ -127,7 +127,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「残る四天王、デスティーアとドロイゼンは\\nどうしておるか？」",
-  "en": "What of the remaining Four Heavenly Kings, Destier and Droysen?"
+  "en": "What of the remaining Heavenly Kings, Destier and Droysen?"
  },
  {
   "id": "WH0020.81",
@@ -169,7 +169,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「奴に息の根を止めてもらうとするか…\\nフフフフ」",
-  "en": "I believe I shall have him finish them off… Heh heh heh heh."
+  "en": "Then I shall have him finish them off… Heh heh heh heh."
  },
  {
   "id": "WH0020.105",

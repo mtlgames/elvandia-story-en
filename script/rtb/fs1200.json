@@ -18,7 +18,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「しまった、出遅れたか！！こっちも行くぞ！」",
-  "en": "Damn, we’re too late!! Come on, we’re going in too!"
+  "en": "Damn, we’re late off the mark!! Come on, we’re going in too!"
  },
  {
   "id": "fs1200.58",
@@ -46,7 +46,7 @@
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ここが城内だよ」",
-  "en": "This is the inside of the castle."
+  "en": "We’re inside the castle now."
  },
  {
   "id": "fs1200.78",
@@ -74,7 +74,7 @@
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボクは、これが仕事だったから…\\nアシュレイたち、大丈夫かな？」",
-  "en": "This used to be my job… I hope Ashley and the others are all right."
+  "en": "Sneaking into places used to be my job… I\\nhope Ashley and the others are all right."
  },
  {
   "id": "fs1200.86",
@@ -109,7 +109,7 @@
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「どうして、私たちが…。\\nマグダフ様…」",
-  "en": "Why must we… Magdaf-sama…"
+  "en": "Why us…? Magdaf-sama…"
  },
  {
   "id": "fs1200.102",

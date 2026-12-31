@@ -242,7 +242,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「奴とはどういう関係なんだ？」",
-  "en": "How do you two know each other?"
+  "en": "So what’s he to you?"
  },
  {
   "id": "fh2300.128",
@@ -263,7 +263,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ああ、素養は一番だったが、\\nそこに溺れ、努力を忘れたおろかな弟子よ」",
-  "en": "Yes, in talent you were the best. But you were\\ndrunk on it and forgot to work. A foolish pupil!"
+  "en": "Yes, in talent you were the best. But you grew\\ndrunk on it, and stopped striving. My foolish pupil!"
  },
  {
   "id": "fh2300.134",
@@ -284,7 +284,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マグダフの！！」",
-  "en": "Magdaf’s!!"
+  "en": "You serve Magdaf!?"
  },
  {
   "id": "fh2300.140",
@@ -382,7 +382,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ガスコネイド、ガスコネイドーッ！！」",
-  "en": "Gasconade… Gasconade—!!"
+  "en": "Gasconade! Gasconade—!!"
  },
  {
   "id": "fh2300.180",
@@ -396,7 +396,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「奴もまた、\\n運命の道筋を少し間違えただけなのにな…」",
-  "en": "He was just another man who took a slightly\\nwrong turn on the road fate gave him…"
+  "en": "He too only strayed a little from the\\nroad fate set for him, and yet…"
  },
  {
   "id": "fh2300.184",

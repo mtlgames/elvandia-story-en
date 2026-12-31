@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「うむ、いまはそれしかあるまい」",
-  "en": "Hmm. For now, that is all we can do."
+  "en": "Mm. For now, that is all we can do."
  },
  {
   "id": "WH0022.72",
@@ -136,7 +136,7 @@
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「よーし、そうと決まれば…」",
-  "en": "Okaaay, if that’s how it is…"
+  "en": "Riiight, that settles it…"
  },
  {
   "id": "WH0022.101",
@@ -164,7 +164,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ここはギアランが修行を積んだ地で、\\nギアランが滅んだ時、その魂がこの地を目指して\\n飛び散ったと言われている場所です」",
-  "en": "This is where Gialan is said to have trained. When Gialan perished,\\nthey say, that shattered soul came flying toward this very place."
+  "en": "This is where Gialan is said to have trained.\\nWhen Gialan perished, they say, the god’s soul\\nburst apart and flew toward this very place."
  },
  {
   "id": "WH0022.109",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「助かった…」",
-  "en": "We are saved…"
+  "en": "We made it…"
  },
  {
   "id": "WH0022.144",

@@ -45,7 +45,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「なんの。お主等こそ正規軍でもないのに\\nあの戦いぶりは見事じゃった。\\nよほど名のある武人と見たが‥」",
-  "en": "Think nothing of it. You people aren’t even regular\\nsoldiers, yet you fought splendidly. I daresay you\\nmust be warriors of some renown, eh…?"
+  "en": "Think nothing of it. It is you who fought\\nsplendidly, and you are not even regular soldiers.\\nI daresay you are warriors of some renown, eh…?"
  },
  {
   "id": "WH0008.68",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「こんな子供もいるのか？」",
-  "en": "Even a little kid like this?"
+  "en": "Ya even got little kids like this one?"
  },
  {
   "id": "WH0008.76",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "テス",
   "jp": "「そうだったんですか…」",
-  "en": "Oh, I see… I am so sorry…"
+  "en": "Oh… So that is what happened…"
  },
  {
   "id": "WH0008.82",
@@ -234,7 +234,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「そうさせていただこう。\\nわしも少しばかり疲れた」",
-  "en": "We shall do just that. I am a little tired myself."
+  "en": "We shall do just that. These old bones are a touch weary."
  },
  {
   "id": "WH0008.122",

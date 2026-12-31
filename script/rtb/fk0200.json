@@ -24,7 +24,7 @@
   "box": "msg",
   "speaker": "メモラル",
   "jp": "「怪しいな…。よし、徹底的に捜索しろ！！」",
-  "en": "Suspicious… Right, search every inch of it!!"
+  "en": "That looks suspicious… Right, search every inch of it!!"
  },
  {
   "id": "fk0200.56",
@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「遅かったか…\\nゲネス兵がもうここまで来ていたなんて…」",
-  "en": "Are we too late…? Can’t believe the\\nGenes soldiers have already got this far…"
+  "en": "Are we too late…? Can’t believe the Genes\\nsoldiers have already made it this far…"
  },
  {
   "id": "fk0200.82",
@@ -254,7 +254,7 @@
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「父上ーッ！！」",
-  "en": "Father!!"
+  "en": "Fatherrr!!"
  },
  {
   "id": "fk0200.165",
@@ -275,21 +275,21 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「このエルヴァンディアの王となり、\\n民衆を守っていくのは、\\nもはやそなたの役目なのだ」",
-  "en": "To become king of this Elvandia, and to\\nprotect its people… That duty is yours now."
+  "en": "To become Elvandia’s king and protect\\nits people… That duty is yours now."
  },
  {
   "id": "fk0200.171",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうです！！\\nでも決して一人ではありません、\\nこのアシュレイも共におります」",
-  "en": "That’s right!! But you are by no means\\nalone. I, Ashley, am here with you."
+  "en": "He is right!! But you are by no means\\nalone. I, Ashley, am here with you."
  },
  {
   "id": "fk0200.173",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイだけではありません。\\nこのスタンリーもお供します」",
-  "en": "And not only Ashley. I, Stanley, shall\\ngo with you as well, Your Highness."
+  "en": "And it’s not just Ashley. Stanley’s with you too, Your Highness."
  },
  {
   "id": "fk0200.175",
@@ -359,7 +359,7 @@
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ここはみんなの言う通りにしよう。\\nアシュレイ、厄介になるぞ」",
-  "en": "Then I shall do as you all say. Ashley, I will be in your care."
+  "en": "Then I shall do as you all say. Ashley,\\nI shall impose on your hospitality."
  },
  {
   "id": "fk0200.195",
@@ -385,7 +385,7 @@
   "id": "fk0200.199",
   "box": "banner",
   "jp": "幼い頃かくれんぼした場所に\\n何か光るものが落ちている",
-  "en": "Something shiny is lying where they\\nused to play hide-and-seek as children."
+  "en": "Something shiny is lying in an old\\nhide-and-seek spot from childhood."
  },
  {
   "id": "fk0200.203",

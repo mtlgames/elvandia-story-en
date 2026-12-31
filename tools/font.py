@@ -59,16 +59,18 @@ def width(raw, widths):
     """Pixels of the widest line: the same sum as str_width in tools/asm/hooks.asm."""
     best = 0
     for line in raw.split(b"\n"):
-        total = at = 0
+        total, at, scale = 0, 0, 32
         while at < len(line):
             c = line[at]
             if c == 0x40 and line[at + 1:at + 2] == b" " and at + 2 < len(line):
-                total, at = total + 30, at + 3
+                total, at = total + 30 * 32, at + 3
+            elif 0x10 <= c < 0x20:  # squeeze: what follows is drawn (c + 1) / 32 wide
+                scale, at = c + 1, at + 1
             elif c < 0x80:
-                total, at = total + (widths[c - 0x20] if c >= 0x20 else 0), at + 1
+                total, at = total + (widths[c - 0x20] * scale if c >= 0x20 else 0), at + 1
             elif 0xA0 <= c < 0xE0:
-                total, at = total + 10, at + 1
+                total, at = total + 10 * scale, at + 1
             else:
-                total, at = total + 20, at + 2
-        best = max(best, total)
+                total, at = total + 20 * scale, at + 2
+        best = max(best, total + 31 >> 5)
     return best

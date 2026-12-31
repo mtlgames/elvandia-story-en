@@ -36,5 +36,15 @@ def test_markers_fill_but_keep_to_the_box():
     assert px - 60 < fit.width(marker.text(e)) <= px
 
 
+def test_wide_labels_are_squeezed_into_their_box():
+    e = next(e for e in fit.entries() if e["id"] == "elf.440a38")
+    px = fit.limits(e)[0]
+    text = fit.squeezed({**e, "en": "Imperial Light Infantry"})
+    assert text[1:] == "Imperial Light Infantry\x1f" and fit.width(text) <= px < fit.width(text[1:])
+    assert fit.squeezed({**e, "en": "Ashley"}) == "Ashley"
+    too_wide = {**e, "en": "Imperial Light Infantry " * 3}
+    assert fit.squeezed(too_wide) == too_wide["en"] and "px" in next(fit.problems([too_wide]))
+
+
 def test_every_printable_character_has_a_width():
     assert all(fit.advances()[code - 0x20] > 0 for code in font.CHARS)

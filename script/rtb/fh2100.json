@@ -72,7 +72,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんな弱気なことでは、\\nゲネスは倒せん！\\nここは一気に叩き潰すんだ！」",
-  "en": "We’ll never defeat Genes with that kind of\\ncowardly talk! We crush them here, in one blow!"
+  "en": "We’ll never defeat Genes with that kind of\\ntimid talk! We crush them here, in one blow!"
  },
  {
   "id": "fh2100.80",
@@ -100,7 +100,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんなことはないさ、私は、\\nエルヴァンディアの将として、\\n当然の発言をしたまでだ」",
-  "en": "I’m doing no such thing. I only said what\\nany general of Elvandia ought to say."
+  "en": "Not at all. I only said what any general of Elvandia ought to say."
  },
  {
   "id": "fh2100.88",
@@ -128,7 +128,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ダメだ、このままじゃ全滅する！」",
-  "en": "It’s no good! We’ll be wiped out at this rate!"
+  "en": "It’s no good! We’re gonna get wiped out at this rate!"
  },
  {
   "id": "fh2100.104",

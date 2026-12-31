@@ -25,7 +25,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ましてや、ここからだと\\nゲネス領内を移動しなくちゃならないから、\\n結構しんどいぜ」",
-  "en": "And from here we’d have to cross Genes\\nterritory to reach it. That’s a pretty rough trip."
+  "en": "And from here we’d have to cross Genes\\nterritory to reach it. That’s gonna be a real slog."
  },
  {
   "id": "fy1700.52",
@@ -179,14 +179,14 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ちょうど疲れていたところだ、助かるよ」",
-  "en": "We were just gettin’ tired. That’d be a real help."
+  "en": "We were just about beat. That’d be a real help."
  },
  {
   "id": "fy1700.114",
   "box": "msg",
   "speaker": "サックス",
   "jp": "状況はよく分かりませんが、\\nゲネス兵に追われている男がいます\\n助けましょう！",
-  "en": "I am not sure what is going on, but there is a man\\nbeing chased by Genes soldiers. Let’s help him!"
+  "en": "I am not sure what is going on, but there is a man\\nbeing chased by Genes soldiers. Let us help him!"
  },
  {
   "id": "fy1700.117",

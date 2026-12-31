@@ -25,7 +25,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あなたの方こそ、後からノコノコと出てきて、\\n我らの手柄を奪おうというのか！」",
-  "en": "You are the one who comes strolling in\\nat the end to steal the glory we won!"
+  "en": "And what of you? Do you mean to stroll in\\nat the end and steal the glory we won!?"
  },
  {
   "id": "fy2600.60",
@@ -81,14 +81,14 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ロイシュナーもまた、\\n闇のグラセウムの魔力に\\n取り付かれたということだ！」",
-  "en": "I mean that Leuschner, too, has been\\npossessed by the spell of Dark Glaesum!"
+  "en": "I mean that Leuschner, too, has fallen\\nunder the power of Dark Glaesum!"
  },
  {
   "id": "fy2600.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「闇のグラセウムの魔力だって…？？」",
-  "en": "The spell of Dark Glaesum…??"
+  "en": "The power of Dark Glaesum…??"
  },
  {
   "id": "fy2600.78",
@@ -130,7 +130,7 @@
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「どうか、サイーデ様の…、マチルダ様の想いを…」",
-  "en": "Please, for Saide-sama… for what Matilda-sama wished for…"
+  "en": "Please… Saide-sama’s… no, Matilda-sama’s\\nfeelings… Carry them on…"
  },
  {
   "id": "fy2600.95",
@@ -179,7 +179,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「黙れッ！\\n一国を背負ったことのない者に何が判るんだ！」",
-  "en": "Silence! What can a man who has never\\ncarried a country on his back understand!?"
+  "en": "Silence! What can someone who has never\\ncarried a country on his back understand!?"
  },
  {
   "id": "fy2600.117",

@@ -66,7 +66,7 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ボク、どうしても魔法使いになりたいんです、\\nどうかお願いします！」",
-  "en": "I just have to become a wizard, no matter\\nwhat. Please, please, I’m begging you!"
+  "en": "I just have to become a mage, no matter\\nwhat. Please, please, I’m begging you!"
  },
  {
   "id": "WS0011.65",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「まだ、魔法使いなんて\\nバカな職業になるなんて言ってるのか！」",
-  "en": "Are you still going on about becoming\\na wizard? What a fool’s trade!"
+  "en": "Are you still going on about becoming a mage? What a fool’s trade!"
  },
  {
   "id": "WS0011.73",
@@ -115,7 +115,7 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「い、いやだよ、\\nボクは魔法使いになるんだ！！」",
-  "en": "N-No way! I’m gonna be a wizard!!"
+  "en": "N-No way! I’m gonna be a mage!!"
  },
  {
   "id": "WS0011.79",
@@ -178,7 +178,7 @@
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「こっちには、偉大な魔法使い\\nフロロさんがいるんだ、\\n怖いもんなんかないさ！」",
-  "en": "We’ve got the great wizard Frollo-san on\\nour side. We’re not scared of anything!"
+  "en": "We got the great mage Frollo-san on\\nour side! Ain’t nothin’ gonna scare us!"
  },
  {
   "id": "WS0011.97",

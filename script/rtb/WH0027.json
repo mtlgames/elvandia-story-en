@@ -24,7 +24,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「立派な建築物も戦争では無用のもの…\\nそれが戦争だ」",
-  "en": "Even a splendid building is of no use in wartime… Such is war."
+  "en": "A fine building is of no use in war, eh… Such is war."
  },
  {
   "id": "WH0027.55",
@@ -45,7 +45,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「気にするな、\\nなんでも最初からうまく行くとは\\n限らないさ…」",
-  "en": "Don’t let it get to you. Nothin’ ever\\ngoes right from the very start…"
+  "en": "Don’t let it get to you. Things ain’t\\nalways gonna go right on the first try…"
  },
  {
   "id": "WH0027.61",
@@ -122,6 +122,6 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ほ、本当だよ」",
-  "en": "It’s t-true!"
+  "en": "I-It’s true!"
  }
 ]

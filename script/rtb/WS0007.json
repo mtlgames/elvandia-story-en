@@ -86,7 +86,7 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「わからない。\\nただし、エルパランス様に会うためには\\n必ず必要になるからと、渡されたの」",
-  "en": "I don’t know. He just handed it to me and said we’d be\\nsure to need it if we want to meet Elparance-sama."
+  "en": "I don’t know. Father just handed it to me and said\\nwe’d need it if we wanted to meet Elparance-sama."
  },
  {
   "id": "WS0007.62",
@@ -100,7 +100,7 @@
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「アシュレイ様、\\nここから先がエルパランスが\\n住むアポイナ山です」",
-  "en": "Ashley-sama, from this point on we are\\non Mount Apoina, where Elparance lives."
+  "en": "Ashley-sama, beyond this point lies\\nMount Apoina, where Elparance lives."
  },
  {
   "id": "WS0007.66",
@@ -114,7 +114,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一体、誰がそうしてるんだ？」",
-  "en": "Who on earth would do that?"
+  "en": "Who on earth is doing it?"
  },
  {
   "id": "WS0007.70",
@@ -254,7 +254,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「母の顔は見ることはなかった…」",
-  "en": "Your mother’s face, I never did see…"
+  "en": "You never even saw your mother’s face…"
  },
  {
   "id": "WS0007.129",
@@ -394,7 +394,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「奴の力とギアランの杖が合わされば、\\n国一つくらい、\\n簡単に奪い取ることが出来る…」",
-  "en": "Join his power to that of the Staff of Gialan, and\\nto seize a country or so would be a simple thing…"
+  "en": "Join his power to that of the Staff of Gialan, and\\nseizing a whole country would be a simple thing…"
  },
  {
   "id": "WS0007.169",
@@ -436,7 +436,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「グウィンもまた、ギアランとの争いで、\\n各々の肉体が粉々になり、その欠片は\\n『光のグラセウム』となり、世界各地に飛び散った」",
-  "en": "In their struggle, Gwyn’s body too was shattered,\\nas was Gialan’s. Its shards became “Light\\nGlaesum” and were scattered all over the world."
+  "en": "In their struggle, Gialan and Gwyn were both shattered\\nto pieces. The shards of Gwyn became “Light Glaesum”\\nand were scattered all over the world."
  },
  {
   "id": "WS0007.181",
@@ -450,14 +450,14 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかも、この世には、\\nまだギアランとグウィンの、\\n光と闇のグラセウムがあるという…」",
-  "en": "What is more, it is said that there is still other Glaesum\\nof Gialan and Gwyn in this world, both dark and light…"
+  "en": "What is more, it is said there are still other Glaesum of\\nGialan and Gwyn in this world, both dark and light…"
  },
  {
   "id": "WS0007.185",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「それをはめこんだ第２、第３の武器が\\nあるかもしれぬ、それを手に入れることで、\\nあるいは、マグダフを倒せるかもしれん」",
-  "en": "There may be a second weapon set with it, or even a third.\\nObtain those, and perhaps you may be able to defeat Magdaf."
+  "en": "There may be a second weapon set with them, or even a third.\\nObtain those, and perhaps you may be able to defeat Magdaf."
  },
  {
   "id": "WS0007.187",

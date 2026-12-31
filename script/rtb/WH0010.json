@@ -10,7 +10,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「やった！やったぜ！！\\nシャルル様、見ていてくれましたか！！」",
-  "en": "We did it! We got him!! Charles-sama, were you watchin’!?"
+  "en": "We did it! We got him!! Did you see that, Charles-sama!?"
  },
  {
   "id": "WH0010.43",
@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グラセウムの崩壊は本当だったのか…」",
-  "en": "So the decay of Glaesum was true…"
+  "en": "So the decay of Glaesum was real…"
  },
  {
   "id": "WH0010.91",
@@ -164,7 +164,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そうだ！！」",
-  "en": "Exactly!!"
+  "en": "I’ve got it!!"
  },
  {
   "id": "WH0010.111",
@@ -192,7 +192,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「君たちといるとグラセウムの謎が\\n解明できそうな気がするんです。\\nきっと役にも立つはずです」",
-  "en": "I have a feeling that, with you people, I could solve the\\nmystery of Glaesum. And I am sure I would be of use to you."
+  "en": "I have a feeling that, with all of you, I could solve the\\nmystery of Glaesum. And I am sure I would be of use to you."
  },
  {
   "id": "WH0010.119",
@@ -206,14 +206,14 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「こいつの目の色がこうなったら、\\nもう何を言っても無駄ですよ」",
-  "en": "Once he gets that look in his eyes,\\nthere’s no use telling him anything."
+  "en": "Once he gets that look in his eyes, there’s no talking him out of it."
  },
  {
   "id": "WH0010.123",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「まあ、いざとなったら、\\nニコラスのことは私が引き受けましょう」",
-  "en": "Well, if it comes to the worst, I’ll take responsibility for Nicholas."
+  "en": "Well, if it comes to that, I’ll look after Nicholas."
  },
  {
   "id": "WH0010.125",
@@ -248,7 +248,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「旅を続けるのもいいですが、\\n故郷のカストールが心配です。\\n一度戻りましょう」",
-  "en": "We could carry on with our journey, but I’m worried\\nabout home, about Kastol. Let’s go back for now."
+  "en": "We could carry on with our journey, but I am worried\\nabout home, about Kastol. Let us go back for now."
  },
  {
   "id": "WH0010.135",

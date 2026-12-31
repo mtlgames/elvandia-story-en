@@ -18,7 +18,7 @@
   "box": "msg",
   "speaker": "リギア",
   "jp": "「なんだ！あんたたちは、\\nあたいの稼ぎの邪魔をするんじゃないよ！」",
-  "en": "What the!? Who’re you? Don’t go\\ngetting in the way of my business!"
+  "en": "What the—!? Who’re you lot? Don’t\\ngo gettin’ in the way of my business!"
  },
  {
   "id": "fh1100.54",
@@ -53,7 +53,7 @@
   "box": "msg",
   "speaker": "山賊",
   "jp": "「へい！姉御」",
-  "en": "You got it, boss lady!"
+  "en": "Right you are, boss!"
  },
  {
   "id": "fh1100.63",
@@ -66,7 +66,7 @@
   "box": "msg",
   "speaker": "リギア",
   "jp": "「あたいだって、\\n本当は普通に生きてみたかったよ‥‥」",
-  "en": "Even I… really wanted to live a normal life…"
+  "en": "The truth is, I wanted to live a normal life too…"
  },
  {
   "id": "fh1100.71",

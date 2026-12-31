@@ -58,7 +58,7 @@
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「どうしてだ、暗闇はオレの独壇場のはずなのに…。\\nオレはオレは…」",
-  "en": "How? The dark is supposed to be my own private stage… I… I…"
+  "en": "How? In the dark, I’m supposed to be unbeatable… I… I…"
  },
  {
   "id": "fs1900.89",
@@ -100,7 +100,7 @@
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「暗闇でみえなかったが、あんた、もしかして\\nカストールのアシュレイ皇子じゃねーのか？」",
-  "en": "Couldn’t see it in the dark, but you… You wouldn’t\\nbe Ashley, the Prince of Kastol, would you?"
+  "en": "Couldn’t tell in the dark, but hey…\\nAin’t you Ashley, the Prince of Kastol?"
  },
  {
   "id": "fs1900.101",
@@ -128,7 +128,7 @@
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「ゲネス国王の娘・マチルダ様だ…\\nあんたの母親だ」",
-  "en": "Matilda-sama, the daughter of the\\nKing of Genes… She was your mother."
+  "en": "Matilda-sama, the daughter of the King of Genes… Your mother."
  },
  {
   "id": "fs1900.109",
@@ -142,7 +142,7 @@
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「マチルダ様が嫁ぎ先の北方の国から、\\nお暇を受け、立ち去ったとき」",
-  "en": "When Matilda-sama was released from the northern\\ncountry she had married into, and went away…"
+  "en": "When Matilda-sama was sent away, and left\\nthe northern country she had married into…"
  },
  {
   "id": "fs1900.113",
@@ -233,7 +233,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、行こうぜ、ゲネスを倒しに！！」",
-  "en": "Come on, let’s go! Let’s go beat Genes!!"
+  "en": "Come on, let’s go take down Genes!!"
  },
  {
   "id": "fs1900.138",

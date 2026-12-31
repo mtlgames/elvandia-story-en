@@ -60,7 +60,7 @@
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「うるさいッ！！」",
-  "en": "Be silent!!"
+  "en": "Shut up!!"
  },
  {
   "id": "WH0006.62",
@@ -298,7 +298,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「一体なぜ、そんなことに…」",
-  "en": "Why on earth would anyone do that…?"
+  "en": "How in the world did it come to that…?"
  },
  {
   "id": "WH0006.156",
@@ -333,7 +333,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「そこで、私はモルデンと一計を案じ、\\n君をモルデンが引き取り、実の子として、\\n育てる決意をしたのだ」",
-  "en": "And so Morden and I devised a plan. Morden would\\ntake you in, and he resolved to raise you as his own son."
+  "en": "And so Morden and I devised a plan, and he resolved\\nto take you in and raise you as his own son."
  },
  {
   "id": "WH0006.166",
@@ -424,7 +424,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい、どうしても、\\nみなさんのお力をお借りしたくて…」",
-  "en": "Yes. I needed to borrow your strength,\\nall of you, no matter what it took…"
+  "en": "Yes. I simply had to ask you all to lend me your strength…"
  },
  {
   "id": "WH0006.202",
@@ -473,7 +473,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「その者の言う通りかもしれん…」",
-  "en": "It may well be as this child says…"
+  "en": "It may well be as he says…"
  },
  {
   "id": "WH0006.216",

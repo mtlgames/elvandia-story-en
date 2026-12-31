@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ASM = ROOT / "tools/asm/hooks.asm"
 SEG, SEG_END, SEG_OFF = 0x00574000, 0x00594000, 0x00390000  # the same numbers as in hooks.asm
 CODE_ROOM = 0x500  # of the segment, for hooks.asm
-CAPTIONS = 0x0058E000  # to SEG_END: the movie captions (movies.py), the same number as in hooks.asm
+CAPTIONS = 0x0058C000  # to SEG_END: the movie captions (movies.py), the same number as in hooks.asm
 
 
 def armips():

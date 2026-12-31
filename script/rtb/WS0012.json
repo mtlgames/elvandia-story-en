@@ -171,7 +171,7 @@
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「なに、密入国者が！！」",
-  "en": "What, people have entered the country illegally!?"
+  "en": "What!? Foreigners have sneaked in!?"
  },
  {
   "id": "WS0012.96",
@@ -213,14 +213,14 @@
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「姉上、\\nロイシュナーに一刻も早く\\nゲネスとの同盟を進言されませ…」",
-  "en": "Sister, you must advise Leuschner to ally\\nwith Genes as soon as you possibly can…"
+  "en": "Sister, pray urge Leuschner to ally with\\nGenes as soon as you possibly can…"
  },
  {
   "id": "WS0012.108",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「相判った…」",
-  "en": "I understand…"
+  "en": "Very well…"
  },
  {
   "id": "WS0012.116",
@@ -353,7 +353,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここは彼の言う通りにしてみよう、行くぞ！」",
-  "en": "Let’s try doing as he says. Come on!"
+  "en": "Let’s do as he says for now. Come on!"
  },
  {
   "id": "WS0012.163",
@@ -381,7 +381,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……。\\n思い出した！あのセドリックさんか！？」",
-  "en": "…… I remember now! You’re that Cedric-san!?"
+  "en": "…… I remember now! You’re the Cedric-san from back then!?"
  },
  {
   "id": "WS0012.171",
@@ -416,7 +416,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当に残念なことだ。ときにセドリック、\\n確か君は、ロイシュナー公付きの\\n武官じゃなかったのか…」",
-  "en": "It truly is. By the way, Cedric, weren’t you\\nan officer attached to King Leuschner…?"
+  "en": "It truly is. By the way, Cedric, weren’t you\\nan officer attached to Lord Leuschner…?"
  },
  {
   "id": "WS0012.181",
@@ -513,7 +513,7 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「…大丈夫かしら、何か心配だわ」",
-  "en": "…Will it be all right, I wonder? Something about this worries me."
+  "en": "…I wonder if this’ll be all right. Something about it worries me."
  },
  {
   "id": "WS0012.208",

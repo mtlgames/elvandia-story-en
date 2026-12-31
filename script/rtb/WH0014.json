@@ -17,7 +17,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まずは、ロイシュナー公を説得し、\\n正気に戻ってもらうことが先決」",
-  "en": "Our first task is to reason with King\\nLeuschner and bring him back to his senses."
+  "en": "Our first task is to reason with Lord\\nLeuschner and bring him back to his senses."
  },
  {
   "id": "WH0014.43",
@@ -248,7 +248,7 @@
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドーラ、生きていて良かった…」",
-  "en": "Dora… I am so glad you were alive…"
+  "en": "Dora… I am so glad you are alive…"
  },
  {
   "id": "WH0014.125",
@@ -276,7 +276,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ああ、必ず助けるとも…\\n彼は大事な仲間だからな」",
-  "en": "Yes, we will save him, without fail…\\nHe is one of us, and dear to us all."
+  "en": "Yes, we will save him, never you fear…\\nHe is a dear comrade of ours, after all."
  },
  {
   "id": "WH0014.133",
@@ -297,14 +297,14 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドーラさん、ここで命を捨てずに生きて、\\nその証を見つけてください！」",
-  "en": "Dora-san, don’t throw your life away here.\\nLive, and find the proof that you were right to!"
+  "en": "Dora-san, don’t throw your life away here. Live,\\nand find the proof that you were not to blame!"
  },
  {
   "id": "WH0014.139",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「妹のドリーさんもそうした方が喜びますよ」",
-  "en": "Your sister Dolly-san would be happier that way too."
+  "en": "That would make your sister Dolly-san happier, too."
  },
  {
   "id": "WH0014.141",
@@ -360,14 +360,14 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一番はゲネス軍の編成が\\nまだ見えないということにある…」",
-  "en": "The main thing is that we still can’t\\nsee how the Genes army is organized…"
+  "en": "But the main reason is that we still can’t\\nsee how the Genes army is organized…"
  },
  {
   "id": "WH0014.172",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「さすがはアシュレイ、\\nもう立派な一軍の将だな…」",
-  "en": "Well said, Ashley. You have become\\na fine general, fit to lead an army…"
+  "en": "Well said, Ashley. You are a fine general already…"
  },
  {
   "id": "WH0014.174",

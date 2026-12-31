@@ -88,7 +88,7 @@
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「痛てて！ルシッド、助けてくれ。\\nお願いだ、許してくれ」",
-  "en": "Ow, ow, ow! Lucid, help me! Please, I’m beggin’ you, let me go!"
+  "en": "Ow, ow, ow! Lucid, help me! Please, I’m beggin’ you, have mercy!"
  },
  {
   "id": "fh0900.93",
@@ -109,14 +109,14 @@
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「モルセーゴのトリンガーってやつだよ。\\nやつに光のグラセウムを\\n探すように言われたんだ！」",
-  "en": "It was a guy called Tringer, from the Morcego! He’s\\nthe one who told me to look for the Light Glaesum!"
+  "en": "It was a fella called Tringer, from the Morcego! He’s\\nthe one who told me to look for the Light Glaesum!"
  },
  {
   "id": "fh0900.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何！モルセーゴだと？\\nまだ、やつ等はここにいるのか？！」",
-  "en": "What!? The Morcego? Are those guys still here!?"
+  "en": "What!? The Morcego? Are they still here!?"
  },
  {
   "id": "fh0900.101",

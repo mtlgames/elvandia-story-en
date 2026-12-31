@@ -39,7 +39,7 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ここは、グウィンとギアランの争いし地なり。\\n再びここを訪れるもの、その禁を犯さん」",
-  "en": "“This is the land where Gwyn and Gialan strove.\\nWhosoever comes here again shall break its ban.”"
+  "en": "“This is the land where Gwyn and Gialan strove.\\nLet none who come here again break its ban.”"
  },
  {
   "id": "fs1800.66",
@@ -67,7 +67,7 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうだな、行こうぜ」",
-  "en": "True. Let’s go."
+  "en": "Yeah. Let’s go."
  },
  {
   "id": "fs1800.76",

@@ -101,7 +101,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「何かあったら、ボクの所へおいで…ねっ」",
-  "en": "If anything ever happens, come to me… all right?"
+  "en": "If anything ever happens, come and find me… all right?"
  },
  {
   "id": "fs0800.90",
@@ -136,7 +136,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ニコラスさんにグラセウムについて\\nお聞きしたいことがあって、やってきました。\\nでも、まさか、こんな事になっていようとは…」",
-  "en": "We came because I wanted to ask you about the\\nGlaesum, Nicholas-san. But I never imagined\\nwe’d find you in a situation like this…"
+  "en": "We came because we wanted to ask you about\\nthe Glaesum, Nicholas-san. But I never\\nimagined we’d find you in a situation like this…"
  },
  {
   "id": "fs0800.112",
@@ -199,7 +199,7 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ルシッドたちだけで大丈夫か？」",
-  "en": "You gonna be all right on your own, Lucid?"
+  "en": "You and your people gonna be all right on your own, Lucid?"
  },
  {
   "id": "fs0800.130",

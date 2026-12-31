@@ -52,7 +52,7 @@
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ワシも同じく、\\nラーパスを守ってくれたグラセウムの力を、\\n打倒ゲネスのために使って欲しい…」",
-  "en": "And I the same. This Glaesum has protected Larpas.\\nI want you to use its power to bring down Genes…"
+  "en": "And the same from me. This Glaesum has protected\\nLarpas. I want you to use its power to bring down Genes…"
  },
  {
   "id": "WS0025.51",
@@ -66,14 +66,14 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「では父上、行ってまいります！」",
-  "en": "I’m off, then, Father!"
+  "en": "Then I shall be on my way, Father!"
  },
  {
   "id": "WS0025.55",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「武運を祈っておるぞ！！」",
-  "en": "I’ll be praying for your fortune in battle!!"
+  "en": "May the fortunes of war be with you!!"
  },
  {
   "id": "WS0025.66",
@@ -101,7 +101,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます」",
-  "en": "Thank you very much."
+  "en": "Thank you, Your Majesty."
  },
  {
   "id": "WS0025.74",
@@ -136,6 +136,6 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、行こうぜ、いよいよ首都決戦だ！」",
-  "en": "Come on, let’s go! It’s the battle for the capital at last!"
+  "en": "C’mon, let’s go! It’s the battle for the capital at last!"
  }
 ]

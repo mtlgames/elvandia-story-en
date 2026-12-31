@@ -67,21 +67,21 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうしてだ…この殺し屋を倒して、\\nトリンガーの奴を追わないと\\nグラセウムが取り返せないぞ！」",
-  "en": "Why…? If we don’t take this killer down and go\\nafter Tringer, we’ll never get the Glaesum back!"
+  "en": "How come…? We gotta take this killer down and go after\\nTringer, or we ain’t ever gettin’ the Glaesum back!"
  },
  {
   "id": "fs0900.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そこまでして\\nグラセウムを手に入れようとは思わない」",
-  "en": "I don’t want the Glaesum so badly that I’d go that far for it."
+  "en": "I don’t want the Glaesum if that’s what it takes."
  },
  {
   "id": "fs0900.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「でも、それじゃマグダフに勝てないぞ」",
-  "en": "But then we can’t beat Magdaf!"
+  "en": "But then we ain’t gonna beat Magdaf!"
  },
  {
   "id": "fs0900.101",
@@ -172,7 +172,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行くぞ、ケラソスへ！！」",
-  "en": "We’re going to Kerasos!!"
+  "en": "Let’s go! On to Kerasos!!"
  },
  {
   "id": "fs0900.142",
