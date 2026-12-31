@@ -95,7 +95,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当の平和を求めるなら、\\n杖やグラセウムもいらないんだ！！」",
-  "en": "If what you want is true peace, you\\nneed neither staffs nor Glaesum!!"
+  "en": "If what you want is true peace, you\\nneed neither that staff nor Glaesum!!"
  },
  {
   "id": "fh2800.81",
@@ -172,7 +172,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「光のグラセウムの力でおまえを倒してやる！」",
-  "en": "I’ll defeat you with the power of the Light Glaesum!"
+  "en": "With the power of the Light Glaesum, I will strike you down!"
  },
  {
   "id": "fh2800.111",
@@ -186,7 +186,7 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「量はすでに\\nお前の闇のグラセウムに勝っているはずだ！！\\n最後だ！！　マグダフ！！」",
-  "en": "By now it must outweigh all your Dark\\nGlaesum!! This is the end!! Magdaf!!"
+  "en": "My Light Glaesum must outweigh all your Dark\\nGlaesum by now!! This is the end, Magdaf!!"
  },
  {
   "id": "fh2800.115",
@@ -228,7 +228,7 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえは確かにワシより多くの光のグラセウムを\\n持っていた…\\nだが、それだけではワシを倒せぬ！」",
-  "en": "It is true that you had more Light Glaesum than I\\nhave of the Dark… But that alone will not defeat me!"
+  "en": "It is true that you hold more Light Glaesum than I\\nhold of the Dark… But that alone will not defeat me!"
  },
  {
   "id": "fh2800.127",

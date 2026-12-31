@@ -65,7 +65,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫」",
-  "en": "I’m all right."
+  "en": "It’s all right."
  },
  {
   "id": "WH0007.60",
@@ -289,7 +289,7 @@
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そのうちの一つ、\\n心臓の一部分がギアランの杖となったのじゃ…」",
-  "en": "As for Gialan, one of that god’s pieces, part\\nof the heart, became the Staff of Gialan…"
+  "en": "It was one of the black god’s pieces, a part of\\nGialan’s heart, that became the Staff of Gialan…"
  },
  {
   "id": "WH0007.142",
@@ -429,7 +429,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアか‥‥\\n行ってみるしかないな…」",
-  "en": "Etia, huh… I guess we’ll just have to go and see…"
+  "en": "Etia… Then we had better go and see for ourselves…"
  },
  {
   "id": "WH0007.182",

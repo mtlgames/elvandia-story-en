@@ -16,6 +16,7 @@ import extract
 import font
 import gfx
 import insert
+import movies
 
 ARCHIVES = {"DMAP": lambda p: p.endswith(".rtb") or bool(gfx.wanted(p)),
             "STATUS": lambda p: bool(gfx.wanted(p)),
@@ -42,8 +43,8 @@ def check_files(orig, new):
     with open(orig, "rb") as f, open(new, "rb") as g:
         old, now = ({p: (lba * 2048, size) for p, lba, size in disc.files(x)} for x in (f, g))
         if list(old) != list(now):
-            return [f"other files on the disc: {sorted(set(old) ^ set(now))}"], {}
-        members = {}
+            return [f"other files on the disc: {sorted(set(old) ^ set(now))}"], {}, {}
+        members, orig_members = {}, {}
         for path in old:
             name = path.rsplit("/", 1)[-1]
             stem, _, ext = name.partition(".")
@@ -57,6 +58,7 @@ def check_files(orig, new):
                     for x, y in zip(a, b):
                         if x.stamp and ARCHIVES[stem](x.path):
                             members[x.path] = (now[dat][0] + y.offset, y.size)
+                            orig_members[x.path] = (old[dat][0] + x.offset, x.size)
                         elif x.stamp:
                             jobs.append((x.path, old[dat][0] + x.offset, now[dat][0] + y.offset, x.size, y.size))
             elif name != EXE:
@@ -66,30 +68,77 @@ def check_files(orig, new):
             if not ok:
                 bad.append(f"{path}: changed")
     print(f"{len(jobs)} files unchanged, {len(members)} meant to change")
-    return bad, members
+    return bad, members, orig_members
 
 
-def check_scripts(new, members):
-    """Every translated line of every event script is in place, and only strings changed."""
-    bad, count = [], 0
-    names = {extract.encode(e["jp"]): e["en"] for e in json.loads((extract.SCRIPT / "names.json").read_text(encoding="utf-8"))}
+def check_gfx(orig, new, members, orig_members):
+    """Every redrawn picture matches gfx.textures(), and the font files match font.build()."""
+    orig_gfx, orig_font = {}, {}
+    with open(orig, "rb") as f:
+        for path, (at, size) in orig_members.items():
+            if gfx.wanted(path):
+                f.seek(at)
+                orig_gfx[path] = f.read(size)
+            elif path in ("system/eng.dat", "system/eng_pro.dat"):
+                f.seek(at)
+                orig_font[path] = f.read(size)
+    expected = gfx.textures(orig_gfx)
+    bad = []
     with open(new, "rb") as g:
+        for path, old_data in orig_gfx.items():
+            at, size = members[path]
+            g.seek(at)
+            got = g.read(size)
+            want = expected.get(path, old_data)
+            if got != want:
+                bad.append(f"{path}: {'differs from gfx.textures()' if path in expected else 'unexpectedly changed'}")
+        eng, widths = font.build(orig_font["system/eng.dat"], orig_font["system/eng_pro.dat"])
+        for path, want in (("system/eng.dat", eng), ("system/eng_pro.dat", widths)):
+            at, size = members[path]
+            g.seek(at)
+            if g.read(size) != want:
+                bad.append(f"{path}: differs from font.build()")
+    print(f"{len(expected)} redrawn pictures match, font files match")
+    return bad
+
+
+def check_scripts(orig, new, members, orig_members):
+    """Every translated line of every event script is in place, and only string literals changed."""
+    bad, count, checked = [], 0, 0
+    names = {extract.encode(e["jp"]): e["en"] for e in json.loads((extract.SCRIPT / "names.json").read_text(encoding="utf-8"))}
+    with open(orig, "rb") as f, open(new, "rb") as g:
         for path, (at, size) in members.items():
-            source = extract.SCRIPT / "rtb" / f"{path.rsplit('/', 1)[1][:-4]}.json"
-            if not path.endswith(".rtb") or not source.exists():
+            if not path.endswith(".rtb"):
                 continue
+            checked += 1
+            oat, osize = orig_members[path]
+            f.seek(oat)
+            old_data = f.read(osize)
             g.seek(at)
             data = g.read(size)
-            built = dict(enumerate(strings(data)))
-            for e in json.loads(source.read_text(encoding="utf-8")):
-                if e["en"]:
-                    count += 1
-                    if built.get(int(e["id"].rsplit(".", 1)[1])) != font.encode(e["en"]):
-                        bad.append(f"{e['id']}: not in the built script")
+            old_strs, new_strs = strings(old_data), strings(data)
+            if len(old_strs) != len(new_strs):
+                bad.append(f"{path}: string literal count changed ({len(old_strs)} -> {len(new_strs)})")
+                continue
+            edits = {i: s for i, (o, s) in enumerate(zip(old_strs, new_strs)) if s != o}
+            if extract.rtb.rebuild(old_data, edits) != data:
+                bad.append(f"{path}: bytes outside string literals changed")
+            source = extract.SCRIPT / "rtb" / f"{path.rsplit('/', 1)[1][:-4]}.json"
+            if source.exists():
+                built = dict(enumerate(new_strs))
+                for e in json.loads(source.read_text(encoding="utf-8")):
+                    if e["en"]:
+                        count += 1
+                        if built.get(int(e["id"].rsplit(".", 1)[1])) != font.encode(e["en"]):
+                            bad.append(f"{e['id']}: not in the built script")
             left = [raw for _, raw, call, _ in extract.literals(data) if raw in names and call != "print"]
             if left:
                 bad.append(f"{path}: Japanese nameplates left: {[x.decode('cp932') for x in left[:3]]}")
-    print(f"{count} script lines in place")
+            jp_lit = [raw for _, raw, call, _ in extract.literals(data)
+                      if call != "print" and any(0x3040 <= ord(c) <= 0x9FFF for c in raw.decode("cp932", "ignore"))]
+            if jp_lit:
+                bad.append(f"{path}: Japanese literals left: {[x.decode('cp932', 'replace') for x in jp_lit[:3]]}")
+    print(f"{checked} scripts verified (non-string ops unchanged), {count} script lines in place")
     return bad
 
 
@@ -126,6 +175,9 @@ def check_elf(orig, new):
                 break
     if now[insert.SEG_OFF:insert.SEG_OFF + insert.CODE_ROOM] != hooked[insert.SEG_OFF:insert.SEG_OFF + insert.CODE_ROOM]:
         bad.append("executable: the hook code was overwritten")
+    captions, cap_at = movies.table(), insert.CAPTIONS - insert.SEG + insert.SEG_OFF
+    if now[cap_at:cap_at + len(captions)] != captions:
+        bad.append("executable: caption table differs from movies.table()")
 
     def word(data, va):
         return struct.unpack_from("<I", data, va - elftext.BASE)[0]
@@ -180,7 +232,9 @@ def swallowed(old, hooked):
 
 if __name__ == "__main__":
     image = sys.argv[1] if len(sys.argv) > 1 else "build/elvandia_en.iso"
-    found, changed = check_files(disc.DISC, image)
-    found += check_scripts(image, changed) + check_elf(disc.DISC, image)
+    found, changed, orig_changed = check_files(disc.DISC, image)
+    found += (check_gfx(disc.DISC, image, changed, orig_changed)
+              + check_scripts(disc.DISC, image, changed, orig_changed)
+              + check_elf(disc.DISC, image))
     print("\n".join(found[:60]) or "disc: only the intended changes")
     sys.exit(bool(found))

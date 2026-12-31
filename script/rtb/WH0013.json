@@ -94,7 +94,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「気をつけるのに越したことはないな…。！！」",
-  "en": "We cannot be too careful, then… !!"
+  "en": "We cannot be too careful, then… !?"
  },
  {
   "id": "WH0013.78",
@@ -192,7 +192,7 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「妹も元から悪の世界に\\n手を染めた訳ではあるまい。\\nすべてはマグダフの仕業と諦めよ」",
-  "en": "I doubt your sister ever meant to turn to evil.\\nLay it all at Magdaf’s door, and let it rest."
+  "en": "I doubt your sister ever meant to turn to evil. It was\\nall Magdaf’s doing. Do not torment yourself over it."
  },
  {
   "id": "WH0013.121",
@@ -206,7 +206,7 @@
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「せめて姉君だけでも何とかしなくては…」",
-  "en": "We must find some way to save the elder sister, at the very least…"
+  "en": "We must find some way to save her elder sister, at the very least…"
  },
  {
   "id": "WH0013.125",

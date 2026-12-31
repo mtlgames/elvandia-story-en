@@ -193,3 +193,131 @@
 - [x] `gfx/telop/*.tsv` - standardized `アシュレイ一行` to `Ashley's company` across all three routes (no `"band"` or `"party"` alternation); all 68 cards fit their Japanese line counts (`tools/gfx.py` exits 0).
 - [x] `gfx/telop/*.tsv`, `gfx/movies.tsv`, `gfx/credits.tsv` - applied the Minors from `work/review/gfx_*.md` (`00_28` "fated enmity", `00_05`, `00_07`, `01_23` "mansion", `01_16` "fond reunion", `02_13`, `02_14`, `02_25`, `02_26`, `m01`, `m04`, `m07`, `m09`, `m11`, `credits` 80-86 "Direction", 175 "Color Designation"), and re-ran `tools/review.py gfx`: all three (`gfx_telop`, `gfx_movies`, `gfx_credits`) approved.
 - [x] `gfx/credits.tsv` - 橘川 類 kept as `Rui Kitsukawa` (no published source found; per note, change only with a source).
+
+## Phase 7 re-review Minors
+
+- [x] `fk0200.165` - updated to `No tears now, Prince. Your father, Goodwood III, is gone from this world.`
+- [x] `fk0100.119` - updated to `Ha! That’s Lord Morden for you. Saw right through the lot of us, I daresay.`
+- [x] `WK0002.66` - updated to `…and lost his life…` (faltering continuation of `.64`, keeping Valmont’s polite register).
+- [x] `WK0001.65` - updated to `Very well, thank you, sir… It has been so long since you last came home, Ashley-sama. The people of Kastol have been beside themselves with excitement since morning.`
+- [x] `WK0001.55` - updated to `I taught you the sword, Ashley, and Charles-sama too. You do an old teacher proud, the pair of you.`
+- [x] `WK0004.129` - updated to `And I am a king’s son, the son of Elvandia’s king. Now that he is gone, it falls to me to protect this country.`
+- [x] `WK0005.119` - updated to `Please do. I’m counting on you.`
+- [x] `fk0500.53` - updated to `Well, here’s Ruin Forest, but…`
+- [x] `WS0007.193` - updated to `Where they lie, even I do not know. Some Glaesum, they say, lies deep in the earth; some may be in a castle storehouse. To search for it is your task.`
+- [x] `WS0008.61` - updated to `I went round to Nicholas’s house, but nobody was home…`
+- [x] `WS0008.140` - updated to `Well, here’s the castle’s back gate, but…`
+- [x] `fs0700.142` - updated to `Long time no see! Even on my travels, everyone talks about that brilliant School of Magic student from Kastol.`
+- [x] `fs1000.108` - updated to `So that’s why you were being chased… You can relax. Tringer’s gone now…`
+- [x] `fs1200.50` - updated to `L-Look! Over there, Cedric-san’s already…!`
+- [x] `fs1200.54` - updated to `Oh no, we’re behind!! Come on, we’re going in too!`
+- [x] `WS0015.91` - updated to `The Prince of Kastol, in Elvandia, has raised the banner of revolt against Genes.` (removes unnatural "our Genes" while keeping `Genes` for glossary lint).
+- [x] `WS0016.70` - updated to `Let’s hurry. Everyone’s waiting for us, and they’re starving.`
+- [x] `WS0016.117` - updated to `That is not true. In Kerasos, at least, you would not find any highwaymen.`
+- [x] `fs1600.74` - updated to `So stealin’ other folks’ happiness is how you get your own…? What a fool thing to do…`
+- [x] `WS0021.130` - updated to `But who’s feeding us information? And what’s in it for them?`
+- [x] `fs2200.51` - updated to `No! I don’t want him ruling everything!! Before I go… I’ll tell on him…`
+- [x] `WS0023.53` - updated to `I mean that Droysen is after my seat.`
+- [x] `WS0024.66` - updated to `Ever since Magdaf’s attack, she has been missing, with Ashley and the others… I do not know if she is alive or dead…`
+- [x] `fs2500.69` - updated to `N-No, that can’t be. There’s something behind this…`
+- [x] `WS0027.67` (actual line `WS0027.65`, Stanley) - updated `WS0027.65` to `Is this Magdaf’s doin’, too…?`
+- [x] `WS0027.150` - updated to `Then so be it. If I fall, someone is sure to come and carry on my will.`
+- [x] `WS0027.160` - updated to `Nothing would suit me better!!`
+- [x] `WS0027.172` - updated to `Let’s go! To our last battle against the gods!`
+- [x] `WS0028.77` - updated to `You have done well to come, Ashley. Come now, return to me the Sword of Gwyn, my very self.`
+- [x] `WH0007.58` - updated to `It’s all right.`
+- [x] `WH0007.140` - updated to `It was one of the black god’s pieces, a part of Gialan’s heart, that became the Staff of Gialan…`
+- [x] `WH0007.180` - updated to `Etia… Then we had better go and see for ourselves…`
+- [x] `WH0008.104` - waived: `glossary.md` lint requires `ルネ -> Renée` whenever JP contains `ルネ`, so dropping `Renée` fails `batches.py lint`; kept `That’s right! Leave it to Renée — I’ll do my very best too!` (bravado rather than babyish self-naming).
+- [x] `fh0900.95` - updated to `If you say so, Ashley-sama. Still, tell us who hired you, and we might just see our way to sparing you.`
+- [x] `fh1000.66` - updated to `Big talk! You lot owe us for Charles-sama! Ashley! Leave him to me!!`
+- [x] `fh1200.48` - updated to `Listen well, everyone. The enemy takes us for a weak army and has grown careless. That is where we strike!` (fixes singular/plural "his" slip while keeping Weitz’s uncontracted register).
+- [x] `WH0012.216` - updated to `I’m coming too, you know. I’m one of you, after all!`
+- [x] `fh1200.72` - updated to `Wow, that Argant really was strong! Is that the power of the main Genes army?`
+- [x] `WH0013.76` - updated to `We cannot be too careful, then… !?`
+- [x] `WH0013.119` - updated to `I doubt your sister ever meant to turn to evil. It was all Magdaf’s doing. Do not torment yourself over it.`
+- [x] `WH0013.123` - updated to `We must find some way to save her elder sister, at the very least…`
+- [x] `WH0015.30` - waived: `The Four Heavenly Kings Appear!!` is 267 px / 32 bytes, exceeding both the 255 px `title` box and 31-byte buffer limit; kept `Four Heavenly Kings Appear!!` (233 px / 28 bytes).
+- [x] `fh1600.53` - updated to `Now then. Time to show ’em the difference between a punk and a Heavenly King, the strongest in all Genes!`
+- [x] `WH0017.165` - updated to `It’s the long way around, but if you ask me, it’s safer to go by ship from a port near here.`
+- [x] `WH0017.167` - updated to `A ship would certainly be better, but have you got a lead on one?`
+- [x] `WH0017.187` - updated to `Me, I’m coming! I’ve been itching to do something bigger.`
+- [x] `fh1700.58` - updated to `Right away!`
+- [x] `WH0019.103` - updated to `Then this can take us home!`
+- [x] `fh2300.186` - updated to `Move out! We take the fight to Genes!!`
+- [x] `fh2300.184` (actual line `fh2300.182`, Lucid) - updated `fh2300.182` to `All he did was take one wrong turn on fate’s road, and yet…`
+- [x] `fh2200.72` - updated to `So just hurry up and die, right here!`
+- [x] `fh2800.109` - updated to `With the power of the Light Glaesum, I will strike you down!`
+- [x] `fh2800.113` - updated to `My Light Glaesum must outweigh all your Dark Glaesum by now!! This is the end, Magdaf!!`
+- [x] `fh2800.125` - updated to `It is true that you hold more Light Glaesum than I hold of the Dark… But that alone will not defeat me!`
+- [x] `fh2800.79` - updated to `If what you want is true peace, you need neither that staff nor Glaesum!!`
+- [x] Suggested EN width-checked (`tools/fit.py` 0 problems).
+- [x] `WY0006.134` - updated to `Then go, and take care.`
+- [x] `WY0008.115` - updated to `The key to ending the war between Genes and Elvandia is to seek the counsel of Elparance.`
+- [x] `fy0700.63` - updated to `Think again. I’d say the main force has reached Kastol Castle by now!`
+- [x] `fy1000.77` - updated to `Wooow, Valmont-san! That’s the Captain of Elvandia’s Royal Guard for you!`
+- [x] `fy1000.93` - updated to `You bet. Guess we’d better sniff around first, huh?`
+- [x] `fy1100.74` - updated to `Got that!?`
+- [x] `WY0014.58` - updated to `The four strongest armies Genes can boast. General Tyrone especially is said to be a brute who crushes foes by sheer strength.`
+- [x] `WY0015.54` - updated to `Defeating Magdaf is the finest tribute we can offer Charles-sama.`
+- [x] `WY0016.186` - updated to `An alliance between Kerasos and Genes… I had never even imagined such a thing.`
+- [x] `fy1300.48` - updated to `Looks like he’s draggin’ a woman along with him…`
+- [x] `fy1300.50` - updated to `D-Dora! Sister!!`
+- [x] `fy1600.62` - updated to `I’ve come to help!`
+- [x] `fy1700.60` - updated to `Who d’you think got you back into the Genes army? The great Demian-sama, that’s who! Now be a good boy and give back the money!` (restores "the great Demian" tag while keeping `デミアン様 -> Demian-sama` required by honorific lint).
+- [x] `fy1800.60` - updated to `That’s him, all right. The pretty-boy soldier who ain’t even scared of dying. One of the Four Heavenly Kings, General Hercule!!`
+- [x] `fy1900.90` - updated to `So what now!?`
+- [x] `fy1910.106` - updated to `Now for the Genes mainland!`
+- [x] `WY0019.94` - waived: already logged above (faithful to JP slip `イーティア -> Etia`).
+- [x] Line widths of suggestions checked (`tools/fit.py` 0 problems); `fy2000.50`-`.59` are digit boxes.
+- [x] `WY0022.46` - updated to `To think you could be this incompetent…`
+- [x] `WY0023.117` - updated to `Doesn’t look like anyone made it out, so… yeah, must’ve been. No sign of Duncan either, and it’s his house…` (avoids both thick drawl and cowboy "I reckon").
+- [x] `WY0023.119` - updated to `How can something this awful be allowed to happen?`
+- [x] `fy2300.66` - updated to `Enemyyy attack!!`
+- [x] Continuity checks that hold (reviewer confirmation note, no edit needed):
+- [x] Gehring’s "Do you have any last words?" matches `fy2400` word for word.
+- [x] The Saide hints (`fy2100.135`, `WY0023.79`) stay vague.
+- [x] Ashley’s "So I waited for our chance to win" is kept.
+- [x] `WY0024.116` - updated to `But relations between Elvandia and Genes turned sour, and the two of us were torn apart.`
+- [x] `fy2400.60` - updated to `I’m not so sure…`
+- [x] `fy2600.90` - updated to `Ashley-sama, forgive me!`
+- [x] `WY0026.60` - updated to `Well done. From this point, Kerasos will take charge!`
+- [x] `fy2700.74` - updated to `Heh heh heh… What bitter regret…`
+- [x] `fy2800.63` - updated to `We can’t make any sense of that. And that’s why we can’t forgive you!`
+- [x] `elf.43e6d0` - updated to `Shoulda just swiped it… Er, no. Sorry.`
+- [x] `ft0200.90` - updated to `The enemy cannot cross the ditch in the center. If you can attack from afar, you might use someone with high Evade as bait to lure them to the middle. That, too, is a ploy.`
+- [x] `elf.43f2b8` - updated to `A swordsman said to have raised swordplay to the level of a god.`
+
+## Phase 7 graphics re-review Minors
+
+- [x] `gfx/telop/02.tsv` `02_14` - updated to `Was it fate? Ashley's company had unwittingly slain Sachs's sister Dolly in battle. Now they sought Dora, the elder sister left behind, in Kerasos's capital...` (fits 3 lines).
+- [x] `gfx/telop/02.tsv` `02_16` - updated to `With just a handful of their best, Ashley's company broke Demian's ambush. They marched on with scouts out, lest it happen again, yet more foes lay ahead...` (fits 3 lines).
+- [x] `gfx/telop/02.tsv` `02_13` - updated to `Not only had a swordswoman, a childhood friend, joined them, but so had Cedric of Kerasos, quite unexpectedly. Ashley was overjoyed, yet felt unease at how things stood in Kerasos, where he was bound.` (fits 4 lines).
+- [x] `gfx/telop/02.tsv` `02_25` - updated to `With Droysen, the last Heavenly King, slain, Ashley's company set out, Zeno as guide, for an old tomb at Bengal Pass and the last Glaesum to match Magdaf...` (fits 3 lines).
+- [x] `gfx/movies.tsv` `m01 3.4` - updated to `We finally meet again, and you have to rescue me? How lame!` (17.4 cps <= 20 cps).
+- [x] `gfx/movies.tsv` `m01 8.8` - updated to `Still the same old tomboy, eh?` (10.7 cps).
+- [x] `gfx/movies.tsv` `m04 9.5 / 12.1` - waived: kept "southern front" / "western front" consistent with `WY0008`/`WY0013` and parallel across all four `m04` commander introductions.
+- [x] `gfx/movies.tsv` `m04 12.1` - updated to `I’m Destier. Western front commander.` (14.2 cps).
+- [x] `gfx/movies.tsv` `m05 19.4` - updated to `We managed to make it back.` (18.0 cps).
+- [x] `gfx/movies.tsv` `m09 0.8` - updated to `Dora! Sis!` (per delta review of `gfx_polish.md`).
+- [x] `gfx/movies.tsv` `m09 9.9` - updated to `It is well you are safe.` (17.1 cps <= 20 cps; removes "so glad" repeat).
+- [x] `gfx/credits.tsv` `198-204` 重田 真佑 - waived: no published game-staff source found; kept `Shinsuke Shigeta` per reviewer note.
+- [x] `gfx/credits.tsv` `27-32` 桑原 敬一 - verified via Japanese Wikipedia (`くわばら けいいち`); kept `Keiichi Kuwabara`.
+- [x] `gfx/credits.tsv` `37-41` 山脇 〆紀 - verified via Japanese Wikipedia (`やまわき ちょめのり`); updated to `Zeno / Chomenori Yamawaki`.
+- [x] `gfx/credits.tsv` `123-133` 楊傑 … 石江 - waived: family-name-first convention for Chinese names accepted per reviewer note.
+
+## Phase 7 delta-review & `06_route_s_17_19` Minors
+
+- [x] `WS0019.60` (from `06_route_s_17_19.md`, missed by `qa_gate.py` bold heading) - updated to `It’s a bit tough, but I’ve gotta find Emilia and the other ladies…` (avoids calque "big sisters", matches `WS0019.65`).
+- [x] `fs1700.88` (from `06_route_s_17_19.md`, missed by `qa_gate.py` bold heading) - updated to `He most certainly does!!`
+- [x] `fs1900.95` (from `06_route_s_17_19.md`, missed by `qa_gate.py` bold heading) - updated to `Couldn’t land an arrow in that place, so it was a rough one. But I’m glad…`
+- [x] `WK0002.66` - updated to `His Majesty is dead…` (avoids redundant "lost his life" after `.64` "fell to a Genes assassin").
+- [x] `WK0004.129` - updated to `I, too, am a son of the King of Elvandia. Now that he is gone, it falls to me to protect this country.`
+- [x] `WK0005.119` - updated to `Thanks. I’m counting on you.`
+- [x] `WS0007.193` - updated to `Where it all lies, even I do not know. Some Glaesum, they say, lies deep in the earth; some may be in a castle storehouse. To search for it is your task.`
+- [x] `WS0008.61` - updated to `I went over to Nicholas’s house, but nobody was home…` (American English).
+- [x] `fh1600.53` - updated to `Now then. Time to show ’em the difference between a punk and a Heavenly King, said to be Genes’ best!`
+- [x] `fh2300.182` - updated to `He, too, just took one wrong turn on fate’s road, and yet…`
+- [x] `WY0006.134` - waived: optional nit (`Then go, and take care.` keeps stately Bluemantle register; previous reviewer flagged `"out there"` as too casual).
+- [x] `fy1300.48` - updated to `Looks like he’s got a woman with him…`
+- [x] `fy1300.50` - updated to `D-Dora! Big Sister!!`

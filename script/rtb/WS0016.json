@@ -38,7 +38,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「急げ、みんな腹を空かせてまってるぞ」",
-  "en": "Let’s hurry. Everyone’s waiting for us on an empty stomach."
+  "en": "Let’s hurry. Everyone’s waiting for us, and they’re starving."
  },
  {
   "id": "WS0016.72",
@@ -199,7 +199,7 @@
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そんなことはない、少なくともケラソスでは、\\n追いはぎなんぞいないはずだ」",
-  "en": "That is not true. In Kerasos, at least,\\nthere should be no highwaymen."
+  "en": "That is not true. In Kerasos, at least,\\nyou would not find any highwaymen."
  },
  {
   "id": "WS0016.119",

@@ -324,14 +324,14 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「遠回りだがこの近くの港から\\n船でいった方が安全だと思うぜ」",
-  "en": "It’s the long way around, but I reckon it’s\\nsafer to go by ship from a port near here."
+  "en": "It’s the long way around, but if you ask me,\\nit’s safer to go by ship from a port near here."
  },
  {
   "id": "WH0017.167",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「確かに船のほうがいいが、\\n何かあてでもあるのか？」",
-  "en": "A ship would certainly be better,\\nbut do you have someone in mind?"
+  "en": "A ship would certainly be better, but have you got a lead on one?"
  },
  {
   "id": "WH0017.169",
@@ -401,7 +401,7 @@
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オイラは行きますぜ。\\nもっと大きい仕事がしたいんだ」",
-  "en": "Me, I’m coming, you bet! I’ve been itching to do something bigger."
+  "en": "Me, I’m coming! I’ve been itching to do something bigger."
  },
  {
   "id": "WH0017.189",

@@ -1,0 +1,13 @@
+# Verified non-player-visible spaced-run hits in SLPM_665.85 for jp_left.py --known.
+# One hex file offset per hit, with the exact bytes/reason verified from SLPM_665.85.
+0x004A00  # .text MIPS instructions (VA 0x00103A00), coincidental 32B-spaced SJIS halfwords
+0x336710  # elftext.DEBUG (VA 0x00435710): developer viewer help "ルートボーンの移動のみ無効になります"
+0x33723A  # elftext.DEBUG (VA 0x0043623A): developer movie-viewer help "PSSタイプのムービーを再生します..."
+0x33723C  # elftext.DEBUG (VA 0x0043623C): same PSS movie-viewer help string, shifted 2 bytes
+0x33723E  # elftext.DEBUG (VA 0x0043623E): same PSS movie-viewer help string, shifted 4 bytes
+0x337262  # elftext.DEBUG (VA 0x00436262): same movie-viewer help "×で停止します。... IPUタイプのムービー"
+0x3374AA  # elftext.DEBUG (VA 0x004364AA): developer viewer help "チェック無効です。ユーザーは変更しないでください"
+0x3374AE  # elftext.DEBUG (VA 0x004364AE): same developer viewer help string, shifted 4 bytes
+0x33815C  # elftext.DEBUG (VA 0x0043715C): developer cel-shader help "セルシェーダの一番濃い色と同じになります"
+0x33815E  # elftext.DEBUG (VA 0x0043715E): same developer cel-shader help string, shifted 2 bytes
+0x35A7DA  # elftext.DEBUG (VA 0x004597DA): developer printf "シャドウボリューム作成バッファがオーバーしました"

@@ -73,7 +73,7 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「これもマグダフの仕業なのか…」",
-  "en": "Is this Magdaf’s doing, too…?"
+  "en": "Is this Magdaf’s doin’, too…?"
  },
  {
   "id": "WS0027.67",
@@ -346,7 +346,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それでもいい、滅んだら、\\n私の意志を継ぐ者が必ず現れる」",
-  "en": "I don’t mind. If I am destroyed, someone\\nwill surely come to carry on my will."
+  "en": "Then so be it. If I fall, someone is\\nsure to come and carry on my will."
  },
  {
   "id": "WS0027.152",
@@ -381,7 +381,7 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「望むところだッ！！」",
-  "en": "That suits me fine!!"
+  "en": "Nothing would suit me better!!"
  },
  {
   "id": "WS0027.164",
@@ -416,6 +416,6 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いくぞ！神との最後の戦いへ！」",
-  "en": "Let’s go! To the final battle, with the gods!"
+  "en": "Let’s go! To our last battle against the gods!"
  }
 ]
