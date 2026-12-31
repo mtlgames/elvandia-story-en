@@ -4,19 +4,19 @@
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「いけ、ロデリック、\\nおまえのその刃で、\\n皆殺しにしてしまえッ！」",
-  "en": ""
+  "en": "Go, Roderick! Take that blade of yours and slaughter them all!"
  },
  {
   "id": "fk0600.64",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵の狙いはシャルル様のようです！\\n完全に挟まれてしまいましたが…\\n力をあわせてお護りしましょう！",
-  "en": ""
+  "en": "The enemy appears to be after Charles-sama! They have us\\ncompletely boxed in… but let us join forces and protect him!"
  },
  {
   "id": "fk0600.67",
   "box": "lose",
   "jp": "アシュレイの死亡\\nシャルルの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nCharles is defeated"
  }
 ]

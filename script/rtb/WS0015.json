@@ -3,215 +3,215 @@
   "id": "WS0015.30",
   "box": "banner",
   "jp": "ルネが仲間になりました",
-  "en": ""
+  "en": "Renée joined your party!"
  },
  {
   "id": "WS0015.31",
   "box": "title",
   "jp": "四天王・タイロン",
-  "en": ""
+  "en": "Four Heavenly Kings: Tyrone"
  },
  {
   "id": "WS0015.38",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「やはり、流れ者は流れ者か…。\\nハッ、こ、これはマグダフ様ッ！！」",
-  "en": ""
+  "en": "Once a drifter, always a drifter, I suppose… Ah! M-Magdaf-sama!!"
  },
  {
   "id": "WS0015.40",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「どうやら、失敗のようだな…」",
-  "en": ""
+  "en": "It would seem that you have failed…"
  },
  {
   "id": "WS0015.42",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「も、申し訳ございませぬ」",
-  "en": ""
+  "en": "I-I am most terribly sorry, my lord."
  },
  {
   "id": "WS0015.44",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「やはり、奴らを出さねばダメか…」",
-  "en": ""
+  "en": "So there is nothing for it but to send them out…"
  },
  {
   "id": "WS0015.46",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「四天王をとうとう…」",
-  "en": ""
+  "en": "The Four Heavenly Kings, at last…"
  },
  {
   "id": "WS0015.48",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ウム、４将軍をここへ！」",
-  "en": ""
+  "en": "Indeed. Bring the four generals here!"
  },
  {
   "id": "WS0015.50",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ハッ」",
-  "en": ""
+  "en": "Yes, my lord!"
  },
  {
   "id": "WS0015.54",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「マグダフ様、４将軍、今、到着いたしました」",
-  "en": ""
+  "en": "Magdaf-sama, the four generals have just arrived."
  },
  {
   "id": "WS0015.71",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「遅いぞ、ドロイゼン、若造が一番ラストか？」",
-  "en": ""
+  "en": "You’re late, Droysen! The youngster’s the last one in, eh?"
  },
  {
   "id": "WS0015.73",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「三日前まで前線に張り付いていたんだ、\\n仕方なかろう！」",
-  "en": ""
+  "en": "I was pinned down at the front until\\nthree days ago. It could not be helped!"
  },
  {
   "id": "WS0015.75",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「おい、それじゃ、まるでオレが前線に\\n行ってねーみてーじゃねーか！」",
-  "en": ""
+  "en": "Hey! You’re makin’ it sound like I never go to the front!"
  },
  {
   "id": "WS0015.77",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「事実、今日も\\n屋敷で飲んだくれてたらしいじゃない？」",
-  "en": ""
+  "en": "Well, is it not a fact? I hear you were drinking\\nyourself silly at your mansion again today."
  },
  {
   "id": "WS0015.79",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「部下の士気を高めるための宴だ！\\n文句あるか！」",
-  "en": ""
+  "en": "That was a feast to raise my men’s\\nmorale! You got a problem with that!?"
  },
  {
   "id": "WS0015.81",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「どっちでもいいよ、うるさいのは嫌いだよ」",
-  "en": ""
+  "en": "Oh, who cares? I hate noise."
  },
  {
   "id": "WS0015.83",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「なんだと！！」",
-  "en": ""
+  "en": "What was that!?"
  },
  {
   "id": "WS0015.85",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「相変わらず、みな個性的だな」",
-  "en": ""
+  "en": "You are all as colorful as ever, I see."
  },
  {
   "id": "WS0015.87",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ゲネス最強の面々、四天王よ、よくぞ、\\n集まってくれた…」",
-  "en": ""
+  "en": "Four Heavenly Kings, the mightiest warriors of\\nGenes, I am glad to see you all gathered here…"
  },
  {
   "id": "WS0015.89",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「本来なら、諸君たち、\\n四天王の手を煩わせるほどの事ではないのだが、\\n少々厄介な事が起きてしまった」",
-  "en": ""
+  "en": "By rights this is not a matter that should trouble the Four Heavenly\\nKings. However, something rather bothersome has occurred."
  },
  {
   "id": "WS0015.91",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「エルヴァンディアのカストールの皇子が、\\n我がゲネスに反旗を翻している」",
-  "en": ""
+  "en": "The young lord of Kastol, in Elvandia, has\\nraised the banner of revolt against our Genes."
  },
  {
   "id": "WS0015.93",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「早い話、\\nソイツを我々に始末してこいという訳ですか…」",
-  "en": ""
+  "en": "In short, you would like us to go and dispose of the fellow…"
  },
  {
   "id": "WS0015.95",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ぼくたちがやらなくちゃいけない程の\\n仕事じゃないような気もするけどな…」",
-  "en": ""
+  "en": "It doesn’t really sound like a job that needs us, though…"
  },
  {
   "id": "WS0015.97",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「…そうも思ったのだが、\\n実はアルガント将軍が敗れた」",
-  "en": ""
+  "en": "…So I thought as well. But the fact is,\\nGeneral Argant has been defeated."
  },
  {
   "id": "WS0015.99",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「アルガントが！」",
-  "en": ""
+  "en": "Argant has!?"
  },
  {
   "id": "WS0015.101",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「諸君たちほどの実力ではないにしろ、\\nアルガント将軍といえば、ゲネスの先兵部隊…」",
-  "en": ""
+  "en": "He may not have been your equal, gentlemen,\\nbut General Argant led the vanguard of Genes…"
  },
  {
   "id": "WS0015.103",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「そのアルガントが壊滅したとなると、\\n話はちと厄介だ…」",
-  "en": ""
+  "en": "If the likes of Argant has been wiped out,\\nthe matter becomes a little troublesome…"
  },
  {
   "id": "WS0015.105",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「大方、アルガントが\\n功を焦ったんだとは思うけど…」",
-  "en": ""
+  "en": "I imagine Argant was simply in too much\\nof a hurry for glory, my dear fellow…"
  },
  {
   "id": "WS0015.107",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「カストールのガキか…。\\nおもしれえじゃねーか…」",
-  "en": ""
+  "en": "The Kastol brat, huh… Now this is gettin’ interesting…"
  },
  {
   "id": "WS0015.109",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「ここはオレに任せろ、そのガキ、\\n今度の宴の肴にしてやるぜッ！」",
-  "en": ""
+  "en": "Leave this one to me! I’ll serve that brat up as\\na snack to go with the drinks at my next feast!"
  },
  {
   "id": "WS0015.111",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「頼んだぞ、タイロン将軍！」",
-  "en": ""
+  "en": "I am counting on you, General Tyrone!"
  }
 ]

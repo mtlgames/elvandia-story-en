@@ -4,137 +4,137 @@
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「おまえたちのせいで、\\nオレはこんな所に飛ばされたんだ！\\n始末してやる！！」",
-  "en": ""
+  "en": "It’s your fault I got packed off to a hole like this! I’ll finish you!!"
  },
  {
   "id": "fy1900.53",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「遅いぞ」",
-  "en": ""
+  "en": "You’re late."
  },
  {
   "id": "fy1900.55",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「悪ぃ悪ぃ、ここから脱出するんだ！」",
-  "en": ""
+  "en": "Yeah, yeah, sorry. Let’s bust outta here!"
  },
  {
   "id": "fy1900.59",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「お願いです、私も…」",
-  "en": ""
+  "en": "Please, take me too…"
  },
  {
   "id": "fy1900.61",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする？」",
-  "en": ""
+  "en": "What do we do?"
  },
  {
   "id": "fy1900.63",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままにしておくのは可哀想だ、\\n一緒に連れていってやろう！」",
-  "en": ""
+  "en": "It’d be cruel to leave him like this. Let’s take him with us!"
  },
  {
   "id": "fy1900.65",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you, thank you kindly!"
  },
  {
   "id": "fy1900.66",
   "box": "banner",
   "jp": "ダンカンが仲間になりました",
-  "en": ""
+  "en": "Duncan joined your party!"
  },
  {
   "id": "fy1900.76",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「あの、\\n私も一緒に連れてってもらえないでしょうか？」",
-  "en": ""
+  "en": "Um, might you see your way to taking me along too?"
  },
  {
   "id": "fy1900.78",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「人数が増えてんじゃ怪しまれる…ダメだ」",
-  "en": ""
+  "en": "More people’ll just make ’em suspicious… No way."
  },
  {
   "id": "fy1900.80",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「そ、そんな、お金なら幾らでも出しますから、\\nお願いしますよ！！」",
-  "en": ""
+  "en": "B-But, but! I’ll pay you any sum you\\nlike, so please, I’m begging you!!"
  },
  {
   "id": "fy1900.82",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「一体、何やってるんだ！待ちくたびれたぞ」",
-  "en": ""
+  "en": "What on earth is going on? I’m sick of waiting!"
  },
  {
   "id": "fy1900.84",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「はい…。\\nお、おまえは！！　ゲネス軍のモンじゃねーな」",
-  "en": ""
+  "en": "Yes, right away… H-Hey, you!! You ain’t no Genes soldier!"
  },
  {
   "id": "fy1900.86",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「どうした？\\nあっ、おまえらは！！」",
-  "en": ""
+  "en": "What’s wrong? Ah! It’s you lot!!"
  },
  {
   "id": "fy1900.88",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「クソッ、ここまで来てばれたか？」",
-  "en": ""
+  "en": "Dammit, we get this far and now they’re onto us?"
  },
  {
   "id": "fy1900.90",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「どうするんだ？」",
-  "en": ""
+  "en": "What do we do?"
  },
  {
   "id": "fy1900.92",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こんな時のために、\\n第２の作戦も立ててあるのさ、\\n悪いが、しばらくは耐えてくれ！」",
-  "en": ""
+  "en": "I’ve got a second plan all set for a time like this.\\nSorry, but you’ll have to hold out for a while!"
  },
  {
   "id": "fy1900.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった！」",
-  "en": ""
+  "en": "Got it!"
  },
  {
   "id": "fy1900.98",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "とにかくこんな牢獄からは脱出したいが、\\nこの人数じゃ突っ込むわけにもいかねえ\\n何とかしのぎ切れば…",
-  "en": ""
+  "en": "I just wanna bust outta this jail, but we can’t go chargin’ in with\\nnumbers like these. If we can only hold ’em off somehow…"
  },
  {
   "id": "fy1900.101",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  }
 ]

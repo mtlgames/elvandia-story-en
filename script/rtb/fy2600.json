@@ -4,230 +4,230 @@
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「愚かな者どもよ！！」",
-  "en": ""
+  "en": "You fools!!"
  },
  {
   "id": "fy2600.48",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「待てッ、マグダフ！！」",
-  "en": ""
+  "en": "Stop right there, Magdaf!!"
  },
  {
   "id": "fy2600.56",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ、このワシにはむかう気か！」",
-  "en": ""
+  "en": "Ashley, do you mean to defy me!?"
  },
  {
   "id": "fy2600.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あなたの方こそ、後からノコノコと出てきて、\\n我らの手柄を奪おうというのか！」",
-  "en": ""
+  "en": "You are the one who comes strolling in\\nat the end to steal the glory we won!"
  },
  {
   "id": "fy2600.60",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「なにッ！」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "fy2600.62",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ははは、誰も彼も闇の\\n力の虜になってしまったとみえるわ！」",
-  "en": ""
+  "en": "Ha ha ha! It would seem that each and every one of\\nyou has become a captive of the power of darkness!"
  },
  {
   "id": "fy2600.64",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「マグダフ！！！」",
-  "en": ""
+  "en": "Magdaf!!!"
  },
  {
   "id": "fy2600.66",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アシュレイよ、ドロイゼンを倒し、\\nよくぞここまで来たな」",
-  "en": ""
+  "en": "Ashley, you have done well to defeat Droysen and come this far."
  },
  {
   "id": "fy2600.68",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「さすがは、マチルダの息子、どうやら、\\n闇のグラセウムの力を感じているようだな…」",
-  "en": ""
+  "en": "You are Matilda’s son indeed. It seems you\\ncan feel the power of Dark Glaesum…"
  },
  {
   "id": "fy2600.70",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえが想像している通り、ロイシュナーも、\\nまたこの地を治めんと、\\nこの地に招かれた者だ」",
-  "en": ""
+  "en": "It is just as you imagine. Leuschner, too, was\\ncalled to this land, by his wish to rule it."
  },
  {
   "id": "fy2600.72",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どういうことだ？」",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "fy2600.74",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ロイシュナーもまた、\\n闇のグラセウムの魔力に\\n取り付かれたということだ！」",
-  "en": ""
+  "en": "I mean that Leuschner, too, has been\\npossessed by the spell of Dark Glaesum!"
  },
  {
   "id": "fy2600.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「闇のグラセウムの魔力だって…？？」",
-  "en": ""
+  "en": "The spell of Dark Glaesum…??"
  },
  {
   "id": "fy2600.78",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ククク、かくなる上は、\\nみんな一緒に片付けてやる！！」",
-  "en": ""
+  "en": "Heh heh heh. If it has come to this,\\nI will dispose of you all together!!"
  },
  {
   "id": "fy2600.84",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「アシュレイ様、\\nここは私たち姉妹にお任せください！！」",
-  "en": ""
+  "en": "Ashley-sama, please leave this to us sisters!!"
  },
  {
   "id": "fy2600.86",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「アシュレイ様は、マグダフにとどめを！」",
-  "en": ""
+  "en": "Ashley-sama, go and finish Magdaf!"
  },
  {
   "id": "fy2600.88",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「小娘どもが、ワシの邪魔だてをするか！\\nどけッ！！」",
-  "en": ""
+  "en": "You little girls would stand in my way? Move!!"
  },
  {
   "id": "fy2600.90",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「アシュレイ様、申し訳ありません！」",
-  "en": ""
+  "en": "Ashley-sama, I am sorry!"
  },
  {
   "id": "fy2600.93",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「どうか、サイーデ様の…、マチルダ様の想いを…」",
-  "en": ""
+  "en": "Please, for Saide-sama… for what Matilda-sama wished for…"
  },
  {
   "id": "fy2600.95",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドーラさん、ドリーさん！！！」",
-  "en": ""
+  "en": "Dora-san! Dolly-san!!!"
  },
  {
   "id": "fy2600.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「クソッ、ロイシュナーめッ！！」",
-  "en": ""
+  "en": "Damn you, Leuschner!!"
  },
  {
   "id": "fy2600.99",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「く、クソッ、ここまできたのに…」",
-  "en": ""
+  "en": "D-Damn it… After I had come this far…"
  },
  {
   "id": "fy2600.109",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なぜだ？なぜ、ロイシュナーを殺した…」",
-  "en": ""
+  "en": "Why? Why did you kill Leuschner…?"
  },
  {
   "id": "fy2600.111",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ロイシュナーが\\n私の邪魔をしようとしたからだ」",
-  "en": ""
+  "en": "Because Leuschner tried to stand in my way."
  },
  {
   "id": "fy2600.113",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「殺す必要があったのか？\\n話し合えば判るはずだった…それを！」",
-  "en": ""
+  "en": "Did you have to kill him? If we’d talked it over,\\nhe would have understood… And yet you…!"
  },
  {
   "id": "fy2600.115",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「黙れッ！\\n一国を背負ったことのない者に何が判るんだ！」",
-  "en": ""
+  "en": "Silence! What can a man who has never\\ncarried a country on his back understand!?"
  },
  {
   "id": "fy2600.117",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父を失い、母を失いながらも、\\n哀しみに浸る暇もなく、国を背負い、\\n生きる者の気持ちなど」",
-  "en": ""
+  "en": "To lose your father, to lose your mother, and\\nhave no time even to grieve. To live on with a\\ncountry on your back. What that feels like…"
  },
  {
   "id": "fy2600.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえに判る訳がないじゃないか！！」",
-  "en": ""
+  "en": "There is no way you could ever understand!!"
  },
  {
   "id": "fy2600.121",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、言いすぎよ！！」",
-  "en": ""
+  "en": "Ashley, that’s going too far!!"
  },
  {
   "id": "fy2600.123",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy2600.125",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイ、おまえ、\\nおれのこと、そんなふうに…」",
-  "en": ""
+  "en": "Ashley… is that… is that how you’ve thought of me…?"
  },
  {
   "id": "fy2600.127",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy2600.131",
   "box": "msg",
   "speaker": "サックス",
   "jp": "マグダフだけでなくロイシュナー陛下まで！\\nこれも闇のグラセウムの力…\\nケラソス騎士団は強敵、お気をつけ下さい",
-  "en": ""
+  "en": "Not only Magdaf, but His Majesty Leuschner as well!\\nSo this, too, is the power of Dark Glaesum… The\\nknights of Kerasos are formidable. Please be careful."
  }
 ]

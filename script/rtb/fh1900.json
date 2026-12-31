@@ -4,55 +4,55 @@
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「おい、おまえら、\\n光のグラセウムを持っているだろう？」",
-  "en": ""
+  "en": "Hey, you lot! You’ve got the Light Glaesum, haven’t you?"
  },
  {
   "id": "fh1900.50",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「光のグラセウム？いったい何のことだ？」",
-  "en": ""
+  "en": "Light Glaesum? What the heck are you talkin’ about?"
  },
  {
   "id": "fh1900.52",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「とぼけるな、\\nハーキュリーの生き残った兵士の奴らが\\n残らず吐いたわ！！」",
-  "en": ""
+  "en": "Don’t play dumb! Hercule’s surviving soldiers\\nspilled the whole story, every last one of ’em!!"
  },
  {
   "id": "fh1900.54",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「おとなしく渡せば、命だけは助けてやろう！」",
-  "en": ""
+  "en": "Hand it over quietly and I’ll at least let you live!"
  },
  {
   "id": "fh1900.56",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな疲れているが、\\nここは戦うしかなさそうだな」",
-  "en": ""
+  "en": "Everyone’s exhausted, but it looks\\nlike we’ve got no choice but to fight."
  },
  {
   "id": "fh1900.58",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ああいいぜ、行くぞッ！」",
-  "en": ""
+  "en": "Yeah, fine by me. Let’s go!"
  },
  {
   "id": "fh1900.60",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「く、くそ、ここで認められれば、\\n本国へ戻れたのに…」",
-  "en": ""
+  "en": "D-Dammit… If I’d just made my name\\nhere, I could’ve gone back home…"
  },
  {
   "id": "fh1900.64",
   "box": "msg",
   "speaker": "サックス",
   "jp": "嵐の影響で、戦える仲間は多くありません…\\nいつも以上に各個撃破を心掛け、\\n勇気と根性で乗り切りましょう！",
-  "en": ""
+  "en": "Because of the storm, few of us are able to fight…\\nTake care, more than ever, to defeat them one by\\none, and let us pull through with courage and grit!"
  }
 ]

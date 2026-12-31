@@ -4,19 +4,19 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここにいては危ない、\\n急いで戦線を離脱するんだ！！」",
-  "en": ""
+  "en": "It’s too dangerous here. Hurry,\\neveryone, get away from the battle!!"
  },
  {
   "id": "fs2300.50",
   "box": "msg",
   "speaker": "サックス",
   "jp": "こんなところでマグダフと…\\n前の戦いで味方は弱っています！\\nここは退くしかありません！",
-  "en": ""
+  "en": "To meet Magdaf in a place like this… Our side is still weak\\nfrom the last battle! We have no choice but to retreat!"
  },
  {
   "id": "fs2300.53",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  }
 ]

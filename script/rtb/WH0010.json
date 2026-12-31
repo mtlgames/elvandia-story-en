@@ -3,258 +3,258 @@
   "id": "WH0010.30",
   "box": "title",
   "jp": "伝説のグラセウム",
-  "en": ""
+  "en": "The Legendary Glaesum"
  },
  {
   "id": "WH0010.41",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「やった！やったぜ！！\\nシャルル様、見ていてくれましたか！！」",
-  "en": ""
+  "en": "We did it! We got him!! Charles-sama, were you watchin’!?"
  },
  {
   "id": "WH0010.43",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様、スタンリー様、\\nよくぞ！よくぞ！！」",
-  "en": ""
+  "en": "Ashley-sama, Stanley-sama, well done! Oh, well done!!"
  },
  {
   "id": "WH0010.45",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「よくやったぞ、スタンリー…」",
-  "en": ""
+  "en": "You did well, Stanley…"
  },
  {
   "id": "WH0010.47",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「さあ、壁画へ向かおう」",
-  "en": ""
+  "en": "Come on, let’s head for the mural."
  },
  {
   "id": "WH0010.50",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グラセウムは壁画の獲物に剣を刺せば判ると\\n書かれていましたが‥‥」",
-  "en": ""
+  "en": "The text said that we would find the Glaesum if\\nwe thrust a sword into the prey in the mural…"
  },
  {
   "id": "WH0010.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「よしッ！」",
-  "en": ""
+  "en": "Right!"
  },
  {
   "id": "WH0010.55",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あの祭壇に祭られているのは？\\nもしや、グラセウム！！」",
-  "en": ""
+  "en": "What’s that enshrined on the altar? Could it be… Glaesum!!"
  },
  {
   "id": "WH0010.57",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「でも、なんて大きなグラセウムなの！」",
-  "en": ""
+  "en": "But look at the size of that Glaesum!"
  },
  {
   "id": "WH0010.59",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「これさえあれば、マグダフも…。\\nあっ！！！」",
-  "en": ""
+  "en": "With this, even Magdaf won’t… Ah!!!"
  },
  {
   "id": "WH0010.83",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ああっ！！\\nグラセウムが！！」",
-  "en": ""
+  "en": "Oh no!! The Glaesum!!"
  },
  {
   "id": "WH0010.85",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どういうことなんだ？」",
-  "en": ""
+  "en": "What the heck’s going on?"
  },
  {
   "id": "WH0010.87",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「やはり\\n恐れていたことが起こってしまったようですね」",
-  "en": ""
+  "en": "It seems that what I was afraid of has happened after all…"
  },
  {
   "id": "WH0010.89",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グラセウムの崩壊は本当だったのか…」",
-  "en": ""
+  "en": "So the decay of Glaesum was true…"
  },
  {
   "id": "WH0010.91",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「グラセウムの崩壊？」",
-  "en": ""
+  "en": "The decay of Glaesum?"
  },
  {
   "id": "WH0010.93",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グウィンとギアランの戦いで、\\n肉体が散り散りになり、グラセウムとなって\\n飛び散ってから長い歳月が過ぎた…」",
-  "en": ""
+  "en": "In the battle between Gwyn and Gialan, their bodies\\nwere torn apart, became Glaesum and flew in all\\ndirections. Long ages have passed since then…"
  },
  {
   "id": "WH0010.95",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「その間、グラセウムは少しずつではあるが、\\nその能力が低下していったんです。\\nまるで動物が化石になっていくようにね…」",
-  "en": ""
+  "en": "In all that time, the Glaesum has been losing its power, little\\nby little. Rather like an animal turning into a fossil, you see…"
  },
  {
   "id": "WH0010.97",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ということは、このグラセウムも歳月を経て、\\n効力が落ちていった？」",
-  "en": ""
+  "en": "So this Glaesum lost its potency over the years as well?"
  },
  {
   "id": "WH0010.99",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そう、\\nそれをグラセウムの崩壊といっているらしい…」",
-  "en": ""
+  "en": "Precisely. That is what they call the decay of Glaesum, it seems…"
  },
  {
   "id": "WH0010.101",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「じゃあ、グラセウムを見つけたとしても、\\n必ずしも役に立つとは限らないんですね？」",
-  "en": ""
+  "en": "Then even if we do find Glaesum, there’s\\nno guarantee it’ll be any use to us?"
  },
  {
   "id": "WH0010.103",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そういうことになります…。やはり、\\nマグダフを倒すには、光のグラセウムを集めて、\\nそれを合成するしかないようです」",
-  "en": ""
+  "en": "I am afraid so… It seems the only way to defeat Magdaf is\\nto gather pieces of Light Glaesum and fuse them, after all."
  },
  {
   "id": "WH0010.105",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「カイの言う通りだ。私たちは、\\nどんなことがあっても、グラセウムを集め、\\nマグダフを倒さなければならないんだ！」",
-  "en": ""
+  "en": "Kai’s right. No matter what happens, we have\\nto gather the Glaesum and defeat Magdaf!"
  },
  {
   "id": "WH0010.107",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな、それしかないな！」",
-  "en": ""
+  "en": "Yeah, guess that’s the only way!"
  },
  {
   "id": "WH0010.109",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そうだ！！」",
-  "en": ""
+  "en": "Exactly!!"
  },
  {
   "id": "WH0010.111",
   "box": "msg",
   "speaker": "一同",
   "jp": "「？？」",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "WH0010.113",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「私も一緒に旅をしてもいいかな？」",
-  "en": ""
+  "en": "Would you mind if I came along on your journey?"
  },
  {
   "id": "WH0010.115",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なんだ、やぶからぼうに」",
-  "en": ""
+  "en": "Where did that come from, all of a sudden?"
  },
  {
   "id": "WH0010.117",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「君たちといるとグラセウムの謎が\\n解明できそうな気がするんです。\\nきっと役にも立つはずです」",
-  "en": ""
+  "en": "I have a feeling that, with you people, I could solve the\\nmystery of Glaesum. And I am sure I would be of use to you."
  },
  {
   "id": "WH0010.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それはとても助かりますが、\\n私たちの旅は非常に危険が\\nつきまといますよ」",
-  "en": ""
+  "en": "That would be a great help, but our journey\\nis a very dangerous one, you know."
  },
  {
   "id": "WH0010.121",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「こいつの目の色がこうなったら、\\nもう何を言っても無駄ですよ」",
-  "en": ""
+  "en": "Once he gets that look in his eyes,\\nthere’s no use telling him anything."
  },
  {
   "id": "WH0010.123",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「まあ、いざとなったら、\\nニコラスのことは私が引き受けましょう」",
-  "en": ""
+  "en": "Well, if it comes to the worst, I’ll take responsibility for Nicholas."
  },
  {
   "id": "WH0010.125",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ルシッドさん、それって…」",
-  "en": ""
+  "en": "Lucid-san, do you mean…?"
  },
  {
   "id": "WH0010.127",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「イーティアは、\\nオーランドやルネたちがしっかり守ってくれる。\\n遺跡までの長い往復の間ならね…」",
-  "en": ""
+  "en": "Orlando, Renée and the others will keep Etia safe. For as long as\\nmy trip to the ruins and back takes, that is… and it’s a long one."
  },
  {
   "id": "WH0010.129",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ルシッド…」",
-  "en": ""
+  "en": "Lucid…"
  },
  {
   "id": "WH0010.131",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「さて、わし等はこれからどうする？」",
-  "en": ""
+  "en": "Now then, what are we to do next?"
  },
  {
   "id": "WH0010.133",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「旅を続けるのもいいですが、\\n故郷のカストールが心配です。\\n一度戻りましょう」",
-  "en": ""
+  "en": "We could carry on with our journey, but I’m worried\\nabout home, about Kastol. Let’s go back for now."
  },
  {
   "id": "WH0010.135",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな。\\n一度国に戻ってみるのもいいと思うぜ」",
-  "en": ""
+  "en": "Yeah, I reckon goin’ home for a bit ain’t a bad idea."
  }
 ]

@@ -3,244 +3,244 @@
   "id": "WS0028.30",
   "box": "title",
   "jp": "最終決戦",
-  "en": ""
+  "en": "The Final Battle"
  },
  {
   "id": "WS0028.35",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…終わった…」",
-  "en": ""
+  "en": "…It’s over…"
  },
  {
   "id": "WS0028.37",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「さあ、カストールへ還ろう！！」",
-  "en": ""
+  "en": "Come on, let’s go home to Kastol!!"
  },
  {
   "id": "WS0028.44",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「カストールの皇子にして、エルヴァンディアの\\n皇太子・アシュレイ、汝をエルヴァンディア全土の\\n民を代表し、エルヴァンディアの王とする」",
-  "en": ""
+  "en": "Ashley, Prince of Kastol and Crown Prince of Elvandia, on behalf\\nof the people of all Elvandia, I name you King of Elvandia."
  },
  {
   "id": "WS0028.46",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「おめでとうございます。\\nアシュレイ様。\\nいや、グットウッド４世陛下！」",
-  "en": ""
+  "en": "Congratulations, Ashley-sama. No…\\nYour Majesty, King Goodwood IV!"
  },
  {
   "id": "WS0028.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "WS0028.61",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おめでとう！！アシュレイ」",
-  "en": ""
+  "en": "Congratulations, Ashley!!"
  },
  {
   "id": "WS0028.63",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「がんばってね、アシュレイ」",
-  "en": ""
+  "en": "Good luck, Ashley. Do your best, all right?"
  },
  {
   "id": "WS0028.65",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「本当にうれしいです。アシュレイ様」",
-  "en": ""
+  "en": "I am truly happy for you, Ashley-sama."
  },
  {
   "id": "WS0028.67",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ここまでよく頑張った。\\nだが、これから、大変だぞ！！」",
-  "en": ""
+  "en": "You’ve done well to come this far. But\\nthe hard part starts now, you know!!"
  },
  {
   "id": "WS0028.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかっています…」",
-  "en": ""
+  "en": "I know…"
  },
  {
   "id": "WS0028.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「でも、大丈夫、ぼくは一人じゃない。\\nこんなにたくさんの仲間に\\n支えられていますから」",
-  "en": ""
+  "en": "But I’ll be all right. I’m not alone. I\\nhave all these friends to support me."
  },
  {
   "id": "WS0028.77",
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「よくぞきた、アシュレイよ、さあ、\\n私の化身・グウィンの剣を返しておくれ」",
-  "en": ""
+  "en": "You have done well to come, Ashley. Now, give\\nme back the Sword of Gwyn, my own incarnation."
  },
  {
   "id": "WS0028.79",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「アシュレイよ、\\nその女の容姿に惑わされてはならぬぞ、\\nその女こそ、争いのもとだ」",
-  "en": ""
+  "en": "Ashley, do not be led astray by that woman’s fair\\nlooks. That woman is the very source of the conflict."
  },
  {
   "id": "WS0028.81",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「戻すべきは、我がギアランの杖」",
-  "en": ""
+  "en": "What you must return is my own Staff of Gialan."
  },
  {
   "id": "WS0028.83",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「この世は我が教えによって\\n成り立つのだからな」",
-  "en": ""
+  "en": "For it is upon my teaching that this world stands."
  },
  {
   "id": "WS0028.85",
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「なにを言う、ギアラン。\\n世の中は全て悪の心を持つ者という教え、\\nそれこそが人を信じぬ心ではないか！」",
-  "en": ""
+  "en": "What are you saying, Gialan? You teach that all in this world have\\nevil hearts. Is that not itself the heart that cannot trust in people!?"
  },
  {
   "id": "WS0028.87",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「クックク…。\\nおまえのまた善人説が始まったか…」",
-  "en": ""
+  "en": "Heh heh heh… So you begin again with\\nyour doctrine that people are good…"
  },
  {
   "id": "WS0028.89",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「ならば問う。人間どもがすべて善ならば、\\n醜い争いや差など起こらないのではないか」",
-  "en": ""
+  "en": "Then I ask you this. If humans were all good, would\\nthere not be an end to ugly conflict and inequality?"
  },
  {
   "id": "WS0028.91",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いい加減にしろッ！」",
-  "en": ""
+  "en": "That’s enough, both of you!"
  },
  {
   "id": "WS0028.93",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私は善でも悪でもどちらでもない…」",
-  "en": ""
+  "en": "I am neither good nor evil…"
  },
  {
   "id": "WS0028.95",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大切なのは、\\nみんな一生懸命生きているということだ」",
-  "en": ""
+  "en": "What matters is that everyone is living as hard as they can."
  },
  {
   "id": "WS0028.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「たとえ善だろうが悪だろうが、\\n一生懸命おのれの使命を全うして、\\n仲間とともに生きていく」",
-  "en": ""
+  "en": "Good or evil, we do our utmost to fulfill our own\\nmission, and we live on together with our friends."
  },
  {
   "id": "WS0028.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それだけだ…」",
-  "en": ""
+  "en": "That’s all there is to it…"
  },
  {
   "id": "WS0028.101",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おのれの主張ばかりで、\\n他の者の言葉に耳を傾けないような神を\\n私は信じない！！」",
-  "en": ""
+  "en": "I don’t believe in gods who only insist on their own\\nclaims and never listen to what anyone else has to say!!"
  },
  {
   "id": "WS0028.103",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だから、グウィンもギアランもここに\\n封印する！！」",
-  "en": ""
+  "en": "So I will seal you both away here, Gwyn and Gialan alike!!"
  },
  {
   "id": "WS0028.105",
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「そうはさせぬぞ！！」",
-  "en": ""
+  "en": "That I will not allow!!"
  },
  {
   "id": "WS0028.107",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「我は全能なり、はむかうか！！」",
-  "en": ""
+  "en": "I am almighty! Would you defy me!?"
  },
  {
   "id": "WS0028.109",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「グウィンよ、ギアランよ、\\n人間をバカにするな！」",
-  "en": ""
+  "en": "Gwyn! Gialan! Don’t you look down on humans!"
  },
  {
   "id": "WS0028.111",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「確かにおまえたちから見れば\\nちっぽけな存在かもしれない…」",
-  "en": ""
+  "en": "It’s true that to you, we may be tiny, insignificant things…"
  },
  {
   "id": "WS0028.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが、その生き方のどこに不足があろう！\\nこの世界を作りあげるのは私たち、\\n人間なんだ！」",
-  "en": ""
+  "en": "But what is lacking in the way we live!? The\\nones who build this world are us, the humans!"
  },
  {
   "id": "WS0028.115",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「断じて、おまえらではない！」",
-  "en": ""
+  "en": "It is not you, and it never will be!"
  },
  {
   "id": "WS0028.117",
   "box": "msg",
   "speaker": "ギアラン",
   "jp": "「よくもたわけたことを！！」",
-  "en": ""
+  "en": "How dare you spout such nonsense!!"
  },
  {
   "id": "WS0028.119",
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「この人間ふぜいが！！」",
-  "en": ""
+  "en": "You mere human!!"
  },
  {
   "id": "WS0028.121",
   "box": "msg",
   "speaker": "グウィン",
   "jp": "「笑止。木っ端微塵にしてくれる！！」",
-  "en": ""
+  "en": "Laughable. I shall smash you to dust!!"
  }
 ]

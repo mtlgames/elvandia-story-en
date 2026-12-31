@@ -4,558 +4,558 @@
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「さすがは、エルヴァンディアの王都だけある、\\n家具も調度品も超一流、\\n食い物も贅沢三昧だ…」",
-  "en": ""
+  "en": "Just what you’d expect of Elvandia’s royal capital! The finest\\nfurniture, the finest furnishings, and all the rich food I can eat…"
  },
  {
   "id": "fy1000.49",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「ドロイゼンの奴がゲネス本国に\\n呼び戻されたおかげで、\\nワシにお鉢が回ってこようとは…」",
-  "en": ""
+  "en": "And to think it’s all fallen into my lap, just because\\nDroysen got himself called back to Genes…"
  },
  {
   "id": "fy1000.51",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「どうやら、ツキが出てきたようだ」",
-  "en": ""
+  "en": "My luck has turned at last, it seems."
  },
  {
   "id": "fy1000.53",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「おい、宝物殿にある金目のものは\\n残らず運び出せよ」",
-  "en": ""
+  "en": "You there! Carry off everything of value in the\\ntreasury. Don’t leave a single thing behind!"
  },
  {
   "id": "fy1000.55",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！！コランタン様」",
-  "en": ""
+  "en": "Yes, sir!! Corentin-sama!"
  },
  {
   "id": "fy1000.57",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「これでオレは\\nゲネス一の金持ちになれる、\\n後はこの金で地位を買うだけだ…キッヒヒヒ」",
-  "en": ""
+  "en": "This will make me the richest man in all of Genes! Then all\\nthat’s left is to buy myself a title with the gold… Kee-hee-hee!"
  },
  {
   "id": "fy1000.75",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「こっちに秘密のルートがあります」",
-  "en": ""
+  "en": "There is a secret route this way."
  },
  {
   "id": "fy1000.77",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「さすがはヴァルモンさん、\\nエルヴァンディアの親衛隊隊長だけのことは\\nあるね」",
-  "en": ""
+  "en": "Wow, Valmont-san! I guess that’s the\\nCaptain of Elvandia’s Royal Guard for you!"
  },
  {
   "id": "fy1000.79",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あとは、\\n古文書がどこにあるかわかればいいだけね」",
-  "en": ""
+  "en": "Now all we need to know is where the ancient text is, right?"
  },
  {
   "id": "fy1000.81",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「大概の古い書物は、\\n宝物殿の辺りにあるはずなんですが…」",
-  "en": ""
+  "en": "Most of the old books should be somewhere around the treasury…"
  },
  {
   "id": "fy1000.83",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「占領下にしては、\\nゲネスの兵士が少ないですね」",
-  "en": ""
+  "en": "For an occupied city, there are very few Genes soldiers about."
  },
  {
   "id": "fy1000.85",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ドロイゼンは強敵だったけど、\\n今度の統治者は警備を怠っているようだな…」",
-  "en": ""
+  "en": "Droysen was a tough one, but looks like\\nthe new governor’s slackin’ on the guard…"
  },
  {
   "id": "fy1000.87",
   "box": "msg",
   "speaker": "テス",
   "jp": "「でも、街がグチャグチャですね…」",
-  "en": ""
+  "en": "But the city is in such a terrible state…"
  },
  {
   "id": "fy1000.89",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ああ、酷い有様だ。これが\\nあのエルヴァンディアの王都ルーメンとは思えん」",
-  "en": ""
+  "en": "Yes, it is a dreadful sight. I can hardly believe\\nthis is Lumen, the royal capital of Elvandia."
  },
  {
   "id": "fy1000.91",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「一刻も早く解放しなくては…」",
-  "en": ""
+  "en": "We must liberate it as soon as we can…"
  },
  {
   "id": "fy1000.93",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな。\\nとりあえず様子を探るか？」",
-  "en": ""
+  "en": "Yeah. How about we scout around first?"
  },
  {
   "id": "fy1000.105",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「おい、気をつけろ！」",
-  "en": ""
+  "en": "Hey, watch where you’re going!"
  },
  {
   "id": "fy1000.107",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1000.109",
   "box": "msg",
   "speaker": "テス",
   "jp": "「あっ、今の人は？」",
-  "en": ""
+  "en": "Oh! Who was that just now?"
  },
  {
   "id": "fy1000.111",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "fy1000.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうした？」",
-  "en": ""
+  "en": "What’s wrong?"
  },
  {
   "id": "fy1000.115",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「シャルル様からお預かりしていた鍵が！」",
-  "en": ""
+  "en": "The key Charles-sama entrusted to me! It’s gone!"
  },
  {
   "id": "fy1000.117",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだいそれは？」",
-  "en": ""
+  "en": "Key? What key?"
  },
  {
   "id": "fy1000.119",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ルーメンがおちた時、シャルル様から\\n託された宝物殿の部屋の鍵です。\\n誰にも渡すなと言われたものですが…」",
-  "en": ""
+  "en": "The key to a room in the treasury. Charles-sama gave it into\\nmy care when Lumen fell, and told me to let no one have it…"
  },
  {
   "id": "fy1000.121",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「あっ、もしや、この鍵の部屋に…、\\n古文書が！」",
-  "en": ""
+  "en": "Ah! Could it be that the room it opens… holds the ancient text!?"
  },
  {
   "id": "fy1000.123",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「畜生！　あいつめ！」",
-  "en": ""
+  "en": "Damn it! That little thief!"
  },
  {
   "id": "fy1000.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それだ！すぐに追うぞ！！」",
-  "en": ""
+  "en": "That must be it! After them, quick!!"
  },
  {
   "id": "fy1000.127",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「いや、そっちはオレに任せろ。\\nアシュレイ、おまえは古文書のある場所を\\n特定させてくれっ」",
-  "en": ""
+  "en": "Nah, leave that to me. Ashley, you go\\npin down where that ancient text is."
  },
  {
   "id": "fy1000.129",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブラン、すまない。行くぞ、ヴァルモン」",
-  "en": ""
+  "en": "Thanks, Blanc. Let’s go, Valmont."
  },
  {
   "id": "fy1000.131",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「はいっ！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "fy1000.137",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「コランタンの奴、自分の金儲けに必死で、\\n警備がだいぶ手薄になってやがる…」",
-  "en": ""
+  "en": "That Corentin’s so busy lining his pockets,\\nhe’s let the guard get good and thin…"
  },
  {
   "id": "fy1000.139",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「まあ、オレたちにとっちゃ、\\n仕事がやりやすいにこしたことはないけどな」",
-  "en": ""
+  "en": "Not that I mind. The easier the job, the better for us."
  },
  {
   "id": "fy1000.141",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「どうだ、ステラ、うまくいったか？」",
-  "en": ""
+  "en": "Well, Stella? Did it go smoothly?"
  },
  {
   "id": "fy1000.143",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1000.145",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「ほう、これが問題の鍵だな。\\nちゃんと王家の紋章も刻まれている…」",
-  "en": ""
+  "en": "So this is the key in question. The royal\\ncrest is carved on it, just as it should be…"
  },
  {
   "id": "fy1000.147",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「問題の部屋は、宮殿の東の端らしい」",
-  "en": ""
+  "en": "The room we want is at the eastern end of the palace, I hear."
  },
  {
   "id": "fy1000.149",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「夜になったら行動開始する、準備しとけ」",
-  "en": ""
+  "en": "We move at nightfall. Get ready."
  },
  {
   "id": "fy1000.151",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1000.162",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうやら、警備のゲネス兵も\\nそんなに多くない。\\n後はどうやって宮殿に侵入するかだけど…」",
-  "en": ""
+  "en": "It looks like there aren’t that many Genes soldiers\\non guard. Now, how do we get into the palace…"
  },
  {
   "id": "fy1000.164",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ！　あれ見て！」",
-  "en": ""
+  "en": "Ashley! Look at that!"
  },
  {
   "id": "fy1000.166",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「あそこは、宝物庫のある辺りです！」",
-  "en": ""
+  "en": "That is right by the treasury!"
  },
  {
   "id": "fy1000.168",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「アシュレイ、鍵を奪った奴は\\n宝物庫へ向かったぞ！」",
-  "en": ""
+  "en": "Ashley, the one who swiped the key went for the treasury!"
  },
  {
   "id": "fy1000.170",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ということは、あの火の手は…」",
-  "en": ""
+  "en": "Then that fire must be…"
  },
  {
   "id": "fy1000.172",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「何ぃ！　賊が宝物庫に侵入しただと！\\nすぐ行け！　すぐ行って宝を守れ！」",
-  "en": ""
+  "en": "Whaaat!? Thieves in the treasury!? Go, now!\\nGet over there and protect my treasure!"
  },
  {
   "id": "fy1000.174",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "fy1000.176",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「わ、わしの宝には指一本触れさせぬぞ！」",
-  "en": ""
+  "en": "Th-They won’t lay one finger on my treasure!"
  },
  {
   "id": "fy1000.178",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「秘密部屋は見つかったか？」",
-  "en": ""
+  "en": "Found the secret room yet?"
  },
  {
   "id": "fy1000.180",
   "box": "msg",
   "speaker": "手下",
   "jp": "「ま、まだです」",
-  "en": ""
+  "en": "N-Not yet."
  },
  {
   "id": "fy1000.182",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「どこに秘密の部屋があるんだ？」",
-  "en": ""
+  "en": "Where is this secret room?"
  },
  {
   "id": "fy1000.184",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「何か騒ぎが起きているみたいだ。\\n兵士が少なくなっている。チャンスだ！\\nどさくさに紛れて、宮殿に侵入するぞ！」",
-  "en": ""
+  "en": "There seems to be some kind of commotion. The\\nsoldiers are thinning out. Now’s our chance!\\nWe’ll slip into the palace in the confusion!"
  },
  {
   "id": "fy1000.186",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「全員、宝を守るんだ！！」",
-  "en": ""
+  "en": "All of you, protect the treasure!!"
  },
  {
   "id": "fy1000.188",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「お、おまえたちは、\\nゲネスのものではないな！」",
-  "en": ""
+  "en": "Y-You’re not Genes men, are you!"
  },
  {
   "id": "fy1000.190",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「オレたちはカストール軍だ！\\nエルヴァンディア王都ルーメンを\\n返してもらいにきた！」",
-  "en": ""
+  "en": "We’re the Kastol army! And we’ve come to take\\nback Lumen, the royal capital of Elvandia!"
  },
  {
   "id": "fy1000.192",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「カ、カストールだと！！\\nええい、みんなひとまとめにやってしまえ！！」",
-  "en": ""
+  "en": "K-Kastol, you say!? Grrr, finish off the whole lot of them at once!!"
  },
  {
   "id": "fy1000.194",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「あった、ここだ！」",
-  "en": ""
+  "en": "Found it. Here!"
  },
  {
   "id": "fy1000.195",
   "box": "banner",
   "jp": "古文書を奪われました",
-  "en": ""
+  "en": "The ancient text was stolen!"
  },
  {
   "id": "fy1000.197",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「これだ、これさえあれば…。\\nステラ、これをもって行け、オレは、\\n守銭奴を始末してから行く…」",
-  "en": ""
+  "en": "This is it. With this… Stella, take it and go.\\nI’ll follow once I’ve dealt with that miser…"
  },
  {
   "id": "fy1000.199",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1000.205",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「コランタン、久しぶりだな」",
-  "en": ""
+  "en": "It’s been a while, Corentin."
  },
  {
   "id": "fy1000.207",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「お、おまえは、トリンガー、\\n暗殺集団のモルセーゴがなぜ、ここへ…」",
-  "en": ""
+  "en": "T-Tringer! What are the Morcego,\\na band of assassins, doing here…?"
  },
  {
   "id": "fy1000.209",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「おまえの命を奪いにきたのさ…」",
-  "en": ""
+  "en": "I’ve come for your life…"
  },
  {
   "id": "fy1000.211",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「ワ、ワシの命だと！！」",
-  "en": ""
+  "en": "M-My life!?"
  },
  {
   "id": "fy1000.213",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「金儲けはいいとして、\\nルーメンを守れなかった責任は取ってもらう…」",
-  "en": ""
+  "en": "Lining your pockets is one thing. But you failed\\nto hold Lumen, and you’ll answer for that…"
  },
  {
   "id": "fy1000.215",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「た、頼む…　宝は全部やるから！\\n命ばかりは…」",
-  "en": ""
+  "en": "P-Please… You can have the treasure, all of it! Just spare my life…"
  },
  {
   "id": "fy1000.217",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「もう目的の物は手に入れた、アバヨ」",
-  "en": ""
+  "en": "I already have what I came for. So long."
  },
  {
   "id": "fy1000.219",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「ま、待って…」",
-  "en": ""
+  "en": "W-Wait…"
  },
  {
   "id": "fy1000.221",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドロイゼンがいないお陰であっけなく\\n取り戻せたな」",
-  "en": ""
+  "en": "With Droysen gone, we took the city back almost too easily."
  },
  {
   "id": "fy1000.223",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「…アシュレイ様。\\n宝物庫が荒らされています」",
-  "en": ""
+  "en": "…Ashley-sama. The treasury has been ransacked."
  },
  {
   "id": "fy1000.225",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだって！」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "fy1000.227",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「肝心の古文書が\\n何者かに奪われてしまいました…」",
-  "en": ""
+  "en": "The ancient text, the very thing we\\ncame for, has been stolen by someone…"
  },
  {
   "id": "fy1000.229",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「申し訳ありません。街中でスられた鍵を\\n使われたのかもしれません。\\n私の不注意でした…」",
-  "en": ""
+  "en": "Forgive me. They may have used the key that was picked\\nfrom my pocket in town. It was my own carelessness…"
  },
  {
   "id": "fy1000.231",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「まぁ、待て、奴らは\\nまだそう遠くへは行っていないはずだ…」",
-  "en": ""
+  "en": "Hey, hold on. They can’t have got too far yet…"
  },
  {
   "id": "fy1000.233",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「こういう時は、オレの出番だな、\\n足取りを追ってみるぜ」",
-  "en": ""
+  "en": "This is where I come in. I’ll go pick up their trail."
  },
  {
   "id": "fy1000.235",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まあ仕方ない。\\nとりあえずルーメンは取り戻せたんだ。\\n皆も今晩はゆっくり体を休めてくれ」",
-  "en": ""
+  "en": "Well, it can’t be helped. At least we’ve taken\\nback Lumen. Everyone, get a good night’s rest."
  },
  {
   "id": "fy1000.243",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「またせたな、\\nやつらの行方がつかめたぞ」",
-  "en": ""
+  "en": "Sorry to keep ya waitin’. Found out where they went."
  },
  {
   "id": "fy1000.245",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「イーティアの外れに\\n奴らのアジトがあるようだ」",
-  "en": ""
+  "en": "Looks like they’ve got a hideout on the outskirts of Etia."
  },
  {
   "id": "fy1000.247",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「急ぎそこへ向かいましょう」",
-  "en": ""
+  "en": "Let us head there at once."
  },
  {
   "id": "fy1000.249",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「イーティアにもゲネス軍がいるぜ」",
-  "en": ""
+  "en": "There’s a Genes army in Etia too, y’know."
  },
  {
   "id": "fy1000.251",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアのゲネスに気づかれると厄介だ。\\nすぐに取り返さないとな」",
-  "en": ""
+  "en": "It’ll be trouble if the Genes troops in Etia\\nnotice us. We have to get the text back fast."
  },
  {
   "id": "fy1000.255",
   "box": "msg",
   "speaker": "サックス",
   "jp": "モルセーゴの２人は宝を探している…？\\n他にも宝を目当てにした部隊がいるようです\\nルーメンの宝を奴らから奪還しましょう",
-  "en": ""
+  "en": "Are those two from the Morcego looking for\\ntreasure…? Another unit seems to be after it too.\\nLet us take Lumen’s treasure back from them!"
  }
 ]

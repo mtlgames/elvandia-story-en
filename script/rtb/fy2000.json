@@ -63,135 +63,135 @@
   "id": "fy2000.64",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  },
  {
   "id": "fy2000.68",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ここが鉱山内部みたいだね…」",
-  "en": ""
+  "en": "So this is what it’s like inside the mine, huh…"
  },
  {
   "id": "fy2000.70",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「でも、誰もいないよ、どうして？」",
-  "en": ""
+  "en": "But there’s nobody here. How come?"
  },
  {
   "id": "fy2000.72",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ひっかかったな！」",
-  "en": ""
+  "en": "You fell for it!"
  },
  {
   "id": "fy2000.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえはエルパランス様を襲った奴！」",
-  "en": ""
+  "en": "Y-You’re the one who attacked Elparance-sama!"
  },
  {
   "id": "fy2000.80",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「偽の情報を流した甲斐があったぜ…。\\nまんまとおびき出されようとはな…」",
-  "en": ""
+  "en": "Spreading that false tale was worth the trouble… You\\nlet yourselves be lured right out here, didn’t you…"
  },
  {
   "id": "fy2000.82",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ここがおまえらの墓場だ！かかれッ！」",
-  "en": ""
+  "en": "This’ll be your graveyard! Get them!"
  },
  {
   "id": "fy2000.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ええい、このままじゃ全滅してしまう…」",
-  "en": ""
+  "en": "Damn, at this rate we’ll be wiped out…"
  },
  {
   "id": "fy2000.94",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ここは我らがなんとか食い止める！」",
-  "en": ""
+  "en": "We’ll hold them here somehow!"
  },
  {
   "id": "fy2000.96",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「お前たちは先を急ぐんだ！！」",
-  "en": ""
+  "en": "You lot hurry on ahead!!"
  },
  {
   "id": "fy2000.98",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「で、でも…」",
-  "en": ""
+  "en": "B-But…"
  },
  {
   "id": "fy2000.100",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「心配無用、こいつらを倒したらすぐに\\n追いつきます！」",
-  "en": ""
+  "en": "No need to worry. Once we’ve beaten this lot, we’ll catch up!"
  },
  {
   "id": "fy2000.102",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ここに抜け道がある、ここから逃げよう！」",
-  "en": ""
+  "en": "There’s a side passage here. Let’s get out this way!"
  },
  {
   "id": "fy2000.104",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「すまない、後を頼む！！」",
-  "en": ""
+  "en": "I’m sorry. We’re counting on you!!"
  },
  {
   "id": "fy2000.106",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ああ、任せとけッ！」",
-  "en": ""
+  "en": "Yeah, leave it to us!"
  },
  {
   "id": "fy2000.107",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fy2000.111",
   "box": "msg",
   "speaker": "サックス",
   "jp": "やはり罠でしたか！　敵は魔術師、\\n一気に近付きたいところですが岩が邪魔ですね\\n地形的には不利と言わざるを得ません",
-  "en": ""
+  "en": "So it was a trap! The enemies are mages. We should close in fast,\\nbut the rocks are in the way. I must say the terrain is against us."
  },
  {
   "id": "fy2000.115",
   "box": "banner",
   "jp": "規定ターン数を\\nオーバーしました",
-  "en": ""
+  "en": "You have gone over\\nthe turn limit."
  },
  {
   "id": "fy2000.116",
   "box": "banner",
   "jp": "残り",
-  "en": ""
+  "en": "Remaining:"
  },
  {
   "id": "fy2000.117",
   "box": "banner",
   "jp": "ターン",
-  "en": ""
+  "en": "turn(s)"
  }
 ]

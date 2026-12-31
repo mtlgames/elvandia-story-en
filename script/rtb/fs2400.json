@@ -4,19 +4,19 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「く、クソッ、こんな時に…」",
-  "en": ""
+  "en": "D-Damn it, not now, of all times…"
  },
  {
   "id": "fs2400.50",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵軍の背後をつく形になりましたね…\\nピンチですがチャンスでもあります！\\nモルデン公をお救いしましょう！",
-  "en": ""
+  "en": "It seems we have come up behind the enemy… We are in\\ndanger, but this is also our chance! Let us save Lord Morden!"
  },
  {
   "id": "fs2400.53",
   "box": "lose",
   "jp": "アシュレイの死亡\\nモルデン、ブルーマントルの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nMorden or Bluemantle is defeated"
  }
 ]

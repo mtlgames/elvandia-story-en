@@ -3,299 +3,299 @@
   "id": "WY0013.30",
   "box": "title",
   "jp": "運命の再会",
-  "en": ""
+  "en": "A Fateful Reunion"
  },
  {
   "id": "WY0013.40",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ここが、\\n政治犯が捕らえられている鍾乳洞です」",
-  "en": ""
+  "en": "This is the limestone cave where the\\npolitical prisoners are being held."
  },
  {
   "id": "WY0013.42",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ゲネス軍は、彼らをここで\\n強制労働させているようです」",
-  "en": ""
+  "en": "The Genes army seems to be using them for forced labor here."
  },
  {
   "id": "WY0013.44",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「一体何の目的があるんだ？」",
-  "en": ""
+  "en": "What the heck are they after?"
  },
  {
   "id": "WY0013.46",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「わかりません。ただ、かなりの重労働で、\\n中には死人も出ているようです」",
-  "en": ""
+  "en": "I don’t know. But the work is brutal,\\nand it seems some of them have died."
  },
  {
   "id": "WY0013.48",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「それはひどい…\\nすぐにみんなを解放しなくては…」",
-  "en": ""
+  "en": "That is terrible… We must free them all at once…"
  },
  {
   "id": "WY0013.63",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「アシュレイ様、\\n捕まっていた仲間もほとんど無事です！」",
-  "en": ""
+  "en": "Ashley-sama, nearly all of our captured comrades are safe!"
  },
  {
   "id": "WY0013.65",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「コイツが話していた\\nグラセウムに詳しい学者・ニコラスです」",
-  "en": ""
+  "en": "This is Nicholas, the scholar I told you about.\\nHe knows a great deal about Glaesum."
  },
  {
   "id": "WY0013.67",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ニコラスです。\\n助けていただいてありがとうございます、\\nグラセウムをお探しとか…」",
-  "en": ""
+  "en": "My name is Nicholas. Thank you very much for rescuing\\nme. I understand you are looking for Glaesum…"
  },
  {
   "id": "WY0013.69",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ああ」",
-  "en": ""
+  "en": "Yeah."
  },
  {
   "id": "WY0013.71",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「残念ながら、ここにあったグラセウムは\\nほとんどがゲネス軍に\\n掘り起こされてしまいました…」",
-  "en": ""
+  "en": "Unfortunately, the Genes army has already dug\\nup nearly all of the Glaesum that was here…"
  },
  {
   "id": "WY0013.73",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「比較的、\\n大きなものはロイシュナー公が\\n所有しているはずです」",
-  "en": ""
+  "en": "I believe a comparatively large piece\\nis in the possession of Lord Leuschner."
  },
  {
   "id": "WY0013.75",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ロイシュナー公…、ケラソスか。\\nこの状況でも中立の立場を貫いている国だな…」",
-  "en": ""
+  "en": "Lord Leuschner… So, Kerasos. The country\\nthat’s stayed neutral even through all of this…"
  },
  {
   "id": "WY0013.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「交渉は難しそうだが、行くしかあるまい…」",
-  "en": ""
+  "en": "It’ll be hard to negotiate with them,\\nbut we have no choice but to go…"
  },
  {
   "id": "WY0013.79",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「幸い、\\n私はロイシュナー公に仕えている者と\\n面識があります」",
-  "en": ""
+  "en": "Fortunately, I am acquainted with\\nsomeone in Lord Leuschner’s service."
  },
  {
   "id": "WY0013.81",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「どうかお供をお許しください」",
-  "en": ""
+  "en": "Please, allow me to accompany you."
  },
  {
   "id": "WY0013.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それは有難い…」",
-  "en": ""
+  "en": "We’d be very grateful…"
  },
  {
   "id": "WY0013.85",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「私も同行を許されたい、\\n武人として恩を返さずにいるようなことは\\n出来ないからな」",
-  "en": ""
+  "en": "I ask leave to join you as well. As a\\nwarrior, I can’t leave a debt unpaid."
  },
  {
   "id": "WY0013.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あなたのような弓の名人に\\n加わっていただけるとは百人力です！」",
-  "en": ""
+  "en": "With a master archer like you on our side,\\nwe’ll have the strength of a hundred men!"
  },
  {
   "id": "WY0013.88",
   "box": "banner",
   "jp": "ドーラが仲間になりました\\nニコラスが仲間になりました",
-  "en": ""
+  "en": "Dora joined your party!\\nNicholas joined your party!"
  },
  {
   "id": "WY0013.90",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いざ、ケラソスへ！！」",
-  "en": ""
+  "en": "Now, on to Kerasos!!"
  },
  {
   "id": "WY0013.97",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様、ご報告が…。\\nイーティアの統治を任せていた\\nアルガントがやられましてございます…」",
-  "en": ""
+  "en": "Magdaf-sama, I beg to report… Argant, to whom\\nwe had entrusted the rule of Etia, has been slain…"
  },
  {
   "id": "WY0013.99",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アルガントがやられたと！！」",
-  "en": ""
+  "en": "Argant has been slain!?"
  },
  {
   "id": "WY0013.101",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「はい、イーティアが落ち、\\n最後のグラセウムの荷を送り出した直後に\\n敵の襲撃に遭い…あっけなく」",
-  "en": ""
+  "en": "Yes. Etia fell, and just after he had sent off the last shipment\\nof Glaesum, the enemy attacked… It was over in no time."
  },
  {
   "id": "WY0013.103",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「グラセウムが無事ならそれでよい…。\\n軍人の代わりなどいくらでもいるからな…」",
-  "en": ""
+  "en": "If the Glaesum is safe, then all is well…\\nThere is no end of soldiers to take his place…"
  },
  {
   "id": "WY0013.105",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「時に、…ドロイゼンは来ているか？」",
-  "en": ""
+  "en": "By the way… is Droysen here?"
  },
  {
   "id": "WY0013.107",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ、控えの間に…」",
-  "en": ""
+  "en": "Yes, sir! In the antechamber…"
  },
  {
   "id": "WY0013.109",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「呼んでまいれ、話がある」",
-  "en": ""
+  "en": "Call him in. I wish to speak with him."
  },
  {
   "id": "WY0013.117",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ゲネス東部方面司令官、ドロイゼンです。\\nマグダフ様にはご機嫌うるわしゅう…」",
-  "en": ""
+  "en": "Droysen, commander of the Genes eastern front.\\nI trust I find you in good health, Magdaf-sama…"
  },
  {
   "id": "WY0013.119",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ご苦労……ん？後ろにいるのは、\\n北部方面司令官のタイロンではないか？\\nおまえは呼んでいないぞ」",
-  "en": ""
+  "en": "Good of you to come… Hm? Is that not Tyrone behind you,\\ncommander of the northern front? I did not send for you."
  },
  {
   "id": "WY0013.121",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「おまえ、昼間から飲んでいるのか？\\n不謹慎だぞ！」",
-  "en": ""
+  "en": "Have you been drinking, in broad daylight? How disgraceful!"
  },
  {
   "id": "WY0013.123",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「今日はマグダフ様に、\\n申し上げたいことがあり、やってきました」",
-  "en": ""
+  "en": "I have come today because there is something\\nI wish to say to you, Magdaf-sama."
  },
  {
   "id": "WY0013.125",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「マグダフ様は何故、\\nドロイゼンばかり贔屓なさるのです！」",
-  "en": ""
+  "en": "Magdaf-sama, why do you always favor Droysen!"
  },
  {
   "id": "WY0013.127",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「このタイロンは\\nどうも遠ざけられている気がしてならん！」",
-  "en": ""
+  "en": "I, Tyrone, can’t shake the feeling I’m being\\nkept at arm’s length, and I won’t stand for it!"
  },
  {
   "id": "WY0013.129",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そんなことはない、\\nワシにとって四天王の面々は大事な両翼だ」",
-  "en": ""
+  "en": "That is not so. To me, every one of the\\nFour Heavenly Kings is a precious wing."
  },
  {
   "id": "WY0013.131",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ここにいないハーキュリーやデスティーアも\\nみな平等に扱っているつもりだが…」",
-  "en": ""
+  "en": "Hercule and Destier are not here, but I\\nbelieve that I treat you all as equals…"
  },
  {
   "id": "WY0013.133",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「ならば、なぜ、次の任務を私に与えず、\\n戻ってきたばかりのドロイゼンに\\n任を与えるのか！？」",
-  "en": ""
+  "en": "Then why not give the next mission to me!? Why does\\nit go to Droysen, when he’s only just come back!?"
  },
  {
   "id": "WY0013.135",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「それは今回の作戦が\\nドロイゼン将軍の管轄だからだ、\\n他意はないと思うが…」",
-  "en": ""
+  "en": "Because this operation falls under General Droysen’s\\njurisdiction. I should think there is no more to it than that…"
  },
  {
   "id": "WY0013.137",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「待て、ドロイゼンはどう思う？」",
-  "en": ""
+  "en": "Wait. Droysen, what do you think?"
  },
  {
   "id": "WY0013.139",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「私はタイロンがやりたいのなら、\\n一向に構いませんが…」",
-  "en": ""
+  "en": "If Tyrone wants to do it, I have no objection whatsoever…"
  },
  {
   "id": "WY0013.141",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「よし、タイロン、\\n今回の作戦はお前が指揮をとれ！」",
-  "en": ""
+  "en": "Very well. Tyrone, you shall take command of this operation!"
  },
  {
   "id": "WY0013.143",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「ハハッ、必ずやカストールの小僧の首、\\nマグダフ様の御前にお持ちします！！」",
-  "en": ""
+  "en": "Yes, sir! I swear I’ll lay that Kastol\\nbrat’s head at your feet, Magdaf-sama!!"
  },
  {
   "id": "WY0013.145",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「頼んだぞ、タイロン将軍！」",
-  "en": ""
+  "en": "I am counting on you, General Tyrone!"
  }
 ]

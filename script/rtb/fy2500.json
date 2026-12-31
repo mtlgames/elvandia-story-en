@@ -4,132 +4,132 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「敵だ！　しまった、配置が遅れた！」",
-  "en": ""
+  "en": "Enemies! Damn, we were too slow gettin’ into position!"
  },
  {
   "id": "fy2500.51",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「おい、アシュレイ、しっかりしろ！」",
-  "en": ""
+  "en": "Hey, Ashley, snap out of it!"
  },
  {
   "id": "fy2500.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy2500.55",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ダメだ、完全に正気を失っている…」",
-  "en": ""
+  "en": "It’s no good. He’s completely out of it…"
  },
  {
   "id": "fy2500.57",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こうなりゃ、\\n俺たちだけでなんとかするしかない！\\n行くぞ！！」",
-  "en": ""
+  "en": "Then we’ll just have to manage it ourselves! Let’s go!!"
  },
  {
   "id": "fy2500.59",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「母親が死んだ位でこのザマか、甘いぞ！」",
-  "en": ""
+  "en": "All this because your mother died? You’re soft!"
  },
  {
   "id": "fy2500.61",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「アシュレイ様を守るんだ！」",
-  "en": ""
+  "en": "Protect Ashley-sama!"
  },
  {
   "id": "fy2500.63",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「サイーデ様のお心を忘れるな！」",
-  "en": ""
+  "en": "Do not forget what was in Saide-sama’s heart!"
  },
  {
   "id": "fy2500.65",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「この裏切り者どもが！！」",
-  "en": ""
+  "en": "You damned traitors!!"
  },
  {
   "id": "fy2500.67",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「アシュレイ様、おさらばです…」",
-  "en": ""
+  "en": "Ashley-sama, this is farewell…"
  },
  {
   "id": "fy2500.69",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「サイーデ様、\\nアシュレイ様を守れず申し訳ありません…」",
-  "en": ""
+  "en": "Saide-sama, forgive me. I could not protect Ashley-sama…"
  },
  {
   "id": "fy2500.71",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ハイタワー、ゼノ！！」",
-  "en": ""
+  "en": "Hightower! Zeno!!"
  },
  {
   "id": "fy2500.73",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「クック、仲間がやられてもなんともないのか、\\nこんな腑抜けだったとは、\\nとんだお笑い種だ！」",
-  "en": ""
+  "en": "Heh heh, your friends are cut down and you feel\\nnothing? What a joke, to find you such a gutless coward!"
  },
  {
   "id": "fy2500.75",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「死ねッ！！」",
-  "en": ""
+  "en": "Die!!"
  },
  {
   "id": "fy2500.82",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ！！」",
-  "en": ""
+  "en": "Ashley!!"
  },
  {
   "id": "fy2500.84",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「どうしたんだ？」",
-  "en": ""
+  "en": "What is this?"
  },
  {
   "id": "fy2500.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえごときにやられてたまるか！！」",
-  "en": ""
+  "en": "As if I’d fall to the likes of you!!"
  },
  {
   "id": "fy2500.88",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「クッ、オレの一撃がきかないなどと…\\nま、まさか、これも闇の…」",
-  "en": ""
+  "en": "Ngh, my blow did nothing to him…?\\nI-It can’t be. Is this, too, the Dark…"
  },
  {
   "id": "fy2500.92",
   "box": "msg",
   "speaker": "サックス",
   "jp": "ア、アシュレイ様、お気を確かに…！\\n母上を亡くされたショックがここまで深刻とは\\nここは何とか我々でお守りせねば",
-  "en": ""
+  "en": "A-Ashley-sama, please, come back to us…! I never knew the shock\\nof losing his mother ran so deep. We must protect him somehow!"
  }
 ]

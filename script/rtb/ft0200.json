@@ -4,33 +4,33 @@
   "box": "msg",
   "speaker": "？？？",
   "jp": "「・・・・・・」",
-  "en": ""
+  "en": "……"
  },
  {
   "id": "ft0200.82",
   "box": "msg",
   "speaker": "？？？",
   "jp": "「・・・・・・」",
-  "en": ""
+  "en": "……"
  },
  {
   "id": "ft0200.88",
   "box": "msg",
   "speaker": "サックス",
   "jp": "右から行くか、左から行くか…\\n分散するにしても足並みを揃えないと\\n敵から集中攻撃を浴びてしまいますよ",
-  "en": ""
+  "en": "Shall we go from the right, or from the left…?\\nEven if we split up, we must keep in step, or we\\nwill take the enemy’s concentrated attacks."
  },
  {
   "id": "ft0200.90",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "敵は中央の溝を越えて来る事はできぬ\\n遠距離攻撃の手段が有るなら、回避の高い者が\\n囮となって、敵を中央に誘き寄せるのも手じゃな",
-  "en": ""
+  "en": "The enemy cannot cross the ditch in the center. If you\\ncan attack from afar, one way is to use someone with\\nhigh Evade as bait and lure them to the middle, you see."
  },
  {
   "id": "ft0200.93",
   "box": "clear",
   "jp": "制圧",
-  "en": ""
+  "en": "Seize"
  }
 ]

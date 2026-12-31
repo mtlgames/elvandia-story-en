@@ -4,97 +4,97 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「計画がばれたのか…。\\n瞬く間に城をケラソス軍が囲んでしまった…」",
-  "en": ""
+  "en": "Has our plan been found out…? The Kerasos army\\nsurrounded the castle in the blink of an eye…"
  },
  {
   "id": "fh1400.46",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイたちは大丈夫かしら…」",
-  "en": ""
+  "en": "I wonder if Ashley and the others are all right…"
  },
  {
   "id": "fh1400.54",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「もう失敗は許されないぞ」",
-  "en": ""
+  "en": "You will not be permitted another failure."
  },
  {
   "id": "fh1400.56",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「重々承知しております…\\nロイシュナーは奪われましたが、\\n奴らは袋のねずみ、一網打尽にしてみせます」",
-  "en": ""
+  "en": "I am well aware of that… They have taken Leuschner from us,\\nbut they are rats in a trap. I will catch every last one of them."
  },
  {
   "id": "fh1400.58",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ケラソスを制した暁には、行方知れずの兄の\\n捜索網を全土に広げることを\\nマグダフ様に進言してやろう…」",
-  "en": ""
+  "en": "Once Kerasos is ours, I shall advise Magdaf-sama to widen the\\nsearch for your missing brother to the whole of the land…"
  },
  {
   "id": "fh1400.60",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "You have my thanks."
  },
  {
   "id": "fh1400.62",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「その代わり、\\nカストールの小僧のとどめを刺すのだ！」",
-  "en": ""
+  "en": "In return, you will finish off that brat from Kastol!"
  },
  {
   "id": "fh1400.64",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ハッ！！」",
-  "en": ""
+  "en": "Yes, sir!!"
  },
  {
   "id": "fh1400.70",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ドーラ率いる軍勢に囲まれてしまった…」",
-  "en": ""
+  "en": "Dora’s forces have us surrounded…"
  },
  {
   "id": "fh1400.72",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「クソッ、こっちはロイシュナー公を\\n抱えているから身動きが取れないぜ」",
-  "en": ""
+  "en": "Damn it! We’ve got King Leuschner to\\nlook after, so we can’t make a move!"
  },
  {
   "id": "fh1400.74",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「やばい、ドーラがこちらに気付いたぞ！！」",
-  "en": ""
+  "en": "Not good. Dora has noticed us!!"
  },
  {
   "id": "fh1400.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここはなんとしてもしのぎきるんだ！！」",
-  "en": ""
+  "en": "We have to hold out here, no matter what!!"
  },
  {
   "id": "fh1400.80",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ノコノコと出てきたな、一挙に攻めろッ！」",
-  "en": ""
+  "en": "So you come strolling right out to us. All units, attack at once!"
  },
  {
   "id": "fh1400.84",
   "box": "msg",
   "speaker": "サックス",
   "jp": "何としてでも\\n城外の仲間と合流してください！\\nこのまま囲まれていては危険です",
-  "en": ""
+  "en": "Please join up with our friends outside the castle, whatever\\nit takes! It is dangerous to remain surrounded like this."
  }
 ]

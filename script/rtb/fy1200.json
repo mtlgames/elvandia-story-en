@@ -4,158 +4,158 @@
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ここが牢です」",
-  "en": ""
+  "en": "These are the cells."
  },
  {
   "id": "fy1200.45",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「結構広いな、\\nルシッドはどこに捕らえられているんだ？」",
-  "en": ""
+  "en": "Pretty big place. Where are they keepin’ Lucid?"
  },
  {
   "id": "fy1200.49",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「お前たち、何者だ？」",
-  "en": ""
+  "en": "Who are you people?"
  },
  {
   "id": "fy1200.51",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「しまった、バレたか！！」",
-  "en": ""
+  "en": "Damn, they’re onto us!!"
  },
  {
   "id": "fy1200.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こうなったら、力ずくで、\\nルシッドさんを助けるしかない、行くぞ！」",
-  "en": ""
+  "en": "Now we’ll have to rescue Lucid-san by force. Let’s go!"
  },
  {
   "id": "fy1200.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッド、助けにきたぞ！」",
-  "en": ""
+  "en": "Lucid, we’re here to get you out!"
  },
  {
   "id": "fy1200.61",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「スタンリー、スタンリーじゃないか！\\nどうしておまえがここに！」",
-  "en": ""
+  "en": "Stanley? Stanley, it’s you! What are you doing here!"
  },
  {
   "id": "fy1200.63",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「説明している暇はない！\\n早くここを出るんだ！」",
-  "en": ""
+  "en": "No time to explain! We gotta get outta here, quick!"
  },
  {
   "id": "fy1200.64",
   "box": "banner",
   "jp": "ルシッドが仲間になりました",
-  "en": ""
+  "en": "Lucid joined your party!"
  },
  {
   "id": "fy1200.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その娘さんを放せ！！」",
-  "en": ""
+  "en": "Let that girl go!!"
  },
  {
   "id": "fy1200.70",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ムム、おまえたちは\\nもしやカストールの反乱軍か、\\nおもしろい、放して欲しいなら力ずくで来い！」",
-  "en": ""
+  "en": "Hmm, could you be those rebels from Kastol? How\\namusing. If you want her released, come and make me!"
  },
  {
   "id": "fy1200.72",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「クソッ、不意をつかれ、\\n戦力を分散していたのがまずかったようだ…\\nここはひとまず…」",
-  "en": ""
+  "en": "Dammit! They caught me off guard, and splitting up my\\nforces was a mistake… I’d better pull back for now…"
  },
  {
   "id": "fy1200.76",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「クソッ、逃げられてしまったか…」",
-  "en": ""
+  "en": "Damn it, he got away…"
  },
  {
   "id": "fy1200.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッド、助けにきたぞ！」",
-  "en": ""
+  "en": "Lucid, we’re here to get you out!"
  },
  {
   "id": "fy1200.82",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「スタンリー、スタンリーじゃないか！\\nどうしておまえがここに！」",
-  "en": ""
+  "en": "Stanley? Stanley, it’s you! What are you doing here!"
  },
  {
   "id": "fy1200.83",
   "box": "banner",
   "jp": "ルシッドが仲間になりました",
-  "en": ""
+  "en": "Lucid joined your party!"
  },
  {
   "id": "fy1200.85",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ありがとうございます。\\nおかげで助かりました」",
-  "en": ""
+  "en": "Thank you. You saved my life."
  },
  {
   "id": "fy1200.87",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「しかし、まだ多くの仲間がゲネス軍に\\n囚われの身となっています。\\n彼らを助け出さねば…」",
-  "en": ""
+  "en": "But the Genes army still holds many of my\\ncomrades prisoner. I have to get them out…"
  },
  {
   "id": "fy1200.89",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「我々が捜している男も\\nそこに捕らえられているらしいです」",
-  "en": ""
+  "en": "It seems the man we are looking for is being held there as well."
  },
  {
   "id": "fy1200.91",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「みんなはどこに？」",
-  "en": ""
+  "en": "Where is everyone?"
  },
  {
   "id": "fy1200.93",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「郊外にある大きな鍾乳洞にいるはずです。\\nゲネス軍が\\nそこを政治犯の収容所としているので…」",
-  "en": ""
+  "en": "They should be in a big limestone cave outside the city. The\\nGenes army uses it as a prison camp for political prisoners…"
  },
  {
   "id": "fy1200.95",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「郊外の鍾乳洞か…。よしすぐに進撃だ！」",
-  "en": ""
+  "en": "The limestone cave outside the city… All right, we march at once!"
  },
  {
   "id": "fy1200.99",
   "box": "msg",
   "speaker": "サックス",
   "jp": "暗いですね\\nこの牢獄のどれかにルシッドが…\\n鍵開けの準備をしっかりしていきましょう！",
-  "en": ""
+  "en": "It is dark in here. Lucid must be in one of these cells…\\nLet us make sure we are well prepared to open locks!"
  }
 ]

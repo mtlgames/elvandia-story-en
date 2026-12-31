@@ -3,398 +3,398 @@
   "id": "WH0011.30",
   "box": "title",
   "jp": "カイの理由",
-  "en": ""
+  "en": "Kai’s Reason"
  },
  {
   "id": "WH0011.39",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「フフフ！おじいちゃん、\\nいつまでそうやって頑張っているつもり？」",
-  "en": ""
+  "en": "Heh heh heh! How long d’you plan\\non holding out like that, Gramps?"
  },
  {
   "id": "WH0011.41",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「この辺じゃ、\\n泣く子も黙る女盗賊のリギア様って\\nちょっとは有名なんだけどね…」",
-  "en": ""
+  "en": "I’m Ligia-sama, the lady bandit who scares crying babies\\nquiet. I’m a bit of a name in these parts, you know…"
  },
  {
   "id": "WH0011.43",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「おまえが、あ、あのリギアだったのか…」",
-  "en": ""
+  "en": "S-So you are that Ligia…"
  },
  {
   "id": "WH0011.45",
   "box": "msg",
   "speaker": "旅人子供",
   "jp": "「お母さん！怖いよ－！」",
-  "en": ""
+  "en": "Mommy! I’m scared!"
  },
  {
   "id": "WH0011.47",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「みんな、わしの後ろに、後ろに回るんじゃ！」",
-  "en": ""
+  "en": "Everyone, get behind me! Behind me, quickly!"
  },
  {
   "id": "WH0011.49",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「そろそろ終わりにしましょうよ。\\nあたいも暇じゃないから」",
-  "en": ""
+  "en": "Let’s wrap this up soon, shall we? I ain’t got all day."
  },
  {
   "id": "WH0011.51",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「わし等は\\n何も持っていないと言っているじゃろう。\\n何故こんなひどい事をなさるんじゃ？」",
-  "en": ""
+  "en": "I keep telling you, we have nothing on\\nus. Why must you do such cruel things?"
  },
  {
   "id": "WH0011.53",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「命まで取ろうと思っちゃいないさ。\\nあたいたちは遊ぶ金が欲しいだけさね」",
-  "en": ""
+  "en": "We’re not out to take your lives, sweetie. All we\\nwant is a bit of money to have some fun with."
  },
  {
   "id": "WH0011.55",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「くーっ。みんな、面倒だからやっちまいな！！」",
-  "en": ""
+  "en": "Argh! This is too much bother. Do ’em in, boys!!"
  },
  {
   "id": "WH0011.57",
   "box": "msg",
   "speaker": "旅人子供",
   "jp": "「いやー！お母さん！！」",
-  "en": ""
+  "en": "Nooo! Mommy!!"
  },
  {
   "id": "WH0011.59",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「天罰が下りますぞ！」",
-  "en": ""
+  "en": "The heavens will punish you for this!"
  },
  {
   "id": "WH0011.84",
   "box": "msg",
   "speaker": "テス",
   "jp": "「泣かないで！もう大丈夫よ。\\nお姉さんが傷を治してあげるから」",
-  "en": ""
+  "en": "Don’t cry! It’s all right now. I’ll make your cuts all better."
  },
  {
   "id": "WH0011.86",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「えらい目に遭われましたな、ご老人」",
-  "en": ""
+  "en": "You’ve had a dreadful time of it, good sir."
  },
  {
   "id": "WH0011.88",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「おかげさまで助かりました。\\nなんとお礼を申し上げて良いやら‥‥」",
-  "en": ""
+  "en": "You have saved us all. I hardly know how to thank you…"
  },
  {
   "id": "WH0011.90",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「見れば、女子供ばかりの旅。\\nなのに何故このような険しい道を\\n選ばれたのじゃ？」",
-  "en": ""
+  "en": "I see that you are traveling with only women and\\nchildren. Why choose a road as harsh as this, then?"
  },
  {
   "id": "WH0011.92",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「私どもはゲネスの村から\\n逃げてまいったのでございます。\\nあの国は我らが住める国ではございません」",
-  "en": ""
+  "en": "We have fled here from a village in Genes. That\\ncountry is no place where the likes of us can live."
  },
  {
   "id": "WH0011.94",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「男どもはすべて奴隷に。\\n女子供は人買いに売られ、\\nそれはもう酷い有様です」",
-  "en": ""
+  "en": "All the men are made slaves. The women and children\\nare sold to slave traders. It is a dreadful state of affairs."
  },
  {
   "id": "WH0011.96",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「くそ！ゲネスめ！！」",
-  "en": ""
+  "en": "Damn it! Curse you, Genes!!"
  },
  {
   "id": "WH0011.98",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「それで他国に逃れようと、\\nこの道を進んだわけじゃな？」",
-  "en": ""
+  "en": "And so you took this road, hoping to escape to another country, eh?"
  },
  {
   "id": "WH0011.100",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「はい。そうでございます。\\nところで‥‥」",
-  "en": ""
+  "en": "Yes, that is so. By the way…"
  },
  {
   "id": "WH0011.102",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WH0011.104",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「おおっ！あなたは？\\nカイ様ではありませんか！！」",
-  "en": ""
+  "en": "Ohh! Can it be? Are you not Kai-sama!?"
  },
  {
   "id": "WH0011.106",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「タウンゼン！！　タウンゼンか！！！」",
-  "en": ""
+  "en": "Townsend!! Is it you, Townsend!!!"
  },
  {
   "id": "WH0011.108",
   "box": "msg",
   "speaker": "一同",
   "jp": "「？？」",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "WH0011.110",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「行方が分からなくなって…ああ…」",
-  "en": ""
+  "en": "We did not know what had become of you… Ohh…"
  },
  {
   "id": "WH0011.112",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「カイ、どういうことなの？」",
-  "en": ""
+  "en": "Kai, what’s going on?"
  },
  {
   "id": "WH0011.114",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そ、それは‥‥」",
-  "en": ""
+  "en": "W-Well, that is…"
  },
  {
   "id": "WH0011.116",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「カイ様。お辛いでしょう。\\n代わりに私がお話ししましょう」",
-  "en": ""
+  "en": "Kai-sama, this must be painful for\\nyou. Let me tell them in your place."
  },
  {
   "id": "WH0011.118",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「カイ様がこんなに口ごもる理由、\\nそれはカイ様が\\nあのマグダフの息子だからなのです」",
-  "en": ""
+  "en": "There is a reason why Kai-sama finds this so hard to\\nsay. You see, Kai-sama is the son of that very Magdaf."
  },
  {
   "id": "WH0011.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだって？！カイがマグダフの息子？」",
-  "en": ""
+  "en": "What!? Kai is Magdaf’s son?"
  },
  {
   "id": "WH0011.122",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「お前はゲネスの手先だったのか？！」",
-  "en": ""
+  "en": "You’ve been workin’ for Genes all along!?"
  },
  {
   "id": "WH0011.124",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「待ちなさいよ、スタンリー。\\nカイがゲネスの手先だったら、\\n今まで一緒に居るわけがないじゃないの！」",
-  "en": ""
+  "en": "Now just wait, Stanley. If Kai were working for Genes,\\nthen why would he have stayed with us all this time!?"
  },
  {
   "id": "WH0011.126",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「それはそうだけど…」",
-  "en": ""
+  "en": "Well, yeah, that’s true, but…"
  },
  {
   "id": "WH0011.128",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「皆、落ち着け。まずはご老人の話を聞こう」",
-  "en": ""
+  "en": "Calm down, all of you. First, let us hear\\nwhat the old gentleman has to say."
  },
  {
   "id": "WH0011.130",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「カイ様は確かにマグダフの息子です。\\nですが、カイ様は非常に苦しみ、\\nそして陰で私達を救ってくれていたのです」",
-  "en": ""
+  "en": "Kai-sama is indeed Magdaf’s son. But it caused him great\\nsuffering, and in secret he was helping to save us."
  },
  {
   "id": "WH0011.132",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「私たちが暮らしていた村に\\nゲネスが侵略してきたことはもうお話ししました」",
-  "en": ""
+  "en": "I have already told you how Genes\\ninvaded the village where we lived."
  },
  {
   "id": "WH0011.134",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「その時、ゲネスの手から私たちを\\n逃がしてくれたのがカイ様なのです」",
-  "en": ""
+  "en": "It was Kai-sama who helped us to\\nescape from the hands of Genes then."
  },
  {
   "id": "WH0011.136",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「そして、その罪でカイ様は、\\n実の父であるマグダフに酷い仕打ちを受け、\\nゲネスから出奔したのです」",
-  "en": ""
+  "en": "And for that crime, Kai-sama was treated cruelly\\nby Magdaf, his own father, and he fled from Genes."
  },
  {
   "id": "WH0011.138",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そんな立場の人間が\\n良く抜け出られたもんだ」",
-  "en": ""
+  "en": "It’s a wonder that someone in his position managed to get away."
  },
  {
   "id": "WH0011.140",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「ありがとうタウンゼン…。\\nそれからのことは私から話しましょう」",
-  "en": ""
+  "en": "Thank you, Townsend… Let me tell the rest myself."
  },
  {
   "id": "WH0011.142",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「父は、ギアランの杖を使い、世界を自らの手で\\n治めようと願ったのです。\\nゲネスはその道具にすぎません」",
-  "en": ""
+  "en": "My father wished to use the Staff of Gialan to rule the world\\nwith his own hands. Genes is nothing more than his tool."
  },
  {
   "id": "WH0011.144",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「あれほどエルパランス様に\\n認められた父ですが、ギアランの杖を\\n手に入れてから、人が変わってしまいました」",
-  "en": ""
+  "en": "Even Elparance-sama thought so highly of my father. But\\nonce he had the Staff of Gialan, he became a different person."
  },
  {
   "id": "WH0011.146",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「私は父の野望を危惧し、\\nそれを止めるために修道院で\\n修行に入りました‥‥」",
-  "en": ""
+  "en": "I feared my father’s ambition, so I entered\\na convent to train, in order to stop him…"
  },
  {
   "id": "WH0011.148",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「でも、父は私の成長など待つわけがない。\\n意を決した私は修道院を飛び出しました」",
-  "en": ""
+  "en": "But my father would never wait for me to grow strong.\\nI made up my mind and ran away from the convent."
  },
  {
   "id": "WH0011.150",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「その際、父の元から、\\nグラセウムのありかが書かれているという\\n古文書を持ち出し」",
-  "en": ""
+  "en": "When I did, I took from my father an ancient\\ntext that was said to tell where the Glaesum is…"
  },
  {
   "id": "WH0011.152",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「父に対抗しうる人たちを\\n探すべく放浪の旅に出たのです」",
-  "en": ""
+  "en": "And I set out to wander the land, in search\\nof people who could stand against him."
  },
  {
   "id": "WH0011.154",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その旅の途中で、\\n俺たちに出会ったという訳か…」",
-  "en": ""
+  "en": "And on the way, you ran into us…"
  },
  {
   "id": "WH0011.156",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「その通りです…」",
-  "en": ""
+  "en": "That is right…"
  },
  {
   "id": "WH0011.158",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「私は、みなさんと出会えて本当に良かったと\\n思っています。\\nまだまだ道は険しいのですけれど‥‥」",
-  "en": ""
+  "en": "I am truly glad that I met all of you. Even\\nthough the road ahead of us is still a hard one…"
  },
  {
   "id": "WH0011.160",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これでカイのことも分かったし、\\n私たちの進む道はただひとつだ」",
-  "en": ""
+  "en": "Now we know about Kai, too. And\\nthere’s only one road for us to take."
  },
  {
   "id": "WH0011.162",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ところでご老人。これからいかがいたす？\\nわしらはカストールまで行くゆえ、\\nお送りしようか？」",
-  "en": ""
+  "en": "By the way, good sir, what will you do now? We are\\non our way to Kastol. Shall we see you there safely?"
  },
  {
   "id": "WH0011.164",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ありがとうございます。ついでと言っては\\n何ですが、カストールに着いた後、\\n私もお仲間に加えていただけませんか？」",
-  "en": ""
+  "en": "You are most kind. And, if it is not too much to ask, once we have\\nreached Kastol, might I be allowed to join your company as well?"
  },
  {
   "id": "WH0011.166",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「なんと！\\nそのご老体で\\nわしらの仲間になると申されるか？」",
-  "en": ""
+  "en": "Good heavens! You mean to join us, at your age?"
  },
  {
   "id": "WH0011.168",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「カストールに着けばこの者たちは大丈夫です。\\n少しでもカイ様やみなさまのお役に立てればと\\n思いまして」",
-  "en": ""
+  "en": "Once we reach Kastol, these people will be safe. I only\\nwish to be of some small use to Kai-sama and to all of you."
  },
  {
   "id": "WH0011.170",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「分かりました。タウンゼンさん、\\n一緒に参りましょう」",
-  "en": ""
+  "en": "I understand. Townsend-san, please come with us."
  },
  {
   "id": "WH0011.172",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much."
  }
 ]

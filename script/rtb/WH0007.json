@@ -3,467 +3,467 @@
   "id": "WH0007.24",
   "box": "banner",
   "jp": "シャルルが死亡しました\\nランバントが死亡しました\\nヴァルモンが死亡しました",
-  "en": ""
+  "en": "Charles has died.\\nLambant has died.\\nValmont has died."
  },
  {
   "id": "WH0007.25",
   "box": "title",
   "jp": "エルパランス",
-  "en": ""
+  "en": "Elparance"
  },
  {
   "id": "WH0007.44",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「あの山がエルパランス様がいらっしゃる\\nアポイナ山です。みなさん、あと少しです」",
-  "en": ""
+  "en": "That mountain is Mount Apoina, where\\nElparance-sama lives. Just a little farther, everyone."
  },
  {
   "id": "WH0007.46",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WH0007.48",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「私たちはどうやら\\nエルパランス様の結界に入り込んだようです。\\n皆さん、気をつけてください！！」",
-  "en": ""
+  "en": "It seems we have stepped inside Elparance-sama’s\\nbarrier. Please be careful, everyone!!"
  },
  {
   "id": "WH0007.50",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何を気をつけろって言うんだ。\\n大賢者とやらは俺たちの味方じゃないのかよ！」",
-  "en": ""
+  "en": "Careful of what? I thought this Great\\nSage was supposed to be on our side!"
  },
  {
   "id": "WH0007.52",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「エルパランス様は俗世を絶ったお方です。\\n何者をも近づけないようになさっているのです」",
-  "en": ""
+  "en": "Elparance-sama has turned his back on the\\nworld. He lets no one at all come near him."
  },
  {
   "id": "WH0007.54",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「汝らに告げる。\\nすみやかにこの地から立ち去れ！！」",
-  "en": ""
+  "en": "Hear me, all of you. Leave this place at once!!"
  },
  {
   "id": "WH0007.56",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ！！」",
-  "en": ""
+  "en": "Ashley!!"
  },
  {
   "id": "WH0007.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫」",
-  "en": ""
+  "en": "I’m all right."
  },
  {
   "id": "WH0007.60",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「おいおい、\\nずいぶん手荒い歓迎じゃねぇか！」",
-  "en": ""
+  "en": "Hey, hey, that’s one rough welcome!"
  },
  {
   "id": "WH0007.62",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「いや、これは歓迎などではない。\\nあの騎士団は我々を先には進めぬつもりだ」",
-  "en": ""
+  "en": "No, this is no welcome. Those knights\\ndo not intend to let us go any farther."
  },
  {
   "id": "WH0007.82",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「昇天の呪文か？\\n今の世でその呪文を知っているそなたたちは\\n何者じゃ？」",
-  "en": ""
+  "en": "A spell of ascension? Who are you, that you\\nshould know such a spell in this day and age?"
  },
  {
   "id": "WH0007.84",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「アシュレイと申します。\\n祖国カストールをゲネスの侵攻から\\n守らんとする者です」",
-  "en": ""
+  "en": "My name is Ashley. I am one who seeks to defend\\nhis homeland, Kastol, from the Genes invasion."
  },
  {
   "id": "WH0007.86",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「大賢者エルパランスよ。この者は\\nシャルルの双子の弟君でございます。\\nなにとぞお話をお聞き届けくだされ！」",
-  "en": ""
+  "en": "Great Sage Elparance, this young man is the younger twin\\nbrother of Charles. I beg you, hear what he has to say!"
  },
  {
   "id": "WH0007.88",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「エルパランス様！\\n私がこの人たちを案内したのです。\\nあのマグダフの野望を食い止めるために！！」",
-  "en": ""
+  "en": "Elparance-sama! It was I who led these people\\nhere. We have to stop Magdaf’s ambitions!!"
  },
  {
   "id": "WH0007.90",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「むっ？！そなたは！！」",
-  "en": ""
+  "en": "Hm!? You are…!!"
  },
  {
   "id": "WH0007.92",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WH0007.94",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「なるほど…。\\nエルヴァンディアの後継者が\\nとうとう立ち上がったか‥‥」",
-  "en": ""
+  "en": "I see… So the heir of Elvandia has risen at last…"
  },
  {
   "id": "WH0007.96",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「お願い致します！エルパランス様。\\nどうか、私たちにお力をお貸しください！」",
-  "en": ""
+  "en": "I beg you, Elparance-sama. Please, lend us your strength!"
  },
  {
   "id": "WH0007.98",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「よかろう、\\nゲネスを操っているのは紛れもなくマグダフ…」",
-  "en": ""
+  "en": "Very well. The one who pulls the strings\\nof Genes is Magdaf, beyond any doubt…"
  },
  {
   "id": "WH0007.100",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そして、マグダフをこの世界で\\n最も良く知る人間はこのわしだ！」",
-  "en": ""
+  "en": "And of all the people in this world, it is I who know Magdaf best!"
  },
  {
   "id": "WH0007.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WH0007.104",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「なぜなら…」",
-  "en": ""
+  "en": "For you see…"
  },
  {
   "id": "WH0007.106",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフはワシの一番の弟子だからだ！！」",
-  "en": ""
+  "en": "Magdaf was my foremost pupil!!"
  },
  {
   "id": "WH0007.108",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「？！！」",
-  "en": ""
+  "en": "!?!"
  },
  {
   "id": "WH0007.110",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフは、かつてわしの元で\\n魔法を極めるべく、修行をしておった」",
-  "en": ""
+  "en": "Magdaf once trained under me, seeking to master the art of magic."
  },
  {
   "id": "WH0007.112",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「最も優秀な弟子であった。\\nわしの後を継ぐべき男だと考えておった」",
-  "en": ""
+  "en": "He was the most gifted pupil I ever had. I believed\\nhim to be the man who would succeed me."
  },
  {
   "id": "WH0007.114",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかし、\\nあることがきっかけでわしの元を去った‥‥」",
-  "en": ""
+  "en": "But then something happened, and he left my side…"
  },
  {
   "id": "WH0007.116",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかも、あろう事か、\\nギアランの杖を持ち出したのじゃ」",
-  "en": ""
+  "en": "What is more, he dared to take the Staff of Gialan with him."
  },
  {
   "id": "WH0007.118",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ギアランの杖？」",
-  "en": ""
+  "en": "The Staff of Gialan?"
  },
  {
   "id": "WH0007.120",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「この世を治める２つの神の一つ、\\n黒い神ギアランの心臓の一部をはめ込んだ杖だ」",
-  "en": ""
+  "en": "A staff set with a piece of the heart of Gialan, the\\nblack god, one of the two gods who rule this world."
  },
  {
   "id": "WH0007.122",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖は、我が力の数百倍にも及び、\\n天地を揺るがし、\\n数万の軍勢にも匹敵するという代物‥‥」",
-  "en": ""
+  "en": "The Staff of Gialan holds many hundreds of times\\nmy own power. It can shake heaven and earth,\\nand is a match for an army of tens of thousands…"
  },
  {
   "id": "WH0007.124",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「古より戦が起こるたび、\\n時の権力者の手から手へこの杖が渡り歩き、\\n幾多の戦乱が起こった原因とも言われている」",
-  "en": ""
+  "en": "Since ancient times, whenever war broke out, it has\\npassed from one ruler’s hand to the next. Many a\\nwar is said to have been fought because of it."
  },
  {
   "id": "WH0007.126",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかし、杖の力は、\\n歳月を経るごとに徐々にではあるが\\n弱くなっていく」",
-  "en": ""
+  "en": "Yet the power of the staff fades with\\nthe passing years, little by little."
  },
  {
   "id": "WH0007.128",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「だが、杖を手にしたのが、\\n大魔術師マグダフとあらば、話は別じゃ」",
-  "en": ""
+  "en": "But when the one who holds it is the great\\nsorcerer Magdaf, that is another matter."
  },
  {
   "id": "WH0007.130",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「奴の力とギアランの杖の力が合わされば、\\n国ひとつくらい簡単に奪い取ることができる」",
-  "en": ""
+  "en": "With his power and that of the Staff of Gialan\\ncombined, he could seize a whole country with ease."
  },
  {
   "id": "WH0007.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そ、そんな力を…。\\nマグダフは…」",
-  "en": ""
+  "en": "M-Magdaf has that kind of power…?"
  },
  {
   "id": "WH0007.134",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ゲネスを止めるには‥‥\\nいえ、マグダフを止めるには\\nどうすれば良いのですか？」",
-  "en": ""
+  "en": "Then how can we stop Genes… no, how can we stop Magdaf?"
  },
  {
   "id": "WH0007.136",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「この世界を作り出した神は、\\n黒い神ギアランとともに\\n白い神グウィンがいた」",
-  "en": ""
+  "en": "Along with Gialan, the black god, there was another\\nwho made this world: Gwyn, the white god."
  },
  {
   "id": "WH0007.138",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「グウィンもまた、ギアランとの争いで、\\n肉体が粉々になり、\\nそのグラセウムが世界各地に飛び散った」",
-  "en": ""
+  "en": "In the struggle with Gialan, the body of Gwyn was shattered\\nas well, and its Glaesum was scattered all over the world."
  },
  {
   "id": "WH0007.140",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そのうちの一つ、\\n心臓の一部分がギアランの杖となったのじゃ…」",
-  "en": ""
+  "en": "It was one such fragment, a piece of the\\nheart, that became the Staff of Gialan…"
  },
  {
   "id": "WH0007.142",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖の力は強大、残念ながら、\\nその力を打ち負かす程の力を持つ、グウィンの肉体、\\n光のグラセウムは見つかっておらぬ」",
-  "en": ""
+  "en": "The Staff of Gialan is immensely powerful. Alas,\\nno Light Glaesum, no part of the body of Gwyn,\\nhas been found with the might to overcome it."
  },
  {
   "id": "WH0007.144",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「では、ギアランの杖には勝てないのですか？」",
-  "en": ""
+  "en": "Then we can’t win against the Staff of Gialan?"
  },
  {
   "id": "WH0007.146",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「いや、方法はある…」",
-  "en": ""
+  "en": "No, there is a way…"
  },
  {
   "id": "WH0007.148",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「グウィンの、光のグラセウムも、小さきものならば\\n幾つか見つかっている。それらを集め、\\n合成すれば、ギアランの杖に勝てるかもしれぬ」",
-  "en": ""
+  "en": "Some small pieces of Light Glaesum, the Glaesum\\nof Gwyn, have been found. Gather them and fuse\\nthem, and you may yet defeat the Staff of Gialan."
  },
  {
   "id": "WH0007.150",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「合成の魔法を使いこなせるのは、\\nこの世に二人のみ…」",
-  "en": ""
+  "en": "Only two people in this world can wield the magic of fusion…"
  },
  {
   "id": "WH0007.152",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシとマグダフだけじゃ…」",
-  "en": ""
+  "en": "Myself and Magdaf, no others…"
  },
  {
   "id": "WH0007.154",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「マグダフも！！」",
-  "en": ""
+  "en": "Magdaf can too!?"
  },
  {
   "id": "WH0007.156",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「おそらく、奴もグラセウムを集め、\\n力の増大を図るはずだ」",
-  "en": ""
+  "en": "No doubt he also means to gather Glaesum and increase his power."
  },
  {
   "id": "WH0007.158",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖を使いこなすマグダフだ、\\n闇のグラセウムを集めるに違いない…」",
-  "en": ""
+  "en": "Magdaf wields the Staff of Gialan. He is\\ncertain to be gathering Dark Glaesum…"
  },
  {
   "id": "WH0007.160",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「おまえたちは、光のグラセウムを集めることが\\n第１だが、それと併せて」",
-  "en": ""
+  "en": "Your first task is to gather Light Glaesum. But at the same time…"
  },
  {
   "id": "WH0007.162",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフに闇のグラセウムを\\n渡さないようにしなければならぬ」",
-  "en": ""
+  "en": "You must keep Dark Glaesum from falling into Magdaf’s hands."
  },
  {
   "id": "WH0007.164",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました…」",
-  "en": ""
+  "en": "I understand…"
  },
  {
   "id": "WH0007.166",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「お主等の力は、まだ到底マグダフには及ばん。\\nゆえにマグダフに\\nこれ以上力を与えてはならん」",
-  "en": ""
+  "en": "Your strength is still nowhere near a match for Magdaf.\\nThat is why he must not be allowed to gain any more power."
  },
  {
   "id": "WH0007.168",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「つまり、光のグラセウムを数多く探し、\\n己の力と成し」",
-  "en": ""
+  "en": "So we hunt down as much Light Glaesum\\nas we can and make its power ours…"
  },
  {
   "id": "WH0007.170",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「闇のグラセウムを探して、敵の力を削ぐ‥‥」",
-  "en": ""
+  "en": "And we find the Dark Glaesum, to\\nwhittle down the enemy’s power…"
  },
  {
   "id": "WH0007.172",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それが私たちの歩むべき道…」",
-  "en": ""
+  "en": "That is the path we must take…"
  },
  {
   "id": "WH0007.174",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そのグラセウムは、どこにあるんですか？」",
-  "en": ""
+  "en": "So this Glaesum, where do we find it?"
  },
  {
   "id": "WH0007.176",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「それはわしにも分からん。だが、\\nグラセウムを研究している者がいると聞く。\\nもしやその者なら‥‥」",
-  "en": ""
+  "en": "That even I do not know. But I hear there is someone\\nwho studies Glaesum. Perhaps that person could…"
  },
  {
   "id": "WH0007.178",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「私は祖国を放浪しながら、\\nその研究者の噂を耳にした事があります。\\nたしか、イーティアにいるとか‥‥」",
-  "en": ""
+  "en": "While I was wandering my homeland, I heard\\nrumors of that researcher. I believe he is in Etia…"
  },
  {
   "id": "WH0007.180",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアか‥‥\\n行ってみるしかないな…」",
-  "en": ""
+  "en": "Etia, huh… I guess we’ll just have to go and see…"
  },
  {
   "id": "WH0007.182",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「急ぐが良い。おぬし等に\\n残された時間はあまりにも少ない」",
-  "en": ""
+  "en": "Make haste. The time left to you is all too short."
  },
  {
   "id": "WH0007.184",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ではさらばだ、また会おう！！」",
-  "en": ""
+  "en": "Farewell, then. We shall meet again!!"
  },
  {
   "id": "WH0007.190",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「僕は‥‥僕は‥‥本当に、あの、\\n伝説の大賢者様の前にいるんだ！」",
-  "en": ""
+  "en": "I’m… I’m… I’m really standing in front of the Great\\nSage from the legends, Elparance-sama himself!"
  },
  {
   "id": "WH0007.192",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「大丈夫？フロロ。顔が真っ青よ」",
-  "en": ""
+  "en": "Are you all right, Frollo? You’re white as a sheet!"
  },
  {
   "id": "WH0007.194",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「さあ、イーティアへ行くぞ！」",
-  "en": ""
+  "en": "Come on, we’re off to Etia!"
  }
 ]

@@ -4,88 +4,88 @@
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「昔のよしみでデミアンにチャンスをやったが、\\n所詮はチンピラだったか…」",
-  "en": ""
+  "en": "I gave Demian a chance for old times’ sake,\\nbut he was only ever a punk, I guess…"
  },
  {
   "id": "fh1600.53",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「さあてと、これからチンピラと\\nゲネス最強といわれた四天王の違いを\\n見せてやるぜ！」",
-  "en": ""
+  "en": "Now then. Time to show ’em the difference between a punk\\nand the Four Heavenly Kings, the strongest in all Genes!"
  },
  {
   "id": "fh1600.63",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「テス、タウンゼン、急ぐのじゃ！\\nカイ、何を迷っておる。急ぐのじゃ！！」",
-  "en": ""
+  "en": "Tess, Townsend, hurry! Kai, what\\nare you dithering for? Make haste!!"
  },
  {
   "id": "fh1600.65",
   "box": "msg",
   "speaker": "テス",
   "jp": "「でもワイツ様、怪我人が！」",
-  "en": ""
+  "en": "But Weitz-sama, the wounded!"
  },
  {
   "id": "fh1600.67",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちは大丈夫だ。速く、速く！！」",
-  "en": ""
+  "en": "We’re all right. Go on, quick, quick!!"
  },
  {
   "id": "fh1600.69",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「くそ！どこまでもしつこいやつ等だ！！」",
-  "en": ""
+  "en": "Damn it! They just won’t give up!!"
  },
  {
   "id": "fh1600.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな、もう少しだ！頑張れ！！」",
-  "en": ""
+  "en": "Just a little further, everyone! Keep going!!"
  },
  {
   "id": "fh1600.77",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様ッ！！」",
-  "en": ""
+  "en": "Ashley-sama!!"
  },
  {
   "id": "fh1600.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「サックス！！」",
-  "en": ""
+  "en": "Sachs!!"
  },
  {
   "id": "fh1600.81",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「こちらが手薄です！さあ！」",
-  "en": ""
+  "en": "Their line is thin over here! Come, quickly!"
  },
  {
   "id": "fh1600.82",
   "box": "banner",
   "jp": "ドーラが仲間になりました",
-  "en": ""
+  "en": "Dora joined your party!"
  },
  {
   "id": "fh1600.86",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "四天王タイロン…\\n今ここで相手にするのは無謀と言うもの\\n退いて態勢を立て直すのじゃ！",
-  "en": ""
+  "en": "Tyrone of the Four Heavenly Kings… To take him on here\\nand now would be sheer recklessness. Fall back and regroup!"
  },
  {
   "id": "fh1600.89",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  }
 ]

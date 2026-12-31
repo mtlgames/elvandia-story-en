@@ -63,183 +63,183 @@
   "id": "fh2200.54",
   "box": "lose",
   "jp": "スタンリーの死亡",
-  "en": ""
+  "en": "Stanley is defeated"
  },
  {
   "id": "fh2200.55",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  },
  {
   "id": "fh2200.56",
   "box": "lose",
   "jp": "アシュレイの死亡",
-  "en": ""
+  "en": "Ashley is defeated"
  },
  {
   "id": "fh2200.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「くそ、坑道の中は意外と複雑だな…」",
-  "en": ""
+  "en": "Damn, these tunnels are more of a maze than I figured…"
  },
  {
   "id": "fh2200.66",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ゲネス兵はどっちへ行ったのかしら？」",
-  "en": ""
+  "en": "I wonder which way the Genes soldiers went…"
  },
  {
   "id": "fh2200.68",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「かかったな、カストールの小僧！！」",
-  "en": ""
+  "en": "Gotcha, you brat from Kastol!!"
  },
  {
   "id": "fh2200.70",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「本当はエルグランと共同で\\n取り掛かる作戦だったけど、\\nおまえらごとき、ボクだけでたくさんだ！」",
-  "en": ""
+  "en": "The plan was really for me and Elgran to do this together,\\nbut for the likes of you, I’m more than enough by myself!"
  },
  {
   "id": "fh2200.72",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ここで死んでもらう」",
-  "en": ""
+  "en": "You’re going to die right here."
  },
  {
   "id": "fh2200.74",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「かかれッ！」",
-  "en": ""
+  "en": "Get them!"
  },
  {
   "id": "fh2200.84",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「エルグラン！！\\n助けてくれよ！」",
-  "en": ""
+  "en": "Elgran!! Help me, please!"
  },
  {
   "id": "fh2200.86",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「いやだね。\\n命令に背いた罰だ！」",
-  "en": ""
+  "en": "No, thanks. That’s what you get for disobeying orders!"
  },
  {
   "id": "fh2200.88",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「そ、そんな…」",
-  "en": ""
+  "en": "N-No way…"
  },
  {
   "id": "fh2200.90",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「仲間割れか…。\\nゲネスも一枚岩ではないようだ」",
-  "en": ""
+  "en": "Falling out among themselves… It\\nseems even Genes is not of one mind."
  },
  {
   "id": "fh2200.92",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「機甲旅団が去ってくれてありがたかったぜ…」",
-  "en": ""
+  "en": "Sure am glad the Armored Brigade cleared off…"
  },
  {
   "id": "fh2200.94",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「何か怪しい気もするんだが…」",
-  "en": ""
+  "en": "Something about it feels suspicious, though…"
  },
  {
   "id": "fh2200.96",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「甘いな、\\nオレがそう簡単に見逃すと思うか！」",
-  "en": ""
+  "en": "Too easy. You think I’d let you go just like that!?"
  },
  {
   "id": "fh2200.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルグラン！！」",
-  "en": ""
+  "en": "Elgran!!"
  },
  {
   "id": "fh2200.100",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「爆薬を仕掛けておいた、\\nもうすぐこの坑道はつぶれる！！」",
-  "en": ""
+  "en": "I’ve planted explosives. These tunnels\\ncome down any moment now!!"
  },
  {
   "id": "fh2200.102",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「それまでに脱出できるかな？」",
-  "en": ""
+  "en": "Can you get out before then, I wonder?"
  },
  {
   "id": "fh2200.104",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「後はおまえたちの運次第だ！！\\nハッハッハッ！！」",
-  "en": ""
+  "en": "The rest is up to your luck!! Ha ha ha!!"
  },
  {
   "id": "fh2200.106",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ど、どうする？」",
-  "en": ""
+  "en": "Wh-What do we do?"
  },
  {
   "id": "fh2200.108",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「モタモタしているうちに、全滅するぞ！」",
-  "en": ""
+  "en": "If we keep dithering, we’ll all be killed!"
  },
  {
   "id": "fh2200.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私に続けッ！」",
-  "en": ""
+  "en": "Follow me!"
  },
  {
   "id": "fh2200.114",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵は魔術師と重騎士の混成部隊です\\nさすが四天王、隙の無い布陣ですね\\nですがアシュレイ様は休んでいてください",
-  "en": ""
+  "en": "The enemy is a mixed force of mages and heavy knights.\\nA flawless formation, as one expects of the Four\\nHeavenly Kings. But please, Ashley-sama, you must rest."
  },
  {
   "id": "fh2200.118",
   "box": "banner",
   "jp": "規定ターン数を\\nオーバーしました",
-  "en": ""
+  "en": "You have exceeded the turn limit."
  },
  {
   "id": "fh2200.119",
   "box": "banner",
   "jp": "残り",
-  "en": ""
+  "en": "Remaining:"
  },
  {
   "id": "fh2200.120",
   "box": "banner",
   "jp": "ターン",
-  "en": ""
+  "en": "turn(s)"
  }
 ]

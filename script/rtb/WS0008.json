@@ -3,502 +3,502 @@
   "id": "WS0008.31",
   "box": "title",
   "jp": "グラセウムのありか",
-  "en": ""
+  "en": "Where the Glaesum Lies"
  },
  {
   "id": "WS0008.55",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「イーティアって結構栄えてんだな…。\\n意外だったよ」",
-  "en": ""
+  "en": "Etia’s doin’ pretty well for itself, huh… Didn’t expect that."
  },
  {
   "id": "WS0008.57",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「かつての都市国連合の一員だったとはいえ、\\n今はゲネスの支配下にあります。\\n注意してください」",
-  "en": ""
+  "en": "It was once a member of the league of city-states, but it\\nis now under the rule of Genes. Please be on your guard."
  },
  {
   "id": "WS0008.59",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ジェシカが戻ってきたよ」",
-  "en": ""
+  "en": "Jessica’s back!"
  },
  {
   "id": "WS0008.61",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ニコラスの住んでた家に行ってみたけど、\\n留守だったわ…」",
-  "en": ""
+  "en": "I went to the house where Nicholas\\nused to live, but nobody was home…"
  },
  {
   "id": "WS0008.63",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「近所の人の話だと、数日前にお城から、\\n役人がきて、\\nニコラスを連れていったっていうの…」",
-  "en": ""
+  "en": "The neighbors say some officials came from the\\ncastle a few days ago and took Nicholas away…"
  },
  {
   "id": "WS0008.65",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「なんか匂うな…」",
-  "en": ""
+  "en": "Somethin’ smells fishy…"
  },
  {
   "id": "WS0008.67",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「頼む、お願いだ、助けてくれッ！」",
-  "en": ""
+  "en": "Please, I’m begging you, help me!"
  },
  {
   "id": "WS0008.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうした、何かあったのか？」",
-  "en": ""
+  "en": "What is it? What happened?"
  },
  {
   "id": "WS0008.71",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ゲネスの憲兵に追われているんだ、\\nこのままでは捕まってしまう！！」",
-  "en": ""
+  "en": "The Genes military police are after\\nme. At this rate, they’ll catch me!!"
  },
  {
   "id": "WS0008.73",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッド、おまえ、ルシッドじゃないか！」",
-  "en": ""
+  "en": "Lucid? Hey, Lucid, it’s you!"
  },
  {
   "id": "WS0008.75",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「スタンリーか！！」",
-  "en": ""
+  "en": "Stanley!!"
  },
  {
   "id": "WS0008.77",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「この者は知り合いなの？」",
-  "en": ""
+  "en": "Is this man a friend of yours?"
  },
  {
   "id": "WS0008.79",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「オレの武術仲間だ。\\n決して怪しいものではない」",
-  "en": ""
+  "en": "He’s a buddy of mine, a fellow fighter.\\nNothin’ shady about him, I promise you."
  },
  {
   "id": "WS0008.81",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「憲兵がきます！！」",
-  "en": ""
+  "en": "The military police are coming!!"
  },
  {
   "id": "WS0008.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった、ここは私たちに任せろッ！」",
-  "en": ""
+  "en": "I understand. Leave this to us!"
  },
  {
   "id": "WS0008.85",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ありがとう。恩に着る」",
-  "en": ""
+  "en": "Thank you. I’m in your debt."
  },
  {
   "id": "WS0008.87",
   "box": "msg",
   "speaker": "テス",
   "jp": "「恥ずかしいでしょうけど、\\nこの法衣を着てください」",
-  "en": ""
+  "en": "I know it must be embarrassing, but please put on this habit."
  },
  {
   "id": "WS0008.95",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「おい、この辺りに怪しい奴はいなかったか？」",
-  "en": ""
+  "en": "Hey! Seen anyone suspicious around here?"
  },
  {
   "id": "WS0008.97",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「髪の長い奴だったら、この先の道を行ったぜ」",
-  "en": ""
+  "en": "If it’s a long-haired fella you want, he went down that road there."
  },
  {
   "id": "WS0008.99",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「そうか、追いかけるぞッ！！」",
-  "en": ""
+  "en": "Did he now? After him!!"
  },
  {
   "id": "WS0008.101",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「行っちまったぜ、もう大丈夫だ」",
-  "en": ""
+  "en": "They’re gone. You’re safe now."
  },
  {
   "id": "WS0008.103",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「本当にありがとう。\\nでも、スタンリーとこんな形で再会するなんて」",
-  "en": ""
+  "en": "Thank you, truly. Still, Stanley, I never\\nthought we’d meet again like this."
  },
  {
   "id": "WS0008.105",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「あっ、申し遅れました。\\n私はルシッドといい、元はこのイーティアに\\n仕えておりました」",
-  "en": ""
+  "en": "Ah, forgive me for not introducing myself. My\\nname is Lucid. I was formerly in the service of Etia."
  },
  {
   "id": "WS0008.107",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッドとは、エルヴァンディアの武術大会で\\n知り合ったんだ」",
-  "en": ""
+  "en": "Lucid and I met at the martial arts tournament in Elvandia."
  },
  {
   "id": "WS0008.109",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こっちは、カストールのアシュレイ」",
-  "en": ""
+  "en": "And this here’s Ashley of Kastol."
  },
  {
   "id": "WS0008.111",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「カ、カストールの！！\\nそうでしたか、それはご無礼いたしました」",
-  "en": ""
+  "en": "O-Of Kastol!! I had no idea. Please forgive my rudeness."
  },
  {
   "id": "WS0008.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「元ということは、今は仕えていないのか？」",
-  "en": ""
+  "en": "You said “formerly.” So you no longer serve here?"
  },
  {
   "id": "WS0008.115",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「はい、エルヴァンディアの首都・ルーメンが\\n陥落して数日後、イーティアにも\\nゲネス軍が攻め込んできました」",
-  "en": ""
+  "en": "That is correct. A few days after Lumen, the capital of\\nElvandia, had fallen, the Genes army invaded Etia as well."
  },
  {
   "id": "WS0008.117",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「瞬く間に占領され、ゲネスからやってきた\\n施政官・コランタンによって、\\n政事が動いています」",
-  "en": ""
+  "en": "We were occupied in the blink of an eye. Everything is\\nnow run by Corentin, the Governor sent here from Genes."
  },
  {
   "id": "WS0008.119",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「実は、その施政官・コランタンは、\\nとんでもない奴でした」",
-  "en": ""
+  "en": "And this Governor Corentin turned out to be an outrageous man."
  },
  {
   "id": "WS0008.121",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「領民にとんでもない重税をかけたのです。\\n仕えていた役人はみんな辞め、地下に潜り、\\nゲネスを倒すことにしたのです」",
-  "en": ""
+  "en": "He laid outrageously heavy taxes on the people.\\nThe officials who served here all resigned, went\\nunderground and resolved to defeat Genes."
  },
  {
   "id": "WS0008.123",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「でも、コランタンは我々の動きに気づき、\\nすぐに取り締りに乗り出し、\\n我々の仲間もほとんど捕まってしまったのです」",
-  "en": ""
+  "en": "But Corentin got wind of what we were doing and cracked\\ndown at once. Nearly all of our comrades have been captured."
  },
  {
   "id": "WS0008.125",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「お願いです。\\n私たちと一緒にコランタンを倒してください。\\n深夜、城の裏木戸のところでお待ちしています、では」",
-  "en": ""
+  "en": "I beg you, please help us defeat Corentin. I will be waiting at\\nthe back gate of the castle in the dead of night. Until then."
  },
  {
   "id": "WS0008.127",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「レジスタンスか…。\\nどうする？」",
-  "en": ""
+  "en": "The Resistance, huh… What do we do?"
  },
  {
   "id": "WS0008.129",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こちらが探しているニコラスも\\n城の中に居るというし、\\nルシッドと協力するしかないな…」",
-  "en": ""
+  "en": "Nicholas, the man we’re looking for, is supposed to be in\\nthe castle too. We have no choice but to work with Lucid…"
  },
  {
   "id": "WS0008.131",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッドは信頼に値する人物だ。\\n騙すようなことはない」",
-  "en": ""
+  "en": "Lucid’s a man you can trust. He’d never trick us."
  },
  {
   "id": "WS0008.133",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、深夜に忍び込むぞ」",
-  "en": ""
+  "en": "All right. We sneak in at dead of night."
  },
  {
   "id": "WS0008.140",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ここが城の裏木戸だが…」",
-  "en": ""
+  "en": "This is the castle’s back gate, but…"
  },
  {
   "id": "WS0008.142",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「本当に来てくれたんですね？」",
-  "en": ""
+  "en": "You really came!"
  },
  {
   "id": "WS0008.144",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアの人々も\\nエルヴァンディアの民であることには変わりはない」",
-  "en": ""
+  "en": "The people of Etia are people of Elvandia too. That hasn’t changed."
  },
  {
   "id": "WS0008.146",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その人たちが困っているのを\\n見捨てる訳にはいかないんだ」",
-  "en": ""
+  "en": "I can’t turn my back on them when they’re in trouble."
  },
  {
   "id": "WS0008.148",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ありがたい。\\nアシュレイ様にそういっていただけるとは…」",
-  "en": ""
+  "en": "I’m grateful. To hear you say that, Ashley-sama…"
  },
  {
   "id": "WS0008.150",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「先を急ごう、ニコラスの行方も心配だし…」",
-  "en": ""
+  "en": "Let’s get movin’. I’m worried about\\nwhere they’ve got Nicholas, too…"
  },
  {
   "id": "WS0008.151",
   "box": "banner",
   "jp": "ルシッドが仲間になりました",
-  "en": ""
+  "en": "Lucid joined your party!"
  },
  {
   "id": "WS0008.160",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「まだ、グラセウムのありかはわからないのか…」",
-  "en": ""
+  "en": "You still don’t know where the Glaesum is…?"
  },
  {
   "id": "WS0008.162",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「古文書の解読は、そう簡単ではないんです。\\n一行の文を解読するにも時間がかかるんです」",
-  "en": ""
+  "en": "Deciphering ancient writings isn’t that simple, you\\nsee. Even a single line of text takes time to work out."
  },
  {
   "id": "WS0008.164",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「つべこべ言うな、\\n城の中で作業をさせてもらえるのだから。\\nありがたいと思えッ！」",
-  "en": ""
+  "en": "Quit your griping! You’re being allowed to\\ndo your work inside the castle. Be grateful!"
  },
  {
   "id": "WS0008.166",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そ、そんな、こっちからは頼んでないのに…」",
-  "en": ""
+  "en": "B-But I never asked for that…"
  },
  {
   "id": "WS0008.168",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「これでグラセウムを手に入れれば、\\nゲーリング様の覚えもよくなり、\\nたちまちのうちに出世だわい」",
-  "en": ""
+  "en": "Once I’ve got my hands on the Glaesum, I’ll be in Gehring-sama’s\\ngood books, and I’ll shoot up the ranks in no time!"
  },
  {
   "id": "WS0008.170",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「し、しまったッ！」",
-  "en": ""
+  "en": "D-Damn it!"
  },
  {
   "id": "WS0008.172",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WS0008.174",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「誰かが防犯の仕掛けにひっかかったようだぞ、\\n明かりをつけろッ！」",
-  "en": ""
+  "en": "Looks like somebody’s tripped one of\\nour burglar traps. Light the lamps!"
  },
  {
   "id": "WS0008.188",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう、\\nこれでグラセウムのことはよく判りました」",
-  "en": ""
+  "en": "Thank you. Now I understand all about the Glaesum."
  },
  {
   "id": "WS0008.190",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「私も同行することをお許しいただき、\\n光栄です」",
-  "en": ""
+  "en": "I’m honored that you’re letting me travel with you."
  },
  {
   "id": "WS0008.192",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「それがイーティアや\\nエルヴァンディアのためになることなので、\\n尚更です」",
-  "en": ""
+  "en": "All the more so because it’s for the\\ngood of Etia and Elvandia, you see."
  },
  {
   "id": "WS0008.194",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おーい、待ってくれ」",
-  "en": ""
+  "en": "Heeey, wait for me!"
  },
  {
   "id": "WS0008.196",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッド！！」",
-  "en": ""
+  "en": "Lucid!!"
  },
  {
   "id": "WS0008.198",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おれも仲間に加えてくれ！」",
-  "en": ""
+  "en": "Let me join you too!"
  },
  {
   "id": "WS0008.200",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「でも、あんたは、イーティアを見守っていく役目が\\nあるだろう？」",
-  "en": ""
+  "en": "But ain’t it your job to watch over Etia?"
  },
  {
   "id": "WS0008.202",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「その役目はレジスタンスの仲間が\\n果たしてくれる。\\nそれより、オレにはもっと大切なものがある！」",
-  "en": ""
+  "en": "My friends in the Resistance will see to that.\\nThere’s something that matters more to me!"
  },
  {
   "id": "WS0008.204",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「？！」",
-  "en": ""
+  "en": "!?"
  },
  {
   "id": "WS0008.206",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「オレのピンチを助けてくれた仲間への友情さ」",
-  "en": ""
+  "en": "My friendship with the people who helped me out of a tight spot."
  },
  {
   "id": "WS0008.208",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そいつらが困難に立ち向かおうとしてるのを\\n黙って見過ごす訳にはいかない」",
-  "en": ""
+  "en": "They’re about to take on something\\ntough. I can’t just stand by and watch."
  },
  {
   "id": "WS0008.210",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ルシッドさん！！」",
-  "en": ""
+  "en": "Lucid-san!!"
  },
  {
   "id": "WS0008.212",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「剣はあまり得意ではないが、弓なら自信がある、\\nどうか仲間に加えてくれ！！」",
-  "en": ""
+  "en": "I’m not much of a swordsman, but I’d say I’m\\npretty good with a bow. Please, let me join you!!"
  },
  {
   "id": "WS0008.214",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。\\nこれからもよろしくお願いします！！」",
-  "en": ""
+  "en": "Very well. We’ll be glad to have you with us from here on!!"
  },
  {
   "id": "WS0008.216",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ありがとう！！」",
-  "en": ""
+  "en": "Thank you!!"
  },
  {
   "id": "WS0008.218",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、仲間も増えたことだし、\\n早くグラセウムを手に入れて、\\nマグダフを倒そうぜっ！」",
-  "en": ""
+  "en": "C’mon, we’ve got new friends with us, so let’s\\ngrab that Glaesum quick and take down Magdaf!"
  },
  {
   "id": "WS0008.220",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「まずは、イーティアの山間にある鍾乳洞へ\\n向かいましょう。\\n古文書に書かれている伝説の場所です」",
-  "en": ""
+  "en": "First, let’s head for the limestone cave in the mountains of\\nEtia. It’s the legendary place written of in the ancient texts."
  },
  {
   "id": "WS0008.222",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ここに行けば、\\n大きなグラセウムが必ずあるはずです！」",
-  "en": ""
+  "en": "If we go there, we’re sure to find a great Glaesum!"
  },
  {
   "id": "WS0008.224",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「伝説の場所か…」",
-  "en": ""
+  "en": "A legendary place, huh…"
  }
 ]

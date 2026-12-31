@@ -63,7 +63,8 @@ def width(line, group=""):
     line, icons = re.subn(r"@ [0-9a-z]", "", line)
     line, names = re.subn(r"%-?s", "", line)
     line = re.sub(r"%-?(\d*)s", lambda m: "0" * int(m[1]), line)
-    line = re.sub(r"%-?0?(\d*)d", lambda m: "0" * int(m[1] or 3), line).replace("%%", "%")
+    digits = 2 if group in RANK else 3  # a bare %d is a weapon's range there
+    line = re.sub(r"%-?0?(\d*)d", lambda m: "0" * int(m[1] or digits), line).replace("%%", "%")
     return font.width(font.encode(line), advances()) + icons * ICON + names * RANK.get(group, NAME)
 
 
@@ -84,7 +85,7 @@ def problems(items):
         if len(lines) > count:
             yield f"{e['id']}: {len(lines)} lines, the {of(e)[0].group} box takes {count}"
         for line in lines:
-            wide = width(line, of(e)[0].group)
+            wide = width(line.rstrip(" "), of(e)[0].group)  # a trailing blank only spaces what follows
             if wide > px:
                 yield f"{e['id']}: {wide} px, the {of(e)[0].group} box takes {px}: {line}"
             if len(font.encode(line)) > BYTES.get(of(e)[0].group, 999):

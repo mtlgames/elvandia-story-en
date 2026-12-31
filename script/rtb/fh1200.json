@@ -3,116 +3,116 @@
   "id": "fh1200.43",
   "box": "lose",
   "jp": "スタンリーの死亡",
-  "en": ""
+  "en": "Stanley is defeated"
  },
  {
   "id": "fh1200.44",
   "box": "lose",
   "jp": "アシュレイの死亡",
-  "en": ""
+  "en": "Ashley is defeated"
  },
  {
   "id": "fh1200.48",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「良いか、皆の者。\\n敵は我が軍を弱軍と油断しておる。\\nそこを突くのじゃ！」",
-  "en": ""
+  "en": "Listen well, everyone. The enemy takes us for a weak\\narmy and has let his guard down. That is where we strike!"
  },
  {
   "id": "fh1200.50",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私は敵から見えないように戦う。\\n頼むぞ、スタンリー！」",
-  "en": ""
+  "en": "I’ll fight where the enemy can’t see\\nme. I’m counting on you, Stanley!"
  },
  {
   "id": "fh1200.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「まかせとけ、目一杯敵をかき回してやるぜ！」",
-  "en": ""
+  "en": "Leave it to me! I’ll give ’em the\\nrunaround like you wouldn’t believe!"
  },
  {
   "id": "fh1200.54",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「敵は玉砕覚悟と見える。\\nそれならじわじわと痛めつけてやれ！」",
-  "en": ""
+  "en": "The enemy looks ready to fight to the death. In\\nthat case, make them suffer, nice and slowly!"
  },
  {
   "id": "fh1200.56",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「なんだ？！この強さは。\\n一地方国家の軍なのか？！」",
-  "en": ""
+  "en": "What!? Such strength! Is this really\\nthe army of some provincial state!?"
  },
  {
   "id": "fh1200.58",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「むっ！あそこにいるのは、\\n確かモルデンの小せがれ…。\\nことごとく我が軍を破った奴か…」",
-  "en": ""
+  "en": "Hm!? That one over there, if I’m not mistaken, is Morden’s\\nbrat… The one who has beaten our armies at every turn…"
  },
  {
   "id": "fh1200.60",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ぐぅ！小せがれがいると分かっていたなら、\\n戦い方も違っていたものを‥‥無念‥‥」",
-  "en": ""
+  "en": "Gugh! Had I known that the brat was here, I\\nwould have fought differently… Curse it all…"
  },
  {
   "id": "fh1200.70",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「やったぜ！ゲネスめ、思い知ったか！！」",
-  "en": ""
+  "en": "We did it! That’ll teach ya, Genes!!"
  },
  {
   "id": "fh1200.72",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「しかし強かったですね、アルガントは。\\nこれがゲネス本隊の力ですか？」",
-  "en": ""
+  "en": "That Argant sure was strong, though. Is\\nthat the power of the main Genes army?"
  },
  {
   "id": "fh1200.74",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「いや、ゲネスの本当の怖さはこれからです。\\n彼らには四天王と呼ばれる者たちがいる‥‥」",
-  "en": ""
+  "en": "No, the true terror of Genes is yet to come. They\\nhave those who are called the Four Heavenly Kings…"
  },
  {
   "id": "fh1200.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「四天王？」",
-  "en": ""
+  "en": "The Four Heavenly Kings?"
  },
  {
   "id": "fh1200.78",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「マグダフが最も信頼している４人の武将たちで、\\n彼らの力は凄まじいものです」",
-  "en": ""
+  "en": "They are the four generals whom Magdaf\\ntrusts the most, and their power is fearsome."
  },
  {
   "id": "fh1200.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「へっ！四天王だかなんだか知らねえが、\\n片っぱしからやっつけてやるぜ！」",
-  "en": ""
+  "en": "Hah! Four Heavenly Kings or whatever they\\nare, I’ll knock ’em down one after another!"
  },
  {
   "id": "fh1200.81",
   "box": "banner",
   "jp": "敗北条件が変更されました",
-  "en": ""
+  "en": "The defeat conditions have changed."
  },
  {
   "id": "fh1200.85",
   "box": "msg",
   "speaker": "サックス",
   "jp": "別働隊のスタンリーを信じましょう\\nアシュレイ様は、隙を突いて側面へ！",
-  "en": ""
+  "en": "Let us trust in Stanley and his detachment! Ashley-sama,\\nplease find an opening and strike their flank!"
  }
 ]

@@ -4,152 +4,152 @@
   "box": "msg",
   "speaker": "リギア",
   "jp": "「さあ、\\nみんなこの村の食料も残らずいただいていくよ」",
-  "en": ""
+  "en": "All right, girls, we’re havin’ every\\nlast scrap of food in this village, too!"
  },
  {
   "id": "fs1600.54",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「な、なんだ、夜盗の親玉は女か！」",
-  "en": ""
+  "en": "Wh-What the… The boss of the raiders is a woman!?"
  },
  {
   "id": "fs1600.56",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「なんだって！！　女じゃいけないのかい！\\n男なんて役立たずさ！　みんな行くよ」",
-  "en": ""
+  "en": "What was that!? And what’s wrong with a woman,\\neh!? Men are good for nothin’! Come on, girls, let’s go!"
  },
  {
   "id": "fs1600.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうして女だけで盗賊なんて…」",
-  "en": ""
+  "en": "Why would a band of women turn to robbery, all on their own…?"
  },
  {
   "id": "fs1600.64",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「あたいらの仲間は、この戦争で、\\n夫や恋人をとられてしまったもんばかりさ…」",
-  "en": ""
+  "en": "Us girls, we’re all the same. Every one of us had\\na husband or a sweetheart taken by this war…"
  },
  {
   "id": "fs1600.66",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「男手がいないなかで、生きていくには、\\n女でも自分で物を盗っていくしかないんだよ…\\nグフッ」",
-  "en": ""
+  "en": "With no menfolk around, even a woman’s got to go\\nout and steal for herself if she wants to live… Urgh!"
  },
  {
   "id": "fs1600.74",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「他人の幸せを奪うことが、自分の幸せなのか…。\\n愚かな…」",
-  "en": ""
+  "en": "Stealin’ other people’s happiness, and\\ncallin’ it your own…? What a damn fool…"
  },
  {
   "id": "fs1600.76",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「この村の状態も、\\nリギアのような女を作り出したのも、\\nすべては世が乱れているせいだ」",
-  "en": ""
+  "en": "The state this village is in, and women like Ligia being\\ndriven to this… It’s all because the world is in such turmoil."
  },
  {
   "id": "fs1600.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一刻も早く平和な世にしなければ…」",
-  "en": ""
+  "en": "We must bring peace to this world as soon as we can…"
  },
  {
   "id": "fs1600.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな…」",
-  "en": ""
+  "en": "Yeah, you’re right…"
  },
  {
   "id": "fs1600.82",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「お願いがあります。\\n私も連れていってください！」",
-  "en": ""
+  "en": "I have a favor to ask. Please, take me with you!"
  },
  {
   "id": "fs1600.84",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ダメだ、村は誰が守る…」",
-  "en": ""
+  "en": "No way. Who’s gonna protect the village…?"
  },
  {
   "id": "fs1600.86",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「村も確かに大事だ、だが、村だけが平和でも、\\n世の中が平和にならなければ、\\n真の平和にはならない」",
-  "en": ""
+  "en": "Sure, the village matters. But even if the village is at\\npeace, it isn’t true peace until the whole world is at peace."
  },
  {
   "id": "fs1600.88",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「そのためにみんなと一緒に戦いたいんだ…」",
-  "en": ""
+  "en": "That’s why I want to fight alongside all of you…"
  },
  {
   "id": "fs1600.90",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「頼むから連れていってくれ！」",
-  "en": ""
+  "en": "Please, I’m begging you, take me along!"
  },
  {
   "id": "fs1600.92",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「どうする？」",
-  "en": ""
+  "en": "What do we do?"
  },
  {
   "id": "fs1600.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「オーランドの言うことも理解できなくない…」",
-  "en": ""
+  "en": "I can’t say I don’t understand what Orlando means…"
  },
  {
   "id": "fs1600.96",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一人でも仲間は多い方が有難いな…」",
-  "en": ""
+  "en": "And I’d be glad of even one more friend with us…"
  },
  {
   "id": "fs1600.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、共に戦おう！！」",
-  "en": ""
+  "en": "All right. We’ll fight together!!"
  },
  {
   "id": "fs1600.100",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ありがとう！！」",
-  "en": ""
+  "en": "Thank you!!"
  },
  {
   "id": "fs1600.101",
   "box": "banner",
   "jp": "人気の無い民家に\\n何か光るものが落ちている",
-  "en": ""
+  "en": "Something shiny is lying in an empty house."
  },
  {
   "id": "fs1600.105",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵はほとんどが盗賊のようですね\\n壁や建物を利用して\\n囲まれないように注意してください",
-  "en": ""
+  "en": "Most of the enemies seem to be bandits. Please use the\\nwalls and buildings, and be careful not to get surrounded."
  }
 ]

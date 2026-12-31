@@ -3,55 +3,55 @@
   "id": "WS0009.31",
   "box": "title",
   "jp": "最初の挫折",
-  "en": ""
+  "en": "The First Setback"
  },
  {
   "id": "WS0009.39",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「ここまで、気付かれず尾行できたぞ…」",
-  "en": ""
+  "en": "We’ve tailed them this far without being noticed…"
  },
  {
   "id": "WS0009.41",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「いいか、しくじるなよ、\\n一回で確実に命を絶て！」",
-  "en": ""
+  "en": "Listen. No mistakes. Finish them in one blow!"
  },
  {
   "id": "WS0009.43",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「わかってるよ、何度も言うな」",
-  "en": ""
+  "en": "I know, I know. Quit sayin’ it."
  },
  {
   "id": "WS0009.53",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「鍾乳洞って、なんか湿っぽい感じでいやだぜ」",
-  "en": ""
+  "en": "Limestone caves are so damn clammy. I hate ’em."
  },
  {
   "id": "WS0009.55",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「でも何かありそうな気配もするな」",
-  "en": ""
+  "en": "Feels like there might be somethin’ here, though."
  },
  {
   "id": "WS0009.57",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「入り組んでいるようだな。迷子になるなよ」",
-  "en": ""
+  "en": "This place seems to be a maze. Do not get lost."
  },
  {
   "id": "WS0009.59",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グラセウムを納めた祠があるのは、この先です」",
-  "en": ""
+  "en": "The shrine where the Glaesum is kept is just up ahead."
  }
 ]

@@ -3,466 +3,466 @@
   "id": "WH0017.30",
   "box": "title",
   "jp": "エルパランスの祈り",
-  "en": ""
+  "en": "Elparance’s Prayer"
  },
  {
   "id": "WH0017.49",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ルシッドさん、お帰りなさい！\\n遅かったですね、\\nあれから大変だったんですよ」",
-  "en": ""
+  "en": "Lucid-san, welcome back! You sure took your time.\\nWe’ve had a rough go of it since you left, you know."
  },
  {
   "id": "WH0017.51",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なんだ、オーランド。\\nゲネスの兵でも戻ってきたのか？」",
-  "en": ""
+  "en": "What’s this, Orlando? Did the Genes\\nsoldiers come back or something?"
  },
  {
   "id": "WH0017.53",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「そうなんです。でもなんとかこらえました」",
-  "en": ""
+  "en": "They did, yeah. But we managed to hold ’em off."
  },
  {
   "id": "WH0017.55",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「よく言うわよ、全くみんな気楽なんだから。\\nその分こっちがどれだけ\\n大変な思いをしたか分かっているのかしら？」",
-  "en": ""
+  "en": "Oh, listen to you! Honestly, you lot haven’t a care in the world.\\nDo you have any idea what a hard time we had of it, I wonder?"
  },
  {
   "id": "WH0017.57",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ごめん、ごめん。それでどうした？\\nゲネスをやっつけたのか？」",
-  "en": ""
+  "en": "Sorry, sorry. So, what happened? Did you beat Genes?"
  },
  {
   "id": "WH0017.59",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「私たちだけじゃ、\\nとても無理でしたね。そんな時‥‥」",
-  "en": ""
+  "en": "We could never have done it all by ourselves. But just then…"
  },
  {
   "id": "WH0017.61",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そんな時‥‥どうした？」",
-  "en": ""
+  "en": "Just then… what?"
  },
  {
   "id": "WH0017.63",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「とんでもなく強いお爺さんがあらわれたの」",
-  "en": ""
+  "en": "This incredibly strong old man showed up."
  },
  {
   "id": "WH0017.65",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「そのお爺さんがたったひとりで\\nゲネスをおいはらってくれたんです」",
-  "en": ""
+  "en": "And that old man drove Genes away, all on his own!"
  },
  {
   "id": "WH0017.67",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そ、それは、エルパランス様では？！」",
-  "en": ""
+  "en": "C-Could that have been Elparance-sama!?"
  },
  {
   "id": "WH0017.69",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そうじゃ、わしじゃよ、カイ。みなのもの、\\n待っておったぞ！」",
-  "en": ""
+  "en": "Indeed. It was I, Kai. I have been waiting for you, all of you!"
  },
  {
   "id": "WH0017.71",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「エルパランス様！！」",
-  "en": ""
+  "en": "Elparance-sama!!"
  },
  {
   "id": "WH0017.73",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「う～ん！またお会いできた！！\\n伝説の大賢者様に」",
-  "en": ""
+  "en": "Mmm! I got to meet him again!! The legendary Great Sage-sama!"
  },
  {
   "id": "WH0017.75",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「それより、グラセウムを探し当てられたのか？」",
-  "en": ""
+  "en": "More to the point, were you able to find any Glaesum?"
  },
  {
   "id": "WH0017.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい、エルパランス様、これに！！」",
-  "en": ""
+  "en": "Yes, Elparance-sama. Here it is!!"
  },
  {
   "id": "WH0017.79",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「これは確かに光のグラセウム、\\nこれだけあれば、合成が出来るかもしれぬ…」",
-  "en": ""
+  "en": "This is Light Glaesum, without a doubt.\\nWith this much, a fusion may be possible…"
  },
  {
   "id": "WH0017.81",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ほ、本当ですか？」",
-  "en": ""
+  "en": "R-Really?"
  },
  {
   "id": "WH0017.83",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ああ、これから教会に篭り、\\nその作業を行うとしよう、カイ、ついて参れ」",
-  "en": ""
+  "en": "Yes. I shall shut myself away in the church\\nand set to work at once. Kai, come with me."
  },
  {
   "id": "WH0017.85",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい」",
-  "en": ""
+  "en": "Yes, sir."
  },
  {
   "id": "WH0017.87",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「大変だ！ゲネスがまた襲ってきたぞ！！」",
-  "en": ""
+  "en": "Trouble! Genes is attacking us again!!"
  },
  {
   "id": "WH0017.89",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「やつらめ、性懲りもなく‥‥\\nわしとカイは手が離せん。あとを頼むぞ！！」",
-  "en": ""
+  "en": "They never learn… Kai and I cannot\\nleave our work. I entrust the rest to you!!"
  },
  {
   "id": "WH0017.118",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「みろ、ゲネス兵が引き揚げていくぞ！」",
-  "en": ""
+  "en": "Look, the Genes soldiers are pullin’ out!"
  },
  {
   "id": "WH0017.120",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「どうします？追撃しますか？」",
-  "en": ""
+  "en": "What do we do? Go after ’em?"
  },
  {
   "id": "WH0017.122",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「いや、我が軍も犠牲が多い、\\nここはあきらめよう」",
-  "en": ""
+  "en": "No, we’ve taken heavy losses too. Let’s leave it at that."
  },
  {
   "id": "WH0017.124",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「フロロ、頑張ったじゃない！」",
-  "en": ""
+  "en": "Frollo, you were really something out there!"
  },
  {
   "id": "WH0017.126",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あこがれのエルパランス様に\\n指一本ふれさせまいと思いましたからね」",
-  "en": ""
+  "en": "Well, I wasn’t gonna let them lay one\\nfinger on Elparance-sama, my hero!"
  },
  {
   "id": "WH0017.128",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「なんとか街を守りぬけたわ」",
-  "en": ""
+  "en": "We managed to keep the town safe."
  },
  {
   "id": "WH0017.130",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「さすがルシッドさん、見事な采配！！」",
-  "en": ""
+  "en": "That’s our Lucid-san! You called every move just right!!"
  },
  {
   "id": "WH0017.132",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おだてるな！」",
-  "en": ""
+  "en": "Quit flattering me!"
  },
  {
   "id": "WH0017.134",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それにしてもやつら死に物狂いだったな」",
-  "en": ""
+  "en": "Still, those guys were fightin’ like they had nothing to lose."
  },
  {
   "id": "WH0017.136",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「なんとか間に合ったようじゃな。…グフッ…」",
-  "en": ""
+  "en": "It seems we finished just in time… *cough*…"
  },
  {
   "id": "WH0017.138",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「しっかりしてください！」",
-  "en": ""
+  "en": "Please, hold on!"
  },
  {
   "id": "WH0017.140",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「大丈夫だ…合成のために\\n少々力を使っただけじゃ…」",
-  "en": ""
+  "en": "I am all right… The fusion took a little of my strength, that is all…"
  },
  {
   "id": "WH0017.142",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「今回はなんとか倒せたが\\n今後ゲネスが送り込んでくる軍勢は\\nますます強力になってくるはず…」",
-  "en": ""
+  "en": "We managed to defeat them this time, but the armies Genes\\nsends from now on will only grow stronger and stronger…"
  },
  {
   "id": "WH0017.144",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もっと光のグラセウムを探すのじゃ…。\\nあわせて闇のグラセウムの封印も\\n行わなくてはならぬ」",
-  "en": ""
+  "en": "You must find more Light Glaesum… And along\\nwith that, the Dark Glaesum must be sealed away."
  },
  {
   "id": "WH0017.146",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「わしもお主等と共に行こう‥‥」",
-  "en": ""
+  "en": "I, too, shall go with you…"
  },
  {
   "id": "WH0017.148",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「えっ？！エルパランス様もご一緒に！！」",
-  "en": ""
+  "en": "What!? You are coming with us, Elparance-sama!?"
  },
  {
   "id": "WH0017.150",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「わしの命のともし火はいつ消えるかもしれん。\\n一刻を争わねばならんのじゃ」",
-  "en": ""
+  "en": "The flame of my life may go out at any\\ntime. There is not a moment to lose."
  },
  {
   "id": "WH0017.151",
   "box": "banner",
   "jp": "エルパランスが仲間になりました",
-  "en": ""
+  "en": "Elparance joined your party!"
  },
  {
   "id": "WH0017.153",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「エルパランス様が一緒に行っていただけるなら\\nこれほど心強いことは無いが‥。\\nわれらはこれからどうすれば良いのですか？」",
-  "en": ""
+  "en": "Nothing could be more heartening than to have you with\\nus, Elparance-sama… But what ought we to do now?"
  },
  {
   "id": "WH0017.155",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ジュメ島じゃ」",
-  "en": ""
+  "en": "Go to Jume Island."
  },
  {
   "id": "WH0017.157",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「古来からの言い伝えで、\\nあそこの祠に、光のグラセウムが\\n納められているといわれておる」",
-  "en": ""
+  "en": "According to a legend handed down from ancient\\ntimes, a Light Glaesum is enshrined there."
  },
  {
   "id": "WH0017.159",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もし、それを手に入れることが出来れば、\\nギアランの杖に対抗できるグラセウムが\\n作り出せるだろう」",
-  "en": ""
+  "en": "If we can obtain it, we should be able to create a\\nGlaesum capable of standing against the Staff of Gialan."
  },
  {
   "id": "WH0017.161",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ジュメ島‥‥。それはまた遠方ですな。\\nどのように行けば良いか‥？」",
-  "en": ""
+  "en": "Jume Island… That is a long way off. How would we get there…?"
  },
  {
   "id": "WH0017.163",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「一番近い港は、ハイタイドだが、\\nそこまでの道には、ゲネス兵が蟻のようにいる」",
-  "en": ""
+  "en": "The nearest port’s Hightide, but the road there’s\\ncrawlin’ with Genes soldiers, thick as ants."
  },
  {
   "id": "WH0017.165",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「遠回りだがこの近くの港から\\n船でいった方が安全だと思うぜ」",
-  "en": ""
+  "en": "It’s the long way round, but I reckon it’s\\nsafer to go by ship from a port near here."
  },
  {
   "id": "WH0017.167",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「確かに船のほうがいいが、\\n何かあてでもあるのか？」",
-  "en": ""
+  "en": "A ship would certainly be better,\\nbut do you have someone in mind?"
  },
  {
   "id": "WH0017.169",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「山賊である俺が船って言うのも変だけど、\\n賊つながりってわけで、\\n昔海賊でならした船乗りに知り合いがいる」",
-  "en": ""
+  "en": "Funny, a mountain bandit talkin’ ships, but us\\noutlaws have our ties. I know a sailor who made\\nquite a name for himself as a pirate, back in the day."
  },
  {
   "id": "WH0017.171",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そいつにあたってみよう」",
-  "en": ""
+  "en": "Let’s try him."
  },
  {
   "id": "WH0017.173",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おい、ルネ、オーランド。こっちへ来い」",
-  "en": ""
+  "en": "Hey, Renée, Orlando. Get over here."
  },
  {
   "id": "WH0017.175",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「なに？」",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "WH0017.177",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「アシュレイ様、\\nこれからますます人手がいります。\\nこいつ等を連れて行くわけには参りませんか？」",
-  "en": ""
+  "en": "Ashley-sama, you’ll be needing more and more hands from\\nhere on. Could you see your way to taking these two along?"
  },
  {
   "id": "WH0017.179",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それは助かる。ぜひお願いしたい」",
-  "en": ""
+  "en": "That would be a great help. I’d be glad to have them."
  },
  {
   "id": "WH0017.181",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「それはいいけど、この街は大丈夫か？」",
-  "en": ""
+  "en": "I’m all for it, but will the town be all right?"
  },
  {
   "id": "WH0017.183",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「いや、\\nさっきのゲネス兵を見ててわかったんだが、\\nもうゲネスはここに本隊をよこさない」",
-  "en": ""
+  "en": "It will. I could tell from watching those Genes soldiers just\\nnow. Genes won’t be sending its main force here again."
  },
  {
   "id": "WH0017.185",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「さすがにやつらも手が\\n回らなくなっているんじゃないかとな」",
-  "en": ""
+  "en": "I’d say even they are getting stretched too thin to manage it."
  },
  {
   "id": "WH0017.187",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オイラは行きますぜ。\\nもっと大きい仕事がしたいんだ」",
-  "en": ""
+  "en": "Then count me in. I’ve been wanting to do something bigger."
  },
  {
   "id": "WH0017.189",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それではぜひお願いしたい。これから行く\\nハイタイドは山岳地帯が多いと聞く。\\n君たちの弓がきっと役に立つだろう」",
-  "en": ""
+  "en": "Then please, come with us. Hightide, where we’re headed, is said\\nto be mountainous country. Your bows are sure to come in handy."
  },
  {
   "id": "WH0017.191",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「じゃあ、決まりだ。これからよろしく頼むぜ」",
-  "en": ""
+  "en": "That settles it, then. We’ll be counting on you from here on."
  },
  {
   "id": "WH0017.193",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「今日のところは、警戒を怠らず、\\n各自休みましょう！」",
-  "en": ""
+  "en": "Let’s all get some rest for today, but\\ndon’t anybody let your guard down!"
  },
  {
   "id": "WH0017.197",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ツイてたぜ！\\n俺の昔の仲間の船が停泊していた」",
-  "en": ""
+  "en": "Lucky us! An old buddy of mine had his ship docked here."
  },
  {
   "id": "WH0017.199",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「それもハイタイドの船乗りだ。\\nこいつだ、フェイキンと言う」",
-  "en": ""
+  "en": "And he’s a sailor out of Hightide,\\nat that. This is him. Name’s Feikin."
  },
  {
   "id": "WH0017.201",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「なあに、\\nブランからしこたま船賃をいただいたから\\n遠慮するこたぁねぇよ」",
-  "en": ""
+  "en": "Ah, think nothing of it. Blanc paid me a whole\\nheap for your passage, so no need to be shy!"
  },
  {
   "id": "WH0017.203",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「フェイキンさん、よろしく頼みます」",
-  "en": ""
+  "en": "Feikin-san, we’re in your hands."
  },
  {
   "id": "WH0017.205",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、みんな、これから長い船旅だ。\\n準備を整えて乗船しよう！」",
-  "en": ""
+  "en": "All right, everyone, we’ve got a long voyage\\nahead of us. Get yourselves ready and let’s board!"
  },
  {
   "id": "WH0017.206",
   "box": "banner",
   "jp": "フェイキンが仲間になりました",
-  "en": ""
+  "en": "Feikin joined your party!"
  }
 ]

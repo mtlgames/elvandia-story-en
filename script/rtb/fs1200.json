@@ -4,202 +4,202 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここに潜んでいろといわれたが…」",
-  "en": ""
+  "en": "We were told to lie low in here, but…"
  },
  {
   "id": "fs1200.50",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「そ、そこでセドリックさんが！」",
-  "en": ""
+  "en": "L-Look, over there! It’s Cedric-san!"
  },
  {
   "id": "fs1200.54",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「しまった、出遅れたか！！こっちも行くぞ！」",
-  "en": ""
+  "en": "Damn, we’re too late!! Come on, we’re going in too!"
  },
  {
   "id": "fs1200.58",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「そうはいくか！」",
-  "en": ""
+  "en": "Oh no, you don’t!"
  },
  {
   "id": "fs1200.60",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえはあの時の！！」",
-  "en": ""
+  "en": "Y-You’re the one from before!!"
  },
  {
   "id": "fs1200.62",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「この間の借りはきっちりと返すぜッ！」",
-  "en": ""
+  "en": "I’m payin’ you back for last time, every last bit of it!"
  },
  {
   "id": "fs1200.76",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ここが城内だよ」",
-  "en": ""
+  "en": "This is the inside of the castle."
  },
  {
   "id": "fs1200.78",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ブランから連絡を受け、城に駆けつけたときに\\nアシュレイたちの後を追って、出てこないのが\\n不思議だったんだ…」",
-  "en": ""
+  "en": "When we got word from Blanc and rushed to the\\ncastle, we went lookin’ for Ashley and the others.\\nSeemed mighty strange that they never came out…"
  },
  {
   "id": "fs1200.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「もしやと思い、城に潜入してみてよかったぜ」",
-  "en": ""
+  "en": "I had a bad feeling, so we snuck in. Good thing we did!"
  },
  {
   "id": "fs1200.82",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ステラのお手柄だな」",
-  "en": ""
+  "en": "And it’s all thanks to you, Stella."
  },
  {
   "id": "fs1200.84",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボクは、これが仕事だったから…\\nアシュレイたち、大丈夫かな？」",
-  "en": ""
+  "en": "This used to be my job… I hope Ashley and the others are all right."
  },
  {
   "id": "fs1200.86",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「アシュレイ様のことですから、\\n大丈夫ですよ」",
-  "en": ""
+  "en": "This is Ashley-sama we are speaking of. He will be all right."
  },
  {
   "id": "fs1200.88",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「あっ、あそこにアシュレイたちが！！」",
-  "en": ""
+  "en": "Ah! There they are! It’s Ashley and the others!!"
  },
  {
   "id": "fs1200.90",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「助けに行くぞッ！！」",
-  "en": ""
+  "en": "Let’s go help ’em out!!"
  },
  {
   "id": "fs1200.94",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ええいっ、このままでは同盟はご破算だな。\\n後はおまえたちで何とかせい！」",
-  "en": ""
+  "en": "Blast it all! At this rate, the alliance will come to\\nnothing. You two, deal with the rest yourselves!"
  },
  {
   "id": "fs1200.100",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「どうして、私たちが…。\\nマグダフ様…」",
-  "en": ""
+  "en": "Why must we… Magdaf-sama…"
  },
  {
   "id": "fs1200.102",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「クククッ、\\nエルヴァンディアの残党なんぞにやられた私が\\n悔しいーッ！！」",
-  "en": ""
+  "en": "Heh heh heh… That I should fall to mere\\nremnants of Elvandia… Oh, how it galls me!!"
  },
  {
   "id": "fs1200.118",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ロイシュナー様、しっかりしてください」",
-  "en": ""
+  "en": "Leuschner-sama, please, pull yourself together."
  },
  {
   "id": "fs1200.120",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリックか…。ううう、私はどうしたのだ？」",
-  "en": ""
+  "en": "Cedric, is it…? Ngh… What has happened to me?"
  },
  {
   "id": "fs1200.122",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「悪い奴らに洗脳されていたのです。\\nそれをカストールのアシュレイ様が\\n救ってくれたのです」",
-  "en": ""
+  "en": "Wicked people had taken control of your mind, Your\\nMajesty. Ashley-sama of Kastol saved you from them."
  },
  {
   "id": "fs1200.124",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「カストールの…。\\nそうか、私は王妃を失って…」",
-  "en": ""
+  "en": "Of Kastol… I see. I had lost my queen, and then…"
  },
  {
   "id": "fs1200.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「悪い夢を見ていたのです。\\nでも、もう大丈夫です…」",
-  "en": ""
+  "en": "You were having a bad dream. But everything is all right now…"
  },
  {
   "id": "fs1200.128",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「セドリック様、大変です、\\n国境付近にゲネスの軍勢が押し寄せてきます！」",
-  "en": ""
+  "en": "Cedric-sama, terrible news! A Genes\\narmy is closing in on the border!"
  },
  {
   "id": "fs1200.130",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「な、なにッ！！」",
-  "en": ""
+  "en": "Wh-What!?"
  },
  {
   "id": "fs1200.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ゲネスめ、素早い動きだ！！」",
-  "en": ""
+  "en": "Curse Genes, they move fast!!"
  },
  {
   "id": "fs1200.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここは、我々でなんとかします。\\n今はロイシュナー陛下を頼みます」",
-  "en": ""
+  "en": "We will handle this somehow. For\\nnow, please look after King Leuschner."
  },
  {
   "id": "fs1200.136",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ありがとうございます…」",
-  "en": ""
+  "en": "You have my thanks…"
  },
  {
   "id": "fs1200.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな、行くぞッ！！」",
-  "en": ""
+  "en": "Everyone, let’s go!!"
  },
  {
   "id": "fs1200.142",
   "box": "msg",
   "speaker": "サックス",
   "jp": "まずは孤立しているセドリックと\\n合流しましょう\\n反撃はそれからです！",
-  "en": ""
+  "en": "First, we should join up with Cedric, who is cut off\\non his own. Our counterattack can begin after that!"
  }
 ]

@@ -4,179 +4,179 @@
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「そこの船、ちょっと待て！」",
-  "en": ""
+  "en": "You there, on that ship! Halt!"
  },
  {
   "id": "fs1700.58",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「やべ、ヴァンサンの野郎がやってきたぜ」",
-  "en": ""
+  "en": "Uh-oh. Here comes that bastard Vincent."
  },
  {
   "id": "fs1700.60",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「なんですかい？ヴァンサンの旦那？」",
-  "en": ""
+  "en": "What can I do for ya, Vincent, guv’nor?"
  },
  {
   "id": "fs1700.62",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「飲んだくれのフェイキンの船か…\\n出航許可証は持っているであろうな？」",
-  "en": ""
+  "en": "So it is the ship of Feikin the drunkard…\\nI trust you have a departure permit?"
  },
  {
   "id": "fs1700.64",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「へい、この通り…」",
-  "en": ""
+  "en": "Aye, guv’nor, right here…"
  },
  {
   "id": "fs1700.66",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「うむ、行き先は、\\nゲネス本国のサクランキか…。\\n長い航海だな…」",
-  "en": ""
+  "en": "Hmm. Your destination is Sacranki, in the\\nGenes homeland… That is a long voyage…"
  },
  {
   "id": "fs1700.68",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「くれぐれもゲネス本国で問題を起こすなよ」",
-  "en": ""
+  "en": "See to it that you cause no trouble in the Genes homeland."
  },
  {
   "id": "fs1700.70",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「もちろんでさぁ…」",
-  "en": ""
+  "en": "Wouldn’t dream of it, guv’nor…"
  },
  {
   "id": "fs1700.72",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「では…」",
-  "en": ""
+  "en": "Very well, then…"
  },
  {
   "id": "fs1700.74",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「助かったぜ…」",
-  "en": ""
+  "en": "Phew, that was close…"
  },
  {
   "id": "fs1700.76",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「ン？？\\nフェイキンの後ろに居る者、ちょっと待て」",
-  "en": ""
+  "en": "Hm?? You, the one behind Feikin. Wait a moment."
  },
  {
   "id": "fs1700.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私ですか？」",
-  "en": ""
+  "en": "Do you mean me?"
  },
  {
   "id": "fs1700.80",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「どこかで見覚えがあるな？\\nもしや、おまえは、\\nお尋ね者のカストールの皇子に似ているが…」",
-  "en": ""
+  "en": "Have I not seen you somewhere before? You bear a certain\\nlikeness to that wanted man, the young lord of Kastol…"
  },
  {
   "id": "fs1700.82",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「よしておくんなさいよ、ヴァンサンの旦那、\\nそんな奴がこんな厳重警戒のハイタイドに\\nいるわけないじゃないですか」",
-  "en": ""
+  "en": "Aw, give over, Vincent, guv’nor. No way a fella like\\nthat’d be here in Hightide, with all these guards about."
  },
  {
   "id": "fs1700.84",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「それもそうだが、その者は下船して、\\n管理官事務所まで来てもらおうか…」",
-  "en": ""
+  "en": "That is true enough. Even so, I will have that person\\ndisembark and come to the Harbor Administrator’s office…"
  },
  {
   "id": "fs1700.86",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「どうしても…ですか？」",
-  "en": ""
+  "en": "Does he… really have to?"
  },
  {
   "id": "fs1700.88",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「どうしてもだ！！」",
-  "en": ""
+  "en": "He really has to!!"
  },
  {
   "id": "fs1700.90",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「仕方ねえ…な」",
-  "en": ""
+  "en": "No helpin’ it… then."
  },
  {
   "id": "fs1700.92",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「はむかう気か？！\\nただでは済まんぞ！！」",
-  "en": ""
+  "en": "Do you mean to defy me!? You will not get away with this!!"
  },
  {
   "id": "fs1700.94",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「へん、知ったことかよ！　ということだ、\\n仲間が船を出すまで、奴らを防いでくれ！」",
-  "en": ""
+  "en": "Hah, like I give a damn! So that’s how it is, folks.\\nHold ’em off till my mates get the ship movin’!"
  },
  {
   "id": "fs1700.96",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった！！」",
-  "en": ""
+  "en": "Got it!!"
  },
  {
   "id": "fs1700.102",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「よし、船を出すぞ！！」",
-  "en": ""
+  "en": "All right, we’re castin’ off!!"
  },
  {
   "id": "fs1700.106",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「くそ、逃げられたか！！」",
-  "en": ""
+  "en": "Damn it, they got away!!"
  },
  {
   "id": "fs1700.113",
   "box": "msg",
   "speaker": "サックス",
   "jp": "船が出港するまで、\\n敵の船への侵入を防ぎましょう\\nなんとしても守りきるのです！",
-  "en": ""
+  "en": "Let us keep the enemy from boarding until the ship\\nleaves port. We must hold them off, no matter what!"
  },
  {
   "id": "fs1700.116",
   "box": "clear",
   "jp": "防衛（船）",
-  "en": ""
+  "en": "Defend the ship"
  },
  {
   "id": "fs1700.117",
   "box": "lose",
   "jp": "アシュレイの死亡\\n防衛失敗",
-  "en": ""
+  "en": "Ashley is defeated\\nThe defense fails"
  }
 ]

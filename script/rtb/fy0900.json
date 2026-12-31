@@ -4,152 +4,152 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「この辺りがアポイナ山のはずなんだが…」",
-  "en": ""
+  "en": "Mount Apoina oughta be right around here…"
  },
  {
   "id": "fy0900.53",
   "box": "msg",
   "speaker": "テス",
   "jp": "「薄気味悪いですね…」",
-  "en": ""
+  "en": "It is a little eerie, isn’t it…"
  },
  {
   "id": "fy0900.55",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「本当に大賢者様が住んでいるのかな？」",
-  "en": ""
+  "en": "Does the Great Sage, Elparance-sama,\\nreally live in a place like this?"
  },
  {
   "id": "fy0900.57",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「見て、あそこに洞窟があるわ！」",
-  "en": ""
+  "en": "Look, there’s a cave over there!"
  },
  {
   "id": "fy0900.59",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「もしや、あそこがエルパランス様の！！」",
-  "en": ""
+  "en": "Could that be where Elparance-sama lives!?"
  },
  {
   "id": "fy0900.61",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「何をする！！」",
-  "en": ""
+  "en": "What are you doing!!"
  },
  {
   "id": "fy0900.63",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「何事かあったようだ、急ごう！！」",
-  "en": ""
+  "en": "Something’s happened. Let’s hurry!!"
  },
  {
   "id": "fy0900.69",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「そ、その杖を返せ！」",
-  "en": ""
+  "en": "G-Give back that staff!"
  },
  {
   "id": "fy0900.71",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「そういう訳にはいかん、\\n老いぼれはおとなしくしていることだ！」",
-  "en": ""
+  "en": "Can’t do that, I’m afraid. Be a good old dotard and keep quiet!"
  },
  {
   "id": "fy0900.74",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ま、魔法が効かぬ！！」",
-  "en": ""
+  "en": "M-My magic has no effect!!"
  },
  {
   "id": "fy0900.76",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「マグダフ様直伝の魔法で跳ね返せるわッ！」",
-  "en": ""
+  "en": "Magdaf-sama taught me his magic in person!\\nI can bounce yours right back at you!"
  },
  {
   "id": "fy0900.78",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マ、マグダフめ…」",
-  "en": ""
+  "en": "M-Magdaf, curse you…"
  },
  {
   "id": "fy0900.80",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「さあて、\\n手土産にもう一つ…、\\nおまえの命もいただくとするか」",
-  "en": ""
+  "en": "Now then, how about one more little souvenir…?\\nI think I’ll take your life while I’m here."
  },
  {
   "id": "fy0900.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様ッ！！」",
-  "en": ""
+  "en": "Elparance-sama!!"
  },
  {
   "id": "fy0900.84",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「何者だ！！」",
-  "en": ""
+  "en": "Who’s there!!"
  },
  {
   "id": "fy0900.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様をお守りする！！」",
-  "en": ""
+  "en": "We will protect Elparance-sama!!"
  },
  {
   "id": "fy0900.88",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「小癪な、オレの魔法にかてるかな？」",
-  "en": ""
+  "en": "Impudent brat! Think you can beat my magic?"
  },
  {
   "id": "fy0900.90",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「あの男は、私に任せなさい！」",
-  "en": ""
+  "en": "Leave that man to me!"
  },
  {
   "id": "fy0900.92",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「クッ、こんな魔法を使う奴がいるとは…」",
-  "en": ""
+  "en": "Ngh… Who’d have thought there was\\nsomeone who could use magic like this…"
  },
  {
   "id": "fy0900.94",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「まあ、目的の杖も手に入れたし\\nここは退散するとしよう！！」",
-  "en": ""
+  "en": "Well, I’ve got the staff I came for. I’ll be taking my leave!!"
  },
  {
   "id": "fy0900.98",
   "box": "msg",
   "speaker": "サックス",
   "jp": "エルパランス様が倒されるとは！\\nガスコネイドは無敵なのか…\\nサイーデさんには何やら策があるようですが",
-  "en": ""
+  "en": "To think that Elparance-sama could be defeated! Is Gasconade\\ninvincible…? Saide-san seems to have some sort of plan, though."
  },
  {
   "id": "fy0900.101",
   "box": "lose",
   "jp": "アシュレイの死亡\\nサイーデの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nSaide is defeated"
  }
 ]

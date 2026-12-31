@@ -3,75 +3,75 @@
   "id": "WY0018.30",
   "box": "title",
   "jp": "ジュメ島の戦い",
-  "en": ""
+  "en": "The Battle of Jume Island"
  },
  {
   "id": "WY0018.41",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「さあ島につきましたぜ」",
-  "en": ""
+  "en": "Here we are, then. The island."
  },
  {
   "id": "WY0018.43",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「この辺りは、潮の流れが変わりやすいから、\\nなるべく短時間で済ませてくれよ」",
-  "en": ""
+  "en": "The tides change quickly around these parts,\\nso be as fast about it as you can, will you?"
  },
  {
   "id": "WY0018.45",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ありがとう、助かったよ」",
-  "en": ""
+  "en": "Thanks, pal. We owe you."
  },
  {
   "id": "WY0018.47",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「で、肝心のグラセウムはどこだ？ニコラス」",
-  "en": ""
+  "en": "So, where’s this Glaesum we came for, Nicholas?"
  },
  {
   "id": "WY0018.49",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「古文書によれば断崖の突端の祠の中に\\nグラセウムが安置されているそうです」",
-  "en": ""
+  "en": "According to the ancient text, the Glaesum is enshrined\\nin a small shrine at the very edge of the cliffs."
  },
  {
   "id": "WY0018.50",
   "box": "banner",
   "jp": "フェイキンが仲間になりました",
-  "en": ""
+  "en": "Feikin joined your party!"
  },
  {
   "id": "WY0018.55",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これが闇のグラセウム…\\nや、やっと手に入れたんだ！」",
-  "en": ""
+  "en": "So this is Dark Glaesum… W-We finally have it!"
  },
  {
   "id": "WY0018.61",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「嵐だ、凄い！！」",
-  "en": ""
+  "en": "A storm! And a fierce one!!"
  },
  {
   "id": "WY0018.63",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「高波が来るぞ！高台だ、\\n高台に移動するんだ！」",
-  "en": ""
+  "en": "There’s a big wave comin’! High\\nground! Everybody get to high ground!"
  },
  {
   "id": "WY0018.67",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「凄い津波だ、逃げ切れん！」",
-  "en": ""
+  "en": "What a wave! We can’t outrun it!"
  }
 ]

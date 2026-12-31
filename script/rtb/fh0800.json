@@ -4,166 +4,166 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「これがあのイーティアの街なのか？」",
-  "en": ""
+  "en": "Can this truly be the town of Etia?"
  },
  {
   "id": "fh0800.49",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「かなり混乱しているみたい…」",
-  "en": ""
+  "en": "It looks like total chaos in there…"
  },
  {
   "id": "fh0800.51",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ゲネスの支配に抵抗する\\nレジスタンスの連中との小競り合いだろう」",
-  "en": ""
+  "en": "Must be a skirmish with the Resistance, the\\nbunch who’re fightin’ back against Genes rule."
  },
  {
   "id": "fh0800.57",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「暗くてどっちがどっちだか分かんないよ。\\nアシュレイ、もう少し様子を見ない？」",
-  "en": ""
+  "en": "It’s so dark, I can’t tell who’s who! Ashley,\\ncan’t we wait and see for a bit longer?"
  },
  {
   "id": "fh0800.59",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「のんきなことを言っている場合じゃない！\\nレジスタンスを助けるんだ！！」",
-  "en": ""
+  "en": "This is no time to take it easy! We’re going to help the Resistance!!"
  },
  {
   "id": "fh0800.65",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「イーティアのレジスタンス？\\nもしやルシッドでは？」",
-  "en": ""
+  "en": "The Resistance in Etia? Hang on, that wouldn’t be Lucid, would it?"
  },
  {
   "id": "fh0800.67",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「えっ！\\nこの街のレジスタンスのことをあんた知ってるの？」",
-  "en": ""
+  "en": "What!? You know the Resistance in this town?"
  },
  {
   "id": "fh0800.69",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「オレがエルヴァンディアの武術大会に出場したとき、\\n意気投合した仲さ、\\nまさか、レジスタンスになっていようとは…」",
-  "en": ""
+  "en": "We hit it off back when I fought in the Elvandia\\nmartial arts tournament. Never figured he’d\\nend up in the Resistance, though…"
  },
  {
   "id": "fh0800.71",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「話は後だ！ほら、教会側で戦っているのが、\\nおそらくそのレジスタンスだ」",
-  "en": ""
+  "en": "Talk later! Look, the ones fightin’ over by\\nthe church. That’s gotta be the Resistance."
  },
  {
   "id": "fh0800.81",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「関係の無い人間は立ち去れ！\\n命を無駄にするんじゃない！！」",
-  "en": ""
+  "en": "If this is none of your business, then get\\nout of here! Don’t throw your lives away!!"
  },
  {
   "id": "fh0800.83",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「やっぱりルシッドだ！\\nおい、助太刀にきてやったぞ！！」",
-  "en": ""
+  "en": "Knew it, it’s Lucid! Hey, we’ve come to give ya a hand!!"
  },
  {
   "id": "fh0800.85",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「スタンリー、スタンリーか！！\\nこんな所で会うとは…」",
-  "en": ""
+  "en": "Stanley? Is that you, Stanley!? Of all the places to run into you…"
  },
  {
   "id": "fh0800.87",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「それは助かる！天の助けだ！」",
-  "en": ""
+  "en": "What a relief! You’re a godsend!"
  },
  {
   "id": "fh0800.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、一挙にゲネス軍を倒すぞ！！」",
-  "en": ""
+  "en": "All right, let’s take down the Genes army in one go!!"
  },
  {
   "id": "fh0800.90",
   "box": "banner",
   "jp": "ルシッドが仲間になりました",
-  "en": ""
+  "en": "Lucid joined your party!"
  },
  {
   "id": "fh0800.92",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「コランタン様、\\n敵の数が一挙に増えました！！」",
-  "en": ""
+  "en": "Corentin-sama, there are suddenly a lot more of the enemy!!"
  },
  {
   "id": "fh0800.96",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「また私の命令に従わない愚か者が\\n加わったのか！」",
-  "en": ""
+  "en": "So yet more fools have turned up who refuse to obey my orders!"
  },
  {
   "id": "fh0800.98",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「やつら正規の訓練を受けている兵士です！！」",
-  "en": ""
+  "en": "Sir, these ones are properly trained soldiers!!"
  },
  {
   "id": "fh0800.100",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「何を泣き言を言っているんだ！\\nお前は戦いが終わったら格下げにするぞ！！」",
-  "en": ""
+  "en": "Stop your sniveling! When this battle\\nis over, I am having you demoted!!"
  },
  {
   "id": "fh0800.106",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「や、や、やめなさい。私のいう事を聞けば、\\n衛兵長に採用してあげますから」",
-  "en": ""
+  "en": "S-S-Stop that, please. Do as I say, and I shall see\\nto it that you are made captain of the guards."
  },
  {
   "id": "fh0800.108",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「馬鹿め！どこまで腐りきったやつだ」",
-  "en": ""
+  "en": "You fool! Just how rotten can one man be?"
  },
  {
   "id": "fh0800.110",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「そんな馬鹿な‥‥\\nこんな雑魚どもに\\n我が栄達の道が閉ざされるとは無念！」",
-  "en": ""
+  "en": "This is absurd… To think my road to glory should\\nbe cut off by such small fry! What a bitter end!"
  },
  {
   "id": "fh0800.112",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「みんな無事か？\\n深追いはするな！」",
-  "en": ""
+  "en": "Is everyone all right? Don’t chase them too far!"
  },
  {
   "id": "fh0800.116",
   "box": "msg",
   "speaker": "サックス",
   "jp": "レジスタンスと協力して敵を撃破しましょう！\\nそのためにも、ぜひ彼らのリーダーと\\n話をすべきです！",
-  "en": ""
+  "en": "Let us work with the Resistance to defeat the enemy! To that\\nend, I strongly suggest that you speak with their leader!"
  }
 ]

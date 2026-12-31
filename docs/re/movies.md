@@ -1,0 +1,8 @@
+# Movies (`DATA/MOVIE.DAT`: 15 `.ipu` pictures + 15 `.ag` sounds)
+
+- **Player** (verified): `play_movie(letter, number, skippable)` `0x00160C08` stores its arguments at `0x0046F3D0` / `0x0046F3DC` / `0x0046F3D8`; `0x00160C38(layer)` runs one step a frame and is the only code that shows a movie (title, ending, events: 4 callers). It draws with `draw_movie(layer, position, scale, colour, 0, 0, 0)` `0x00222C88`, called once at `0x00160E28`; position and scale are floats on the stack, set again every frame.
+- **Picture counter** (verified): `u32` `0x003E50F0` counts decoded pictures from 0. The player shows exactly 24 a second (24 more every 60 emulated frames, `work/qa/movie_m01/log.txt`), whatever the header says; the sound runs beside it.
+- **Contents**: `m00`-`m11` story scenes (spoken: m00, m01, m04, m05, m07, m08, m09, m10, m11; no speech: m02, m03, m06), `s00`/`s01` title movies (song and music, no speech), `s02` staff roll with Japanese names painted into the pictures.
+- **Sound**: `.ag` is SPU2 ADPCM, 48 kHz stereo, 0x4000 bytes per channel in turn.
+- **English**: `movie_frame` in `tools/asm/hooks.asm` replaces the call at `0x00160E28`. After the picture it draws every caption of the current movie and picture from the table at `0x0058E000`, built by `tools/movies.py` from `gfx/movies.tsv` (subtitles) and `gfx/credits.tsv` (staff roll). During `s02` the picture shrinks to 460x322 and the English names stand in the black band below. No movie data is changed, so the patch carries none.
+- **Check one**: `emu.py build/elvandia_en.iso --script tools/debug/warp.lua --var "SCENE='ending_staffroll'" --var "MOVIE='m07'"`.

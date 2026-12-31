@@ -4,102 +4,102 @@
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「やっと見つけたぜ、オレの愛しい獲物ちゃん」",
-  "en": ""
+  "en": "Found ya at last, my sweet little prey."
  },
  {
   "id": "fk0300.57",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「誰だ？」",
-  "en": ""
+  "en": "Who goes there?"
  },
  {
   "id": "fk0300.59",
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「そこに居るのは\\nエルヴァンディアの皇太子・シャルルだろ？\\n配られた似顔絵にそっくりだぜ」",
-  "en": ""
+  "en": "That there’s Charles, Crown Prince of Elvandia, ain’t it? You’re\\nthe spittin’ image of the picture they’ve been handin’ out."
  },
  {
   "id": "fk0300.61",
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「おまえを殺して、その首を持参すれば、\\nたんまりと賞金がもらえるんだ」",
-  "en": ""
+  "en": "All I gotta do is kill ya and bring ’em\\nyour head, and I get a nice fat reward."
  },
  {
   "id": "fk0300.63",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「賞金だと？\\nゲネスはもうそこまで手を廻しているのか…」",
-  "en": ""
+  "en": "A reward? So Genes has already gone that far…"
  },
  {
   "id": "fk0300.65",
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「そういうことだ、悪く思うなよ、\\n野郎ども、かかれ！！」",
-  "en": ""
+  "en": "That’s how it is. Nothin’ personal. Get ’em, boys!!"
  },
  {
   "id": "fk0300.69",
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「折角の賞金首が…。\\nまだまだいい暮らしがしたかった…」",
-  "en": ""
+  "en": "And I had that bounty right in front of me… I\\nwanted to live the good life a while longer…"
  },
  {
   "id": "fk0300.79",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「フーッ\\nなんとか片付いたな」",
-  "en": ""
+  "en": "Phew… That takes care of ’em, somehow."
  },
  {
   "id": "fk0300.81",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「賞金首にまでなっていようとは、\\nゲネスも手の素早い行動を取りおるわい」",
-  "en": ""
+  "en": "So there’s already a price on his head.\\nGenes moves quickly, I’ll grant them that."
  },
  {
   "id": "fk0300.83",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「第２、第３の賞金首狙いが\\n現れるやもしれません。\\n早くカストールへ！」",
-  "en": ""
+  "en": "A second bounty hunter may appear,\\nand a third. We should hurry to Kastol!"
  },
  {
   "id": "fk0300.85",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうしよう、行くぞ！！」",
-  "en": ""
+  "en": "Let’s do that. Come on!!"
  },
  {
   "id": "fk0300.89",
   "box": "msg",
   "speaker": "タリチェフ",
   "jp": "「お前ら、ぬかるなよ！」",
-  "en": ""
+  "en": "Don’t you lot go messin’ this up!"
  },
  {
   "id": "fk0300.90",
   "box": "banner",
   "jp": "打ち捨てられた漁師小屋に\\n何かアイテムが落ちている",
-  "en": ""
+  "en": "Some kind of item is lying in the abandoned fisherman’s hut."
  },
  {
   "id": "fk0300.94",
   "box": "msg",
   "speaker": "サックス",
   "jp": "武器や防具の装備は万全でしょうか？\\n高低差や地形効果を考えた進軍が大事です\\n岩場は歩き辛いので気をつけてください",
-  "en": ""
+  "en": "Is everyone fully equipped with weapons and armor? It is\\nimportant to consider height and terrain effects as we\\nadvance. Rocky ground is hard to walk on, so please be careful."
  },
  {
   "id": "fk0300.97",
   "box": "lose",
   "jp": "アシュレイの死亡\\nシャルルの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nCharles is defeated"
  }
 ]

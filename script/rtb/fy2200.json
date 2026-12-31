@@ -4,131 +4,131 @@
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「あれがアシュレイ軍か…。\\n思ったより小規模だな…」",
-  "en": ""
+  "en": "So that is Ashley’s army… Smaller than I expected…"
  },
  {
   "id": "fy2200.49",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「なぜ、あんな規模の軍に\\nタイロンやハーキュリーが\\n敗れたのかは理解できんが…」",
-  "en": ""
+  "en": "Why Tyrone and Hercule lost to an army\\nof that size, I cannot understand…"
  },
  {
   "id": "fy2200.51",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「我が機甲旅団で木っ端微塵にしてくれる！」",
-  "en": ""
+  "en": "But my Armored Brigade will smash it to pieces!"
  },
  {
   "id": "fy2200.53",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「敵が攻めてきたぞ！　悟られるな！！」",
-  "en": ""
+  "en": "Here comes the enemy! Don’t let them catch on!!"
  },
  {
   "id": "fy2200.55",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「敵は少数だ、一気にやってしまおう！！」",
-  "en": ""
+  "en": "There are only a few of them. Let’s finish this in one go!!"
  },
  {
   "id": "fy2200.58",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「な、なにッ！」",
-  "en": ""
+  "en": "Wh-What!?"
  },
  {
   "id": "fy2200.60",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「や、やばい、取り囲まれた！！」",
-  "en": ""
+  "en": "Th-This is bad. We’re surrounded!!"
  },
  {
   "id": "fy2200.62",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「アシュレイたちが来るまで、\\nなんとか持ちこたえるのよ」",
-  "en": ""
+  "en": "We just have to hold out somehow\\nuntil Ashley and the others get here!"
  },
  {
   "id": "fy2200.66",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ヴァルモン達が苦戦してる。\\nな、なんとかしないと！！」",
-  "en": ""
+  "en": "Valmont and the others are in trouble.\\nW-We’ve gotta do somethin’!!"
  },
  {
   "id": "fy2200.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ダメだ、まだ早い、もう少し、\\nジェシカたちには持ちこたえてもらわないと…」",
-  "en": ""
+  "en": "No, it’s too soon. We need Jessica and\\nthe others to hold out a little longer…"
  },
  {
   "id": "fy2200.70",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「し、しかし…」",
-  "en": ""
+  "en": "B-But…"
  },
  {
   "id": "fy2200.72",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「アシュレイ、もうダメだ…」",
-  "en": ""
+  "en": "Ashley, I can’t hold on…"
  },
  {
   "id": "fy2200.74",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ここまでか…無念だ…」",
-  "en": ""
+  "en": "So this is as far as I go… Damn it all…"
  },
  {
   "id": "fy2200.76",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ごめん、アシュレイ…」",
-  "en": ""
+  "en": "I’m sorry, Ashley…"
  },
  {
   "id": "fy2200.78",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「アシュレイ様ーっ！！」",
-  "en": ""
+  "en": "Ashley-samaaa!!"
  },
  {
   "id": "fy2200.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今だ、敵の弱点が見えた、\\n一気に攻め込むぞ！！」",
-  "en": ""
+  "en": "Now! I’ve seen the enemy’s weak point! Everyone, charge!!"
  },
  {
   "id": "fy2200.86",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「こいつらは強い、\\nマグダフ様、油断めされるな！！」",
-  "en": ""
+  "en": "They are strong! Magdaf-sama, do not let down your guard!!"
  },
  {
   "id": "fy2200.90",
   "box": "msg",
   "speaker": "サックス",
   "jp": "ヴァルモン達の犠牲を無駄にしてはなりません\\n敵の策は見破りました　敵に囲まれないように\\n各個撃破して、完膚なきまで叩きのめしましょう",
-  "en": ""
+  "en": "We must not waste the sacrifice of Valmont and the others.\\nWe have seen through the enemy’s plan. Avoid being\\nsurrounded, take them one by one, and crush them utterly!"
  },
  {
   "id": "fy2200.93",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

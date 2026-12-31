@@ -3,165 +3,165 @@
   "id": "fh2700.44",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fh2700.45",
   "box": "clear",
   "jp": "ボス撃破",
-  "en": ""
+  "en": "Defeat the boss"
  },
  {
   "id": "fh2700.47",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「確かに、間違いない、タイロンだ」",
-  "en": ""
+  "en": "Yeah, no doubt about it. That’s Tyrone."
  },
  {
   "id": "fh2700.49",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「えっ！！\\nハーキュリーのカイト軍団もいるぞ！！」",
-  "en": ""
+  "en": "What!? Hercule’s Kite Corps is here too!!"
  },
  {
   "id": "fh2700.51",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「デスティーアも、\\nあのドロイゼンもいるわ！！」",
-  "en": ""
+  "en": "So is Destier, and even that Droysen!!"
  },
  {
   "id": "fh2700.53",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なんてことだ！\\nひとりでさえあれだけ苦労した四天王が\\n揃い踏みかよ！！」",
-  "en": ""
+  "en": "You’ve got to be kidding! Just one of the Four Heavenly\\nKings was hard enough, and now we’ve got the whole set!?"
  },
  {
   "id": "fh2700.59",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！\\n手ごたえがない、どういうことだ！」",
-  "en": ""
+  "en": "…!! It’s like hitting nothing at all. What’s going on!?"
  },
  {
   "id": "fh2700.61",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「みな落ち着くのです！\\nたしかにあれは四天王。\\nしかし蘇らせた亡霊です」",
-  "en": ""
+  "en": "Everyone, please be calm! Those are indeed the Four Heavenly\\nKings. But they are phantoms, raised from the dead."
  },
  {
   "id": "fh2700.63",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「誰かが魔法を使って、\\n亡霊を呼び起こしているんです。\\nソイツを見つけて倒せば、霊は消えるはずです」",
-  "en": ""
+  "en": "Someone is calling up these phantoms with magic. Find\\nwhoever it is and defeat them, and the spirits should vanish."
  },
  {
   "id": "fh2700.65",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、みんな四天王の亡霊には手を出すな！\\n魔法を使っている奴を捜して倒すんだ！！」",
-  "en": ""
+  "en": "All right, everyone, leave the phantoms of the Four Heavenly\\nKings alone! Find whoever’s using the magic and take them down!!"
  },
  {
   "id": "fh2700.67",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ば、ばかな、蘇りの秘法が敗れるとは…」",
-  "en": ""
+  "en": "I-Impossible! The Secret Art of Resurrection, broken…"
  },
  {
   "id": "fh2700.69",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様、お別れです…」",
-  "en": ""
+  "en": "Magdaf-sama, this is farewell…"
  },
  {
   "id": "fh2700.71",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「やはり蘇りの秘法でしたか…。\\nでも思ったほどの効力ではなかった…」",
-  "en": ""
+  "en": "So it was the Secret Art of Resurrection after all…\\nYet it was not as potent as I would have expected…"
  },
  {
   "id": "fh2700.73",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「マグダフ本人が\\nかけたものではないせいなのか…ン？」",
-  "en": ""
+  "en": "Perhaps because it was not cast by Magdaf himself… Hm?"
  },
  {
   "id": "fh2700.77",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「グラセウムだ、それも光のグラセウムだ！！」",
-  "en": ""
+  "en": "It’s Glaesum! And Light Glaesum at that!!"
  },
  {
   "id": "fh2700.79",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「どうやら、欲をかいて、\\n幾つかのグラセウムを\\n持ち出していたのかもしれぬ…」",
-  "en": ""
+  "en": "It would seem that greed got the better of him, and\\nhe had taken a few pieces of Glaesum for himself…"
  },
  {
   "id": "fh2700.81",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「だが、お陰で、\\n蘇りの秘法の効力が半減されたようだ…」",
-  "en": ""
+  "en": "But thanks to that, the power of the Secret Art\\nof Resurrection seems to have been cut in half…"
  },
  {
   "id": "fh2700.83",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「それより、\\nこの光のグラセウムは\\nまだ輝きが衰えておりませんぞ！」",
-  "en": ""
+  "en": "More to the point, this Light Glaesum has not yet lost its shine!"
  },
  {
   "id": "fh2700.85",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ということは、\\nこれも合成の素材となるのですか？」",
-  "en": ""
+  "en": "Does that mean this can be used as material for the fusion as well?"
  },
  {
   "id": "fh2700.87",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい、これも十分に素材となりますが…」",
-  "en": ""
+  "en": "Yes, it will serve perfectly well as material, but…"
  },
  {
   "id": "fh2700.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、これで、マグダフを倒せるぞ！」",
-  "en": ""
+  "en": "All right! Now we can defeat Magdaf!"
  },
  {
   "id": "fh2700.91",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「死んだはずの四天王登場で、\\n驚いたようだな、苦しめ！！」",
-  "en": ""
+  "en": "Surprised to see the Four Heavenly\\nKings, who should be dead? Now suffer!!"
  },
  {
   "id": "fh2700.92",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fh2700.96",
   "box": "msg",
   "speaker": "サックス",
   "jp": "参りましたね、四天王が揃い踏みとは\\nしかし奴らは確かに死んだはず…　きっと\\n何かカラクリがあるに違いありません",
-  "en": ""
+  "en": "This is troubling. All of the Four Heavenly Kings at once… And yet\\nI am certain that they died… There must be some trick behind this."
  }
 ]

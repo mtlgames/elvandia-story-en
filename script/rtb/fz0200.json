@@ -4,12 +4,12 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "ややこしい地形だなぁ\\nいっそこの溝を飛び越えたいぜ！　敵は弓使いだ\\nこっちも対応しないと一方的に蜂の巣にされるぜ",
-  "en": ""
+  "en": "What a messy layout. I’d love to just jump that ditch!\\nThe enemy’s got archers. If we don’t deal with ’em,\\nthey’ll fill us full of holes and we won’t get a shot in."
  },
  {
   "id": "fz0200.75",
   "box": "clear",
   "jp": "制圧",
-  "en": ""
+  "en": "Seize"
  }
 ]

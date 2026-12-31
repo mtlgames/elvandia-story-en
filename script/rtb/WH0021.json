@@ -3,90 +3,90 @@
   "id": "WH0021.30",
   "box": "title",
   "jp": "ゲネス機甲旅団",
-  "en": ""
+  "en": "The Genes Armored Brigade"
  },
  {
   "id": "WH0021.45",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「ずいぶんとマバロに近づいたな、\\nこれからはゲネスの本隊に\\nぶつかると覚悟しなくちゃならねえな」",
-  "en": ""
+  "en": "We’ve gotten pretty close to Mavaro. From here on,\\nbetter be ready to run into the main Genes army."
  },
  {
   "id": "WH0021.47",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ゲネス本隊というのは、\\nそんなに強いの？」",
-  "en": ""
+  "en": "Is the main Genes army really that strong?"
  },
  {
   "id": "WH0021.49",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「おそらくは残りの四天王、いや、\\n噂に聞いている謎の軍団が\\n出てくる可能性もあるな」",
-  "en": ""
+  "en": "Most likely it’ll be the rest of the Four Heavenly Kings. Or, no,\\nit could even be that mystery corps I’ve heard rumors about."
  },
  {
   "id": "WH0021.51",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おれたちは、タイロンやハーキュリー…\\n四天王は倒したんだぜ」",
-  "en": ""
+  "en": "Hey, we beat Tyrone and Hercule… We’ve already\\ntaken down two of the Four Heavenly Kings."
  },
  {
   "id": "WH0021.53",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「タイロンやハーキュリーも確かに強いが、\\n機甲旅団はそんなもんじゃないらしい…」",
-  "en": ""
+  "en": "Tyrone and Hercule are strong, sure, but from what I\\nhear, the Armored Brigade’s on another level entirely…"
  },
  {
   "id": "WH0021.55",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「機甲旅団？」",
-  "en": ""
+  "en": "The Armored Brigade?"
  },
  {
   "id": "WH0021.57",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「彼らは、ゲネスの軍編成には属していない\\nマグダフ直属の部隊なんだ」",
-  "en": ""
+  "en": "They’re a unit that answers straight to Magdaf.\\nThey’re not part of the regular Genes army at all."
  },
  {
   "id": "WH0021.59",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「普段の行動は一切不明で、風の如く現れ、\\n一撃の下、敵を全滅させ、去っていく」",
-  "en": ""
+  "en": "Nobody knows a thing about what they get up to. They come like\\nthe wind, wipe out the enemy in one blow, and they’re gone."
  },
  {
   "id": "WH0021.61",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「その目にも留まらぬ素早さが\\n機甲旅団の特徴らしい」",
-  "en": ""
+  "en": "Word is, that’s what the Armored Brigade’s\\nknown for. Speed too quick for the eye to follow."
  },
  {
   "id": "WH0021.63",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「大変です！　目の前に大軍がッ！」",
-  "en": ""
+  "en": "This is terrible! There is a huge army right in front of us!"
  },
  {
   "id": "WH0021.65",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「あ、あの紋章はもしや！！」",
-  "en": ""
+  "en": "Th-That emblem! Could it be!?"
  },
  {
   "id": "WH0021.67",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「やべえ…。\\n噂の機甲旅団登場だぜ」",
-  "en": ""
+  "en": "This is bad… Here comes the Armored\\nBrigade we’ve been hearing about."
  }
 ]

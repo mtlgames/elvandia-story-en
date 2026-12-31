@@ -3,172 +3,172 @@
   "id": "fh2100.43",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fh2100.44",
   "box": "clear",
   "jp": "離脱",
-  "en": ""
+  "en": "Escape"
  },
  {
   "id": "fh2100.62",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「あれが、カストールの軍勢か、\\n思ったよりも少数だな」",
-  "en": ""
+  "en": "So that is the army of Kastol. Fewer than I expected."
  },
  {
   "id": "fh2100.64",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「だが、タイロンやハーキュリーが\\n敗れたとあっては油断できぬ…」",
-  "en": ""
+  "en": "Still, Tyrone and Hercule lost to them. No room for carelessness…"
  },
  {
   "id": "fh2100.66",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「我が機甲旅団の名にかけて、\\n全力でかかるぞ！」",
-  "en": ""
+  "en": "In the name of my Armored Brigade,\\nwe hit them with everything we have!"
  },
  {
   "id": "fh2100.68",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「どうする？戦うか？」",
-  "en": ""
+  "en": "What shall we do? Do we fight?"
  },
  {
   "id": "fh2100.70",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「悪いことはいわねえ、\\nこの戦力で戦うのは無謀だ…」",
-  "en": ""
+  "en": "Look, take it from me. Fightin’ that with\\nwhat we’ve got is just plain reckless…"
  },
  {
   "id": "fh2100.72",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「その通りだ、奴らの攻撃は容赦がねえ…」",
-  "en": ""
+  "en": "He’s right. Those guys don’t show any mercy when they attack…"
  },
  {
   "id": "fh2100.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いや、こんな所で、逃げていては、\\n敵に後ろを見せることになる。\\nここは戦おう！」",
-  "en": ""
+  "en": "No. If we run away here, we’d be\\nshowing the enemy our backs. We fight!"
  },
  {
   "id": "fh2100.76",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「し、しかし…」",
-  "en": ""
+  "en": "B-But…"
  },
  {
   "id": "fh2100.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんな弱気なことでは、\\nゲネスは倒せん！\\nここは一気に叩き潰すんだ！」",
-  "en": ""
+  "en": "We’ll never defeat Genes with that kind of\\ncowardly talk! We crush them here, in one blow!"
  },
  {
   "id": "fh2100.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちが力をつけてきたのも判るが\\n油断は禁物のような気もする…」",
-  "en": ""
+  "en": "I know we’ve gotten stronger and all, but I’ve\\ngot a feeling we shouldn’t get careless here…"
  },
  {
   "id": "fh2100.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「スタンリーまでそんな弱気なことを！！」",
-  "en": ""
+  "en": "Not you too, Stanley! How can you be so faint-hearted!!"
  },
  {
   "id": "fh2100.84",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「大丈夫？アシュレイ、なんか変よ」",
-  "en": ""
+  "en": "Are you all right, Ashley? You’re acting strange."
  },
  {
   "id": "fh2100.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんなことはないさ、私は、\\nエルヴァンディアの将として、\\n当然の発言をしたまでだ」",
-  "en": ""
+  "en": "I’m doing no such thing. I only said what\\nany general of Elvandia ought to say."
  },
  {
   "id": "fh2100.88",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ぐずぐずするな、行くぞ！！」",
-  "en": ""
+  "en": "Stop dawdling. We’re going!!"
  },
  {
   "id": "fh2100.90",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「ほう、あれが、カストールの小僧か…。\\nなかなか勇ましいな…」",
-  "en": ""
+  "en": "Oh? So that’s the brat from Kastol… Quite the brave one…"
  },
  {
   "id": "fh2100.92",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「敵はもう配置についてるぞ、早くしろッ！」",
-  "en": ""
+  "en": "The enemy’s already in position. Move it!"
  },
  {
   "id": "fh2100.102",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ダメだ、このままじゃ全滅する！」",
-  "en": ""
+  "en": "It’s no good! We’ll be wiped out at this rate!"
  },
  {
   "id": "fh2100.104",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「何を言うんだ！！反撃はこれからだ！！」",
-  "en": ""
+  "en": "What are you saying!? Our counterattack starts now!!"
  },
  {
   "id": "fh2100.106",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「無茶を言うな、もう限界だ！」",
-  "en": ""
+  "en": "Don’t be absurd. We’re at our limit!"
  },
  {
   "id": "fh2100.108",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「この山道の先に鉱山があるはずだ！\\nひとまず、そこに逃げ込もう！」",
-  "en": ""
+  "en": "There oughta be a mine further up this\\nmountain road! Let’s hole up in there for now!"
  },
  {
   "id": "fh2100.112",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「まんまと罠にかかったわ、馬鹿なやつらよ…」",
-  "en": ""
+  "en": "Walked straight into the trap. What fools…"
  },
  {
   "id": "fh2100.113",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fh2100.117",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵はあの機甲旅団のエルグランです！\\nお願いですから冷静になって\\n猪突猛進はお止めください",
-  "en": ""
+  "en": "The enemy is Elgran, of that Armored Brigade! I beg of you,\\nplease calm yourself, and do not go charging in recklessly."
  }
 ]

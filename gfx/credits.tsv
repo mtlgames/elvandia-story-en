@@ -1,0 +1,279 @@
+start	end	kind	jp	en
+2	3	heading	- MAIN CREATOR -	- MAIN CREATOR -
+5	8	role	シナリオ／脚本	Scenario / Script
+5	8	name	いしぜきひでゆき	Hideyuki Ishizeki
+10	13	role	キャラクターデザイン	Character Design
+10	13	name	藤原 カムイ	Kamui Fujiwara
+14	17	role	メインテーマ／エンディングテーマ	Main Theme / Ending Theme
+14	17	name	岩垂 徳行	Noriyuki Iwadare
+18	21	role	サウンドプロデューサー／オープニングテーマ	Sound Producer / Opening Theme
+18	21	name	日比野 則彦	Norihiko Hibino
+22	25	role	プロデューサー	Producer
+22	25	name	杉浦 誠	Makoto Sugiura
+27	32	heading	-CAST-	-CAST-
+27	32	cast	アシュレイ / 結城 比呂	Ashley / Hiro Yuki
+27	32	cast	シャルル / 園崎 未恵	Charles / Mie Sonozaki
+27	32	cast	スタンリー / 桑原 敬一	Stanley / Keiichi Kuwabara
+27	32	cast	サックス / 小林 和矢	Sachs / Kazuya Kobayashi
+27	32	cast	エミリア / 小清水 亜美	Emilia / Ami Koshimizu
+27	32	cast	フロロ / 牧口 真幸	Frollo / Masaki Makiguchi
+27	32	cast	テス / 清水 こずえ	Tess / Kozue Shimizu
+27	32	cast	ブラン / 鈴木 琢磨	Blanc / Takuma Suzuki
+27	32	cast	ジェシカ / 園崎 未恵	Jessica / Mie Sonozaki
+33	36	cast	ルシッド / 羽多野 渉	Lucid / Wataru Hatano
+33	36	cast	カイ / 和田 みちる	Kai / Michiru Wada
+33	36	cast	ステラ / 茶乃	Stella / Chano
+33	36	cast	ワイツ / 仁古 泰	Weitz / Yasushi Niko
+33	36	cast	ヴァルモン / 三宅 健太	Valmont / Kenta Miyake
+37	41	cast	モルデン / 坂口 候一	Morden / Koichi Sakaguchi
+37	41	cast	ブルーマントル / 金光 宣明	Bluemantle / Nobuaki Kanemitsu
+37	41	cast	サイーデ / 田中 涼子	Saide / Ryoko Tanaka
+37	41	cast	ゼノ / 山脇 〆紀	Zeno / Shimeki Yamawaki
+37	41	cast	ドリー / 相橋 愛子	Dolly / Aiko Aihashi
+37	41	cast	タウンゼン / 辻村 真人	Townsend / Mahito Tsujimura
+37	41	cast	エルパランス / 糸 博	Elparance / Hiroshi Ito
+42	46	cast	マグダフ / 上別府 仁資	Magdaf / Hitoshi Kamibeppu
+42	46	cast	タイロン / 河本 邦弘	Tyrone / Kunihiro Kawamoto
+42	46	cast	ハーキュリー / 平井 啓二	Hercule / Keiji Hirai
+42	46	cast	デスティーア / 岡野 浩介	Destier / Kosuke Okano
+42	46	cast	ドロイゼン / 佐々木 健人	Droysen / Kento Sasaki
+42	46	cast	リギア / 神田 理恵	Ligia / Rie Kanda
+42	46	cast	ゲーリング / 永野 広一	Gehring / Koichi Nagano
+47	51	cast	ナレーション / 小杉 十郎太	Narration / Jurota Kosugi
+47	51	cast	 / 安村 今日子	 / Kyoko Yasumura
+47	51	role	（順不同）	(In no particular order)
+52	56	role	キャスティング／ＣＶ制作	Casting / Voice Production
+52	56	company	有限会社ＯＭＯ	OMO Co., Ltd.
+52	56	name	西村朋紘	Tomohiro Nishimura
+52	56	name	岩井邦男	Kunio Iwai
+58	62	heading	-GAME STAFF-	-GAME STAFF-
+62	70	company	株式会社ステイ	Stay Co., Ltd.
+64	72	role	コーディネイト／進行管理	Coordination / Production Management
+64	73	name	柴田 勇樹	Yuki Shibata
+66	74	role	サウンドディレクション	Sound Direction
+66	75	name	若井 望	Nozomu Wakai
+68	76	role	進行管理補佐	Assistant Production Management
+68	77	name	江川 玲	Rei Egawa
+68	77	name	横山 隼人	Hayato Yokoyama
+69	77	name	藤田 香織	Kaori Fujita
+70	79	role	アートディレクション	Art Direction
+71	79	name	井上 辰徳	Tatsunori Inoue
+79	84	company	株式会社アロド	Arod Co., Ltd.
+80	85	role	企画／統括ディレクション	Planning / General Director
+80	85	name	ヒラサワヒサヨシ	Hisayoshi Hirasawa
+81	86	role	企画ディレクション	Planning Director
+81	87	name	福川 摂	Setsu Fukukawa
+83	88	role	制作進行	Production Coordination
+83	88	name	あべき正博	Masahiro Abeki
+84	89	role	企画サポート	Planning Support
+84	90	name	橘川 類	Rui Kitsukawa
+84	90	name	内田 充	Mitsuru Uchida
+85	90	name	東海 健一	Kenichi Tokai
+85	90	name	大庭 真司	Shinji Oba
+86	91	role	マップ／背景／2Dワーク	Maps / Backgrounds / 2D Work
+86	92	name	日野 俊臣	Toshiomi Hino
+88	93	role	サブキャラ設定／イベント絵	Sub-character Design / Event Art
+88	93	name	メイ	Mei
+89	95	role	3Dモデル作画	3D Modeling
+90	95	name	堀田 はる	Haru Hotta
+91	96	role	彩色	Coloring
+91	97	name	田中 久美子	Kumiko Tanaka
+91	97	name	小澤 友尚	Tomohisa Ozawa
+92	97	name	堀田 はる	Haru Hotta
+93	98	role	エフェクト	Effects
+93	99	name	砂川 俊輔	Shunsuke Sunagawa
+93	99	name	赤津 里子	Satoko Akatsu
+94	99	name	中村 優子	Yuko Nakamura
+94	99	name	平原 幸子	Sachiko Hirahara
+94	99	name	だーやん	Dayan
+94	100	name	PATRICIO JAVIER VASQUEZ ALVAREZ	Patricio Javier Vasquez Alvarez
+95	101	role	ＳＥ／効果音	Sound Effects
+96	101	name	じょーい	Joey
+97	102	role	コンテ	Storyboards
+97	103	name	木宮 茂	Shigeru Kimiya
+98	103	name	ヒラサワヒサヨシ	Hisayoshi Hirasawa
+99	104	role	撮影	Photography
+99	105	name	ヒラサワヒサヨシ	Hisayoshi Hirasawa
+99	105	name	砂川俊介	Shunsuke Sunagawa
+100	105	name	赤津里子	Satoko Akatsu
+106	113	company	CHIME チャイム	CHIME
+107	114	role	アシスタントディレクタ	Assistant Director
+108	115	name	山口　正司	Masashi Yamaguchi
+109	116	role	アシスタント	Assistants
+110	117	name	宮澤 秀一	Shuichi Miyazawa
+110	117	name	綱川和宏	Kazuhiro Tsunakawa
+110	117	name	稲葉 千明	Chiaki Inaba
+110	117	name	荒木 瀬里香	Serika Araki
+112	119	role	プログラム統括	Lead Programmer
+112	119	name	吉田 憲次	Kenji Yoshida
+114	120	role	プログラム	Programming
+114	121	name	小野 健	Ken Ono
+114	121	name	宮之下 義仁	Yoshihito Miyanoshita
+115	121	name	荒井 孝平	Kohei Arai
+115	121	name	平嶋 和廉	Kazuyasu Hirashima
+116	123	role	スクリプト	Scripting
+116	123	name	磯貝 健博	Takehiro Isogai
+118	125	role	グラフィック統括	Graphics Supervisor
+119	125	name	茂木 昌夫	Masao Mogi
+120	126	role	３Ｄグラフィック	3D Graphics
+120	127	name	小川 唯	Yui Ogawa
+120	127	name	伊福 透	Toru Ifuku
+121	127	name	大竹 基博	Motohiro Otake
+121	127	name	種下 秀樹	Hideki Taneshita
+121	128	name	奈倉 秀隆	Hidetaka Nagura
+121	128	name	宇田川 海渡	Kaito Udagawa
+122	128	name	古川 哲	Satoshi Furukawa
+122	129	name	丸井 一史	Kazufumi Marui
+122	129	name	本庄 英昭	Hideaki Honjo
+123	130	name	楊 傑	Yang Jie
+123	130	name	劉 文戟	Liu Wenji
+123	130	name	鄭 武	Zheng Wu
+123	130	name	趙 鵬	Zhao Peng
+124	131	name	王 来幇	Wang Laibang
+124	131	name	李 剛城	Li Gangcheng
+124	131	name	徐 隆坤	Xu Longkun
+124	131	name	孫 楠	Sun Nan
+125	132	name	孔 慶宇	Kong Qingyu
+125	132	name	孟 雄	Meng Xiong
+125	132	name	宝 音図	Bao Yintu
+125	132	name	劉 沛	Liu Pei
+126	133	name	宋 大偉	Song Dawei
+126	133	name	石 江	Shi Jiang
+127	134	role	システムグラフィック	System Graphics
+127	134	name	吉村 清人	Kiyoto Yoshimura
+129	135	role	モーション	Motion
+129	136	name	長岡 俊一	Shunichi Nagaoka
+129	136	name	高橋 功	Isao Takahashi
+130	136	name	土屋 勝	Masaru Tsuchiya
+130	136	name	岩舘 伴泰	Tomoyasu Iwadate
+130	137	name	狩谷 祐介	Yusuke Kariya
+130	137	name	柴崎 一久	Kazuhisa Shibasaki
+131	137	name	佐々木 智宏	Tomohiro Sasaki
+132	139	role	設定	Setting Design
+132	139	name	小峰 正弘	Masahiro Komine
+134	140	role	サウンド	Sound
+134	141	name	吉村 幸二	Koji Yoshimura
+136	144	role	制作進行管理	Production Management
+137	144	name	松本 慈之	Shigeyuki Matsumoto
+140	148	role	開発協力	Development Cooperation
+141	150	company	有限会社 草薙	Kusanagi Co., Ltd.
+142	150	name	中座 洋次	Yoji Nakaza
+144	152	company	メディアネット株式会社	Medianet Co., Ltd.
+144	153	name	近藤 克紀	Katsunori Kondo
+146	154	role	モーション撮影	Motion Capture
+147	155	name	岡林 克樹	Katsuki Okabayashi
+155	161	heading	アニメーション	Animation
+156	162	company	GEUM WOO PRODUCTION	GEUM WOO PRODUCTION
+157	163	role	制作デスク	Production Desk
+158	164	name	Yoon Young-Ran	Yoon Young-Ran
+159	165	role	制作進行	Production Coordination
+159	165	name	Kim Nae-Yeon	Kim Nae-Yeon
+159	165	name	Yoon Young-Ok	Yoon Young-Ok
+161	167	role	監督	Director
+162	167	name	Ko Soung-Cheol	Ko Soung-Cheol
+164	170	role	原画	Key Animation
+164	170	name	Chio Jong-Gi	Chio Jong-Gi
+164	170	name	Cha Dong-Suk	Cha Dong-Suk
+165	170	name	Ko Seung-Woon	Ko Seung-Woon
+166	172	role	動画チェック	In-between Check
+166	172	name	Sung Gi-Ohng	Sung Gi-Ohng
+167	173	role	動画	In-between Animation
+168	174	name	Han Mi-Young	Han Mi-Young
+168	174	name	Gim Jin-Hee	Gim Jin-Hee
+168	174	name	An Sun-Mi	An Sun-Mi
+168	174	name	Gim Gi-Chan	Gim Gi-Chan
+169	175	name	Lee Kyoung-A	Lee Kyoung-A
+169	175	name	Lee Ji-Sun	Lee Ji-Sun
+169	175	name	Sin Mi-Un	Sin Mi-Un
+169	175	name	An Sun-Hee	An Sun-Hee
+170	176	name	Lee Young-Hee	Lee Young-Hee
+171	177	role	仕上げ	Finishing
+171	177	role	チーフ	Chief
+172	178	name	Gim Hui-Seung	Gim Hui-Seung
+173	179	name	Gim Tea-Jo	Gim Tea-Jo
+173	179	name	Hong Mi-Hyang	Hong Mi-Hyang
+173	179	name	Gim Soo-Kyong	Gim Soo-Kyong
+173	179	name	Hyang Boo-Young	Hyang Boo-Young
+174	180	name	Lee Mi-Sook	Lee Mi-Sook
+175	181	role	色指定	Color Design
+175	181	name	Yang Min-A	Yang Min-A
+177	183	role	撮影	Photography
+177	183	name	Jang Dong-Hui	Jang Dong-Hui
+178	184	role	背景	Backgrounds
+179	185	company	Studio FOREST	Studio FOREST
+180	186	role	チーフ	Chief
+180	186	name	Rim Jung-Chel	Rim Jung-Chel
+181	187	name	Kim Hyun-Soo	Kim Hyun-Soo
+181	187	name	Jeong Sun-Mi	Jeong Sun-Mi
+181	187	name	Yuam Sang-Hun	Yuam Sang-Hun
+181	187	name	Lee Bong-Yurl	Lee Bong-Yurl
+182	188	name	Song Jae-Hyun	Song Jae-Hyun
+182	188	name	Song Young-Ho	Song Young-Ho
+183	189	role	制作	Production
+183	189	company	Enterville Network INC.	Enterville Network INC.
+184	190	name	Jin-Man Kim	Jin-Man Kim
+185	190	name	Yun Hyon-Jyu	Yun Hyon-Jyu
+193	197	heading	-SOUND STAFF-	-SOUND STAFF-
+198	204	role	サウンドコーディネイト／楽曲制作協力	Sound Coordination / Music Production Support
+198	204	name	山田 慎也	Shinya Yamada
+199	206	role	コーディネイト協力	Coordination Support
+199	206	name	重田 真佑	Shinsuke Shigeta
+201	208	role	レコーディングエンジニア	Recording Engineer
+201	208	name	滝川 博信	Hironobu Takigawa
+203	210	role	メインテーマ	Main Theme
+204	210	heading	『Thema of Elvandia Story』	"Theme of Elvandia Story"
+204	211	name	作曲：岩垂 徳行　編曲：岩垂 徳行	Music: Noriyuki Iwadare  Arrangement: Noriyuki Iwadare
+206	213	role	エンディングテーマ	Ending Theme
+207	214	heading	『Elvandia Forever』	"Elvandia Forever"
+207	214	name	作曲：岩垂 徳行　編曲：岩垂 徳行	Music: Noriyuki Iwadare  Arrangement: Noriyuki Iwadare
+209	216	role	オープニングテーマ	Opening Theme
+210	217	heading	『ライオンの翼』	"Wings of the Lion"
+211	217	name	作曲：日比野 則彦　編曲：日比野 則彦	Music: Norihiko Hibino  Arrangement: Norihiko Hibino
+211	218	name	作詞：米倉 千尋	Lyrics: Chihiro Yonekura
+212	218	name	唄：米倉 千尋(King Records)	Vocals: Chihiro Yonekura (King Records)
+214	221	role	インゲームサウンド制作	In-game Sound Production
+215	221	company	株式会社ジェムインパクト	GEM Impact Co., Ltd.
+215	222	name	日比野 則彦	Norihiko Hibino
+224	228	heading	-DEBUG-	-DEBUG-
+229	234	company	株式会社デジタルハーツ	Digital Hearts Co., Ltd.
+229	234	name	大地 雄磨	Yuma Daichi
+229	234	name	中山 裕介	Yusuke Nakayama
+229	235	name	小林 貴郁	Takafumi Kobayashi
+230	236	name	ALL DEBUG STAFF	ALL DEBUG STAFF
+239	243	heading	-PUBLISHER-	-PUBLISHER-
+244	254	company	株式会社スパイク	Spike Co., Ltd.
+246	256	role	プロモーション	Promotion
+247	256	name	飯塚 英一郎	Eiichiro Iizuka
+247	257	name	中村 友	Tomo Nakamura
+247	257	name	浅川 智子	Tomoko Asakawa
+248	258	name	高坂 俊輔	Shunsuke Kosaka
+249	258	name	井上“アンソニー”卓郎	Takuro "Anthony" Inoue
+249	259	name	高橋 裕之	Hiroyuki Takahashi
+249	259	name	柴山 維夏	Yuika Shibayama
+251	261	role	セールス	Sales
+252	262	name	成井 篤	Atsushi Narui
+252	262	name	小川 博朗	Hiroaki Ogawa
+253	262	name	金子 美由紀	Miyuki Kaneko
+254	264	role	スペシャルサンクス	Special Thanks
+255	265	name	浅井 敏憲	Toshinori Asai
+255	265	name	木村 眞紀	Maki Kimura
+256	266	name	鮫島 保彦	Yasuhiko Samejima
+256	266	name	金子 裕幸	Hiroyuki Kaneko
+257	266	name	寺澤 善徳	Yoshinori Terasawa
+257	266	name	配野 良太	Ryota Haino
+257	267	name	平塚 浩志	Hiroshi Hiratsuka
+257	267	name	阿部 浩幸	Hiroyuki Abe
+258	268	name	杉澤 大助	Daisuke Sugisawa
+258	268	name	赤石沢 賢	Ken Akaishizawa
+259	268	name	辺土名 茶美	Chami Hentona
+260	269	name	ALL SPIKE STAFF	ALL SPIKE STAFF
+261	270	name	小沼 謙太郎	Kentaro Konuma
+261	270	name	小沼 竜太	Ryuta Konuma
+265	274	role	協力	Cooperation
+265	275	company	月刊少年ファング編集部	Monthly Shonen Fang Editorial Department
+266	276	company	株式会社ピース・エンターテインメント	Peace Entertainment Co., Ltd.
+267	276	company	アースリープロダクション有限会社	Earthly Production Co., Ltd.
+270	280	role	エグゼクティブプロデューサー	Executive Producer
+271	281	name	櫻井　光俊	Mitsutoshi Sakurai
+282	291	role	製作／著作	Produced and Copyrighted by
+282	291	company	© 2007 Spike All Right Reserved.	(C) 2007 Spike All Rights Reserved.

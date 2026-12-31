@@ -3,305 +3,305 @@
   "id": "WH0020.30",
   "box": "banner",
   "jp": "フェイキンと別れました",
-  "en": ""
+  "en": "Feikin has left your party."
  },
  {
   "id": "WH0020.31",
   "box": "title",
   "jp": "輸送部隊を狙え！",
-  "en": ""
+  "en": "Strike the Transport Unit!"
  },
  {
   "id": "WH0020.42",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「ありがとうよ、このまま連れていかれたら、\\n死刑になっていたとこだった」",
-  "en": ""
+  "en": "Thanks. If they’d dragged us all the way\\nthere, we’d have been put to death."
  },
  {
   "id": "WH0020.44",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「オレは、ハイタワー、\\nこっちはゼノ、元ゲネス兵だ」",
-  "en": ""
+  "en": "I’m Hightower, and this here’s Zeno. We used to be Genes soldiers."
  },
  {
   "id": "WH0020.46",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「どうもゲネスのやり方が気に食わなくてよ、\\nそれを上官に言ったら、このザマだ」",
-  "en": ""
+  "en": "Never could stomach the way Genes does things. I said\\nso to my superior officer, and look where it got me."
  },
  {
   "id": "WH0020.48",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「ホントだよ…！」",
-  "en": ""
+  "en": "Ain’t that the truth…!"
  },
  {
   "id": "WH0020.50",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「モノは相談なんだが、\\n俺たちを仲間にしちゃくれねーか？」",
-  "en": ""
+  "en": "So here’s a thought. How about lettin’ us join up with you?"
  },
  {
   "id": "WH0020.52",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「これから、ゲネス首都に攻め込むんだろ？\\nだったら、軍や地形に詳しい俺たちは\\n必要だと思うんだがな…」",
-  "en": ""
+  "en": "You’re gonna attack the Genes capital, right? Then I figure you’ll\\nneed us. We know the army, and we know the lay of the land…"
  },
  {
   "id": "WH0020.54",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「そうそう」",
-  "en": ""
+  "en": "Yeah, what he said."
  },
  {
   "id": "WH0020.56",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする？アシュレイ…」",
-  "en": ""
+  "en": "What do we do, Ashley…?"
  },
  {
   "id": "WH0020.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ハイタワーさんたちの言うのももっともだ、\\nよし、一緒に来てもらおう！！」",
-  "en": ""
+  "en": "Hightower-san has a point. All right,\\nwe’ll have you both come with us!!"
  },
  {
   "id": "WH0020.59",
   "box": "banner",
   "jp": "ハイタワーが仲間になりました\\nゼノが仲間になりました",
-  "en": ""
+  "en": "Hightower joined your party!\\nZeno joined your party!"
  },
  {
   "id": "WH0020.67",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「なに！ダンカンの輸送部隊もやられたか！\\nして、輸送中のグラセウムも大量に奪われただと！」",
-  "en": ""
+  "en": "What! Duncan’s Transport Unit has fallen as well!? And a great\\nquantity of the Glaesum it was carrying has been taken!?"
  },
  {
   "id": "WH0020.69",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「申し訳ありません。\\n何分、四天王の二人の将軍を失い、\\n他の軍も各方面に散らばっておりまして…」",
-  "en": ""
+  "en": "My deepest apologies. We have lost two generals\\nof the Four Heavenly Kings, you see, and our\\nother armies are scattered on every front…"
  },
  {
   "id": "WH0020.71",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ジュメ島では、光のグラセウムが奪われ、\\n輸送部隊から闇のグラセウムまで奪われるとは…」",
-  "en": ""
+  "en": "They took the Light Glaesum on Jume Island, and now\\nthey take Dark Glaesum from the Transport Unit as well…"
  },
  {
   "id": "WH0020.73",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「我が力にはまだ遠く及ばないとはいえ、\\n奴らは着々と力をつけておる…」",
-  "en": ""
+  "en": "They are still nowhere near my own power, and\\nyet, step by step, they are growing stronger…"
  },
  {
   "id": "WH0020.75",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WH0020.77",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「時に…」",
-  "en": ""
+  "en": "Tell me…"
  },
  {
   "id": "WH0020.79",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「残る四天王、デスティーアとドロイゼンは\\nどうしておるか？」",
-  "en": ""
+  "en": "What of the remaining Four Heavenly Kings, Destier and Droysen?"
  },
  {
   "id": "WH0020.81",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「二人の将軍とも現在は最前線に張り付いたままです。\\n今から呼び戻すには少々時間がかかりますが…」",
-  "en": ""
+  "en": "Both generals are still tied down at the front lines.\\nIt would take some time to call them back now…"
  },
  {
   "id": "WH0020.83",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「クッ、こんな時に…。\\nカストールの小せがれを侮っていたかもしれん」",
-  "en": ""
+  "en": "Hmph, at a time like this… Perhaps I have\\nunderestimated that whelp from Kastol."
  },
  {
   "id": "WH0020.85",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「いかがいたしましょうか？」",
-  "en": ""
+  "en": "What are your orders?"
  },
  {
   "id": "WH0020.87",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「…仕方あるまい。\\nエルグランに出撃を命ぜよ！」",
-  "en": ""
+  "en": "…It cannot be helped. Order Elgran to march!"
  },
  {
   "id": "WH0020.89",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「エルグラン！！！\\nとうとう機甲旅団を使うのですか！！」",
-  "en": ""
+  "en": "Elgran!!! Then you mean to use the Armored Brigade at last!!"
  },
  {
   "id": "WH0020.91",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「奴に息の根を止めてもらうとするか…\\nフフフフ」",
-  "en": ""
+  "en": "I believe I shall have him finish them off… Heh heh heh heh."
  },
  {
   "id": "WH0020.105",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「もう敵地に入り込んだというのに、\\nここのところ全く敵に会わないな」",
-  "en": ""
+  "en": "We’re already deep in enemy territory, and\\nyet we haven’t run into a single enemy lately."
  },
  {
   "id": "WH0020.107",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ゲネスもあちこち手を出しているから、\\n逆に国内が手薄なんだろ」",
-  "en": ""
+  "en": "Genes has got its fingers in so many pies, it’s\\nleft itself short-handed back home, I’d say."
  },
  {
   "id": "WH0020.109",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「今日の斥候は、セドリックか。\\n何か見つけてくれるとおもしろいんだがな」",
-  "en": ""
+  "en": "So Cedric’s on scout duty today? Hope he finds us something fun."
  },
  {
   "id": "WH0020.111",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうだな、\\nそろそろ腕がウズウズしてきたしな…」",
-  "en": ""
+  "en": "True enough. I’m starting to itch for a fight myself…"
  },
  {
   "id": "WH0020.113",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「不謹慎だぞ、二人とも！！」",
-  "en": ""
+  "en": "That is most improper, both of you!!"
  },
  {
   "id": "WH0020.125",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「おい、おもしろいことがあったぞ」",
-  "en": ""
+  "en": "Hey, I found something fun."
  },
  {
   "id": "WH0020.127",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「みろ、おれが言った通りになったぞ！」",
-  "en": ""
+  "en": "See? It’s just like I said!"
  },
  {
   "id": "WH0020.129",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「なんのことだ？それよりか、\\n少し先にゲネスの輸送部隊がいるんだ！」",
-  "en": ""
+  "en": "What are you talking about? More to the point,\\nthere’s a Genes Transport Unit just up ahead!"
  },
  {
   "id": "WH0020.131",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだって！！」",
-  "en": ""
+  "en": "What did you say!?"
  },
  {
   "id": "WH0020.133",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「かなりの大部隊のようです、どうします？」",
-  "en": ""
+  "en": "It appears to be quite a large force. What are your orders?"
  },
  {
   "id": "WH0020.135",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「このまま見逃す手はないな…」",
-  "en": ""
+  "en": "We can’t just let a chance like this slip by…"
  },
  {
   "id": "WH0020.137",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「でも、輸送隊は、兵役に駆り出された\\n一般人もかなり多いはずよ。\\nその一団を攻めるのは忍びない感じ…」",
-  "en": ""
+  "en": "But a lot of the people in that transport must be\\nordinary folk who were dragged into service. I\\ncan’t bear the thought of attacking them…"
  },
  {
   "id": "WH0020.139",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「奴らだって、ゲネス軍の一員なんだ、\\n躊躇している場合じゃないぞ！」",
-  "en": ""
+  "en": "They’re still part of the Genes army.\\nThis is no time to be gettin’ cold feet!"
  },
  {
   "id": "WH0020.141",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その通りだ、輸送隊といっても、\\nゲネス軍なんだ、奴らさえいなければ、\\nエルヴァンディアもこんなことにならずにすんだ」",
-  "en": ""
+  "en": "Exactly. Transport or not, they’re the Genes army. If it\\nweren’t for them, Elvandia would never have come to this."
  },
  {
   "id": "WH0020.143",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「放っておけば、害を及ぼす！！\\n悪者は叩き潰すしかないんだ！！」",
-  "en": ""
+  "en": "Leave them alone and they’ll do harm!! Villains\\nhave to be crushed. There’s no other way!!"
  },
  {
   "id": "WH0020.145",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、そこまで言わなくても…」",
-  "en": ""
+  "en": "Ashley, you don’t have to go that far…"
  },
  {
   "id": "WH0020.147",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「いや、アシュレイの言うことにも一理ある。\\nここは、ゲネス兵の兵力を削ぐために\\n叩いておく必要があるかもしれぬ」",
-  "en": ""
+  "en": "No, there is some sense in what Ashley says. We may need to\\nstrike here, to whittle down the strength of the Genes army."
  },
  {
   "id": "WH0020.149",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さすがはワイツ先生だ！」",
-  "en": ""
+  "en": "That’s Master Weitz for you!"
  },
  {
   "id": "WH0020.151",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行きましょう！」",
-  "en": ""
+  "en": "Let’s go!"
  }
 ]

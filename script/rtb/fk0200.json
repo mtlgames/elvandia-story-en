@@ -3,401 +3,401 @@
   "id": "fk0200.46",
   "box": "clear",
   "jp": "シャルルの救助",
-  "en": ""
+  "en": "Rescue Charles"
  },
  {
   "id": "fk0200.50",
   "box": "msg",
   "speaker": "メモラル",
   "jp": "「皇太子シャルルはどこかに隠れているはずだ、\\n片っ端から探し出せッ！」",
-  "en": ""
+  "en": "Crown Prince Charles must be hiding somewhere\\naround here. Turn the place upside down and find him!"
  },
  {
   "id": "fk0200.52",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「メモラル様、\\nあんなところに薪小屋が！！」",
-  "en": ""
+  "en": "Memoral-sama! There’s a woodshed over there!!"
  },
  {
   "id": "fk0200.54",
   "box": "msg",
   "speaker": "メモラル",
   "jp": "「怪しいな…。よし、徹底的に捜索しろ！！」",
-  "en": ""
+  "en": "Suspicious… Right, search every inch of it!!"
  },
  {
   "id": "fk0200.56",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ハッ！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "fk0200.62",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「くそッ、\\nここまでもゲネスの兵が押し寄せてきたか…」",
-  "en": ""
+  "en": "Damn it, the Genes soldiers have made it even here…"
  },
  {
   "id": "fk0200.64",
   "box": "msg",
   "speaker": "近衛兵",
   "jp": "「シャルル様、我々近衛兵が、\\n命を賭けてもシャルル様をお守り申しあげます」",
-  "en": ""
+  "en": "Charles-sama, we of the royal guard will\\nprotect you, even at the cost of our lives!"
  },
  {
   "id": "fk0200.66",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「無理をするな、君たちにも家族があるはず、\\nここで死んでは、家族も悲しむだろう」",
-  "en": ""
+  "en": "Do not be reckless. You must have families of your own.\\nIf you were to die here, they would grieve for you."
  },
  {
   "id": "fk0200.68",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ここは私がゲネスに投降すればいいことだ、\\n行かせてくれ！」",
-  "en": ""
+  "en": "All I need do is surrender to Genes, and\\nthis will be over. Let me go to them!"
  },
  {
   "id": "fk0200.70",
   "box": "msg",
   "speaker": "近衛兵",
   "jp": "「シャルル様！！」",
-  "en": ""
+  "en": "Charles-sama!!"
  },
  {
   "id": "fk0200.80",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「遅かったか…\\nゲネス兵がもうここまで来ていたなんて…」",
-  "en": ""
+  "en": "Are we too late…? Can’t believe the\\nGenes soldiers have already got this far…"
  },
  {
   "id": "fk0200.82",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ゲネス軍が薪小屋を目指しています」",
-  "en": ""
+  "en": "The Genes army is heading for the woodshed."
  },
  {
   "id": "fk0200.84",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「小屋に幾人か立て篭っているぞ！」",
-  "en": ""
+  "en": "There are several people barricaded inside!"
  },
  {
   "id": "fk0200.86",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「あ、あれはシャルル様！！」",
-  "en": ""
+  "en": "H-Hey, that’s Charles-sama in there!!"
  },
  {
   "id": "fk0200.88",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんとか敵中突破して、薪小屋まで行くんだ」",
-  "en": ""
+  "en": "We have to break through the enemy\\nsomehow and reach that woodshed."
  },
  {
   "id": "fk0200.90",
   "box": "msg",
   "speaker": "メモラル",
   "jp": "「けっ、おまえらは、\\nエルヴァンディアの生き残りか。\\nちょうどいい、一緒に始末してくれる！」",
-  "en": ""
+  "en": "Hah, so you’re what’s left of Elvandia.\\nPerfect. I’ll dispose of the lot of you together!"
  },
  {
   "id": "fk0200.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様！！ご無事ですか！！」",
-  "en": ""
+  "en": "Charles-sama!! Are you all right!?"
  },
  {
   "id": "fk0200.100",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「アシュレイか！！\\nよくぞ戻ってきてくれた！」",
-  "en": ""
+  "en": "Ashley, is it you!? How good of you to come back!"
  },
  {
   "id": "fk0200.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ゲネスの兵はまだ残っています。\\n早くここから脱出しましょう！」",
-  "en": ""
+  "en": "There are still Genes soldiers about.\\nWe must get out of here, quickly!"
  },
  {
   "id": "fk0200.104",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「わかった。私も非力ながら、\\n助勢するぞ」",
-  "en": ""
+  "en": "Very well. I have little strength to\\noffer, but I shall fight beside you."
  },
  {
   "id": "fk0200.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます。\\nでも、決して無理はなさらぬように…」",
-  "en": ""
+  "en": "Thank you, Your Highness. But please,\\ndo not push yourself too hard…"
  },
  {
   "id": "fk0200.108",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「わかった！」",
-  "en": ""
+  "en": "I understand!"
  },
  {
   "id": "fk0200.109",
   "box": "banner",
   "jp": "シャルルが仲間になりました",
-  "en": ""
+  "en": "Charles joined your party!"
  },
  {
   "id": "fk0200.113",
   "box": "msg",
   "speaker": "メモラル",
   "jp": "「クッ、獲物が目の前に居るのに…」",
-  "en": ""
+  "en": "Ngh, with the prey right in front of me…"
  },
  {
   "id": "fk0200.119",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「？！！\\nまた新手が来たぞ！」",
-  "en": ""
+  "en": "What the—!? Here comes a fresh lot of ’em!"
  },
  {
   "id": "fk0200.121",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままでは全滅してしまう、\\n…どうする…」",
-  "en": ""
+  "en": "At this rate we’ll be wiped out… What do I do…?"
  },
  {
   "id": "fk0200.125",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「メモラル、馬鹿な奴め…」",
-  "en": ""
+  "en": "Memoral, you fool…"
  },
  {
   "id": "fk0200.127",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「国王の命は奪った…。\\n皇太子はまたの機会にするか…。\\nそれよりも市街の制圧が先決…」",
-  "en": ""
+  "en": "The king’s life is ours… The crown prince can wait\\nfor another day… Securing the city comes first…"
  },
  {
   "id": "fk0200.129",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「全員、移動するぞ！」",
-  "en": ""
+  "en": "All units, move out!"
  },
  {
   "id": "fk0200.145",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「どういうことだ？\\n奴らが優勢だというのに…。\\n兵法の定石では考えられん…」",
-  "en": ""
+  "en": "What’s this? They had the upper hand, and yet…\\nThat goes against every rule in the book of war…"
  },
  {
   "id": "fk0200.147",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なにはともあれ、\\nシャルル様を無事に救えた…」",
-  "en": ""
+  "en": "Whatever the reason, we managed to save Charles-sama…"
  },
  {
   "id": "fk0200.149",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「シャルル様\\nよくぞ…よくぞ…ご無事で…」",
-  "en": ""
+  "en": "Charles-sama… Thank heaven… Thank heaven you are safe…"
  },
  {
   "id": "fk0200.151",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「すまないヴァルモン、\\nそれで父上は…」",
-  "en": ""
+  "en": "I am sorry to have worried you, Valmont. And my father…?"
  },
  {
   "id": "fk0200.153",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「……\\n申し訳ありません」",
-  "en": ""
+  "en": "…… Forgive me."
  },
  {
   "id": "fk0200.155",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「えっ…。\\nま、まさか！！」",
-  "en": ""
+  "en": "What…? N-No, you cannot mean…!!"
  },
  {
   "id": "fk0200.157",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「……お亡くなりになりました…」",
-  "en": ""
+  "en": "…… His Majesty has passed away…"
  },
  {
   "id": "fk0200.159",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「父上ーッ！！」",
-  "en": ""
+  "en": "Father!!"
  },
  {
   "id": "fk0200.165",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「泣くな皇太子、お父上のグットウッド３世は\\nもうこの世にはいない」",
-  "en": ""
+  "en": "Do not weep, Crown Prince. Your father,\\nGoodwood III, is no longer of this world."
  },
  {
   "id": "fk0200.167",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ワイツ先生…」",
-  "en": ""
+  "en": "Master Weitz…"
  },
  {
   "id": "fk0200.169",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「このエルヴァンディアの王となり、\\n民衆を守っていくのは、\\nもはやそなたの役目なのだ」",
-  "en": ""
+  "en": "To become king of this Elvandia, and to\\nprotect its people… That duty is yours now."
  },
  {
   "id": "fk0200.171",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうです！！\\nでも決して一人ではありません、\\nこのアシュレイも共におります」",
-  "en": ""
+  "en": "That’s right!! But you are by no means\\nalone. I, Ashley, am here with you."
  },
  {
   "id": "fk0200.173",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイだけではありません。\\nこのスタンリーもお供します」",
-  "en": ""
+  "en": "And not only Ashley. I, Stanley, shall\\ngo with you as well, Your Highness."
  },
  {
   "id": "fk0200.175",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「エルヴァンディアの全兵士、\\n気持ちは一つです！」",
-  "en": ""
+  "en": "Every soldier of Elvandia is of one heart with you!"
  },
  {
   "id": "fk0200.177",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ありがとう、みんな…」",
-  "en": ""
+  "en": "Thank you, all of you…"
  },
  {
   "id": "fk0200.179",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「王宮から火が！！」",
-  "en": ""
+  "en": "The palace is on fire!!"
  },
  {
   "id": "fk0200.181",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「このままルーメンに留まる訳にもいかないな。\\nまずはカストールへ戻るのがよろしかろう」",
-  "en": ""
+  "en": "We can’t very well stay here in Lumen. I daresay\\nour best course is to return to Kastol first."
  },
  {
   "id": "fk0200.183",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それは名案！！\\nカストールにはモルデン様もおられるし、\\n何か対策を考え付くかもしれません」",
-  "en": ""
+  "en": "Great idea!! Morden-sama is there in Kastol\\ntoo. He might come up with some plan for us."
  },
  {
   "id": "fk0200.185",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「しかし、残された民や兵はどうなる？」",
-  "en": ""
+  "en": "But what will become of the people\\nand the soldiers we leave behind?"
  },
  {
   "id": "fk0200.187",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「今は叶いませぬが、必ずや再び、\\nこのルーメンを取り返すときがきます。\\nどうか、それまでご辛抱を…」",
-  "en": ""
+  "en": "We cannot do it now, but the day will surely come when we\\ntake Lumen back. Until then, I beg you, please endure…"
  },
  {
   "id": "fk0200.189",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わたしからもお願いします。\\n陛下の仇は必ず討ちます！！」",
-  "en": ""
+  "en": "I beg you as well. I swear I will avenge His Majesty!!"
  },
  {
   "id": "fk0200.191",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fk0200.193",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ここはみんなの言う通りにしよう。\\nアシュレイ、厄介になるぞ」",
-  "en": ""
+  "en": "Then I shall do as you all say. Ashley, I will be in your care."
  },
  {
   "id": "fk0200.195",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます！！」",
-  "en": ""
+  "en": "Thank you, Your Highness!!"
  },
  {
   "id": "fk0200.197",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「みんな、待っていてくれ。\\n必ず、この都に戻って再び平和を取り戻すぞ！」",
-  "en": ""
+  "en": "Wait for us, everyone. We will return to this city\\nwithout fail, and bring back peace once more!"
  },
  {
   "id": "fk0200.198",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fk0200.199",
   "box": "banner",
   "jp": "幼い頃かくれんぼした場所に\\n何か光るものが落ちている",
-  "en": ""
+  "en": "Something shiny is lying where they\\nused to play hide-and-seek as children."
  },
  {
   "id": "fk0200.203",
   "box": "msg",
   "speaker": "サックス",
   "jp": "まずはシャルル様を救出しましょう\\n敵の大半は防御の高い重歩兵のようです\\nワイツ様達を中心に攻め込みましょう",
-  "en": ""
+  "en": "First, let us rescue Charles-sama. Most of the enemy\\nappear to be heavy infantry with high defense. I suggest\\nwe attack with Weitz-sama and the others at the center."
  },
  {
   "id": "fk0200.207",
   "box": "lose",
   "jp": "アシュレイの死亡\\nシャルルの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nCharles is defeated"
  }
 ]

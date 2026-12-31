@@ -3,496 +3,496 @@
   "id": "WY0016.30",
   "box": "title",
   "jp": "懐かしい再会",
-  "en": ""
+  "en": "A Welcome Reunion"
  },
  {
   "id": "WY0016.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「良かった、\\nティトーのお陰で城門も無事に\\n通過することができた…」",
-  "en": ""
+  "en": "That’s a relief. Thanks to Tito, we got\\nthrough the city gate without any trouble…"
  },
  {
   "id": "WY0016.50",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「いつも行商で来ている街だったんで、\\n顔見知りの役人がいてくれて助かりました…」",
-  "en": ""
+  "en": "We always used to come to this city to peddle our wares,\\nso I’m glad there was an official here who knew me…"
  },
  {
   "id": "WY0016.52",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ところで、ニコラスさん、\\nその顔見知りの知人というのは、\\nどんな方なんですか？」",
-  "en": ""
+  "en": "By the way, Nicholas-san, this acquaintance\\nof yours… What sort of person is it?"
  },
  {
   "id": "WY0016.54",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「女の剣術家なんです。\\n昔、私が遺跡を調査していたとき、\\n盗賊に襲われたんですが」",
-  "en": ""
+  "en": "She’s a swordswoman. Some time ago, when I was\\nsurveying some ruins, I was attacked by bandits, you see."
  },
  {
   "id": "WY0016.56",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「その時、たまたま通りかかったその人が\\n助けてくれたんです」",
-  "en": ""
+  "en": "She just happened to be passing by, and she rescued me."
  },
  {
   "id": "WY0016.58",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「盗賊を？\\nじゃあ、かなり腕の立つ人物ですね」",
-  "en": ""
+  "en": "From bandits? Then she must be awfully good with a sword."
  },
  {
   "id": "WY0016.60",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ええ、そりゃあもう、\\n一人で十数人の盗賊を倒したんですから」",
-  "en": ""
+  "en": "Oh yes, very much so. She beat more\\nthan ten bandits all by herself, after all."
  },
  {
   "id": "WY0016.62",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「へえ、そんな女が、この世の中にいたんだ！\\n顔を見てみたいもんだな」",
-  "en": ""
+  "en": "Whoa, there’s a woman like that in this\\nworld? I’d sure like to see her face."
  },
  {
   "id": "WY0016.64",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「もうすぐ見られます。\\n確か、宮殿にいるはずですから訪ねてみましょう」",
-  "en": ""
+  "en": "You will very soon. I believe she should\\nbe at the palace, so let’s pay her a visit."
  },
  {
   "id": "WY0016.66",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「いらっしゃいました、この方です」",
-  "en": ""
+  "en": "Here she comes. This is the lady I mentioned."
  },
  {
   "id": "WY0016.80",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ニコラス、久しぶり！！\\nあれ、アシュレイ、スタンリー、\\nそれにフロロまで！！」",
-  "en": ""
+  "en": "Nicholas, it’s been ages!! Wait, Ashley, Stanley… and even Frollo!!"
  },
  {
   "id": "WY0016.82",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんだい、\\n知人って、ジェシカのことだったのか！」",
-  "en": ""
+  "en": "What, so it was Jessica you were talkin’ about!"
  },
  {
   "id": "WY0016.84",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「元気だった？」",
-  "en": ""
+  "en": "Have you been well?"
  },
  {
   "id": "WY0016.86",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「みなさん、お知り合いで？」",
-  "en": ""
+  "en": "Oh, do you all know each other?"
  },
  {
   "id": "WY0016.88",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「知り合いも何も、\\n私たちはカストールで一緒に\\n剣術の修行をしていた仲間なんだ…」",
-  "en": ""
+  "en": "Know each other? We all trained in\\nswordsmanship together, back in Kastol…"
  },
  {
   "id": "WY0016.90",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「私の父がカストールに赴任していたことがあって、\\nそこでワイツ先生に剣術を教わっていたのよ。\\nワイツ先生はお元気？」",
-  "en": ""
+  "en": "My father was posted to Kastol for a while, and Master\\nWeitz taught me the sword there. Is Master Weitz well?"
  },
  {
   "id": "WY0016.92",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そ、それが…」",
-  "en": ""
+  "en": "Um, w-well…"
  },
  {
   "id": "WY0016.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様をお守りして、命を落とされた…」",
-  "en": ""
+  "en": "He gave his life protecting Charles-sama…"
  },
  {
   "id": "WY0016.96",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ワイツ先生が…ああっ！！」",
-  "en": ""
+  "en": "Master Weitz is… Oh, no!!"
  },
  {
   "id": "WY0016.98",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「しっかりして！！」",
-  "en": ""
+  "en": "Jessica, hang in there!!"
  },
  {
   "id": "WY0016.100",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「大丈夫、こんな時ですもの…。\\n無事にみんなに会えたのも\\nワイツ先生のお導きだわ」",
-  "en": ""
+  "en": "I’m fine. This is no time to fall apart… It must be Master\\nWeitz who guided us all back together, safe and sound."
  },
  {
   "id": "WY0016.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「早速で悪いんだけど、\\n折り入って頼みがある。\\nロイシュナー公にお目にかかりたいんだが…」",
-  "en": ""
+  "en": "I’m sorry to spring this on you, but I have a big favor\\nto ask. I’d like an audience with Lord Leuschner…"
  },
  {
   "id": "WY0016.104",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ええ、私はケラソスの武術顧問として\\n雇われているから、お安い御用だけど…」",
-  "en": ""
+  "en": "Sure. I’m employed here as Kerasos’s martial\\narts adviser, so that’s easily done, but…"
  },
  {
   "id": "WY0016.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一刻を争うんだ、頼む！！」",
-  "en": ""
+  "en": "Every moment counts. Please!!"
  },
  {
   "id": "WY0016.116",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「そなたが、カストールの皇子・アシュレイか…\\n遠路、ご苦労であった」",
-  "en": ""
+  "en": "So you are Ashley, the young lord of\\nKastol… You have come a long way."
  },
  {
   "id": "WY0016.118",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お目にかかれて光栄です」",
-  "en": ""
+  "en": "It is an honor to meet you."
  },
  {
   "id": "WY0016.120",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ジェシカとは幼馴染だとか…。\\n久々の再会らしいな」",
-  "en": ""
+  "en": "I am told that you and Jessica are childhood friends…\\nand that it has been a long time since you last met."
  },
  {
   "id": "WY0016.122",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい、まさかロイシュナー公に\\nお仕えしているとは\\n夢にも思いませんでした…」",
-  "en": ""
+  "en": "Yes. I never dreamed that she would\\nbe in your service, Lord Leuschner…"
  },
  {
   "id": "WY0016.124",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「して、用向きは？」",
-  "en": ""
+  "en": "And what brings you here?"
  },
  {
   "id": "WY0016.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ロイシュナー公が所有しているグラセウムを\\n譲って欲しいのです」",
-  "en": ""
+  "en": "I would like you to give us the Glaesum\\nin your possession, Lord Leuschner."
  },
  {
   "id": "WY0016.128",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「闇のグラセウムをか？」",
-  "en": ""
+  "en": "The Dark Glaesum, you mean?"
  },
  {
   "id": "WY0016.130",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あのグラセウムをゲネスに渡すと\\n大変なことになるんです！」",
-  "en": ""
+  "en": "If that Glaesum falls into the hands of Genes, it will be a disaster!"
  },
  {
   "id": "WY0016.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お願いです、\\nそんなことにならないためにも\\nグラセウムを譲ってください」",
-  "en": ""
+  "en": "Please, so that it never comes to that, let us have the Glaesum."
  },
  {
   "id": "WY0016.134",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「君たちの申し出はよく判った…」",
-  "en": ""
+  "en": "I understand your request very well…"
  },
  {
   "id": "WY0016.136",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そ、それじゃあ…」",
-  "en": ""
+  "en": "Th-Then…"
  },
  {
   "id": "WY0016.138",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「残念だが、\\n君たちの希望は叶えることは出来ない」",
-  "en": ""
+  "en": "I regret to say that I cannot grant your wish."
  },
  {
   "id": "WY0016.140",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「闇のグラセウムは、\\n我が一族の門外不出の家宝。\\nおいそれと他人に渡す訳にはいかん、それに…」",
-  "en": ""
+  "en": "The Dark Glaesum is an heirloom of my house,\\nand it must never leave our hands. I cannot\\nlightly give it to an outsider. And besides…"
  },
  {
   "id": "WY0016.142",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「…実は我がケラソスは、\\nゲネスと同盟を結ぶこととなった…」",
-  "en": ""
+  "en": "…The truth is that Kerasos is to enter into an alliance with Genes…"
  },
  {
   "id": "WY0016.144",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ゲ、ゲネスと！！」",
-  "en": ""
+  "en": "W-With Genes!?"
  },
  {
   "id": "WY0016.146",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「どうしてです、いままで、\\nゲネスがどういう行いをやってきているか\\n判っているでしょう？」",
-  "en": ""
+  "en": "But why? Surely you know what\\nGenes has been doing all this time?"
  },
  {
   "id": "WY0016.148",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「この状況下、我がケラソスを\\n存続するためには最良の方針なのだ、\\n許されたい…」",
-  "en": ""
+  "en": "Under these circumstances, it is the best course by\\nwhich Kerasos may survive. I ask your forgiveness…"
  },
  {
   "id": "WY0016.150",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「あんた、国を悪魔に売るのか！」",
-  "en": ""
+  "en": "You’d sell your country to the devil!?"
  },
  {
   "id": "WY0016.152",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「口が過ぎるぞ、スタンリー！」",
-  "en": ""
+  "en": "Watch your tongue, Stanley!"
  },
  {
   "id": "WY0016.154",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「なんと言われようと仕方がない。\\n弱小国がこの時代に生き残るためには、\\nやむをえない選択なのだ…」",
-  "en": ""
+  "en": "Whatever you may call me, it cannot be helped. For a weak\\ncountry to survive in this age, there is no other choice…"
  },
  {
   "id": "WY0016.156",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。失礼します…」",
-  "en": ""
+  "en": "I understand. We will take our leave…"
  },
  {
   "id": "WY0016.162",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「これでよかったのだな…」",
-  "en": ""
+  "en": "So this was for the best…"
  },
  {
   "id": "WY0016.164",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「はい、\\nこれでゲネスとケラソスの同盟は\\n手堅いものとなりましょう…」",
-  "en": ""
+  "en": "Yes. Now the alliance between Genes\\nand Kerasos will be a solid one…"
  },
  {
   "id": "WY0016.166",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「かつての盟友の息子を裏切るとは…。\\n無常な時代だ…」",
-  "en": ""
+  "en": "To betray the son of a former ally… These are heartless times…"
  },
  {
   "id": "WY0016.168",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「これも我がケラソスの繁栄のためです。\\nご辛抱ください…」",
-  "en": ""
+  "en": "This too is for the prosperity of our Kerasos. Please, bear with it…"
  },
  {
   "id": "WY0016.170",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「うむ、闇のグラセウムは、\\n門外不出の物。決して手にしては\\nならぬとも言われておるしな…」",
-  "en": ""
+  "en": "Yes. The Dark Glaesum must never leave this house. It\\nis also said that one must never lay hands upon it…"
  },
  {
   "id": "WY0016.172",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリックや他の家臣には\\n迷惑をかけるが許してくれ…」",
-  "en": ""
+  "en": "Cedric, I am causing you and my other\\nretainers a great deal of trouble. Forgive me…"
  },
  {
   "id": "WY0016.174",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「陛下のお言葉、\\nもったいないことでございます」",
-  "en": ""
+  "en": "Your words are more than I deserve, Your Majesty."
  },
  {
   "id": "WY0016.176",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「後は我が方で処理しますゆえ…」",
-  "en": ""
+  "en": "We shall take care of the rest…"
  },
  {
   "id": "WY0016.184",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「残念だ…。\\nせっかくケラソスまでやってきたのに…」",
-  "en": ""
+  "en": "What a shame… After we came all the way to Kerasos…"
  },
  {
   "id": "WY0016.186",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ケラソスとゲネスが同盟を結ぶなんて…\\n考えてもみなかったです」",
-  "en": ""
+  "en": "An alliance between Kerasos and\\nGenes… I never even considered it."
  },
  {
   "id": "WY0016.188",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「エルヴァンディアがああなった今、\\nケラソスも生き残りに必死なんだろう…\\n仕方ないさ」",
-  "en": ""
+  "en": "With Elvandia in the state it’s in, I guess Kerasos\\nis desperate to survive too… Can’t blame ’em."
  },
  {
   "id": "WY0016.190",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「これからどうするの？」",
-  "en": ""
+  "en": "What do we do now?"
  },
  {
   "id": "WY0016.192",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「大変だよ、宿屋の周りを敵が囲んでいる！」",
-  "en": ""
+  "en": "We’re in trouble! There are enemies all around the inn!"
  },
  {
   "id": "WY0016.194",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なに、ここで戦闘する気か？」",
-  "en": ""
+  "en": "What? They mean to fight us here?"
  },
  {
   "id": "WY0016.196",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここではまずい、外に出よう！」",
-  "en": ""
+  "en": "We can’t fight in here. Let’s get outside!"
  },
  {
   "id": "WY0016.209",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「助かったよ、ジェシカ」",
-  "en": ""
+  "en": "You saved us, Jessica."
  },
  {
   "id": "WY0016.211",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ロイシュナー公に無断できたんだろ、\\n大丈夫か？」",
-  "en": ""
+  "en": "You came without telling Lord\\nLeuschner, right? You gonna be okay?"
  },
  {
   "id": "WY0016.213",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ロイシュナー公が私に行けと\\nお命じになったのよ、\\n仲間を大切にしろってね…」",
-  "en": ""
+  "en": "It was Lord Leuschner who ordered me to go.\\nHe told me to take good care of my friends…"
  },
  {
   "id": "WY0016.215",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「それとコレ、ロイシュナー公が\\n渡してくれって…」",
-  "en": ""
+  "en": "Oh, and Lord Leuschner asked me to give you this…"
  },
  {
   "id": "WY0016.217",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こ、これは？」",
-  "en": ""
+  "en": "Wh-What is this?"
  },
  {
   "id": "WY0016.219",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんか古い文献のようだな…」",
-  "en": ""
+  "en": "Looks like some kinda old document…"
  },
  {
   "id": "WY0016.221",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「こ、これは！！\\nイーティアにあった古文書の写しですよ、\\nこれさえあれば、グラセウムの場所が判ります！」",
-  "en": ""
+  "en": "Th-This is!! It’s a copy of the ancient text that was in Etia! As\\nlong as we have this, we can find out where the Glaesum is!"
  },
  {
   "id": "WY0016.223",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当か！！」",
-  "en": ""
+  "en": "Really!?"
  },
  {
   "id": "WY0016.225",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ええ、確かに…。すごい、すごいぞ！」",
-  "en": ""
+  "en": "Yes, I’m certain of it… Amazing. This is amazing!"
  },
  {
   "id": "WY0016.227",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ロイシュナー公、ありがとうございます、\\n必ず、グラセウムを捜してみせます」",
-  "en": ""
+  "en": "Thank you, Lord Leuschner. We will\\nfind the Glaesum, I promise you."
  }
 ]

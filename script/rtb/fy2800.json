@@ -3,173 +3,173 @@
   "id": "fy2800.39",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fy2800.40",
   "box": "clear",
   "jp": "ボス撃破",
-  "en": ""
+  "en": "Defeat the boss"
  },
  {
   "id": "fy2800.45",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「スタンリー、みんなっ！」",
-  "en": ""
+  "en": "Stanley! All of you!"
  },
  {
   "id": "fy2800.47",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちは、おまえが第２のマグダフとして、\\nこの世界を治めることは断じて許さない！」",
-  "en": ""
+  "en": "We will never allow you to rule this world as a second Magdaf!"
  },
  {
   "id": "fy2800.49",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「たとえ、おまえが親友だとしてもだ！」",
-  "en": ""
+  "en": "Not even if you’re my best friend!"
  },
  {
   "id": "fy2800.51",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私は選ばれた者なのだ、\\nおまえたちには私は倒せない！！」",
-  "en": ""
+  "en": "I am the chosen one. You cannot defeat me!!"
  },
  {
   "id": "fy2800.53",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「それで、私の父やモルデン様までも殺したの！？」",
-  "en": ""
+  "en": "Is that why you killed my father, and even Morden-sama!?"
  },
  {
   "id": "fy2800.55",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「な、なんと！！」",
-  "en": ""
+  "en": "Wh-What is this!?"
  },
  {
   "id": "fy2800.57",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「彼らは、私の方針に従わなかったんだ。\\n私の理想の邪魔をする者は断じて許さない！！」",
-  "en": ""
+  "en": "They did not follow my policy. I will not forgive\\nanyone who stands in the way of my ideal!!"
  },
  {
   "id": "fy2800.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そのためには自分の育ての親も殺すのか！」",
-  "en": ""
+  "en": "And for that you’d kill even the man who raised you!?"
  },
  {
   "id": "fy2800.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「この世界を守ることが私の使命だ、\\nそれは親よりも重い！！」",
-  "en": ""
+  "en": "To protect this world is my mission. It weighs more than a parent!!"
  },
  {
   "id": "fy2800.63",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その意味が、おれたちには判らない、\\nだから、おまえを許すわけにはいかない！」",
-  "en": ""
+  "en": "We can’t understand what that means.\\nAnd that’s why we can’t forgive you!"
  },
  {
   "id": "fy2800.65",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私の邪魔をするなら、\\n仲間とて容赦はしないぞ！行くぞ！！」",
-  "en": ""
+  "en": "If you stand in my way, I will show no\\nmercy, not even to friends! Here I come!!"
  },
  {
   "id": "fy2800.72",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、どうして…」",
-  "en": ""
+  "en": "Ashley, why…?"
  },
  {
   "id": "fy2800.74",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様、私は哀しいです…」",
-  "en": ""
+  "en": "Ashley-sama, this makes me so sad…"
  },
  {
   "id": "fy2800.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「お、おまえを恨むぞ…」",
-  "en": ""
+  "en": "I-I’ll curse you for this…"
  },
  {
   "id": "fy2800.78",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「なんということだ、ギアランの力は、\\n育ての親や真の友までも殺してしまうとは…」",
-  "en": ""
+  "en": "What a dreadful thing. That the power of Gialan should\\nkill even the man who raised you, and your true friends…"
  },
  {
   "id": "fy2800.80",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もはや、ワシがおまえを\\n止めるしかないようじゃ…」",
-  "en": ""
+  "en": "It seems there is no one left to stop you now but me…"
  },
  {
   "id": "fy2800.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あなたも\\n私の前にたちはだかるというのなら、\\n倒すまでです！」",
-  "en": ""
+  "en": "If you, too, mean to stand before me and\\nblock my way, then I will strike you down!"
  },
  {
   "id": "fy2800.84",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「むむむ、ゆくぞ、アシュレイ！！」",
-  "en": ""
+  "en": "Hrrrm. Here I come, Ashley!!"
  },
  {
   "id": "fy2800.88",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖とギアランの短剣には勝てぬ…。\\nわしの力…及ばなかったか」",
-  "en": ""
+  "en": "I cannot win against the Staff of Gialan and the\\nDagger of Gialan… My power… was not enough…"
  },
  {
   "id": "fy2800.90",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシも老いたようじゃ…。\\nいささか長く生き過ぎたかもしれぬ…」",
-  "en": ""
+  "en": "I have grown old, it seems… Perhaps I have lived a little too long…"
  },
  {
   "id": "fy2800.92",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「のちの行末を知るのは…\\nギアランのみかもしれぬ…」",
-  "en": ""
+  "en": "What will become of the world hereafter…\\nperhaps Gialan alone knows…"
  },
  {
   "id": "fy2800.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…終わった…」",
-  "en": ""
+  "en": "…It is over…"
  },
  {
   "id": "fy2800.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "私の理想の邪魔をする者は断じて許さない！！\\n断じて許さない！！断じて許さない！！\\nユルサナイユルサナイユルサナイ…",
-  "en": ""
+  "en": "I will not forgive anyone who stands in the way of my ideal!!\\nI will not forgive!! I will not forgive!! WILLNOTFORGIVE\\nWILLNOTFORGIVE WILLNOTFORGIVE…"
  }
 ]

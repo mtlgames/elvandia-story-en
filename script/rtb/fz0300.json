@@ -4,12 +4,12 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "なんだ？　宝箱が岩で囲まれてるぞ\\nいちいち壊すのが面倒だなぁ\\n待てよ、ひょっとして真ん中の壁も・・・？",
-  "en": ""
+  "en": "What’s this? The treasure chest’s got rocks all around\\nit. What a pain, smashing ’em one by one. Hold on,\\ncould it be the wall in the middle’s the same…?"
  },
  {
   "id": "fz0300.77",
   "box": "clear",
   "jp": "制圧",
-  "en": ""
+  "en": "Seize"
  }
 ]

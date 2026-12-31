@@ -4,166 +4,166 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ！！」",
-  "en": ""
+  "en": "Ashley!!"
  },
  {
   "id": "fy1910.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エミリア、みんな、無事だったか！！」",
-  "en": ""
+  "en": "Emilia! Everyone! You’re all safe!!"
  },
  {
   "id": "fy1910.64",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「大津波の後、島のそばに居た\\nフェイキンさんの船が海に浮かんでいた\\nみんなを引き上げてくれたのよ」",
-  "en": ""
+  "en": "After that huge wave, Feikin-san’s ship was still near\\nthe island. He pulled us all out of the sea, you know."
  },
  {
   "id": "fy1910.66",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「良かった、姉さんも無事で…」",
-  "en": ""
+  "en": "Thank goodness. You are safe too, my sister…"
  },
  {
   "id": "fy1910.68",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「いたぞ！！　あそこだ！！」",
-  "en": ""
+  "en": "There they are!! Over there!!"
  },
  {
   "id": "fy1910.70",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ケッ、さっそく嗅ぎ付けやがったぜ…」",
-  "en": ""
+  "en": "Tch, sniffed us out already, have they…"
  },
  {
   "id": "fy1910.72",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「今度こそ逃がさんぞ！」",
-  "en": ""
+  "en": "You won’t get away this time!"
  },
  {
   "id": "fy1910.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こっちも受けてたつ！かかれ！！」",
-  "en": ""
+  "en": "Then we’ll take you on! Attack!!"
  },
  {
   "id": "fy1910.78",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「何度も何度も、おまえたちに敗れるとは…」",
-  "en": ""
+  "en": "Beaten by you people, again and again…"
  },
  {
   "id": "fy1910.82",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ヴァンサンも運が無い奴だったな…」",
-  "en": ""
+  "en": "That Vincent never did have any luck, did he…"
  },
  {
   "id": "fy1910.84",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、みんな揃ったことだし、\\nいよいよ、ゲネス本土を目指すとするか！」",
-  "en": ""
+  "en": "Well, now we’re all together again, what do you\\nsay we finally head for the Genes mainland!"
  },
  {
   "id": "fy1910.86",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「ちょっと待ってください！\\n私も連れてってくださいよーっ！！」",
-  "en": ""
+  "en": "Wait a moment! Take me with you, pleeease!!"
  },
  {
   "id": "fy1910.88",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あれは、ダンカンじゃない？」",
-  "en": ""
+  "en": "Hey, isn’t that Duncan?"
  },
  {
   "id": "fy1910.90",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「どうした？お礼の金でも持ってきたか？」",
-  "en": ""
+  "en": "What’s up? Brought us our reward money, have you?"
  },
  {
   "id": "fy1910.92",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「そうも考えたんですが、いろいろ考えた末、\\n私も一緒についていくことにしました」",
-  "en": ""
+  "en": "I did consider that. But after considering this and\\nthat besides, I’ve decided to come along with you."
  },
  {
   "id": "fy1910.94",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「なんだって！」",
-  "en": ""
+  "en": "You what!?"
  },
  {
   "id": "fy1910.96",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「私はこうみえても商人です。\\n扱うものも食料から武器まで、だから\\n一緒に連れて行くととても重宝ですよ」",
-  "en": ""
+  "en": "I may not look it, but I am a merchant. I deal in everything from\\nfood to weapons, so you’ll find me ever so handy to have along."
  },
  {
   "id": "fy1910.98",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「もちろん、お金はいただきますがね…」",
-  "en": ""
+  "en": "For a fair price, naturally…"
  },
  {
   "id": "fy1910.100",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ちぇ、ちゃっかりしてら」",
-  "en": ""
+  "en": "Heh, he don’t miss a trick, does he?"
  },
  {
   "id": "fy1910.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「人数も増えたし、\\n物資の調達も苦労していたところだ、\\n同行してもらおう！」",
-  "en": ""
+  "en": "There are more of us now, and we’ve been having\\ntrouble getting supplies. Let’s have him come with us!"
  },
  {
   "id": "fy1910.104",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「毎度ありがとうございます」",
-  "en": ""
+  "en": "Always a pleasure doing business!"
  },
  {
   "id": "fy1910.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いよいよ、ゲネス本土だ！」",
-  "en": ""
+  "en": "The Genes mainland at last!"
  },
  {
   "id": "fy1910.110",
   "box": "msg",
   "speaker": "サックス",
   "jp": "アシュレイ様、よくご無事で…\\nさぁ、反撃開始です！\\n投石機は操作している弓兵を倒せば沈黙します",
-  "en": ""
+  "en": "Ashley-sama, thank goodness you are safe…\\nNow, let’s strike back! The catapults will fall\\nsilent if you defeat the archers working them."
  },
  {
   "id": "fy1910.113",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

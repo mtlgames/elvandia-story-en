@@ -4,249 +4,249 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえたちカストール領内で\\n狼藉を働く気か？」",
-  "en": ""
+  "en": "Do you mean to make trouble here, on Kastol’s land?"
  },
  {
   "id": "fy0700.53",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「お、おまえは、カストールのアシュレイ！！」",
-  "en": ""
+  "en": "Y-You’re Ashley of Kastol!!"
  },
  {
   "id": "fy0700.55",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「そうか、ちょうどいいわ、\\nこれでドロイゼン様にいい土産が出来る！」",
-  "en": ""
+  "en": "Well, ain’t that handy! You’ll make\\na fine present for Droysen-sama!"
  },
  {
   "id": "fy0700.57",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「ゲネス軍の\\n遊撃隊のリギア様がお相手してやるよ！」",
-  "en": ""
+  "en": "Ligia-sama of the Genes army raiders is gonna take ya on herself!"
  },
  {
   "id": "fy0700.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネス軍だと！！」",
-  "en": ""
+  "en": "The Genes army!?"
  },
  {
   "id": "fy0700.61",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ここまで攻め込んでいたのか！」",
-  "en": ""
+  "en": "They have already pushed this far in!?"
  },
  {
   "id": "fy0700.63",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「甘いね、本隊は今頃、\\nカストール城に到達してるだろうよ」",
-  "en": ""
+  "en": "How naive. I’d say the main force\\nhas reached Kastol Castle by now!"
  },
  {
   "id": "fy0700.65",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「どうやら、カストールを\\n救いにきたようだけど、\\nお生憎さまだね、ここから先は通さないよ」",
-  "en": ""
+  "en": "Looks like you’ve come to save Kastol, but\\ntoo bad for you. You ain’t gettin’ past here."
  },
  {
   "id": "fy0700.67",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「ここでくたばりなッ！\\nアシュレイ」",
-  "en": ""
+  "en": "Drop dead right here, Ashley!"
  },
  {
   "id": "fy0700.73",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫ですか？」",
-  "en": ""
+  "en": "Are you all right?"
  },
  {
   "id": "fy0700.75",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「はい、なんとか、でもサイーデ様が…」",
-  "en": ""
+  "en": "Yes, somehow. But Saide-sama is…"
  },
  {
   "id": "fy0700.77",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy0700.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここはお任せください！！」",
-  "en": ""
+  "en": "Please, leave this to us!!"
  },
  {
   "id": "fy0700.81",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「私も及ばずながら、お力になります」",
-  "en": ""
+  "en": "I may not be of much use, but please let me help you."
  },
  {
   "id": "fy0700.82",
   "box": "banner",
   "jp": "ドリーが仲間になりました",
-  "en": ""
+  "en": "Dolly joined your party!"
  },
  {
   "id": "fy0700.84",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「く、クッ…。\\nこれではドロイゼン様に顔が立たぬわ…」",
-  "en": ""
+  "en": "N-Ngh… How will I ever face Droysen-sama now…"
  },
  {
   "id": "fy0700.100",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「フーッ、危なかったぜ…」",
-  "en": ""
+  "en": "Phew, that was a close one…"
  },
  {
   "id": "fy0700.102",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「一体ゲネス軍ってどのくらいいるの？」",
-  "en": ""
+  "en": "Just how many Genes soldiers are there, anyway?"
  },
  {
   "id": "fy0700.104",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「さあな。\\nでもかなり本気らしいってことは事実だな」",
-  "en": ""
+  "en": "Who knows. But they mean business, that’s for damn sure."
  },
  {
   "id": "fy0700.106",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「ありがとうございました。\\nおかげで助かりました」",
-  "en": ""
+  "en": "Thank you so much. You saved us."
  },
  {
   "id": "fy0700.108",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「私はドリー、\\nこちらはサイーデ様、ゲネスより参りました」",
-  "en": ""
+  "en": "My name is Dolly, and this is\\nSaide-sama. We have come from Genes."
  },
  {
   "id": "fy0700.110",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ゲネスからですって！」",
-  "en": ""
+  "en": "From Genes!?"
  },
  {
   "id": "fy0700.112",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「ある密命を帯びて、サイーデ様とともに、\\n極秘裏にゲネスの首都、マバロを抜け出し、\\nカストールへやってまいりました」",
-  "en": ""
+  "en": "We were given a secret mission. Saide-sama and\\nI slipped out of Mavaro, the capital of Genes, in\\nthe utmost secrecy, and came to Kastol."
  },
  {
   "id": "fy0700.114",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「その途中、事故に遭い、\\nサイーデ様は記憶を無くしてしまいました…」",
-  "en": ""
+  "en": "On the way we met with an accident,\\nand Saide-sama lost her memory…"
  },
  {
   "id": "fy0700.116",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「この仮面は？」",
-  "en": ""
+  "en": "And this mask?"
  },
  {
   "id": "fy0700.118",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「ゲネスに居た時にご自身の手で\\nつけられたものと聞いております。\\n魔法の鍵がかかっていて、外すことはできません…」",
-  "en": ""
+  "en": "I am told that she put it on with her own hands while she\\nwas in Genes. It is locked by magic and cannot be removed…"
  },
  {
   "id": "fy0700.120",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「かわいそう…」",
-  "en": ""
+  "en": "How awful for her…"
  },
  {
   "id": "fy0700.122",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「お願いします。\\n私たちもカストールへの同行を\\nお許しいただけないでしょうか？」",
-  "en": ""
+  "en": "Please, I beg you. Might we be\\nallowed to travel with you to Kastol?"
  },
  {
   "id": "fy0700.124",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エッ？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "fy0700.126",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「サイーデ様は、記憶をなくされる前、\\nカストールへ一刻も早く行かねばならないと\\n口癖のようにおっしゃっていました…」",
-  "en": ""
+  "en": "Before she lost her memory, Saide-sama was always saying\\nthat she had to get to Kastol as soon as she possibly could…"
  },
  {
   "id": "fy0700.128",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「カストールへ行けば何かわかるはずなんです。\\nお願いします！」",
-  "en": ""
+  "en": "If we go to Kastol, we are sure to learn something. Please!"
  },
  {
   "id": "fy0700.130",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする？」",
-  "en": ""
+  "en": "What do we do?"
  },
  {
   "id": "fy0700.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままここへ置いていくのも心配だし…」",
-  "en": ""
+  "en": "I’d be worried, just leaving them here…"
  },
  {
   "id": "fy0700.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。\\n一緒にカストールへ行きましょう！！」",
-  "en": ""
+  "en": "All right. Let’s go to Kastol together!!"
  },
  {
   "id": "fy0700.138",
   "box": "msg",
   "speaker": "サックス",
   "jp": "盗賊どもは移動力が高いので、このままでは\\n彼女達が襲われてしまいます\\n急いで修道院へ向かいましょう！",
-  "en": ""
+  "en": "The bandits move quickly. At this rate, those women\\nwill be attacked. Let us hurry to the convent!"
  },
  {
   "id": "fy0700.141",
   "box": "lose",
   "jp": "アシュレイの死亡\\nサイーデ、ドリーの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nSaide or Dolly is defeated"
  }
 ]

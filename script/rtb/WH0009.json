@@ -3,334 +3,334 @@
   "id": "WH0009.31",
   "box": "title",
   "jp": "謎の遺跡",
-  "en": ""
+  "en": "The Mysterious Ruins"
  },
  {
   "id": "WH0009.41",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ニコラスさんって\\n随分凄いところに住んでいるんですね」",
-  "en": ""
+  "en": "Wow, Nicholas-san sure lives in an amazing place, doesn’t he?"
  },
  {
   "id": "WH0009.43",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「やつは人嫌いで、昔から人里離れたところで\\n研究ばかりしているんですよ」",
-  "en": ""
+  "en": "The man hates company. He has always kept far\\naway from everyone, doing nothing but his research."
  },
  {
   "id": "WH0009.45",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おーい、ニコラス、俺だ、ルシッドだ。\\n今日はお客さんをお連れしたぞ！」",
-  "en": ""
+  "en": "Hey, Nicholas! It’s me, Lucid! I’ve brought you some guests today!"
  },
  {
   "id": "WH0009.47",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「誰にも会いたくありません！\\n帰ってください！！」",
-  "en": ""
+  "en": "I do not wish to see anyone! Please leave!!"
  },
  {
   "id": "WH0009.49",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おまえの大好きなグラセウムに\\n関わるお客さんなんだぞ」",
-  "en": ""
+  "en": "These guests are here about that\\nGlaesum you love so much, you know."
  },
  {
   "id": "WH0009.51",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ふん！今まで誰も興味がなかったくせに、\\n急にグラセウム、グラセウムって…。\\n嫌です。帰ってください！！」",
-  "en": ""
+  "en": "Hmph! Nobody ever took the slightest interest before, and now all\\nof a sudden it’s Glaesum this and Glaesum that… No. Please leave!!"
  },
  {
   "id": "WH0009.53",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そう言うな、この人たちのお陰で、\\nイーティアから、\\nゲネス軍を追い出せたんだから」",
-  "en": ""
+  "en": "Don’t be like that. It’s thanks to these people\\nthat we drove the Genes army out of Etia."
  },
  {
   "id": "WH0009.55",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「？！\\nそれは本当ですか？」",
-  "en": ""
+  "en": "!? Is that true?"
  },
  {
   "id": "WH0009.57",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ああ、もう街にはゲネスはいない。\\n安心していい」",
-  "en": ""
+  "en": "Yes, there are no Genes men left in town. You can rest easy."
  },
  {
   "id": "WH0009.71",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「はじめまして、今の話が本当なら、\\nいい人なんですね、\\nよろしい、グラセウムについてお話ししましょう」",
-  "en": ""
+  "en": "How do you do? If what I just heard is true, then you must\\nbe good people. Very well, let us talk about Glaesum."
  },
  {
   "id": "WH0009.73",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「グウィンとギアランの２つの神との関わりは\\nご存知ですか？」",
-  "en": ""
+  "en": "Do you know how it relates to the two gods, Gwyn and Gialan?"
  },
  {
   "id": "WH0009.75",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ああ、それが元で今回の戦争が\\n起こったこともね…」",
-  "en": ""
+  "en": "Yeah, and that it’s what kicked off this whole war, too…"
  },
  {
   "id": "WH0009.77",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「この人たちは、エルパランス様のお導きで、\\nゲネスに対抗しうる力を\\n得ようとしているのです！」",
-  "en": ""
+  "en": "These people are following the guidance of Elparance-sama.\\nThey are trying to gain the power to stand against Genes!"
  },
  {
   "id": "WH0009.79",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「何？大賢者エルパランス？！\\n彼はまだ生きているんですか？」",
-  "en": ""
+  "en": "What? The Great Sage Elparance!? You mean he is still alive?"
  },
  {
   "id": "WH0009.81",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい、生きていらっしゃいます。\\nそして大賢者様があなたを探すように\\n仰られたのです」",
-  "en": ""
+  "en": "Yes, he is alive. And it was the Great Sage,\\nElparance-sama himself, who told us to look for you."
  },
  {
   "id": "WH0009.83",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そうだったのか‥‥」",
-  "en": ""
+  "en": "So that’s how it is…"
  },
  {
   "id": "WH0009.85",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「そのために\\nグラセウム研究の第一人者である\\nあなたに会えと‥‥」",
-  "en": ""
+  "en": "He said that’s why we had to meet you,\\nthe leading authority on Glaesum…"
  },
  {
   "id": "WH0009.87",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「大賢者が！？\\n私をグラセウム研究の第一人者だと言われたのか？」",
-  "en": ""
+  "en": "The Great Sage did!? He called me\\nthe leading authority on Glaesum?"
  },
  {
   "id": "WH0009.89",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「えっ？ええ‥‥」",
-  "en": ""
+  "en": "Huh? Oh, yeah…"
  },
  {
   "id": "WH0009.91",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「ニコラスさんなら、\\n光のグラセウムの在りかをご存知だと…」",
-  "en": ""
+  "en": "He said that you, Nicholas-san, would\\nknow where the Light Glaesum is…"
  },
  {
   "id": "WH0009.93",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ああ、知っているとも！いや、\\nこの遺跡にあることは間違いないのだが‥‥」",
-  "en": ""
+  "en": "Oh, I know, all right! That is to say, there is no\\ndoubt that it is somewhere in these ruins, but…"
  },
  {
   "id": "WH0009.95",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「だったら早速探しに行こうじゃないか、\\nその光のグラセウムを」",
-  "en": ""
+  "en": "Then what’re we waitin’ for? Let’s go find this Light Glaesum."
  },
  {
   "id": "WH0009.97",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そんな簡単に探せるものではありません！\\n何年もかかって見つかったのは\\nこの二つだけです…」",
-  "en": ""
+  "en": "It is not something you can find as easily as that! After years\\nand years of searching, these two are all I have found…"
  },
  {
   "id": "WH0009.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これが光のグラセウム‥‥‥」",
-  "en": ""
+  "en": "So this is Light Glaesum…"
  },
  {
   "id": "WH0009.102",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「他に手がかりらしきモノはないのか？」",
-  "en": ""
+  "en": "Haven’t you got anything else that might be a clue?"
  },
  {
   "id": "WH0009.104",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「残念ながら…」",
-  "en": ""
+  "en": "Unfortunately not…"
  },
  {
   "id": "WH0009.112",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「ニコラスさん、これを解読できますか？」",
-  "en": ""
+  "en": "Nicholas-san, could you decipher this?"
  },
  {
   "id": "WH0009.114",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「古文書じゃないか。なになに…！！\\nこ、これは、グラセウムのありかが\\n示されている！！　どこでこれを？」",
-  "en": ""
+  "en": "Why, this is an ancient text. Let me see… !! Th-This\\ntells where the Glaesum is!! Where did you get this?"
  },
  {
   "id": "WH0009.116",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そんなことより、何て書いてあるんですか？」",
-  "en": ""
+  "en": "Never mind that, please. What does it say?"
  },
  {
   "id": "WH0009.118",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「…遺跡の奥にある壁画の前に立ち、\\n獲物を倒すことで、\\nグラセウムへの道が開かれる…」",
-  "en": ""
+  "en": "“…Stand before the mural deep within the ruins and slay\\nthe prey, and the way to the Glaesum shall open…”"
  },
  {
   "id": "WH0009.120",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「遺跡に壁画はあるのか？」",
-  "en": ""
+  "en": "Is there a mural in the ruins?"
  },
  {
   "id": "WH0009.122",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「確かにあります、狩りをする人間の壁画が！」",
-  "en": ""
+  "en": "There certainly is, a mural of people hunting!"
  },
  {
   "id": "WH0009.124",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「きっと、それよ！\\nそれがグラセウムの隠し場所なんだわ！」",
-  "en": ""
+  "en": "That has to be it! That’s where the Glaesum is hidden!"
  },
  {
   "id": "WH0009.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「分かった！早速出かけよう！！」",
-  "en": ""
+  "en": "Got it! Let’s get going right away!!"
  },
  {
   "id": "WH0009.127",
   "box": "banner",
   "jp": "ニコラスが仲間になりました",
-  "en": ""
+  "en": "Nicholas joined your party!"
  },
  {
   "id": "WH0009.129",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「俺も行きがけの駄賃だ。\\nもう少しお付き合いしよう」",
-  "en": ""
+  "en": "Well, I’ve come this far already. I’ll\\nkeep you company a little longer."
  },
  {
   "id": "WH0009.131",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「いいのか？君が居れば百人力なんだが…」",
-  "en": ""
+  "en": "You sure? With you along, it’s like havin’ a hundred men…"
  },
  {
   "id": "WH0009.133",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ああ、街にはオーランドやルネもいるしな。\\nそれに少し興味もある…」",
-  "en": ""
+  "en": "Yes, the town has Orlando and Renée, after\\nall. Besides, I’m a little curious myself…"
  },
  {
   "id": "WH0009.135",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう、ルシッドさん」",
-  "en": ""
+  "en": "Thank you, Lucid-san."
  },
  {
   "id": "WH0009.145",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「みなさん、それよりグラセウムは？」",
-  "en": ""
+  "en": "Everyone, more importantly, what about the Glaesum?"
  },
  {
   "id": "WH0009.147",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだ！おい、お前。\\nグラセウムは見つけたのか？」",
-  "en": ""
+  "en": "Oh, right! Hey, you. Did you find any Glaesum?"
  },
  {
   "id": "WH0009.149",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「へい、これでしょうか？」",
-  "en": ""
+  "en": "Er, would this be it, sir?"
  },
  {
   "id": "WH0009.158",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ニコラスさんのより、少し大きいな、\\nこれがエルパランス様が\\nおっしゃっていた光のグラセウムか？」",
-  "en": ""
+  "en": "It’s a bit bigger than Nicholas-san’s. Is this the Light\\nGlaesum that Elparance-sama was talking about?"
  },
  {
   "id": "WH0009.160",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「いえ、これは普通のグラセウムです。\\n探すべき光のグラセウムはもっと大きなものです」",
-  "en": ""
+  "en": "No, this is ordinary Glaesum. The Light\\nGlaesum we must find is much larger."
  },
  {
   "id": "WH0009.162",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これより大きなグラセウム？」",
-  "en": ""
+  "en": "Glaesum even larger than this?"
  },
  {
   "id": "WH0009.164",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「やはり壁画の場所にあるのか…」",
-  "en": ""
+  "en": "Then it must be where the mural is, after all…"
  },
  {
   "id": "WH0009.166",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、壁画へ急ごう！！」",
-  "en": ""
+  "en": "All right, let’s hurry to the mural!!"
  }
 ]

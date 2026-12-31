@@ -3,433 +3,433 @@
   "id": "WS0024.30",
   "box": "title",
   "jp": "カストール攻防戦",
-  "en": ""
+  "en": "The Battle for Kastol"
  },
  {
   "id": "WS0024.38",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「モルデン様、\\nすでにゲネス軍は、カストール国境を突破、\\n城に近づきつつあります」",
-  "en": ""
+  "en": "Morden-sama, the Genes army has already broken\\nthrough the Kastol border and is closing in on the castle!"
  },
  {
   "id": "WS0024.40",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「国境の警備隊はどうした？」",
-  "en": ""
+  "en": "What of the border guard?"
  },
  {
   "id": "WS0024.42",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「ひとたまりもなく、全滅しました…」",
-  "en": ""
+  "en": "They didn’t stand a chance, sir. They were wiped out…"
  },
  {
   "id": "WS0024.44",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「そうか…残すはこの城の守備隊だけか？」",
-  "en": ""
+  "en": "I see… So all we have left is the garrison of this castle?"
  },
  {
   "id": "WS0024.46",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「いかがしましょうか？\\nこのまま討ってでますか？」",
-  "en": ""
+  "en": "What are your orders, sir? Shall we\\ngo out and meet them as we are?"
  },
  {
   "id": "WS0024.48",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「本来なら、そうするところだが…\\n兵力が少な過ぎて…それもままならん…\\n万策尽きたわ…」",
-  "en": ""
+  "en": "By rights, that’s what I’d do… But we’ve too few\\nmen even for that… We’re at the end of our rope…"
  },
  {
   "id": "WS0024.52",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「モルデン様、左前方より敵軍！！」",
-  "en": ""
+  "en": "Morden-sama, enemy forces ahead, on the left!!"
  },
  {
   "id": "WS0024.54",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「なんだと、また新手かッ！！」",
-  "en": ""
+  "en": "What!? Yet more of them!?"
  },
  {
   "id": "WS0024.56",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「モルデン、モルデンは生きているか！！」",
-  "en": ""
+  "en": "Morden! Morden, are you alive!?"
  },
  {
   "id": "WS0024.58",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「そ、その声は！！ブルーマントル！！」",
-  "en": ""
+  "en": "Th-That voice!! Bluemantle!!"
  },
  {
   "id": "WS0024.60",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「おまえこそ、生きていたのかッ！！」",
-  "en": ""
+  "en": "And you! So you were alive, too!!"
  },
  {
   "id": "WS0024.62",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ラーパスは占領されたが、\\n我が軍はなんとか敵中突破をし、\\nここまでたどり着いた…」",
-  "en": ""
+  "en": "Larpas has been occupied, but my army managed to\\nbreak through the enemy lines and make it this far…"
  },
  {
   "id": "WS0024.64",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「そうか…。話は聞いたぞ、\\n一人娘のエミリア嬢も行方が\\nわからないそうじゃないか…」",
-  "en": ""
+  "en": "I see… I’ve heard the news. They say your\\nonly daughter, Emilia, is missing as well…"
  },
  {
   "id": "WS0024.66",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「マグダフの攻撃で、\\nアシュレイたちと一緒に行方不明だ…。\\n生死もわからん…」",
-  "en": ""
+  "en": "Ever since Magdaf’s attack, she’s been missing along with\\nAshley and the others… I don’t know if she’s alive or dead…"
  },
  {
   "id": "WS0024.68",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「どうやら、\\n我ら老いぼれが最後の砦となりそうだな…」",
-  "en": ""
+  "en": "It looks as if we two old dotards will be the last bastion…"
  },
  {
   "id": "WS0024.70",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ああ、そら、このグラセウムもここに…」",
-  "en": ""
+  "en": "Aye. And look, I have this Glaesum here with me…"
  },
  {
   "id": "WS0024.72",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「カストールのも健在だ、\\nこの力を使うしか手がないか…」",
-  "en": ""
+  "en": "Kastol’s is safe and sound as well. Is there\\nno way left but to use its power…?"
  },
  {
   "id": "WS0024.74",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「これでマグダフたちの持つグラセウムに\\n勝つことはないかもしれんが、\\n一矢報いるくらいのことは出来よう…」",
-  "en": ""
+  "en": "We may not beat the Glaesum that Magdaf and his men\\nhold with these, but we can at least get in one good blow…"
  },
  {
   "id": "WS0024.76",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「そうだな、では行くか、二人で死地の旅へ」",
-  "en": ""
+  "en": "That we can. Shall we be off, then? The\\ntwo of us, on a journey to our deaths."
  },
  {
   "id": "WS0024.78",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「おう！！」",
-  "en": ""
+  "en": "Aye!!"
  },
  {
   "id": "WS0024.85",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「とうとう出てきたか、前時代の老臣たちよ。\\n大人しくグラセウムを渡せば、\\n命だけは助けてやろう！」",
-  "en": ""
+  "en": "So you come out at last, old retainers of a bygone age. Hand\\nover your Glaesum quietly, and I will at least spare your lives!"
  },
  {
   "id": "WS0024.87",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「前時代の老臣だと！！\\nおまえのような若造にくれる\\nグラセウムなどない！！」",
-  "en": ""
+  "en": "Old retainers of a bygone age!? I’ve no\\nGlaesum to give to a young pup like you!!"
  },
  {
   "id": "WS0024.89",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「欲しくば、力ずくで奪い取ってみろッ！」",
-  "en": ""
+  "en": "If you want it, try taking it by force!"
  },
  {
   "id": "WS0024.91",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ほざいたな、ご老体、\\nでは、そうさせてもらう！！」",
-  "en": ""
+  "en": "Bold words, old man. Then that is what I will do!!"
  },
  {
   "id": "WS0024.93",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「私のグラセウムの威力がどのくらいのものか！\\n思い知るがいい！！」",
-  "en": ""
+  "en": "Now learn just how much power my Glaesum has!!"
  },
  {
   "id": "WS0024.95",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「どうした、その程度か！！」",
-  "en": ""
+  "en": "What is wrong? Is that all you have!?"
  },
  {
   "id": "WS0024.97",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「く、クソッ…」",
-  "en": ""
+  "en": "D-Damn it…"
  },
  {
   "id": "WS0024.101",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「モルデン、ブルーマントル、\\nオレのことを覚えているか…\\n昔はジーザスと呼ばれていた…」",
-  "en": ""
+  "en": "Morden, Bluemantle, do you remember\\nme…? Once, I was called Jezus…"
  },
  {
   "id": "WS0024.103",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ジーザス…！！\\nあのジーザスか！！」",
-  "en": ""
+  "en": "Jezus…!! That Jezus!?"
  },
  {
   "id": "WS0024.105",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「もしや、ゲネス王の息子、\\nマチルダ様の弟君の…」",
-  "en": ""
+  "en": "Can it be? The son of the King of Genes,\\nMatilda-sama’s younger brother…"
  },
  {
   "id": "WS0024.107",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「そうだ、オレは幼少の頃、不治の病にかかり、\\n跡継ぎから外され、辺境の地へ送られた…」",
-  "en": ""
+  "en": "Yes. As a boy, I fell ill with an incurable disease. I was removed\\nfrom the succession and sent away to the borderlands…"
  },
  {
   "id": "WS0024.109",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「そこで奇跡的に病が回復し、都へ戻ったときには、\\nすでに父は国王の能力を失い、\\nマグダフが実権を握っていた…」",
-  "en": ""
+  "en": "There, by a miracle, I recovered. But when I\\nreturned to the capital, my father was no longer\\nfit to be king, and Magdaf held the real power…"
  },
  {
   "id": "WS0024.111",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレは、父にとってかわったマグダフが\\n憎かった…。オレはいつか、マグダフを倒し\\n正統な後継者として国を治めるつもりだった」",
-  "en": ""
+  "en": "I hated Magdaf for taking my father’s place… One day I\\nwould defeat him and rule the country as its rightful heir."
  },
  {
   "id": "WS0024.113",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「だが、\\n悲しいかな、病は、また息を吹き返した…」",
-  "en": ""
+  "en": "But, sad to say, the disease has come back to life…"
  },
  {
   "id": "WS0024.115",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレには時間が無い、\\n利用できる力をすべて利用して、\\nマグダフを倒すつもりだった…」",
-  "en": ""
+  "en": "I have no time. I meant to use every\\npower I could use, and defeat Magdaf…"
  },
  {
   "id": "WS0024.117",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「だが、その計画も寸前に失敗したようだ、\\n残るカストールとラーパスのグラセウムを手に入れ、\\n対抗しようと思ったが…」",
-  "en": ""
+  "en": "But it seems that plan has failed at the last\\nmoment. I had hoped to get the last Glaesum, those\\nof Kastol and Larpas, and stand against him…"
  },
  {
   "id": "WS0024.119",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「どうやら、ここまでらしい…」",
-  "en": ""
+  "en": "It seems this is as far as I go…"
  },
  {
   "id": "WS0024.121",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「最後にアシュレイ、頼みがある。\\nオレの代わりにマグダフを倒してくれないか…」",
-  "en": ""
+  "en": "Ashley, I have one last request. Will\\nyou defeat Magdaf in my place…?"
  },
  {
   "id": "WS0024.123",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「そのためにこのグラセウムを使って欲しい…」",
-  "en": ""
+  "en": "I want you to use this Glaesum to do it…"
  },
  {
   "id": "WS0024.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こ、これはジュメ島にあったグラセウム…」",
-  "en": ""
+  "en": "Th-This is the Glaesum that was on Jume Island…"
  },
  {
   "id": "WS0024.127",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレの持つのは闇のグラセウム…。\\nおまえたちの持つのは光のグラセウム…、\\nだが、このグラセウムはどちらでもないのだ…」",
-  "en": ""
+  "en": "The one I hold is a Dark Glaesum… The ones you hold\\nare Light Glaesum… But this Glaesum is neither…"
  },
  {
   "id": "WS0024.129",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「このグラセウムは、光と闇のグラセウムが\\n混ざり合ってできたものらしいのだ」",
-  "en": ""
+  "en": "It seems this one was formed when Light\\nand Dark Glaesum mixed together."
  },
  {
   "id": "WS0024.131",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「確かにグラセウム特有の輝きはある、\\nしかし、何かが違う…」",
-  "en": ""
+  "en": "It does have the glow that all Glaesum\\nhave. And yet, something is different…"
  },
  {
   "id": "WS0024.133",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「何か特別な…もしや、\\nこれでマグダフが倒せるのかもしれん…」",
-  "en": ""
+  "en": "Something special… It may be that\\nMagdaf can be defeated with this…"
  },
  {
   "id": "WS0024.135",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「頼む、マグダフを…」",
-  "en": ""
+  "en": "Please. Magdaf must be…"
  },
  {
   "id": "WS0024.137",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった、必ずマグダフを倒してみせる…」",
-  "en": ""
+  "en": "I understand. I will defeat Magdaf, I promise you…"
  },
  {
   "id": "WS0024.139",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ありがとう、\\nおまえとはもっと早くに出会いたかった…」",
-  "en": ""
+  "en": "Thank you… I wish I had met you much sooner…"
  },
  {
   "id": "WS0024.141",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドロイゼン！！」",
-  "en": ""
+  "en": "Droysen!!"
  },
  {
   "id": "WS0024.143",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドロイゼーンッ！！」",
-  "en": ""
+  "en": "Droyseeen!!"
  },
  {
   "id": "WS0024.147",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ドロイゼン、死んだか…」",
-  "en": ""
+  "en": "So Droysen is dead…"
  },
  {
   "id": "WS0024.149",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「考えてみれば数奇な運命の男よ…」",
-  "en": ""
+  "en": "When I think of it, his was a strange fate…"
  },
  {
   "id": "WS0024.151",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ゲネス王の子息でありながら、\\n持って生まれた病のため、\\n皇太子になれず、臣下に下り…」",
-  "en": ""
+  "en": "He was a son of the King of Genes, and yet, for\\nthe illness he was born with, he could not be\\nCrown Prince, and was made a mere subject…"
  },
  {
   "id": "WS0024.153",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシの寝首をかこうとするとは…。\\nだが、持って生まれた寿命には\\n勝てなかったようだな」",
-  "en": ""
+  "en": "And to think that he meant to cut my throat as I slept… But it\\nseems he could not defeat the span of life he was born with."
  },
  {
   "id": "WS0024.155",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「これで我が手札は全て出し切った…」",
-  "en": ""
+  "en": "With this, I have played every card in my hand…"
  },
  {
   "id": "WS0024.157",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「最後の手段、今こそ封印を解く時がきた！」",
-  "en": ""
+  "en": "My last resort. The time has come to break the seal!"
  },
  {
   "id": "WS0024.159",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「地下宮殿に眠りし、我が直属軍よ、\\n今こそ、出陣のときだ！」",
-  "en": ""
+  "en": "You who sleep in the underground palace,\\nmy own army! Now is the hour to march!"
  },
  {
   "id": "WS0024.166",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「マグダフ直属軍・\\n機甲旅団司令官・エルグラン、\\nここに参上いたしました」",
-  "en": ""
+  "en": "Elgran, commander of the Armored Brigade,\\nMagdaf-sama’s own army, reporting as ordered!"
  },
  {
   "id": "WS0024.168",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ご苦労、\\nいよいよお前たちの力を借りる時がきた！」",
-  "en": ""
+  "en": "Well done. The time has come at\\nlast for me to borrow your strength!"
  },
  {
   "id": "WS0024.170",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「エルヴァンディアの軍勢が\\nゲネスを目指してくるであろう。\\nお前の力を以って、奴らを蹴散らすのだ！」",
-  "en": ""
+  "en": "The forces of Elvandia will be making for\\nGenes. Use your power to scatter them!"
  },
  {
   "id": "WS0024.172",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「かしこまりました！！」",
-  "en": ""
+  "en": "As you command, sir!!"
  },
  {
   "id": "WS0024.174",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「見ていろ、アシュレイ、\\nエルヴァンディアの者ども、\\nこれからが本当の戦いだぞ！！」",
-  "en": ""
+  "en": "Watch and see, Ashley, and all you people\\nof Elvandia. The real battle begins now!!"
  }
 ]

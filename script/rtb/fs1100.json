@@ -4,193 +4,193 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「どうしよう…」",
-  "en": ""
+  "en": "What do we do…?"
  },
  {
   "id": "fs1100.50",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「相手の数は多いが、ここはやるしかないな…」",
-  "en": ""
+  "en": "There are a lot of them, but we have no choice but to fight…"
  },
  {
   "id": "fs1100.51",
   "box": "banner",
   "jp": "ティトーが仲間になりました",
-  "en": ""
+  "en": "Tito joined your party!"
  },
  {
   "id": "fs1100.55",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「く、クソッ、おぼえてやがれッ！」",
-  "en": ""
+  "en": "D-Damn it! You’ll pay for this!"
  },
  {
   "id": "fs1100.69",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「やった！！さすがはフロロさんだ！！」",
-  "en": ""
+  "en": "We did it!! That’s Frollo-san for you!!"
  },
  {
   "id": "fs1100.71",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「フーッ、なんとかなったよ」",
-  "en": ""
+  "en": "Phew! We got through it somehow."
  },
  {
   "id": "fs1100.73",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「危ないところを助けていただき、\\n本当にありがとうございました」",
-  "en": ""
+  "en": "You saved us from a dreadful spot,\\nsir. Truly, thank you so very much."
  },
  {
   "id": "fs1100.75",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いえ、あのデミアンという男は何者なんですか？」",
-  "en": ""
+  "en": "Not at all. But who is that man Demian?"
  },
  {
   "id": "fs1100.77",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「元々はケラソスの街をウロチョロするチンピラだったん\\nですが、王の寵妃の妹のドリー様に気に入られまして、\\nこの辺りの治安の責任者になったんです」",
-  "en": ""
+  "en": "He was just a punk loafing around the streets of Kerasos,\\nbut Dolly-sama, sister of the King’s favorite, took a liking\\nto him and put him in charge of keeping the peace here."
  },
  {
   "id": "fs1100.79",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「治安を守ってないで、\\n自分の都合のいいようにしてるだけじゃないの？」",
-  "en": ""
+  "en": "He’s not keeping the peace, he’s just\\ndoing whatever suits him, isn’t he?"
  },
  {
   "id": "fs1100.81",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「おっしゃる通りで、\\nロイシュナー公がお元気の頃は、\\nそんなことは無かったんですが…」",
-  "en": ""
+  "en": "Quite right, miss. When King Leuschner was in good\\nhealth, we never had this sort of thing, I’m afraid…"
  },
  {
   "id": "fs1100.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ロイシュナー様はご病気なのですか…」",
-  "en": ""
+  "en": "Is Leuschner-sama ill…?"
  },
  {
   "id": "fs1100.85",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「王妃さまをご病気で亡くされてからというもの、\\nすっかり気落ちされて、今は新しいお方が\\nロイシュナー様を支えてらっしゃるのですが…」",
-  "en": ""
+  "en": "Ever since he lost the Queen to illness, he’s been\\nquite brokenhearted. These days there’s a new lady\\nat Leuschner-sama’s side to support him, but…"
  },
  {
   "id": "fs1100.87",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「それが、ドーラとかいう…」",
-  "en": ""
+  "en": "And that’s this Dora person…"
  },
  {
   "id": "fs1100.89",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「はい、元は踊り子だったそうで…」",
-  "en": ""
+  "en": "Yes. They say she used to be a dancer…"
  },
  {
   "id": "fs1100.91",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「その踊りを見たロイシュナー様が\\n一目で気に入られて、\\nお傍にお取立てしたそうです」",
-  "en": ""
+  "en": "Leuschner-sama saw her dance, took to her at first\\nsight, and gave her a place at his side, or so I’m told."
  },
  {
   "id": "fs1100.93",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「その時、一緒におられた妹君ドリー様が、\\n今は政事の一切を仕切っておられるのですが…」",
-  "en": ""
+  "en": "Her younger sister Dolly-sama was with her at the\\ntime, and now she manages every last affair of state…"
  },
  {
   "id": "fs1100.95",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「なんか怪しいな…」",
-  "en": ""
+  "en": "Somethin’ ain’t right there…"
  },
  {
   "id": "fs1100.97",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「おおっと、もうこんなに時が経ってしまった。\\n私はこれから荷を\\nお城に納めにいかねばなりません」",
-  "en": ""
+  "en": "Oh, dear me, look at the time! I’m afraid I have\\nto go and deliver my goods to the castle now."
  },
  {
   "id": "fs1100.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マーリオさん、私たちも\\nご一緒させていただいていいですか？」",
-  "en": ""
+  "en": "Marlio-san, may we go along with you?"
  },
  {
   "id": "fs1100.101",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ええ、あなた様は命の恩人、\\nその位のことなら訳ないですよ。どうぞどうぞ」",
-  "en": ""
+  "en": "Why, you saved our lives, sir. A little thing like\\nthat is no trouble at all. Please, please, do come."
  },
  {
   "id": "fs1100.103",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブラン、すまないが、\\n私たちが城へ向かったことを\\nスタンリーたちに知らせてきてくれないか？」",
-  "en": ""
+  "en": "Blanc, I’m sorry to ask, but could you go and let Stanley\\nand the others know that we’ve gone to the castle?"
  },
  {
   "id": "fs1100.105",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「任せとけ、くれぐれも気をつけろよ」",
-  "en": ""
+  "en": "Leave it to me. You be damn careful, hear?"
  },
  {
   "id": "fs1100.107",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ…」",
-  "en": ""
+  "en": "I will…"
  },
  {
   "id": "fs1100.109",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「準備はよろしいですか？」",
-  "en": ""
+  "en": "Are you ready, sir?"
  },
  {
   "id": "fs1100.111",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい、お願いします」",
-  "en": ""
+  "en": "Yes. Please lead the way."
  },
  {
   "id": "fs1100.112",
   "box": "banner",
   "jp": "マーリオが仲間になりました",
-  "en": ""
+  "en": "Marlio joined your party!"
  },
  {
   "id": "fs1100.116",
   "box": "msg",
   "speaker": "サックス",
   "jp": "こちらは数で劣りますが…\\nあの商人親子も力を貸してくれます\\n何とかして切り抜けましょう！",
-  "en": ""
+  "en": "We are outnumbered, but… that merchant and his son will\\nlend us their strength too. Let us get through this somehow!"
  }
 ]

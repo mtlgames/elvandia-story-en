@@ -4,214 +4,214 @@
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「ステラ、そのグラセウムをこっちへよこせ」",
-  "en": ""
+  "en": "Stella. Hand over that Glaesum."
  },
  {
   "id": "fs1000.48",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「渡せば、命だけは助けてやろう…」",
-  "en": ""
+  "en": "Hand it over and I’ll spare your life, at least…"
  },
  {
   "id": "fs1000.52",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「嫌だ、これを渡したら、ボクも殺される。\\n仲間もみんな、そうやって死んでいった…」",
-  "en": ""
+  "en": "No. If I give you this, you’ll kill me\\ntoo. That’s how all the others died…"
  },
  {
   "id": "fs1000.54",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「幼い頃、孤児だったおまえを育ててきたのは\\n誰だったか忘れたのか…。\\nそのオレがおまえを殺すはずないではないか」",
-  "en": ""
+  "en": "You were a little orphan. Have you forgotten who\\nraised you…? Why would I, of all people, ever kill you?"
  },
  {
   "id": "fs1000.56",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「早くこっちへ渡せッ！！」",
-  "en": ""
+  "en": "Now give it here!!"
  },
  {
   "id": "fs1000.58",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「嫌だッ！」",
-  "en": ""
+  "en": "No!"
  },
  {
   "id": "fs1000.64",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あの子は？」",
-  "en": ""
+  "en": "That girl… Is that…?"
  },
  {
   "id": "fs1000.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ステラだ、どうやら、\\nトリンガーに追われているみたいだ」",
-  "en": ""
+  "en": "It’s Stella. It looks like Tringer is after her."
  },
  {
   "id": "fs1000.68",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「助けましょう！！」",
-  "en": ""
+  "en": "Let’s help her!!"
  },
  {
   "id": "fs1000.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、でもテスさんはここにおいていく。\\n無理はさせられない…」",
-  "en": ""
+  "en": "Yes, but we’re leaving Tess-san here. We can’t push her too hard…"
  },
  {
   "id": "fs1000.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「悪いが、オレはここでテスさんを守る…」",
-  "en": ""
+  "en": "Sorry, but I’m stayin’ here to protect Tess-san…"
  },
  {
   "id": "fs1000.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった、残りのみんなはいいな」",
-  "en": ""
+  "en": "All right. Everyone else is with me, then?"
  },
  {
   "id": "fs1000.80",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「充分、気をつけてくれ！」",
-  "en": ""
+  "en": "Be very careful, all of you!"
  },
  {
   "id": "fs1000.85",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「飼い犬に手を噛まれるとはこのことか…。\\nククッ…」",
-  "en": ""
+  "en": "So this is what it’s like when your\\nown dog bites your hand… Heh heh…"
  },
  {
   "id": "fs1000.92",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫かい？」",
-  "en": ""
+  "en": "Are you all right?"
  },
  {
   "id": "fs1000.94",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「こ、これ…」",
-  "en": ""
+  "en": "H-Here…"
  },
  {
   "id": "fs1000.96",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こ、これは！！\\n鍾乳洞にあったグラセウムじゃないか！！」",
-  "en": ""
+  "en": "Th-This is…!! This is the Glaesum from the limestone cave!!"
  },
  {
   "id": "fs1000.104",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「これこそが、伝説のグウィンの剣です！」",
-  "en": ""
+  "en": "This is the one and only, the legendary Sword of Gwyn!"
  },
  {
   "id": "fs1000.106",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「トリンガーから奪い取ってきた…。\\nあいつは悪い奴だから…」",
-  "en": ""
+  "en": "I took it from Tringer… Because he’s a bad man…"
  },
  {
   "id": "fs1000.108",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「それで、追われていたのね…。\\n安心なさい、トリンガーはもういないわ…」",
-  "en": ""
+  "en": "So that’s why he was after you…\\nYou can relax. Tringer’s gone now…"
  },
  {
   "id": "fs1000.110",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボク、命令されて、人殺しなんてしたくない…」",
-  "en": ""
+  "en": "I don’t want to be ordered to kill people…"
  },
  {
   "id": "fs1000.112",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あなたを追いかけてくるものは\\nもう誰もいないのよ…」",
-  "en": ""
+  "en": "There’s nobody left to come after you anymore…"
  },
  {
   "id": "fs1000.114",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「そうなの？…\\nトリンガーにボクは、\\n命令されて人を殺さなくてもいいのね…」",
-  "en": ""
+  "en": "Really…? Then Tringer can’t order me\\nto… I don’t have to kill people anymore…"
  },
  {
   "id": "fs1000.116",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あらら、この子、眠ってしまったわ…」",
-  "en": ""
+  "en": "Oh, my. She’s fallen asleep…"
  },
  {
   "id": "fs1000.118",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よほど、疲れていたんだろう、\\n今日はこのまま、ここで野宿をして、\\n明日移動しよう」",
-  "en": ""
+  "en": "She must have been exhausted. Let’s camp\\nout right here tonight and move on tomorrow."
  },
  {
   "id": "fs1000.120",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そうだな、下手に国境に近づくより、\\nここに留まった方が安全かもしれない」",
-  "en": ""
+  "en": "Yeah. Might be safer to stay put\\nthan go wanderin’ near the border."
  },
  {
   "id": "fs1000.122",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ステラを起こすのは忍びないしな…」",
-  "en": ""
+  "en": "It’d be a shame to wake Stella, too…"
  },
  {
   "id": "fs1000.124",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こんな子供にまで、人殺しをさせるなんて、\\nマグダフ、許せん！！」",
-  "en": ""
+  "en": "Making even a child like this kill people…\\nMagdaf, I’ll never forgive you!!"
  },
  {
   "id": "fs1000.125",
   "box": "banner",
   "jp": "ステラが仲間になりました",
-  "en": ""
+  "en": "Stella joined your party!"
  },
  {
   "id": "fs1000.129",
   "box": "msg",
   "speaker": "サックス",
   "jp": "あの娘…グラセウムを持っています！\\n合流してトリンガーから護りましょう\\nどうにか近道できればいいのですが…",
-  "en": ""
+  "en": "That girl… She has the Glaesum! Let us join her and protect her\\nfrom Tringer. If only we could find some kind of shortcut…"
  },
  {
   "id": "fs1000.132",
   "box": "lose",
   "jp": "アシュレイの死亡\\nステラの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nStella is defeated"
  }
 ]

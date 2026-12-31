@@ -4,311 +4,311 @@
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「戦を好む人間ども、\\nここから先は生きて通さぬぞ」",
-  "en": ""
+  "en": "Humans, you who delight in war! You\\nshall not pass beyond this point alive."
  },
  {
   "id": "fs0700.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「我々は、大賢者エルパランスに\\n用があってやってきたもの、\\n決して戦を好むものではありません」",
-  "en": ""
+  "en": "We have come because we have business with the Great Sage\\nElparance. We are not people who delight in war, I assure you."
  },
  {
   "id": "fs0700.55",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「ならば、武器、甲冑を全て放棄し、\\n丸腰になれッ！」",
-  "en": ""
+  "en": "Then cast aside your weapons and armor,\\nall of them, and stand before us unarmed!"
  },
  {
   "id": "fs0700.57",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「それは出来ないわ、先に入った仲間を返して！」",
-  "en": ""
+  "en": "We can’t do that! Give back our friend who came in ahead of us!"
  },
  {
   "id": "fs0700.59",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「あの者は、この山の禁を犯した者、\\n生きて帰す訳にはいかぬ…」",
-  "en": ""
+  "en": "That one has broken the law of this mountain.\\nHe cannot be allowed to return alive…"
  },
  {
   "id": "fs0700.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「フロロは大切な友達だ、\\n見捨てるわけにはいかない！」",
-  "en": ""
+  "en": "Frollo is a dear friend. We can’t just abandon him!"
  },
  {
   "id": "fs0700.63",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「ならば、我が幻想騎士団の刃にかかるのみ！」",
-  "en": ""
+  "en": "Then you shall fall to the blades of my Phantom Knights!"
  },
  {
   "id": "fs0700.69",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「こいつら、\\n倒しても倒しても次々と新手が出てくるぜ、\\nどうなってんだ？」",
-  "en": ""
+  "en": "We keep cuttin’ these guys down and more\\njust keep comin’. What the hell’s goin’ on?"
  },
  {
   "id": "fs0700.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだか、人間じゃないみたいだ…」",
-  "en": ""
+  "en": "It’s almost as if they aren’t human…"
  },
  {
   "id": "fs0700.79",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なに、トロトロやってんだよ」",
-  "en": ""
+  "en": "What’re you all dawdlin’ for?"
  },
  {
   "id": "fs0700.81",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「スタンリーか？？\\nき、君はジェシカじゃないか！！」",
-  "en": ""
+  "en": "Stanley?? A-And you… Jessica, it’s you!!"
  },
  {
   "id": "fs0700.83",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「元気だった？アシュレイ」",
-  "en": ""
+  "en": "How’ve you been, Ashley?"
  },
  {
   "id": "fs0700.85",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「カストールから戻ってくる途中で偶然、\\n出会ったんだ！」",
-  "en": ""
+  "en": "Ran into her by pure chance on the way back from Kastol!"
  },
  {
   "id": "fs0700.87",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「事情はスタンリーから聞いたわ、\\n昔の仲間のピンチを\\nほっとくわけにいかないじゃない！」",
-  "en": ""
+  "en": "Stanley’s told me everything. Obviously I’m not\\ngoing to leave my old friends in a tight spot!"
  },
  {
   "id": "fs0700.89",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「手伝うわよ」",
-  "en": ""
+  "en": "I’ll lend you a hand."
  },
  {
   "id": "fs0700.90",
   "box": "banner",
   "jp": "ジェシカが仲間になりました",
-  "en": ""
+  "en": "Jessica joined your party!"
  },
  {
   "id": "fs0700.92",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう。\\nでも敵を倒しても倒しても現れて、\\nキリがないんだ…」",
-  "en": ""
+  "en": "Thank you. But no matter how many enemies we\\ndefeat, more keep appearing. There’s no end to them…"
  },
  {
   "id": "fs0700.94",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「こいつらは亡霊よ、\\n癒しのアイテムか魔法でたちどころに消えるはずよ」",
-  "en": ""
+  "en": "They’re phantoms! A healing item or a healing\\nspell should make them vanish in an instant."
  },
  {
   "id": "fs0700.96",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そんなもの持ってないぜ！？」",
-  "en": ""
+  "en": "We ain’t got anything like that!?"
  },
  {
   "id": "fs0700.98",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「水晶はない？\\n水晶の放つ光によって、霊の心は癒されるはずよ！？」",
-  "en": ""
+  "en": "No crystal? The light a crystal gives\\noff should heal the hearts of spirits!"
  },
  {
   "id": "fs0700.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「水晶だって？\\nエミリア、あれだ！！\\nブルーマントル公からもらった水晶だ！」",
-  "en": ""
+  "en": "A crystal? Emilia, that’s it!! The\\ncrystal you got from Lord Bluemantle!"
  },
  {
   "id": "fs0700.102",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「こ、これ？」",
-  "en": ""
+  "en": "Th-This?"
  },
  {
   "id": "fs0700.104",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今すぐ、敵に向かってかざすんだ！」",
-  "en": ""
+  "en": "Hold it up toward the enemy, right now!"
  },
  {
   "id": "fs0700.106",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「う、うん！」",
-  "en": ""
+  "en": "O-Okay!"
  },
  {
   "id": "fs0700.112",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「こ、この光は、ああ癒されていく…」",
-  "en": ""
+  "en": "Th-This light… Aah, I am being healed…"
  },
  {
   "id": "fs0700.114",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「あなたたちが、自分たちの家族や\\n国の仲間のために命を張って戦った兵士なのよ。\\n今こそ、癒されるときがきたの…」",
-  "en": ""
+  "en": "You’re soldiers who put your lives on the line for your families and\\nyour countrymen. Now, at last, it’s time for you to be healed…"
  },
  {
   "id": "fs0700.116",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「こ、これで安心して、\\n安息の地へと向かうことが出来る…」",
-  "en": ""
+  "en": "N-Now we can set out for our place\\nof rest with our hearts at ease…"
  },
  {
   "id": "fs0700.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「フロロ、怪我はないか？」",
-  "en": ""
+  "en": "Frollo, are you hurt?"
  },
  {
   "id": "fs0700.128",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「アシュレイ、エミリア！！\\nなんか金縛りにあったみたいで、\\n動けなかったよ」",
-  "en": ""
+  "en": "Ashley! Emilia!! It was like I was\\nfrozen stiff. I couldn’t move at all!"
  },
  {
   "id": "fs0700.130",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「甘ったれてんじゃねーぞ、\\nこの見習い魔法使い」",
-  "en": ""
+  "en": "Quit whinin’ like a baby, you apprentice wizard."
  },
  {
   "id": "fs0700.132",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「スタンリー、いつ、戻ってきたんだよ！！」",
-  "en": ""
+  "en": "Stanley! When did you get back!?"
  },
  {
   "id": "fs0700.134",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえがちゃんとやってるかどうか心配で、\\n急いで戻ってきたんだ！！」",
-  "en": ""
+  "en": "I was so worried whether you were doin’\\nyour job right, I came rushin’ back!!"
  },
  {
   "id": "fs0700.136",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「うるさいなぁ。\\nホントにボクを子供扱いするんだから…」",
-  "en": ""
+  "en": "Oh, shut up. You really do treat me like a little kid…"
  },
  {
   "id": "fs0700.138",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「そうよね、\\nフロロももう一人前の魔法使いだもんね」",
-  "en": ""
+  "en": "That’s right. Frollo’s a full-fledged wizard now, isn’t he?"
  },
  {
   "id": "fs0700.140",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ジェシカ、ジェシカじゃないか！」",
-  "en": ""
+  "en": "Jessica? Hey, it’s Jessica!"
  },
  {
   "id": "fs0700.142",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「久しぶり、\\nカストール出身の優秀な魔法学校の生徒の話は\\n旅先でも有名よ」",
-  "en": ""
+  "en": "Long time no see! Even on my travels, everyone talks about\\nthe brilliant student from Kastol at the School of Magic."
  },
  {
   "id": "fs0700.144",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そんな、照れるよ」",
-  "en": ""
+  "en": "Aw, come on, you’re making me blush."
  },
  {
   "id": "fs0700.146",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんなに有名なのかい？」",
-  "en": ""
+  "en": "Is he really that famous?"
  },
  {
   "id": "fs0700.148",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ええ、後は度胸と経験だけだってことも\\n言われてるけど」",
-  "en": ""
+  "en": "Oh, yes. Though they do also say that all\\nhe’s missing is courage and experience."
  },
  {
   "id": "fs0700.150",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ジェシカったら！！」",
-  "en": ""
+  "en": "Jessicaaa!!"
  },
  {
   "id": "fs0700.152",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「この先の祠にエルパランスがいるはずです」",
-  "en": ""
+  "en": "Elparance should be in the shrine just ahead."
  },
  {
   "id": "fs0700.154",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、先を急ごう！！」",
-  "en": ""
+  "en": "All right, let’s hurry!!"
  },
  {
   "id": "fs0700.158",
   "box": "msg",
   "speaker": "サックス",
   "jp": "霧のせいで視界がよくありませんね\\nうかつな進軍はせず、\\n各個撃破したいところですが…",
-  "en": ""
+  "en": "The fog makes it hard to see, doesn’t it? We should not advance\\nrecklessly. If we can, we should defeat them one at a time…"
  },
  {
   "id": "fs0700.161",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fs0700.162",
   "box": "lose",
   "jp": "アシュレイの死亡\\nエミリアの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nEmilia is defeated"
  }
 ]

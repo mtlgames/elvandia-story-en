@@ -4,130 +4,130 @@
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「久々に一息つけそうだね」",
-  "en": ""
+  "en": "Looks like we can finally catch our breath, huh?"
  },
  {
   "id": "fy1710.60",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「何もないがゆっくりしていってくれ。\\nおおっと仲間を紹介しよう、\\n俺と同じように軍を辞めてきた男だ」",
-  "en": ""
+  "en": "There’s not much here, but take it easy and stay a while. Oh,\\nright, meet a friend of mine. He quit the army, same as me."
  },
  {
   "id": "fy1710.62",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「セドリックです。ケラソス軍を辞めたところを\\nシーワードに声をかけられ、\\nこの村の用心棒をやっている」",
-  "en": ""
+  "en": "I’m Cedric. I had just left the army of Kerasos when Seward\\ncalled on me, and now I’m this village’s hired guard."
  },
  {
   "id": "fy1710.64",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ケラソスを？」",
-  "en": ""
+  "en": "You left Kerasos?"
  },
  {
   "id": "fy1710.66",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ああ、ロイシュナー公がゲネスと手を組んだのが\\n納得いかなくてな」",
-  "en": ""
+  "en": "Yes. I couldn’t accept Lord Leuschner joining hands with Genes."
  },
  {
   "id": "fy1710.68",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「おれもかつてのゲネス軍は好きだったんだが、\\nマグダフの時代になって、\\nウマが合わない奴が多くてしょーがねえ」",
-  "en": ""
+  "en": "I used to like the Genes army too, the way it was. But since\\nMagdaf took over, it’s full of guys I just can’t get along with."
  },
  {
   "id": "fy1710.70",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「特にあのデミアンの野郎がよ」",
-  "en": ""
+  "en": "And that rat Demian’s the worst of the lot."
  },
  {
   "id": "fy1710.72",
   "box": "msg",
   "speaker": "村人",
   "jp": "「大変だ、シーワード、\\nゲネス軍が村を取り囲んだぞ！」",
-  "en": ""
+  "en": "Trouble, Seward! The Genes army has the village surrounded!"
  },
  {
   "id": "fy1710.74",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「もう来たか！\\nデミアン野郎、よっぽど根に持ってやがるな」",
-  "en": ""
+  "en": "Here already!? That rat Demian must\\nbe holding one hell of a grudge."
  },
  {
   "id": "fy1710.76",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「このままじゃ村の衆に迷惑がかかる、やるか？」",
-  "en": ""
+  "en": "At this rate we’ll bring trouble on the villagers. Shall we?"
  },
  {
   "id": "fy1710.78",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「オレたちも手伝うぜ」",
-  "en": ""
+  "en": "We’ll lend a hand too."
  },
  {
   "id": "fy1710.80",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ありがてえ、\\nデミアンの奴をぎゃふんと言わしてやるぜ！」",
-  "en": ""
+  "en": "Much obliged! Let’s make that rat Demian squeal!"
  },
  {
   "id": "fy1710.81",
   "box": "banner",
   "jp": "セドリックが仲間になりました\\nシーワードが仲間になりました",
-  "en": ""
+  "en": "Cedric joined your party!\\nSeward joined your party!"
  },
  {
   "id": "fy1710.83",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「シーワード。ノコノコとでてきやがったな」",
-  "en": ""
+  "en": "Seward. Strolled right out to me, did you?"
  },
  {
   "id": "fy1710.85",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「さっきの野郎どもも一緒か…」",
-  "en": ""
+  "en": "And that bunch from before is with you…"
  },
  {
   "id": "fy1710.87",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「今度は、兵士を倍増してきたからな。\\n一気に始末してやる！」",
-  "en": ""
+  "en": "Well, this time I’ve brought twice the\\nmen. I’ll finish the lot of you in one go!"
  },
  {
   "id": "fy1710.91",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「…シーワードごときに、\\nオレ様がやられるなんて…」",
-  "en": ""
+  "en": "…The great Demian, beaten… by the likes of Seward…"
  },
  {
   "id": "fy1710.92",
   "box": "banner",
   "jp": "人気の無い民家に\\n何か光るものが落ちている",
-  "en": ""
+  "en": "Something shiny is lying\\nin a deserted house."
  },
  {
   "id": "fy1710.96",
   "box": "msg",
   "speaker": "サックス",
   "jp": "アシュレイ様、壁や建物を利用して\\n囲まれないように注意してください\\nシーワードと協力しましょう！",
-  "en": ""
+  "en": "Ashley-sama, please use the walls and buildings so that we\\ndo not get surrounded. Let’s work together with Seward!"
  }
 ]

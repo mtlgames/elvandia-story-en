@@ -4,12 +4,12 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "ジメジメしてるなぁ　足場が悪くてまいるぜ\\n敵の海賊は水場も移動できるらしいから\\n敵の移動範囲、攻撃範囲に注意しろよ",
-  "en": ""
+  "en": "Damn, it’s damp in here. And the footing’s lousy. I hear\\nthese pirates can move through water too, so watch\\nhow far they can move and how far they can hit."
  },
  {
   "id": "fz0100.75",
   "box": "clear",
   "jp": "制圧",
-  "en": ""
+  "en": "Seize"
  }
 ]

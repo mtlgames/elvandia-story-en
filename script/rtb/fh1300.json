@@ -4,41 +4,41 @@
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「私の罠にかかったね」",
-  "en": ""
+  "en": "Walked right into my trap, didn’t you?"
  },
  {
   "id": "fh1300.44",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「おまえは、ドリー！！」",
-  "en": ""
+  "en": "You’re Dolly!!"
  },
  {
   "id": "fh1300.46",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「おまえたちが軍を脱走したことを聞いてね。\\nまさかと思って待ち伏せしてたんだよ」",
-  "en": ""
+  "en": "I heard you lot had deserted the army, you see. I thought,\\nsurely not… but I lay in wait for you all the same."
  },
  {
   "id": "fh1300.48",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「私の勘は当たったようだね…」",
-  "en": ""
+  "en": "And it looks like my hunch was right…"
  },
  {
   "id": "fh1300.50",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「これ以上は宮殿には近づけさせないよ、\\n覚悟をおし！！」",
-  "en": ""
+  "en": "You’re not getting one step closer\\nto the palace. Prepare yourselves!!"
  },
  {
   "id": "fh1300.54",
   "box": "msg",
   "speaker": "サックス",
   "jp": "弓兵と魔術師が多いようですね\\n遠隔攻撃相手に、今いる地形では不利です\\n一気に近づいて、勝負をつけましょう！",
-  "en": ""
+  "en": "They seem to have many archers and mages. Our\\npresent ground puts us at a disadvantage against\\nranged attacks. Let us close in at once and settle this!"
  }
 ]

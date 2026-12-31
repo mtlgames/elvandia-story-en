@@ -4,69 +4,69 @@
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「この先が、問題の壁画の場所です」",
-  "en": ""
+  "en": "The mural in question is just up ahead."
  },
  {
   "id": "fh1000.56",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おい、誰かいるぞ！」",
-  "en": ""
+  "en": "Hey, there’s someone here!"
  },
  {
   "id": "fh1000.58",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「気をつけろ！\\nさっきとは違うやつらのようだぞ」",
-  "en": ""
+  "en": "Watch it! Looks like these ain’t the same guys as before."
  },
  {
   "id": "fh1000.60",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「！！お、おまえ達は、\\nカストールの生き残り…。\\nもう一度殺されにきたか？」",
-  "en": ""
+  "en": "!! Y-You are the survivors from\\nKastol… Come back to be killed again?"
  },
  {
   "id": "fh1000.62",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「お前はモルセーゴの！！」",
-  "en": ""
+  "en": "You’re that guy from the Morcego!!"
  },
  {
   "id": "fh1000.64",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「この遺跡に気付いたか…なかなかやるな。\\nだがもうここまでだ！！\\n生きては外に出られぬぞ！！」",
-  "en": ""
+  "en": "So you found out about these ruins… Not bad. But this\\nis as far as you go!! You will not leave here alive!!"
  },
  {
   "id": "fh1000.66",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何をほざく！おまえたちはシャルル様の仇だ。\\nアシュレイ！あいつは俺に任せろ！！」",
-  "en": ""
+  "en": "Big talk! You lot killed Charles-sama! Ashley! Leave him to me!!"
  },
  {
   "id": "fh1000.68",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「アシュレイ、ここはわしも黙ってはおれぬ！\\nあやつはわしの手で討ち取ってくれるわ！！」",
-  "en": ""
+  "en": "Ashley, I cannot stand by either!\\nThat man will fall by my own hand!!"
  },
  {
   "id": "fh1000.72",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「こ、こんなところで殺られるとは…。\\nモルセーゴ万歳！！」",
-  "en": ""
+  "en": "T-To be killed in a place like this… Long live the Morcego!!"
  },
  {
   "id": "fh1000.76",
   "box": "msg",
   "speaker": "サックス",
   "jp": "トリンガーとの決着をつけましょう！\\n盗賊の他に魔術師もいるようです\\nご注意ください",
-  "en": ""
+  "en": "Let us settle things with Tringer! Besides the thieves,\\nthere appear to be mages as well. Please be careful."
  }
 ]

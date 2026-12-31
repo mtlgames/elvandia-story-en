@@ -4,68 +4,68 @@
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ダンカン様、大変です。\\n後方、敵軍が現れました！」",
-  "en": ""
+  "en": "Duncan-sama, trouble! An enemy army has appeared behind us!"
  },
  {
   "id": "fh2000.48",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「な、なに！ここはゲネス領内だぞ、\\nそんなことがあるのか？？」",
-  "en": ""
+  "en": "Wh-What!? We’re inside Genes territory! How can that be!?"
  },
  {
   "id": "fh2000.50",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「どうやら敵は、タイロン将軍や\\nハーキュリー将軍の部隊を\\n破った者たちのようです」",
-  "en": ""
+  "en": "It seems they are the ones who defeated the\\nforces of General Tyrone and General Hercule."
  },
  {
   "id": "fh2000.52",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「！！\\nということは、カストールの皇子か…\\nそれではとても歯がたたん、何とか逃げ切るぞ」",
-  "en": ""
+  "en": "!! Then that means it’s the Prince of Kastol… We don’t stand\\na chance against him. We have to get away somehow!"
  },
  {
   "id": "fh2000.54",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「奴らは逃げるようだ！！」",
-  "en": ""
+  "en": "Looks like they’re makin’ a run for it!!"
  },
  {
   "id": "fh2000.56",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「このまま逃がしたら、\\n輸送隊を叩く意味がないぜ…」",
-  "en": ""
+  "en": "If we let ’em get away, there’s no point\\nhittin’ the transport in the first place…"
  },
  {
   "id": "fh2000.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、輸送隊を一つでも多く叩くんだ！」",
-  "en": ""
+  "en": "Right. Smash as many of the transports as you can!"
  },
  {
   "id": "fh2000.60",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「助かったぜ、\\n他の仲間も助け出すために手伝おう！」",
-  "en": ""
+  "en": "You saved our necks. We’ll lend a hand, so\\nwe can get the rest of our buddies out too!"
  },
  {
   "id": "fh2000.64",
   "box": "msg",
   "speaker": "サックス",
   "jp": "相手は民間人ですが、戦争で私腹を肥やす\\nゲネス軍御用達の戦争商人です\\nここは心を鬼にして叩き潰しましょう",
-  "en": ""
+  "en": "They may be civilians, but they are war merchants who\\nsupply the Genes army and line their own pockets with\\nwar. We must harden our hearts and crush them."
  },
  {
   "id": "fh2000.67",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

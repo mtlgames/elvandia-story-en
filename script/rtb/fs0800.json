@@ -4,229 +4,229 @@
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「！！…おまえは、確かレジスタンスの一人だな。\\nハハン、そうか、仲間とともに、\\nオレ様の首を狙いにきたか…」",
-  "en": ""
+  "en": "!! …You there, you’re one of those Resistance\\npeople. Ha ha, I get it. You and your pals have\\ncome for the head of the great Corentin…"
  },
  {
   "id": "fs0800.47",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「ちょうどいい。\\n返り討ちにしてくれるわ！！」",
-  "en": ""
+  "en": "Perfect. I’ll cut you down instead!!"
  },
  {
   "id": "fs0800.53",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする、アシュレイ」",
-  "en": ""
+  "en": "What do we do, Ashley?"
  },
  {
   "id": "fs0800.55",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こうなったら、正攻法で行くしかないなッ」",
-  "en": ""
+  "en": "Now that it’s come to this, we’ll just have to fight them head-on."
  },
  {
   "id": "fs0800.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「助けにきました、\\nさあ、一緒にここから脱出しましょう！！」",
-  "en": ""
+  "en": "We’ve come to rescue you. Come\\non, let’s get out of here together!!"
  },
  {
   "id": "fs0800.63",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ありがとう、\\n少しだけど私もお手伝いします」",
-  "en": ""
+  "en": "Thank you. It won’t be much, but I’ll help too."
  },
  {
   "id": "fs0800.64",
   "box": "banner",
   "jp": "ニコラスが仲間になりました",
-  "en": ""
+  "en": "Nicholas joined your party!"
  },
  {
   "id": "fs0800.70",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「お、おまえは、ゲーリング様の！…\\n頼む、おまえと共にここから逃がしてくれ。\\nほら、おまえにこの宝もやろう」",
-  "en": ""
+  "en": "Y-You’re Gehring-sama’s…! Please, take me with you, get\\nme out of here! Look, I’ll even give you this treasure!"
  },
  {
   "id": "fs0800.72",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「死ねッ！！」",
-  "en": ""
+  "en": "Die!!"
  },
  {
   "id": "fs0800.74",
   "box": "msg",
   "speaker": "コランタン",
   "jp": "「な、なぜだ、宝が欲しく…ないのか…」",
-  "en": ""
+  "en": "Wh-Why? Don’t you… want the treasure…?"
  },
  {
   "id": "fs0800.80",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まて、君、女の子だろ？」",
-  "en": ""
+  "en": "Wait. You’re a girl, aren’t you?"
  },
  {
   "id": "fs0800.82",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fs0800.84",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「女の子が人殺しなんて、哀しくないか？」",
-  "en": ""
+  "en": "A girl, killing people… Doesn’t that make you sad?"
  },
  {
   "id": "fs0800.86",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fs0800.88",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「何かあったら、ボクの所へおいで…ねっ」",
-  "en": ""
+  "en": "If anything ever happens, come to me… all right?"
  },
  {
   "id": "fs0800.90",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fs0800.104",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「お久しぶりです、ニコラスさん」",
-  "en": ""
+  "en": "It’s been a long time, Nicholas-san."
  },
  {
   "id": "fs0800.106",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「どこかで見たことある人だと思ったら、\\nやっぱりジェシカさんだったんだ…」",
-  "en": ""
+  "en": "I thought I’d seen you somewhere\\nbefore! So it really was you, Jessica-san…"
  },
  {
   "id": "fs0800.108",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「こちらはカストールのアシュレイ様、\\n私たちのリーダーです」",
-  "en": ""
+  "en": "This is Ashley-sama of Kastol. He’s our leader."
  },
  {
   "id": "fs0800.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ニコラスさんにグラセウムについて\\nお聞きしたいことがあって、やってきました。\\nでも、まさか、こんな事になっていようとは…」",
-  "en": ""
+  "en": "We came because I wanted to ask you about the\\nGlaesum, Nicholas-san. But I never imagined\\nwe’d find you in a situation like this…"
  },
  {
   "id": "fs0800.112",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「私も、細々と古文書を読んで、\\nグラセウムのありかを調べていただけなんです」",
-  "en": ""
+  "en": "Really, all I was doing was quietly reading ancient\\ntexts and looking into where Glaesum might be found."
  },
  {
   "id": "fs0800.114",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ゲネスが攻め込んで、あのコランタンがやってきて、\\n城に連れてこられて、グラセウムのありかを\\n探し出せといって大変でした」",
-  "en": ""
+  "en": "Then Genes invaded, that Corentin showed up, and\\nI was hauled off to the castle and told to find out\\nwhere the Glaesum was. It was awful, you know."
  },
  {
   "id": "fs0800.116",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それで、奴らにありかを教えたのか？」",
-  "en": ""
+  "en": "So did you tell ’em where it is?"
  },
  {
   "id": "fs0800.118",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ハハハ、まさか、\\n小さいグラセウムは幾つか教えましたけど、\\n肝心なものは教えてませんよ」",
-  "en": ""
+  "en": "Hahaha, of course not! I did tell them about a few small\\npieces of Glaesum, but nothing about the one that matters."
  },
  {
   "id": "fs0800.120",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ニコラスさん、やるじゃない」",
-  "en": ""
+  "en": "Not bad, Nicholas-san!"
  },
  {
   "id": "fs0800.122",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「まあ、全部喋ったら、\\nもう用済みで、殺されるだけですから…」",
-  "en": ""
+  "en": "Well, you see, once I’d told them everything, I’d\\nbe no more use to them, and they’d just kill me…"
  },
  {
   "id": "fs0800.124",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「地下牢に閉じ込められていた仲間は\\nすべて救出した。\\nこれからは我々がやる」",
-  "en": ""
+  "en": "We’ve freed all of our friends who were locked up\\nin the dungeon. We’ll handle things from here."
  },
  {
   "id": "fs0800.126",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「城にはまだ、ゲネスの残党がいるから、\\n今夜は安全なところに行った方がいい」",
-  "en": ""
+  "en": "There are still Genes remnants in the castle, so\\nyou’d better go somewhere safe for tonight."
  },
  {
   "id": "fs0800.128",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ルシッドたちだけで大丈夫か？」",
-  "en": ""
+  "en": "You gonna be all right on your own, Lucid?"
  },
  {
   "id": "fs0800.130",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なあに、\\n仲間はたくさん居るから、心配するな」",
-  "en": ""
+  "en": "Oh, there are plenty of us, so don’t worry."
  },
  {
   "id": "fs0800.132",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「良かったら、私の家に来てください、\\nしばらく留守にしていて散らかってますが…」",
-  "en": ""
+  "en": "If you like, please come to my house. I’ve been\\naway for a while, so it’s a bit of a mess, but…"
  },
  {
   "id": "fs0800.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「グラセウムのこともいろいろと聞きたいし、\\nそうさせてもらおう」",
-  "en": ""
+  "en": "I have a lot to ask you about the\\nGlaesum, too. We’ll take you up on that."
  },
  {
   "id": "fs0800.138",
   "box": "msg",
   "speaker": "サックス",
   "jp": "屋内での戦闘…通路が狭いですね\\n扉には鍵がかかっているようですが、\\n工兵がいれば、開錠は容易でしょう",
-  "en": ""
+  "en": "A battle indoors… The passages are narrow, aren’t they? The doors\\nseem to be locked, but with a sapper, opening them should be easy."
  }
 ]

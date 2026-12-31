@@ -4,103 +4,103 @@
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「敵は大黒柱を失って、\\n戦意が喪失しているらしい、一気に叩くぞ！」",
-  "en": ""
+  "en": "Word is they’ve lost their pillar, and the will\\nto fight along with it. Crush them in one blow!"
  },
  {
   "id": "fh2600.50",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「クッ、このままじゃやられる！！」",
-  "en": ""
+  "en": "Ngh, we’re done for at this rate!!"
  },
  {
   "id": "fh2600.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「後ろからも…\\nどうやらここまでのようだな」",
-  "en": ""
+  "en": "More of ’em behind us… Looks like this is as far as we go."
  },
  {
   "id": "fh2600.54",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「違うわ、よく見てあの紋章を！！」",
-  "en": ""
+  "en": "No, it isn’t! Look carefully at that crest!!"
  },
  {
   "id": "fh2600.57",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あ、あれはカストールとラーパスの紋章！！」",
-  "en": ""
+  "en": "Th-Those are the crests of Kastol and Larpas!!"
  },
  {
   "id": "fh2600.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こりゃ援軍だ！！イヤッホーッ！！」",
-  "en": ""
+  "en": "It’s reinforcements!! Woo-hoo!!"
  },
  {
   "id": "fh2600.67",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「間に合ったか！！」",
-  "en": ""
+  "en": "Are we in time!?"
  },
  {
   "id": "fh2600.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上！！」",
-  "en": ""
+  "en": "Father!!"
  },
  {
   "id": "fh2600.71",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「マグダフの息の根を止めるのは\\n今しかないと思い、遠路やってきたぞ！」",
-  "en": ""
+  "en": "We judged that it was now or never if Magdaf is\\nto be finished, and so we have come all this way!"
  },
  {
   "id": "fh2600.73",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ありがとうございます、お父さま」",
-  "en": ""
+  "en": "Thank you, Father."
  },
  {
   "id": "fh2600.75",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「さあ、一気にゲネス軍を倒すんだ！！」",
-  "en": ""
+  "en": "Now, let us crush the Genes army in one stroke!!"
  },
  {
   "id": "fh2600.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい！」",
-  "en": ""
+  "en": "Yes!"
  },
  {
   "id": "fh2600.79",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「くッ、あの時、とどめを刺しておけば、\\nこんなことにはならなかったものを…」",
-  "en": ""
+  "en": "Ngh, if I’d only finished them off back\\nthen, it would never have come to this…"
  },
  {
   "id": "fh2600.83",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵の騎兵の移動力にご注意を\\n突出すると囲まれてしまいます\\n出来るだけ引き付けてから各個撃破です",
-  "en": ""
+  "en": "Please beware of the enemy cavalry’s mobility. If we\\npush too far ahead, we will be surrounded. Draw them\\nin as close as you can, then defeat them one by one."
  },
  {
   "id": "fh2600.86",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

@@ -4,188 +4,188 @@
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「おまえらか、\\nエルヴァンディアの残党どもは？」",
-  "en": ""
+  "en": "So you are what remains of Elvandia, are you?"
  },
  {
   "id": "fs2100.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「もうこれ以上、グラセウムは渡さないッ！」",
-  "en": ""
+  "en": "We won’t let you have any more of the Glaesum!"
  },
  {
   "id": "fs2100.54",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「このゲーリング様を敵に廻して、\\n勝てると思うなよ」",
-  "en": ""
+  "en": "Do not imagine you can make an enemy\\nof the great Gehring-sama and win!"
  },
  {
   "id": "fs2100.58",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ここまでか…。やむをえん、鉱山は見捨て、戻って、\\n体勢を立て直すしかあるまい」",
-  "en": ""
+  "en": "So this is as far as it goes… No help for it. I shall\\nhave to abandon the mine, go back and regroup."
  },
  {
   "id": "fs2100.60",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「秘密の抜け道を使うか…」",
-  "en": ""
+  "en": "The secret passage, then…"
  },
  {
   "id": "fs2100.67",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ン？？」",
-  "en": ""
+  "en": "Hm!?"
  },
  {
   "id": "fs2100.69",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「抜け道の扉が開かない…。\\nどういうことだ？？」",
-  "en": ""
+  "en": "The door to the passage will not\\nopen… What is the meaning of this!?"
  },
  {
   "id": "fs2100.71",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「脇に落ちているドロイゼンの紋章…」",
-  "en": ""
+  "en": "Something lying beside it… Droysen’s crest…"
  },
  {
   "id": "fs2100.73",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「こ、この紋章は、奴のもの…。\\n裏切られたか…」",
-  "en": ""
+  "en": "Th-This crest is his… Have I been betrayed…?"
  },
  {
   "id": "fs2100.75",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ということは、\\n兵を連れて行かれたのも奴の仕業か…」",
-  "en": ""
+  "en": "Then it was his doing, too, that my troops were taken away…"
  },
  {
   "id": "fs2100.77",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「く、クソッ、かくなるうえは、\\n敵中突破あるのみ！！かかれッ！」",
-  "en": ""
+  "en": "D-Damn it! Then there is nothing for it but to\\nbreak straight through the enemy!! Attack!"
  },
  {
   "id": "fs2100.83",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ま、まさか、\\n味方に裏切られるとは思わなかったぞ…」",
-  "en": ""
+  "en": "I-I never thought I would be betrayed by one of my own…"
  },
  {
   "id": "fs2100.85",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「おまえらも気をつけろ、\\n人の心の奥底はわからないもの…」",
-  "en": ""
+  "en": "You had best beware as well. No one can know\\nwhat lies at the bottom of a man’s heart…"
  },
  {
   "id": "fs2100.87",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「善と思っていた心が実は悪に染まり、\\n悪と思った心に善があったということもある…」",
-  "en": ""
+  "en": "A heart you thought good may in truth be stained with\\nevil, and there may be good in one you thought evil…"
  },
  {
   "id": "fs2100.89",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「一番の味方があるいは、敵かもしれぬぞ！！」",
-  "en": ""
+  "en": "Your greatest ally may prove to be your enemy!!"
  },
  {
   "id": "fs2100.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「終わった…」",
-  "en": ""
+  "en": "It’s over…"
  },
  {
   "id": "fs2100.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「最後のセリフはどういうことだったんだろう？」",
-  "en": ""
+  "en": "What d’you suppose he meant by that last bit?"
  },
  {
   "id": "fs2100.101",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「矢文の中身と関係があったのでは…」",
-  "en": ""
+  "en": "Perhaps it had something to do with the message on that arrow…"
  },
  {
   "id": "fs2100.103",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いずれにしても、敵の中に、\\n我々に協力的な人間がいるのは\\n間違いないようだ…」",
-  "en": ""
+  "en": "Either way, there’s no doubt that someone\\namong the enemy is helping us…"
  },
  {
   "id": "fs2100.111",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「爆破の準備が出来たぜ」",
-  "en": ""
+  "en": "Charges are set. Ready to blow."
  },
  {
   "id": "fs2100.113",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「爆破って、鉱山を閉鎖するの？」",
-  "en": ""
+  "en": "Blow? You mean you’re closing the mine?"
  },
  {
   "id": "fs2100.115",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、このままにしておいては、\\nまた誰かがグラセウムを掘り出して、\\n何かしようと企むに違いないからね」",
-  "en": ""
+  "en": "Yes. If we leave it like this, someone is bound to\\ndig up more Glaesum and start scheming again."
  },
  {
   "id": "fs2100.117",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そうだな、それは賢明な案だ」",
-  "en": ""
+  "en": "True. That is a wise plan."
  },
  {
   "id": "fs2100.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、爆破だ！！」",
-  "en": ""
+  "en": "All right, blow it up!!"
  },
  {
   "id": "fs2100.121",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これで、\\nゲネスのグラセウムの産出源は断つことが出来た…」",
-  "en": ""
+  "en": "With this, we’ve cut off the source of Genes’s Glaesum…"
  },
  {
   "id": "fs2100.123",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いよいよ、ゲネスの中枢だ」",
-  "en": ""
+  "en": "Next, at last, is the very heart of Genes."
  },
  {
   "id": "fs2100.127",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵の重騎士団がやっかいですね\\nあの数とまともに正面から戦っては\\n多大な被害を受けてしまいます",
-  "en": ""
+  "en": "The enemy’s heavy knights are a problem. If we meet\\nthat many of them head-on, we will suffer terrible losses."
  }
 ]

@@ -3,293 +3,293 @@
   "id": "WY0024.30",
   "box": "title",
   "jp": "衝撃の事実",
-  "en": ""
+  "en": "The Shocking Truth"
  },
  {
   "id": "WY0024.37",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「マグダフ様、直々にお見えになるなんて、\\n恐れ多い事にございます」",
-  "en": ""
+  "en": "Magdaf-sama, I am deeply honored\\nthat you should come here in person."
  },
  {
   "id": "WY0024.39",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「タイロンやハーキュリー、\\nガスコネイドやエルグランまで破った\\nアシュレイとかいう小僧を一度見てみようと思ってな」",
-  "en": ""
+  "en": "Tyrone and Hercule, Gasconade, even Elgran, all beaten by this\\nboy Ashley. I thought I would have a look at him for myself."
  },
  {
   "id": "WY0024.41",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それと…」",
-  "en": ""
+  "en": "And also…"
  },
  {
   "id": "WY0024.43",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「まだ何か？」",
-  "en": ""
+  "en": "Is there something else?"
  },
  {
   "id": "WY0024.45",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「いや、何でもない…」",
-  "en": ""
+  "en": "No, it is nothing…"
  },
  {
   "id": "WY0024.47",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「デスティーア将軍、今回の働き、\\n期待しておるぞ、わしもすぐに参る…」",
-  "en": ""
+  "en": "General Destier, I expect great things\\nof you this time. I shall follow shortly…"
  },
  {
   "id": "WY0024.49",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ハッ、それでは一足先に出陣します」",
-  "en": ""
+  "en": "Yes, sir! Then I shall set out ahead of you."
  },
  {
   "id": "WY0024.51",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「…なにやら胸騒ぎがしてならん。\\n一体これはなんなのか…」",
-  "en": ""
+  "en": "…I cannot shake off this feeling of\\nunease. What in the world can it be…"
  },
  {
   "id": "WY0024.60",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「どうしたの？アシュレイ、元気ないわね」",
-  "en": ""
+  "en": "What’s wrong, Ashley? You seem down."
  },
  {
   "id": "WY0024.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「屋敷の爆発に巻き込まれた\\nサイーデさんたちの事を考えるとつい…」",
-  "en": ""
+  "en": "I just keep thinking about Saide-san and the\\nothers, caught in that explosion at the mansion…"
  },
  {
   "id": "WY0024.64",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「こんなに一緒に過ごしてきたんだものね…\\nなんかぽっかりと心に穴が空いたようだわ…」",
-  "en": ""
+  "en": "We’d been together for such a long time, after all…\\nIt feels like there’s a great big hole in my heart…"
  },
  {
   "id": "WY0024.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一緒に居た仲間も助けられないなんて、\\n自分の力の無さを思い知ったよ…」",
-  "en": ""
+  "en": "I couldn’t even save the friends right beside\\nme. It’s shown me just how powerless I am…"
  },
  {
   "id": "WY0024.68",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ…」",
-  "en": ""
+  "en": "Ashley…"
  },
  {
   "id": "WY0024.70",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「前方に城砦があります。\\nどうやら空き城のようです」",
-  "en": ""
+  "en": "There is a fort up ahead. It appears to be abandoned."
  },
  {
   "id": "WY0024.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、一時、そこに入ろう！」",
-  "en": ""
+  "en": "All right, let’s shelter there for now!"
  },
  {
   "id": "WY0024.75",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「クッ、ワシの予想以上に力をつけたようだな…、\\nだが、ここまでだ、死ねッ、アシュレイ！」",
-  "en": ""
+  "en": "Hrm, you have grown stronger than I\\nexpected… But it ends here. Die, Ashley!"
  },
  {
   "id": "WY0024.90",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「マチルダ様…」",
-  "en": ""
+  "en": "Matilda-sama…"
  },
  {
   "id": "WY0024.92",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「マ、マチルダだって、\\nということはアシュレイの母親か！！」",
-  "en": ""
+  "en": "M-Matilda? You mean she’s Ashley’s mother!?"
  },
  {
   "id": "WY0024.94",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「愚かな女よ。自ら仮面を被り、\\n母親の愛情を封印してまで、\\n己の志を貫こうと…」",
-  "en": ""
+  "en": "Foolish woman. You put on that mask yourself, and sealed\\naway even a mother’s love, all to see your purpose through…"
  },
  {
   "id": "WY0024.96",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「最後の最後で、本心が出るとは…」",
-  "en": ""
+  "en": "And at the very last, your true heart shows itself…"
  },
  {
   "id": "WY0024.98",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「おまえにアシュレイを\\n殺させるわけにはいかない…。\\n死ねッ！！」",
-  "en": ""
+  "en": "I will not let you kill Ashley… Die!!"
  },
  {
   "id": "WY0024.100",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そ、その剣は！！」",
-  "en": ""
+  "en": "Th-That sword!!"
  },
  {
   "id": "WY0024.102",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「そう、退魔の剣よ、死ねッ！」",
-  "en": ""
+  "en": "Yes, the Sword of Banishing! Die!"
  },
  {
   "id": "WY0024.104",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ま、まさか、師の剣で命を絶たれようとは…」",
-  "en": ""
+  "en": "N-Never did I think my life would\\nbe ended by my master’s sword…"
  },
  {
   "id": "WY0024.106",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「だがな、このままやられはせん…」",
-  "en": ""
+  "en": "But I will not go down so easily…"
  },
  {
   "id": "WY0024.108",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「アシュレイ、アシュレイ…」",
-  "en": ""
+  "en": "Ashley, Ashley…"
  },
  {
   "id": "WY0024.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「は、母上…」",
-  "en": ""
+  "en": "M-Mother…"
  },
  {
   "id": "WY0024.112",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「今まで何もしてあげられなくて、ごめんなさい…」",
-  "en": ""
+  "en": "I’m sorry I was never able to do anything for you…"
  },
  {
   "id": "WY0024.114",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「私は、ゲネス国王の娘・マチルダ、\\nあなたの父上、グットウッド３世とは\\n永遠の愛を誓いあった仲でした…」",
-  "en": ""
+  "en": "I’m Matilda, daughter of the King of Genes. Your father,\\nGoodwood III, and I had sworn to love each other forever…"
  },
  {
   "id": "WY0024.116",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「でも、エルヴァンディアと\\nゲネスの関係が悪くなり、\\n私たちの仲は引き裂かれてしまったのです」",
-  "en": ""
+  "en": "But things went bad between Elvandia and\\nGenes, and the two of us were torn apart."
  },
  {
   "id": "WY0024.118",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「そんな時に生まれたのが、あなたと双子の兄、\\nシャルルだった…」",
-  "en": ""
+  "en": "It was then that you were born, you\\nand your elder twin brother, Charles…"
  },
  {
   "id": "WY0024.120",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「事情があって、\\n二人を手放すことになったけれども、\\n一時たりとも忘れたことはなかった…」",
-  "en": ""
+  "en": "There were reasons why I had to give you both up,\\nbut I never forgot you, not for a single moment…"
  },
  {
   "id": "WY0024.122",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「マグダフがエルヴァンディアに\\n攻め入ると聞いて、\\n矢も楯もたまらず、動いたのです」",
-  "en": ""
+  "en": "When I heard that Magdaf would invade\\nElvandia, I couldn’t bear to sit still. I had to act."
  },
  {
   "id": "WY0024.124",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「でも、母と分ってしまえば、何の意味もない。\\nそれで私は自分の愛情を仮面をつけることで\\n封印したのです…」",
-  "en": ""
+  "en": "But if it were known that I was your mother, it would all have been\\nfor nothing. So I put on a mask, and with it I sealed away my love…"
  },
  {
   "id": "WY0024.126",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「しかし、不慮の事故にあってしまい、\\n愛情ばかりか過去の記憶まで、\\n失ってしまいました…」",
-  "en": ""
+  "en": "Then I met with an accident, and I lost not\\nonly that love, but all memory of my past…"
  },
  {
   "id": "WY0024.128",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「そんななか、\\nあなたと出会ったのですよ…」",
-  "en": ""
+  "en": "And in the midst of that, I met you…"
  },
  {
   "id": "WY0024.130",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「記憶は徐々に戻り、この間の鉱山で、\\n母親という記憶も戻ったのです…」",
-  "en": ""
+  "en": "My memory came back little by little, and at the\\nmine, I remembered at last that I was a mother…"
  },
  {
   "id": "WY0024.132",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「私はもうダメです。\\nあなたの礎になれてよかった…」",
-  "en": ""
+  "en": "I haven’t long now. I’m glad I could be your cornerstone…"
  },
  {
   "id": "WY0024.134",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「これを私の形見だと思って…」",
-  "en": ""
+  "en": "Take this, and remember me by it…"
  },
  {
   "id": "WY0024.136",
   "box": "msg",
   "speaker": "マチルダ",
   "jp": "「この短剣は、きっとおまえの役に立つはずです…」",
-  "en": ""
+  "en": "This dagger will surely be of help to you…"
  },
  {
   "id": "WY0024.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「母上ええぇぇぇぇぇぇーーーーーッ！！！！」",
-  "en": ""
+  "en": "Motherrrrrrrrr!!!!"
  }
 ]

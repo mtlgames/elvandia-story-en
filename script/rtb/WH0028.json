@@ -3,174 +3,174 @@
   "id": "WH0028.30",
   "box": "title",
   "jp": "人の心",
-  "en": ""
+  "en": "The Human Heart"
  },
  {
   "id": "WH0028.45",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「ダメだ、うまくいかない…」",
-  "en": ""
+  "en": "It is no use. I cannot get it right…"
  },
  {
   "id": "WH0028.47",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「焦るなカイ、おまえならきっとうまくいく！」",
-  "en": ""
+  "en": "Do not rush, Kai. I am sure you will manage it!"
  },
  {
   "id": "WH0028.49",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい、でも、一刻も早くなんとかしたいんです。\\nマグダフはもう目の前にいるのに…」",
-  "en": ""
+  "en": "Yes, but I want to do something, as soon as I possibly\\ncan. Magdaf is right in front of us, and yet…"
  },
  {
   "id": "WH0028.51",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「それにこれを集めて私が\\n使えるようにしないと、アシュレイさまが…」",
-  "en": ""
+  "en": "And unless I gather this and make it so\\nthat I can use it, Ashley-sama will…"
  },
  {
   "id": "WH0028.53",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「？」",
-  "en": ""
+  "en": "?"
  },
  {
   "id": "WH0028.55",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「…な、なんでもありません、独り言です…」",
-  "en": ""
+  "en": "…I-It is nothing. I was only talking to myself…"
  },
  {
   "id": "WH0028.57",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「それにしてもマグダフは、\\nどこへ行きやがったんだ？」",
-  "en": ""
+  "en": "Anyway, where the hell did Magdaf run off to?"
  },
  {
   "id": "WH0028.59",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「要塞の部屋という部屋は全て探したのに…。\\nどこにもいない…」",
-  "en": ""
+  "en": "We searched every last room in the\\nfortress… He’s nowhere to be found…"
  },
  {
   "id": "WH0028.61",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「まさか、逃げ出したんじゃ…」",
-  "en": ""
+  "en": "You don’t think he’s run away…"
  },
  {
   "id": "WH0028.71",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「アシュレイは、相変わらずか…」",
-  "en": ""
+  "en": "Ashley is still the same as ever, I see…"
  },
  {
   "id": "WH0028.73",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ああ、マグダフとの決戦で記憶を失ってから、\\n子供の頃のままだ…」",
-  "en": ""
+  "en": "Yes. Ever since he lost his memory in the final battle\\nwith Magdaf, he has been just as he was as a child…"
  },
  {
   "id": "WH0028.75",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「あの決戦から半年、\\nアシュレイが行方知れずだったことを思えば、\\n数段良いが…」",
-  "en": ""
+  "en": "Half a year has passed since that battle. When I think of\\nthe time Ashley was missing, this is far better, but…"
  },
  {
   "id": "WH0028.77",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「海岸沿いに打ち上げられていた\\nアシュレイは瀕死の状態だったが…」",
-  "en": ""
+  "en": "When Ashley was found washed up on\\nthe shore, he was on the verge of death…"
  },
  {
   "id": "WH0028.79",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「エミリアの必死の看病で\\nここまで回復したのも奇跡だよ…」",
-  "en": ""
+  "en": "It is a miracle that he has recovered even this\\nfar, and we owe it to Emilia’s devoted care…"
  },
  {
   "id": "WH0028.81",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「もっと早くグラセウムの影響が\\nわかっていればこんなことには\\nならなかったんだが…」",
-  "en": ""
+  "en": "Had we only known sooner what Glaesum\\ndoes, it would never have come to this…"
  },
  {
   "id": "WH0028.83",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「グラセウムは大きければ大きいほど、\\n人間の体や精神に影響を及ぼす、\\nアシュレイもその影響を直接受けてしまった…」",
-  "en": ""
+  "en": "The larger the Glaesum, the more it affects a person’s\\nbody and mind. Ashley took the full force of it…"
  },
  {
   "id": "WH0028.85",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「マグダフも同様だったのかもしれんな…」",
-  "en": ""
+  "en": "Perhaps it was the same for Magdaf…"
  },
  {
   "id": "WH0028.87",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「歴史はそのような悲劇を繰り返すのを恐れ、\\nグラセウムを散り散りにして隠したのか…」",
-  "en": ""
+  "en": "Was it for fear of repeating such tragedies that\\nhistory scattered the Glaesum and hid it away…?"
  },
  {
   "id": "WH0028.89",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「それを掘り返し、また悲劇を作り出すのも\\n人間の浅はかさなのかもしれん…」",
-  "en": ""
+  "en": "And to dig it up and create tragedy\\nanew may be nothing but human folly…"
  },
  {
   "id": "WH0028.91",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「せっかく、\\n真の平和が取り戻せたと思ったのだが…」",
-  "en": ""
+  "en": "And here I thought we had won back true peace at last…"
  },
  {
   "id": "WH0028.93",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「いや、そうでもないかもしれん…」",
-  "en": ""
+  "en": "No, perhaps it is not as bad as that…"
  },
  {
   "id": "WH0028.95",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「見てみろ、アシュレイのあの笑顔を…」",
-  "en": ""
+  "en": "Look at him. Look at that smile of Ashley’s…"
  },
  {
   "id": "WH0028.97",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「あれこそ、われらが求めていた\\nすべての憎しみや悲しみを忘れた\\n無邪気な笑顔じゃないか…」",
-  "en": ""
+  "en": "Is that not the very thing we were seeking? An innocent\\nsmile that has forgotten all hatred and sorrow…"
  },
  {
   "id": "WH0028.99",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイの無邪気な笑顔を…」",
-  "en": ""
+  "en": "Ashley’s innocent smile…"
  }
 ]

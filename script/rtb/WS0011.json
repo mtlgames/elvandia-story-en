@@ -3,195 +3,195 @@
   "id": "WS0011.30",
   "box": "title",
   "jp": "中立国ケラソス",
-  "en": ""
+  "en": "Neutral Kerasos"
  },
  {
   "id": "WS0011.47",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「フーッ、なんとかケラソスに忍び込んだわね」",
-  "en": ""
+  "en": "Phew! We managed to sneak into Kerasos somehow."
  },
  {
   "id": "WS0011.49",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「みんなで居ると大勢で目立つから、\\nパーティーを分けて正解だったわね…」",
-  "en": ""
+  "en": "We’d stand out if we all went around together.\\nSplitting up the party was the right idea, wasn’t it…"
  },
  {
   "id": "WS0011.51",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「スタンリーたちは、うまくニコラスの知り合いと\\nコンタクトをつけられただろうか？」",
-  "en": ""
+  "en": "Think Stanley’s bunch managed to make\\ncontact with that friend of Nicholas’s?"
  },
  {
   "id": "WS0011.53",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「中立国っていうから\\nもっとガチガチなイメージがあったけど、\\nいがいと穏やかだね」",
-  "en": ""
+  "en": "They call it a neutral country, so I figured it’d be a lot\\nmore strict and stuffy, but it’s pretty peaceful, huh?"
  },
  {
   "id": "WS0011.55",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ねえ、君、もしかして、\\nラーパスの魔法学校に居た\\nフロロさんじゃないですか？」",
-  "en": ""
+  "en": "Hey, excuse me, you wouldn’t happen to be\\nFrollo-san, from the School of Magic in Larpas?"
  },
  {
   "id": "WS0011.57",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そ、そうだけど…」",
-  "en": ""
+  "en": "Y-Yeah, I am, but…"
  },
  {
   "id": "WS0011.59",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「やっぱり、ねえ、\\nボクを弟子にしてくれませんか？」",
-  "en": ""
+  "en": "I knew it! Say, would you please take me on as your pupil?"
  },
  {
   "id": "WS0011.61",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「えっ？？」",
-  "en": ""
+  "en": "Huh??"
  },
  {
   "id": "WS0011.63",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ボク、どうしても魔法使いになりたいんです、\\nどうかお願いします！」",
-  "en": ""
+  "en": "I just have to become a wizard, no matter\\nwhat. Please, please, I’m begging you!"
  },
  {
   "id": "WS0011.65",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そ、そんなこと急に言われても…」",
-  "en": ""
+  "en": "Y-You can’t just spring that on me…"
  },
  {
   "id": "WS0011.67",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「おい、ティトー、\\n持ち場を離れて何をやっているんだ？」",
-  "en": ""
+  "en": "Hey, Tito! What are you doing away from your post?"
  },
  {
   "id": "WS0011.69",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「うるさいなッ！\\nオレは商売を継ぐ気はないっていってるだろ」",
-  "en": ""
+  "en": "Shut up! I keep tellin’ ya, I’m not takin’ over the business!"
  },
  {
   "id": "WS0011.71",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「まだ、魔法使いなんて\\nバカな職業になるなんて言ってるのか！」",
-  "en": ""
+  "en": "Are you still going on about becoming\\na wizard? What a fool’s trade!"
  },
  {
   "id": "WS0011.73",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「バ、バカな職業？？」",
-  "en": ""
+  "en": "F-Fool’s trade??"
  },
  {
   "id": "WS0011.75",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「早く持ち場に戻るんだ！」",
-  "en": ""
+  "en": "Get back to your post this minute!"
  },
  {
   "id": "WS0011.77",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「い、いやだよ、\\nボクは魔法使いになるんだ！！」",
-  "en": ""
+  "en": "N-No way! I’m gonna be a wizard!!"
  },
  {
   "id": "WS0011.79",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おいおいおい、どこのどいつだ。\\nこんな所に荷車を置いてんのは！」",
-  "en": ""
+  "en": "Hey, hey, hey! Who’s the bonehead\\nthat left a cart in a place like this!?"
  },
  {
   "id": "WS0011.81",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「こ、これは失礼しました」",
-  "en": ""
+  "en": "I-I’m so terribly sorry, sir."
  },
  {
   "id": "WS0011.83",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おまえ、このデミアン様の通る道の前に\\n荷車を置いていたことがどーいうことか判るか？」",
-  "en": ""
+  "en": "You got any idea what it means, leavin’ a cart in the\\nroad when the great Demian-sama’s comin’ through?"
  },
  {
   "id": "WS0011.85",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「デ、デミアン様でしたか！！」",
-  "en": ""
+  "en": "D-Demian-sama! It’s you!!"
  },
  {
   "id": "WS0011.87",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「どうやらオレ様の名前は知っているようだな。\\nこの落とし前はどうつけてくれるんだ？」",
-  "en": ""
+  "en": "So you’ve heard of me, have ya? Then\\nhow’re you gonna make this up to me, huh?"
  },
  {
   "id": "WS0011.89",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「うるせえな、\\nお前みたいなチンピラがのさばってるから、\\nケラソスの治安が悪くなるんだよ」",
-  "en": ""
+  "en": "Aw, shut it! It’s ’cause punks like you are throwin’\\ntheir weight around that Kerasos ain’t safe anymore!"
  },
  {
   "id": "WS0011.91",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「な、なんだと！！\\nオレ様は、側室のドーラ様の妹君・ドリー様より\\n直々にこの街を仕切れと言われてるんだ」",
-  "en": ""
+  "en": "Wh-What’d you say!? I got my orders to run this town straight\\nfrom Dolly-sama, little sister of the King’s concubine, Dora-sama!"
  },
  {
   "id": "WS0011.93",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「そのオレ様に楯突く気か？！」",
-  "en": ""
+  "en": "And you wanna pick a fight with me!?"
  },
  {
   "id": "WS0011.95",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「こっちには、偉大な魔法使い\\nフロロさんがいるんだ、\\n怖いもんなんかないさ！」",
-  "en": ""
+  "en": "We’ve got the great wizard Frollo-san on\\nour side. We’re not scared of anything!"
  },
  {
   "id": "WS0011.97",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ち、ちょっと、待ってよ」",
-  "en": ""
+  "en": "H-Hey, wait a second!"
  },
  {
   "id": "WS0011.99",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おもしれえ、\\nオレ様にチンケな魔法が\\n効くかどうか試してみろッ、おい、野郎ども！！」",
-  "en": ""
+  "en": "Now that’s funny. Let’s see if your piddlin’ little\\nmagic works on the great Demian! Hey, boys!!"
  }
 ]

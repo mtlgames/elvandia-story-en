@@ -3,250 +3,250 @@
   "id": "WS0017.30",
   "box": "title",
   "jp": "ハイタイドの港",
-  "en": ""
+  "en": "The Port of Hightide"
  },
  {
   "id": "WS0017.45",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「これがハイタイドか…。\\n周りが戦場だってのに活気があるな…」",
-  "en": ""
+  "en": "So this is Hightide… There is fighting all\\naround it, and yet the place is full of life…"
  },
  {
   "id": "WS0017.47",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「どんな時代でも商売繁盛ってのは本当なのね。\\nここもご他聞にもれないみたい…」",
-  "en": ""
+  "en": "So it’s true, business booms no matter what the\\ntimes are like. This place is obviously no exception…"
  },
  {
   "id": "WS0017.49",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ここからジュメ島に行くには\\n船を捜さなきゃならねーんだけど…」",
-  "en": ""
+  "en": "To get to Jume Island from here,\\nwe’ve gotta find ourselves a ship…"
  },
  {
   "id": "WS0017.51",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「どこかにツテはないのか？」",
-  "en": ""
+  "en": "Doesn’t anyone have a connection somewhere?"
  },
  {
   "id": "WS0017.53",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「船なら、私が手配しましょう…」",
-  "en": ""
+  "en": "If it is a ship you need, please allow me to arrange one…"
  },
  {
   "id": "WS0017.55",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「知り合いの船乗りが船を持っています。\\n彼ならなんとかしてくれると思います」",
-  "en": ""
+  "en": "A sailor of my acquaintance owns a ship, you see.\\nI believe he will be able to do something for us."
  },
  {
   "id": "WS0017.57",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、早速その人物に会いに行こう」",
-  "en": ""
+  "en": "All right, let’s go and see him right away."
  },
  {
   "id": "WS0017.61",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ちょっと失礼。\\nここにフェイキンという船乗りはおらんか？」",
-  "en": ""
+  "en": "Pardon me a moment. Would there be\\na sailor by the name of Feikin here?"
  },
  {
   "id": "WS0017.63",
   "box": "msg",
   "speaker": "市民",
   "jp": "「フェイキン、フェイキンなら、\\nたった今しょっ引かれたぜ」",
-  "en": ""
+  "en": "Feikin? If it’s Feikin you’re after, he just got hauled off."
  },
  {
   "id": "WS0017.65",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「どういうことだ？」",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "WS0017.67",
   "box": "msg",
   "speaker": "市民",
   "jp": "「いつものように酒飲んで暴れたらしいぜ…\\n心配なら、管理官事務所に行ってみな」",
-  "en": ""
+  "en": "Got drunk and went on a rampage, same as always, from what I\\nhear… If you’re worried, try the Harbor Administrator’s office."
  },
  {
   "id": "WS0017.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「管理官事務所？」",
-  "en": ""
+  "en": "The Harbor Administrator’s office?"
  },
  {
   "id": "WS0017.71",
   "box": "msg",
   "speaker": "市民",
   "jp": "「この街が支配下になってから、\\n統治するために出来た機関だよ。\\nそこにフェイキンは留置されてるはずだ」",
-  "en": ""
+  "en": "They set it up to govern the town after Genes took\\nus over. That’s where they’ll have Feikin locked up."
  },
  {
   "id": "WS0017.78",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「ワシが、この港の管理官、ヴァンサンだ、\\n何か用か？」",
-  "en": ""
+  "en": "I am Vincent, the Harbor Administrator of this\\nport. Do you have some business with me?"
  },
  {
   "id": "WS0017.80",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ここにフェイキンというものが\\n捕まっていると聞いたのですが…」",
-  "en": ""
+  "en": "I’m told that a man named Feikin is being held here, if I may…"
  },
  {
   "id": "WS0017.82",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「フェイキン…？？\\nああ、あの飲んだくれの船乗りか…」",
-  "en": ""
+  "en": "Feikin…?? Ah, that drunkard of a sailor…"
  },
  {
   "id": "WS0017.84",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「確かに捕まえたが、\\nそろそろ反省してるようだ、\\n出してやってもいいぞ」",
-  "en": ""
+  "en": "We did indeed arrest him, but it seems he has begun to\\nsee the error of his ways. I am prepared to let him out."
  },
  {
   "id": "WS0017.86",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ありがとうございます…」",
-  "en": ""
+  "en": "Thank you very much, sir…"
  },
  {
   "id": "WS0017.88",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「マーリオ、マーリオじゃねーか！\\n元気だったか？」",
-  "en": ""
+  "en": "Marlio! If it ain’t Marlio! How ya been?"
  },
  {
   "id": "WS0017.90",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「フェイキン、おまえも元気そうだな、\\nちょっと頼みがあってな…」",
-  "en": ""
+  "en": "Feikin! You’re looking well yourself.\\nListen, I’ve got a little favor to ask…"
  },
  {
   "id": "WS0017.92",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「身元保証人になってくれてアリガトよ。\\nオレに出来ることがあったら、\\n何でも言ってくれ」",
-  "en": ""
+  "en": "Thanks for vouchin’ for me. If there’s\\nanything I can do for ya, just say the word."
  },
  {
   "id": "WS0017.94",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「歩きながら話そう…」",
-  "en": ""
+  "en": "Let’s talk while we walk…"
  },
  {
   "id": "WS0017.96",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「…話はわかったぜ、\\nオレも船を出したくて\\nウズウズしてたとこなんだ」",
-  "en": ""
+  "en": "…All right, I get the picture. I’ve been itchin’ to put to sea myself."
  },
  {
   "id": "WS0017.98",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「ゲネスが統治するようになって、\\n船の出入りにも制限がかかるようになったからな」",
-  "en": ""
+  "en": "Ever since Genes took over runnin’ things, they’ve\\nbeen puttin’ limits on ships comin’ and goin’, see."
  },
  {
   "id": "WS0017.100",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「自由港湾都市ハイタイドも名ばかりだぜ…」",
-  "en": ""
+  "en": "Hightide, the free port city… It’s free in name only these days…"
  },
  {
   "id": "WS0017.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当にありがとう。助かります」",
-  "en": ""
+  "en": "Thank you so much. You’re a great help to us."
  },
  {
   "id": "WS0017.104",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「いいってことよ、善は急げだ、\\n役人がこないうちに早いとこ出航しようぜ」",
-  "en": ""
+  "en": "No sweat! Strike while the iron’s hot, I say.\\nLet’s set sail quick, before the officials show up."
  },
  {
   "id": "WS0017.113",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「よかった、これでジュメ島へいけるわ」",
-  "en": ""
+  "en": "Thank goodness! Now we can get to Jume Island."
  },
  {
   "id": "WS0017.115",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「あーあ、これでオレ様も帰る場所が\\nなくなっちまった…」",
-  "en": ""
+  "en": "Aaah, well. Now I’ve got no place left to go home to…"
  },
  {
   "id": "WS0017.117",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こんなことに巻き込んでしまったばかりに\\n申し訳ない…」",
-  "en": ""
+  "en": "I’m so sorry. It’s all because we dragged you into this…"
  },
  {
   "id": "WS0017.119",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「いいってことよ、\\n船がつけられる場所があれば\\n俺たち船乗りはどこでも母港だからよ」",
-  "en": ""
+  "en": "No sweat! So long as there’s a place to tie\\nup a ship, us sailors can call any port home."
  },
  {
   "id": "WS0017.121",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「一晩すれば、島に着くぜ、\\nそれまで体を休めておいてくれ…」",
-  "en": ""
+  "en": "One night, and we’ll be at the island. Get some rest till then…"
  },
  {
   "id": "WS0017.123",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「朝日が昇るころには、\\nジュメ島に上陸できるはずだ！」",
-  "en": ""
+  "en": "By the time the sun comes up, we\\noughta be landin’ on Jume Island!"
  },
  {
   "id": "WS0017.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いよいよ、ジュメ島、グラセウムはあるのか…」",
-  "en": ""
+  "en": "Jume Island, at last. Will the Glaesum be there…?"
  },
  {
   "id": "WS0017.126",
   "box": "banner",
   "jp": "フェイキンが仲間になりました",
-  "en": ""
+  "en": "Feikin joined your party!"
  }
 ]

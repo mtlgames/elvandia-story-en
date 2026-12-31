@@ -3,76 +3,76 @@
   "id": "WY0014.30",
   "box": "title",
   "jp": "四天王・タイロン登場",
-  "en": ""
+  "en": "Four Heavenly Kings: Tyrone"
  },
  {
   "id": "WY0014.46",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ケラソス王、ロイシュナー公か…」",
-  "en": ""
+  "en": "Lord Leuschner, King of Kerasos…"
  },
  {
   "id": "WY0014.48",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「はい、公明正大なお方で、\\n人望も厚いと聞いております」",
-  "en": ""
+  "en": "Yes. I have heard that he is a fair and upright\\nman, and that his people think very highly of him."
  },
  {
   "id": "WY0014.50",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私たちの願いを聞き入れてくれるといいんだが…」",
-  "en": ""
+  "en": "I hope he’ll listen to our request…"
  },
  {
   "id": "WY0014.52",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「おい、前方に大軍だぜ！！」",
-  "en": ""
+  "en": "Hey, there’s a big army up ahead!!"
  },
  {
   "id": "WY0014.54",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「あの紋章は、ゲネス軍の\\n四天王の一人・タイロン将軍のモノです！」",
-  "en": ""
+  "en": "That crest belongs to General Tyrone, one of\\nthe Four Heavenly Kings of the Genes army!"
  },
  {
   "id": "WY0014.56",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「四天王？」",
-  "en": ""
+  "en": "The Four Heavenly Kings?"
  },
  {
   "id": "WY0014.58",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ゲネスが誇る最強の４軍です。\\n中でもタイロン将軍は\\n豪腕で力で押してくるといわれています」",
-  "en": ""
+  "en": "The four strongest armies Genes can boast. General Tyrone in\\nparticular is said to have mighty arms, and to win by sheer force."
  },
  {
   "id": "WY0014.60",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんとか回避することは出来ないのか？」",
-  "en": ""
+  "en": "Isn’t there some way we can dodge ’em?"
  },
  {
   "id": "WY0014.62",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「無理だな、\\n移動速度が向こうの方が断然速いし、\\n周囲も取り囲まれている」",
-  "en": ""
+  "en": "Impossible. They move far faster than\\nwe do, and they have us surrounded."
  },
  {
   "id": "WY0014.64",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、勝負しよう！！」",
-  "en": ""
+  "en": "All right, then we fight!!"
  }
 ]

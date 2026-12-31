@@ -3,305 +3,305 @@
   "id": "fy2400.43",
   "box": "lose",
   "jp": "アシュレイの死亡",
-  "en": ""
+  "en": "Ashley is defeated"
  },
  {
   "id": "fy2400.44",
   "box": "lose",
   "jp": "アシュレイの死亡\\nサイーデの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nSaide is defeated"
  },
  {
   "id": "fy2400.56",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「少し前まで使用していて、放棄したようだな」",
-  "en": ""
+  "en": "Looks like they were usin’ this place till\\njust a while ago, then abandoned it."
  },
  {
   "id": "fy2400.58",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「こんな城まで放棄するなんて、\\nゲネスももう断末魔だぜ…」",
-  "en": ""
+  "en": "Abandoning a whole castle like this…\\nGenes is on its last legs, I tell ya…"
  },
  {
   "id": "fy2400.60",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうかな…」",
-  "en": ""
+  "en": "I wonder…"
  },
  {
   "id": "fy2400.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なにか嫌な感じがするんだ、\\n心がモヤモヤしている…」",
-  "en": ""
+  "en": "Something feels wrong here. I can’t shake this uneasiness…"
  },
  {
   "id": "fy2400.64",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「よくぞ、ここまできた！」",
-  "en": ""
+  "en": "You have done well to come this far!"
  },
  {
   "id": "fy2400.66",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アシュレイ…\\nおまえがアシュレイか？」",
-  "en": ""
+  "en": "Ashley… Are you Ashley?"
  },
  {
   "id": "fy2400.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「誰だ？」",
-  "en": ""
+  "en": "Who are you?"
  },
  {
   "id": "fy2400.70",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「やっと会うことができたな…。\\nおまえがずっと捜し求めていた相手だ」",
-  "en": ""
+  "en": "So we meet at last… I am the one you\\nhave been searching for all this time."
  },
  {
   "id": "fy2400.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マ、マグダフか！！」",
-  "en": ""
+  "en": "M-Magdaf!?"
  },
  {
   "id": "fy2400.74",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「いかにも、おまえの最期を見届けるため、\\nわざわざ、ここまで出向いてきた！」",
-  "en": ""
+  "en": "The very same. I have come all the\\nway out here to witness your end!"
  },
  {
   "id": "fy2400.76",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「最後に言い残すことはないか？」",
-  "en": ""
+  "en": "Do you have any last words?"
  },
  {
   "id": "fy2400.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえは何故、\\n世界を我が物にしようとするんだ！」",
-  "en": ""
+  "en": "Why are you trying to make the whole world your own!?"
  },
  {
   "id": "fy2400.80",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy2400.82",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえは、人の死に立ち会った事があるか？」",
-  "en": ""
+  "en": "Have you ever been present at a person’s death?"
  },
  {
   "id": "fy2400.84",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy2400.86",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「親しい者の死ほど、むなしいものはない…。\\nましてや、死の瞬間は、どんな人間の力を\\n以ってしても変えることは出来ない…」",
-  "en": ""
+  "en": "Nothing is as empty as the death of someone dear… And no\\nhuman power whatsoever can change the moment of death…"
  },
  {
   "id": "fy2400.88",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシはその事を十数年前に気付き、\\n自分の無力さを知った…」",
-  "en": ""
+  "en": "I came to see this more than ten years\\nago, and I learned how powerless I was…"
  },
  {
   "id": "fy2400.90",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そして、その解決策を見つけたのだ！」",
-  "en": ""
+  "en": "And then I found the solution!"
  },
  {
   "id": "fy2400.92",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それは、闇のグラセウムの力を使い、\\nこの世界に一つの秩序を作り出すこと…」",
-  "en": ""
+  "en": "To use the power of Dark Glaesum, and\\ncreate a single order in this world…"
  },
  {
   "id": "fy2400.94",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それさえ出来れば、\\n争いも起こらない平和な世がくる！」",
-  "en": ""
+  "en": "If only that is done, there will come an age\\nof peace, in which no conflict ever arises!"
  },
  {
   "id": "fy2400.96",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そのためには、まず、\\n古い考えを持った者を駆逐して、\\n新しい大地を作らねばならない…」",
-  "en": ""
+  "en": "To that end, those who cling to the old ways of thinking\\nmust first be driven out, and a new land must be made…"
  },
  {
   "id": "fy2400.98",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシはその役目を担っている！」",
-  "en": ""
+  "en": "That is the role I bear!"
  },
  {
   "id": "fy2400.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それは傲慢だ！」",
-  "en": ""
+  "en": "That’s sheer arrogance!"
  },
  {
   "id": "fy2400.102",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今、懸命に生きている者たちが、\\n存在を否定されるのか！\\n生きる価値がないのか！」",
-  "en": ""
+  "en": "What about the people who are living right\\nnow, with all their might? Do you deny that\\nthey exist? Are their lives worth nothing!?"
  },
  {
   "id": "fy2400.104",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「今を生きる者たちは、未来のために命を捧げ、\\nその礎になるのだ！」",
-  "en": ""
+  "en": "Those who live in the present shall offer up their\\nlives for the future, and become its cornerstone!"
  },
  {
   "id": "fy2400.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんな考えは納得できない！」",
-  "en": ""
+  "en": "I can’t accept that kind of thinking!"
  },
  {
   "id": "fy2400.108",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アシュレイよ、おまえのような平等主義は、\\nやがて世界を滅ぼすぞ…。\\nまぁよい、その前にここで滅ぶがよい…」",
-  "en": ""
+  "en": "Ashley, this belief of yours that all are equal will one day\\ndestroy the world… Ah, well. Before that, you may perish here…"
  },
  {
   "id": "fy2400.110",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「デスティーア！！」",
-  "en": ""
+  "en": "Destier!!"
  },
  {
   "id": "fy2400.112",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「はっ、準備は整っております！」",
-  "en": ""
+  "en": "Yes, sir! All is ready!"
  },
  {
   "id": "fy2400.114",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「この者たちも未来の礎にしてしまえ！！」",
-  "en": ""
+  "en": "Make these people, too, a cornerstone of the future!!"
  },
  {
   "id": "fy2400.116",
   "box": "msg",
   "speaker": "テス",
   "jp": "「あっ！！」",
-  "en": ""
+  "en": "Ah!!"
  },
  {
   "id": "fy2400.118",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ぼくの魔法が歯が立たない…」",
-  "en": ""
+  "en": "My magic doesn’t do a thing to them…"
  },
  {
   "id": "fy2400.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「な、なんだって！！」",
-  "en": ""
+  "en": "Wh-What!?"
  },
  {
   "id": "fy2400.126",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「おまえの自由にはさせない！！」",
-  "en": ""
+  "en": "I will not let you have your way!!"
  },
  {
   "id": "fy2400.128",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「サイーデさん！！」",
-  "en": ""
+  "en": "Saide-san!!"
  },
  {
   "id": "fy2400.130",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「生きていたの！！」",
-  "en": ""
+  "en": "You’re alive!!"
  },
  {
   "id": "fy2400.134",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「サイーデだと！！　ま、まさか！！」",
-  "en": ""
+  "en": "Saide, you say!? I-It cannot be!!"
  },
  {
   "id": "fy2400.136",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「アシュレイはこの世界の人々の希望、\\nその希望の火を絶やすわけにはいかない！！」",
-  "en": ""
+  "en": "Ashley is the hope of the people of this world.\\nI cannot let the flame of that hope go out!!"
  },
  {
   "id": "fy2400.138",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「生きておったのか！　サイーデ…。\\nワシの邪魔はさせぬぞ！！」",
-  "en": ""
+  "en": "So you were alive, Saide… I will not have you stand in my way!!"
  },
  {
   "id": "fy2400.140",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「マグダフ様、も、申し訳ございません…」",
-  "en": ""
+  "en": "Magdaf-sama, f-forgive me…"
  },
  {
   "id": "fy2400.141",
   "box": "banner",
   "jp": "敗北条件が変更されました",
-  "en": ""
+  "en": "The defeat conditions have changed."
  },
  {
   "id": "fy2400.145",
   "box": "msg",
   "speaker": "サックス",
   "jp": "相手は魔術師であり四天王です\\n強力な魔法に耐えられるよう、\\n十分準備していきましょう！",
-  "en": ""
+  "en": "Our opponent is a mage, and one of the Four Heavenly Kings. Let’s\\nprepare thoroughly, so that we can withstand powerful magic!"
  }
 ]

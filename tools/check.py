@@ -1,5 +1,5 @@
-"""The pre-commit check: every test file, four at a time, without the slow full-disc tests (marker `dvd`).
-Only what failed is printed in full. Later phases add the text lint and the width gate to `steps`."""
+"""The pre-commit check: every test file, four at a time, without the slow full-disc tests (marker `dvd`), the text lint,
+the width gate and the movie captions. Only what failed is printed in full."""
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -22,5 +22,6 @@ if __name__ == "__main__":
     if not tests:
         sys.exit("no tests found in tests/")
     steps = [(t, ["-m", "pytest", "-q", "-m", "not dvd", t]) for t in tests]
+    steps += [("lint", ["tools/batches.py", "lint"]), ("fit", ["tools/fit.py"]), ("movies", ["tools/movies.py"])]
     with ThreadPoolExecutor(4) as pool:
         sys.exit(int(any(list(pool.map(run, steps)))))

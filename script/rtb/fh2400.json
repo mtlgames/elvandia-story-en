@@ -4,272 +4,272 @@
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ふっ、待ちかねたぞ、アシュレイ。\\n策に溺れたハーキュリーやデスティーアと、\\nオレを同じように見ると痛い目に遭うぞ」",
-  "en": ""
+  "en": "Heh, I have been waiting for you, Ashley. Hercule\\nand Destier drowned in their own schemes. Take\\nme for one of their kind, and you will suffer for it."
  },
  {
   "id": "fh2400.49",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あれがドロイゼンか。\\n確かに正真正銘の武人のようだ…」",
-  "en": ""
+  "en": "So that’s Droysen. He certainly looks\\nlike a warrior through and through…"
  },
  {
   "id": "fh2400.51",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「誠の騎士道精神の持ち主と見た。\\nここは力と力の勝負じゃな」",
-  "en": ""
+  "en": "I take him for a man with the true spirit of chivalry.\\nThis will be a contest of strength against strength, eh?"
  },
  {
   "id": "fh2400.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、出撃だ！！」",
-  "en": ""
+  "en": "All right, we attack!!"
  },
  {
   "id": "fh2400.64",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「その程度の力で、\\nよくタイロンやハーキュリーが倒せたな」",
-  "en": ""
+  "en": "With strength such as this, how did you\\never bring down Tyrone and Hercule?"
  },
  {
   "id": "fh2400.66",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「強えぇ！なんて硬い鎧なんだ！！」",
-  "en": ""
+  "en": "He’s strong! How can armor be that damn hard!?"
  },
  {
   "id": "fh2400.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままじゃ、らちがあかない。\\n味方も押され気味だ！！」",
-  "en": ""
+  "en": "We’re getting nowhere like this.\\nAnd our side’s being pushed back!!"
  },
  {
   "id": "fh2400.70",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「お前たちの攻撃など蚊ほどにも感じぬ。\\nそろそろ終わりにしてやるか！」",
-  "en": ""
+  "en": "Your attacks trouble me less than a\\ngnat’s bite. It is time I put an end to this!"
  },
  {
   "id": "fh2400.72",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「お主のその力の源、闇の魔法とみた！\\nこれでどうじゃ！！」",
-  "en": ""
+  "en": "The source of that power of yours is dark\\nmagic, I see! Then what do you say to this!!"
  },
  {
   "id": "fh2400.77",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「く、クソッ、こんな時に…」",
-  "en": ""
+  "en": "D-Damn it, now of all times…"
  },
  {
   "id": "fh2400.79",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「奴が怯んだぞ！今じゃ！」",
-  "en": ""
+  "en": "He is faltering! Now is the time!"
  },
  {
   "id": "fh2400.103",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「強くなったものだ、カストールの皇子よ…」",
-  "en": ""
+  "en": "You have grown strong, Prince of Kastol…"
  },
  {
   "id": "fh2400.105",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「オレははからずもここで終わるが、\\nおまえの力は本物のようだな…。\\n最後に戦えてくいはない…」",
-  "en": ""
+  "en": "I did not think to meet my end here, yet so it\\nis. Your strength seems to be the real thing… I\\ngot to fight you at the last. I have no regrets…"
  },
  {
   "id": "fh2400.107",
   "box": "msg",
   "speaker": "テス",
   "jp": "「この方、重い病におかされていました…」",
-  "en": ""
+  "en": "This man was suffering from a grave illness…"
  },
  {
   "id": "fh2400.109",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「テス様のおっしゃるとおりです」",
-  "en": ""
+  "en": "It is just as Tess-sama says."
  },
  {
   "id": "fh2400.111",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「それももう死を覚悟したほどのものです」",
-  "en": ""
+  "en": "And one so far gone that he must\\nalready have been prepared to die."
  },
  {
   "id": "fh2400.113",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そんな体で、戦っていたのか…」",
-  "en": ""
+  "en": "You mean he was fightin’ in that kinda shape…?"
  },
  {
   "id": "fh2400.115",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「こやつもまた、マグダフの魔力で、\\n精神と肉体を保ち続けていたのであろう…」",
-  "en": ""
+  "en": "He too, I expect, had been holding mind and\\nbody together through Magdaf’s magic…"
  },
  {
   "id": "fh2400.117",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「純粋な騎士道精神の持ち主であっただけに\\n残念でならん…」",
-  "en": ""
+  "en": "And a man of such pure chivalry, at that. It is a terrible pity…"
  },
  {
   "id": "fh2400.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「でも、こいつがっ！こいつがっ！！\\n…クソッ、クソッ！！」",
-  "en": ""
+  "en": "But this bastard…! This bastard…!! …Damn him! Damn him!!"
  },
  {
   "id": "fh2400.121",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ア、アシュレイ、どうしたの！！」",
-  "en": ""
+  "en": "A-Ashley, what’s gotten into you!?"
  },
  {
   "id": "fh2400.123",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「や、やめんか！！\\n相手はもう息絶えておるぞっ！！」",
-  "en": ""
+  "en": "S-Stop that!! The man is already dead!!"
  },
  {
   "id": "fh2400.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ハァ、ハァ、ハァ……」",
-  "en": ""
+  "en": "Hah… hah… hah…"
  },
  {
   "id": "fh2400.127",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「大丈夫か？おまえらしくないぞ…」",
-  "en": ""
+  "en": "You all right? This ain’t like you…"
  },
  {
   "id": "fh2400.129",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「す、すまない、手ごわい相手だったんで、\\n興奮してしまって…」",
-  "en": ""
+  "en": "S-Sorry. He was such a tough opponent, I just got carried away…"
  },
  {
   "id": "fh2400.131",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「どうしちゃったの？ホントにヘンよ？」",
-  "en": ""
+  "en": "What’s happening to you? You really\\nare acting strange, you know?"
  },
  {
   "id": "fh2400.133",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「アシュレイ、ま、まさか…」",
-  "en": ""
+  "en": "Ashley… S-Surely not…"
  },
  {
   "id": "fh2400.135",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「エルパランス様、どうかしましたか？」",
-  "en": ""
+  "en": "Elparance-sama, is something the matter?"
  },
  {
   "id": "fh2400.137",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「い、いや、なんでもない…。\\nワシの思い過ごしだ…」",
-  "en": ""
+  "en": "N-No, it is nothing… I am only imagining things…"
  },
  {
   "id": "fh2400.139",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「？？」",
-  "en": ""
+  "en": "??"
  },
  {
   "id": "fh2400.141",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ともかく、これからが正念場じゃ…」",
-  "en": ""
+  "en": "In any case, the true test begins now…"
  },
  {
   "id": "fh2400.143",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフを倒すには、\\nいまひとつグラセウムが足らない…」",
-  "en": ""
+  "en": "We are still a little short of the Glaesum\\nit will take to defeat Magdaf…"
  },
  {
   "id": "fh2400.145",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「どこかに光のグラセウムはないものか…」",
-  "en": ""
+  "en": "Is there no Light Glaesum to be found anywhere…?"
  },
  {
   "id": "fh2400.147",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「もしかしたら、\\nあそこにあるのかもしれない」",
-  "en": ""
+  "en": "You know, there just might be some at that place…"
  },
  {
   "id": "fh2400.149",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！\\nそれはどこだ？」",
-  "en": ""
+  "en": "…!! Where is that?"
  },
  {
   "id": "fh2400.151",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「この先のベンガル峠に古い遺跡がある。\\nそこにグラセウムが埋まっているというのを\\n聞いたことがある」",
-  "en": ""
+  "en": "There are some old ruins up ahead, at Bengal\\nPass. Word is there’s Glaesum buried there."
  },
  {
   "id": "fh2400.153",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「どうします？」",
-  "en": ""
+  "en": "So what do we do?"
  },
  {
   "id": "fh2400.155",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「可能性がある限り、行ってみるしかあるまい」",
-  "en": ""
+  "en": "So long as there is a chance, we have no choice but to go and see."
  },
  {
   "id": "fh2400.159",
   "box": "msg",
   "speaker": "サックス",
   "jp": "城塞だけあって守りは堅いようですね\\nどこかに守りの弱いところがあれば\\nそこを突いて攻め込めるのですが…",
-  "en": ""
+  "en": "As one would expect of a fortress, it is well defended.\\nIf only there were a weak point somewhere, we could\\nstrike there and force our way in…"
  }
 ]

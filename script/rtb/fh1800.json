@@ -4,48 +4,48 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「うっ！これじゃ、前進できないぜ！！」",
-  "en": ""
+  "en": "Ngh! We can’t move forward like this!!"
  },
  {
   "id": "fh1800.48",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「どうですか？お気に召しましたか？\\nそれではいよいよメインディッシュですよ！」",
-  "en": ""
+  "en": "How do you find it? Is everything to your liking?\\nThen it is time, at last, for the main dish!"
  },
  {
   "id": "fh1800.50",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「グウィン神よ、我らをお守りください！」",
-  "en": ""
+  "en": "O Gwyn, please protect us!"
  },
  {
   "id": "fh1800.54",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「ま、まさか、ここまで攻め込んでくるとは！」",
-  "en": ""
+  "en": "I-Impossible! To think they would fight their way this far!"
  },
  {
   "id": "fh1800.56",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「タイロンを倒したのは\\n伊達ではなかったのだな‥‥」",
-  "en": ""
+  "en": "So it was no mere luck that they defeated Tyrone…"
  },
  {
   "id": "fh1800.58",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「デスティーア、ドロイゼン、\\nこの者たち、侮るべ･か･ら･ず…」",
-  "en": ""
+  "en": "Destier, Droysen… These people… are\\nnot to be… un-der-es-ti-ma…ted…"
  },
  {
   "id": "fh1800.62",
   "box": "msg",
   "speaker": "サックス",
   "jp": "空を飛ぶ敵！？\\n近接武器は届かない恐れがあります\\n弓や魔法のご準備を！",
-  "en": ""
+  "en": "Enemies that fly!? I am afraid close-range weapons may\\nnot reach them. Please ready your bows and magic!"
  }
 ]

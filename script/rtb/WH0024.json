@@ -3,62 +3,62 @@
   "id": "WH0024.30",
   "box": "title",
   "jp": "最後の四天王",
-  "en": ""
+  "en": "Last of the Four Heavenly Kings"
  },
  {
   "id": "WH0024.47",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「この防衛線を抜ければ、\\n一気にマバロに近づくぞ！」",
-  "en": ""
+  "en": "Once we’re through this defensive line,\\nwe’ll be closin’ in on Mavaro in no time!"
  },
  {
   "id": "WH0024.49",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネスの軍勢も大方片付けたな、\\n後は一直線に突き進むだけだ！」",
-  "en": ""
+  "en": "That’s most of the Genes forces cleaned up, too.\\nFrom here on, we just charge straight ahead!"
  },
  {
   "id": "WH0024.51",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「前方に城砦、\\nゲネス軍が布陣しているようです！！」",
-  "en": ""
+  "en": "Fortress ahead! Genes troops appear to be deployed there!!"
  },
  {
   "id": "WH0024.53",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「紋章からして、\\nゲネス四天王・ドロイゼンの軍勢と思われます」",
-  "en": ""
+  "en": "Judging by the crest, I believe they are the forces of\\nDroysen, one of the Four Heavenly Kings of Genes."
  },
  {
   "id": "WH0024.55",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「な、なにッ！！ドロイゼンだと！！」",
-  "en": ""
+  "en": "Wh-What!! Droysen, you say!?"
  },
  {
   "id": "WH0024.57",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドロイゼン‥‥我が父の敵‥‥」",
-  "en": ""
+  "en": "Droysen… My father’s killer…"
  },
  {
   "id": "WH0024.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「マグダフの最後の防衛線というわけだな」",
-  "en": ""
+  "en": "So this is Magdaf’s last line of defense, huh?"
  },
  {
   "id": "WH0024.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行くぞ！みんな！！」",
-  "en": ""
+  "en": "Everyone, move out!!"
  }
 ]

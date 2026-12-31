@@ -3,419 +3,419 @@
   "id": "WS0027.30",
   "box": "title",
   "jp": "マグダフとの最終決戦",
-  "en": ""
+  "en": "The Final Battle with Magdaf"
  },
  {
   "id": "WS0027.47",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ここが、最後の部屋だ…」",
-  "en": ""
+  "en": "This is the last room…"
  },
  {
   "id": "WS0027.49",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「だ、誰かいる！！」",
-  "en": ""
+  "en": "S-Somebody’s in there!!"
  },
  {
   "id": "WS0027.51",
   "box": "msg",
   "speaker": "ゲネス国王",
   "jp": "「マグダフ、マグダフはどこじゃ…」",
-  "en": ""
+  "en": "Magdaf… Where is Magdaf…?"
  },
  {
   "id": "WS0027.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「誰だ？」",
-  "en": ""
+  "en": "Who’s that?"
  },
  {
   "id": "WS0027.55",
   "box": "msg",
   "speaker": "ゲネス国王",
   "jp": "「マグダフはどこにいるのか？」",
-  "en": ""
+  "en": "Where has Magdaf gone?"
  },
  {
   "id": "WS0027.57",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「！！　彼はゲネス国王だ…」",
-  "en": ""
+  "en": "!! That man is the King of Genes…"
  },
  {
   "id": "WS0027.59",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだって！！」",
-  "en": ""
+  "en": "What did you say!?"
  },
  {
   "id": "WS0027.61",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「間違いない、国王陛下だ…」",
-  "en": ""
+  "en": "There is no mistake. It is His Majesty the King…"
  },
  {
   "id": "WS0027.63",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「国王陛下がこんなお姿に…おいたわしい…」",
-  "en": ""
+  "en": "His Majesty, brought to this… The poor man…"
  },
  {
   "id": "WS0027.65",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「これもマグダフの仕業なのか…」",
-  "en": ""
+  "en": "Is this Magdaf’s doing, too…?"
  },
  {
   "id": "WS0027.67",
   "box": "msg",
   "speaker": "ゲネス国王",
   "jp": "「マグダフ？マグダフ！？\\nマチルダはどこにおる？」",
-  "en": ""
+  "en": "Magdaf? Magdaf!? Where is Matilda?"
  },
  {
   "id": "WS0027.69",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「まだ、マチルダ様のことを…ああッ」",
-  "en": ""
+  "en": "He is still thinking of Matilda-sama… Aah!"
  },
  {
   "id": "WS0027.71",
   "box": "msg",
   "speaker": "ゲネス国王",
   "jp": "「マチルダ、マチ－…！！」",
-  "en": ""
+  "en": "Matilda, Matil—!!"
  },
  {
   "id": "WS0027.73",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WS0027.80",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マグダフ、お、おまえは！！」",
-  "en": ""
+  "en": "Magdaf! Y-You…!!"
  },
  {
   "id": "WS0027.82",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ゲネスは崩壊した。国王にはもはや用はない」",
-  "en": ""
+  "en": "Genes has fallen. I have no further use for its king."
  },
  {
   "id": "WS0027.84",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アシュレイ、よく来たな、\\nあのマチルダの息子か、やはりよく似ている…」",
-  "en": ""
+  "en": "Welcome, Ashley. So you are the son of\\nthat Matilda. Yes, you are very like her…"
  },
  {
   "id": "WS0027.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「母を、母上を知っているのか！」",
-  "en": ""
+  "en": "My mother… You knew my mother!?"
  },
  {
   "id": "WS0027.88",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「知っているとも、\\n最後の手を下したのは誰あろう、\\nこのワシだからな！！」",
-  "en": ""
+  "en": "Indeed I knew her. For the one who dealt\\nthe final blow was none other than I!!"
  },
  {
   "id": "WS0027.90",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WS0027.92",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえも判るだろう、\\nこの世界においての自分の無力さを…」",
-  "en": ""
+  "en": "Surely even you can see how powerless you are in this world…"
  },
  {
   "id": "WS0027.94",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえは、このマグダフを倒すために、\\nここまでやってきた…」",
-  "en": ""
+  "en": "You have come all this way to defeat me, Magdaf…"
  },
  {
   "id": "WS0027.96",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「だが、そのために何人の仲間を犠牲にした、\\nシャルル、ワイツ、ヴァルモン…。\\n死んだ人間は帰ってこない…」",
-  "en": ""
+  "en": "But how many of your companions have you sacrificed for\\nit? Charles, Weitz, Valmont… The dead do not come back…"
  },
  {
   "id": "WS0027.98",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そんな世の中にしたのは誰だ？」",
-  "en": ""
+  "en": "Who was it that made the world this way?"
  },
  {
   "id": "WS0027.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0027.102",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「答えられぬのなら、教えてやろう…」",
-  "en": ""
+  "en": "If you cannot answer, then I will tell you…"
  },
  {
   "id": "WS0027.104",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それは権力だ、権力を持つ者が互いに競い、\\n自分の力を持つことで、争いが生まれ、\\n犠牲を生むのだ」",
-  "en": ""
+  "en": "It is power. Those who hold power compete with\\none another, each with a strength of his own.\\nFrom that, conflict is born, and with it, sacrifice."
  },
  {
   "id": "WS0027.106",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ならば、その権力が一つならどうだ、\\nこの世界が一つならば、誰も争いは生まぬ」",
-  "en": ""
+  "en": "Then what if that power were one? If this world\\nwere one, no one would give birth to conflict."
  },
  {
   "id": "WS0027.108",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシは権力を一つにするために、\\nそんな理想の世界を作るために立ち上がった…」",
-  "en": ""
+  "en": "I rose up to make all power one, to create that ideal world…"
  },
  {
   "id": "WS0027.110",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「かつて、白い神・グウィンと\\n黒い神・ギアランもなしえなかったことを…」",
-  "en": ""
+  "en": "What even the white god Gwyn and the black\\ngod Gialan could not achieve, long ago…"
  },
  {
   "id": "WS0027.112",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシは成し遂げるために、\\n茨の道を選んだのだ！！」",
-  "en": ""
+  "en": "I chose the path of thorns in order to accomplish it!!"
  },
  {
   "id": "WS0027.114",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「どうだ、アシュレイ、\\nそれでもまだワシに逆らい続けるのか！」",
-  "en": ""
+  "en": "Well, Ashley? Knowing this, will you still go on defying me!?"
  },
  {
   "id": "WS0027.118",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0027.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…理想の世界か…」",
-  "en": ""
+  "en": "…An ideal world…"
  },
  {
   "id": "WS0027.122",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…確かに一つの理想かもしれない…」",
-  "en": ""
+  "en": "…It may be one ideal, it’s true…"
  },
  {
   "id": "WS0027.124",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だけど、私の考えは違う…」",
-  "en": ""
+  "en": "But I see it differently…"
  },
  {
   "id": "WS0027.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「争いは、権力によって出来るもんじゃない」",
-  "en": ""
+  "en": "It isn’t power that makes people fight."
  },
  {
   "id": "WS0027.128",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お互いを理解しないことが\\n原因で起こることなんだ」",
-  "en": ""
+  "en": "It happens because we don’t understand each other."
  },
  {
   "id": "WS0027.130",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お金とか地位とか、\\nみんな大切だとは思うけど、\\nそれが全てじゃない」",
-  "en": ""
+  "en": "Money, position… I’m sure they all\\nmatter, but they aren’t everything."
  },
  {
   "id": "WS0027.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当に大切なのは\\n他の人たちを想いやる心なんだ！」",
-  "en": ""
+  "en": "What really matters is a heart that cares for other people!"
  },
  {
   "id": "WS0027.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それは権力や争いからは生まれない…」",
-  "en": ""
+  "en": "And that can’t be born of power or conflict…"
  },
  {
   "id": "WS0027.136",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「グウィンとギアランが争い続けたのも、\\nおまえが権力を持とうとするのも…」",
-  "en": ""
+  "en": "Why Gwyn and Gialan went on fighting,\\nand why you want to hold power…"
  },
  {
   "id": "WS0027.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「結局は自分のことだけしか考えない心なんだ！」",
-  "en": ""
+  "en": "In the end, it all comes from a heart that thinks only of itself!"
  },
  {
   "id": "WS0027.140",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「喧嘩しても、仲が悪くなっても\\n相手を思いやる心があれば、生きていける…」",
-  "en": ""
+  "en": "Even if we quarrel, even if we fall out, as long as we have a\\nheart that cares for the other person, we can go on living…"
  },
  {
   "id": "WS0027.142",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私たちはそれを知っている…」",
-  "en": ""
+  "en": "We know that…"
  },
  {
   "id": "WS0027.144",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だから、私は仲間とともに、\\n神や権力に頼らず、\\n自分たちの理想とする世界を作っていくんだ！」",
-  "en": ""
+  "en": "So together with my friends, without relying on gods or\\npower, I’m going to build the world that we believe in!"
  },
  {
   "id": "WS0027.146",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「甘いな…アシュレイ」",
-  "en": ""
+  "en": "You are naive… Ashley."
  },
  {
   "id": "WS0027.148",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それでは、いつか誰かに滅ぼされるぞ！！」",
-  "en": ""
+  "en": "That way, someone will destroy you one day!!"
  },
  {
   "id": "WS0027.150",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それでもいい、滅んだら、\\n私の意志を継ぐ者が必ず現れる」",
-  "en": ""
+  "en": "I don’t mind. If I am destroyed, someone\\nwill surely come to carry on my will."
  },
  {
   "id": "WS0027.152",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私がそうであったように！」",
-  "en": ""
+  "en": "Just as I did!"
  },
  {
   "id": "WS0027.154",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0027.156",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「これ以上話しても無駄のようだ…」",
-  "en": ""
+  "en": "It seems there is no use in talking any further…"
  },
  {
   "id": "WS0027.158",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ここで決着をつけさせてもらおう！」",
-  "en": ""
+  "en": "Let us settle this here and now!"
  },
  {
   "id": "WS0027.160",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「望むところだッ！！」",
-  "en": ""
+  "en": "That suits me fine!!"
  },
  {
   "id": "WS0027.164",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシの負けだ…」",
-  "en": ""
+  "en": "I am defeated…"
  },
  {
   "id": "WS0027.166",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「だが、アシュレイ、忘れるな、\\nわしを倒したところで、\\n第２、第３のマグダフが出てくることを」",
-  "en": ""
+  "en": "But do not forget, Ashley. Though you have struck\\nme down, a second Magdaf will come, and a third."
  },
  {
   "id": "WS0027.168",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「この世にグウィンとギアランの神の力が\\nある限り、争いは永遠に続く。\\nそれらを倒さねば、解決せぬぞ…」",
-  "en": ""
+  "en": "As long as the divine power of Gwyn and Gialan\\nremains in this world, conflict will go on forever.\\nUnless you defeat them, nothing will be resolved…"
  },
  {
   "id": "WS0027.170",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、\\nそのためにこのギアランの杖はもらっていく！！」",
-  "en": ""
+  "en": "Yes. And that’s why I’m taking this Staff of Gialan with me!!"
  },
  {
   "id": "WS0027.172",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いくぞ！神との最後の戦いへ！」",
-  "en": ""
+  "en": "Let’s go! To the final battle, with the gods!"
  }
 ]

@@ -4,40 +4,40 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえはトリンガー！！」",
-  "en": ""
+  "en": "Y-You’re Tringer!!"
  },
  {
   "id": "fy1500.42",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「今度こそ。おまえの命を貰う！\\n覚悟しろッ！」",
-  "en": ""
+  "en": "This time, I take your life! Prepare yourself!"
  },
  {
   "id": "fy1500.46",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「モルセーゴの復権がもう目の前だったのに…」",
-  "en": ""
+  "en": "The Morcego’s return to power was right before my eyes…"
  },
  {
   "id": "fy1500.48",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「おまえのような奴らがいたおかげで、\\nすべては灰と化した…。無念だ…」",
-  "en": ""
+  "en": "And because of the likes of you, it’s all turned to ash… Curse it all…"
  },
  {
   "id": "fy1500.52",
   "box": "msg",
   "speaker": "サックス",
   "jp": "トリンガーとの決着をつけましょう！\\n盗賊の他に魔術師もいるようです\\nご注意ください",
-  "en": ""
+  "en": "Let us settle things with Tringer once and for all! There\\nseem to be mages here as well as bandits. Please be careful."
  },
  {
   "id": "fy1500.55",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

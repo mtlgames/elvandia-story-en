@@ -3,104 +3,104 @@
   "id": "WS0022.30",
   "box": "title",
   "jp": "四天王・デスティーア登場",
-  "en": ""
+  "en": "Four Heavenly Kings: Destier"
  },
  {
   "id": "WS0022.37",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ゲネスに向かうためには、\\n必ずここを通らねばならない、\\nだから奴らは来る！」",
-  "en": ""
+  "en": "Anyone heading for Genes has to come\\nthrough here. So they’ll come, all right!"
  },
  {
   "id": "WS0022.39",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「デスティーア様。敵の軍勢がやってきました」",
-  "en": ""
+  "en": "Destier-sama, the enemy forces are here."
  },
  {
   "id": "WS0022.41",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「とうとうきたのか？\\nよし、全て配置はいいな」",
-  "en": ""
+  "en": "Here at last, are they? Good. Is everyone in position?"
  },
  {
   "id": "WS0022.43",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はい、全軍、配置完了しました！！」",
-  "en": ""
+  "en": "Yes, sir! All troops are in position!!"
  },
  {
   "id": "WS0022.45",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「よし、これで最後だ！！」",
-  "en": ""
+  "en": "Good. This will be the end of it!!"
  },
  {
   "id": "WS0022.58",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「この先にゲネスの大軍団がいるぞ！！」",
-  "en": ""
+  "en": "There’s a huge Genes force up ahead!!"
  },
  {
   "id": "WS0022.60",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうやら敵もかなり焦ってきたみたいだな」",
-  "en": ""
+  "en": "Looks like they’re gettin’ pretty desperate, too."
  },
  {
   "id": "WS0022.62",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なんとか\\nここを避けて通るわけにはいかないのか？」",
-  "en": ""
+  "en": "Isn’t there some way we could go around them?"
  },
  {
   "id": "WS0022.64",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「例え避けて通ったとしても、\\nいつかはどこかで倒さなければならなくなる」",
-  "en": ""
+  "en": "Even if we did, we’d only have to beat\\nthem somewhere else, sooner or later."
  },
  {
   "id": "WS0022.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そういう敵なら、今ここで倒しておく！！」",
-  "en": ""
+  "en": "And if that’s the kind of enemy they\\nare, we’ll beat them here and now!!"
  },
  {
   "id": "WS0022.68",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「承知した、我々も全力で戦うぞ」",
-  "en": ""
+  "en": "Understood. We’ll fight with everything we’ve got, too."
  },
  {
   "id": "WS0022.70",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「よくここまで来たね、褒めてやるよ、\\nでももうこれで終わり、ジ・エンドだよ」",
-  "en": ""
+  "en": "You did well to get this far, I’ll give\\nyou that. But it’s over now. The end!"
  },
  {
   "id": "WS0022.72",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「終わりなのは、おまえたちの方だぜ！！」",
-  "en": ""
+  "en": "You’re the ones who’re finished!!"
  },
  {
   "id": "WS0022.74",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ぼく、子供みたいだろ、\\nでもなめてもらっちゃ困るよ、全軍進撃！！」",
-  "en": ""
+  "en": "I look like a child, don’t I? But it won’t do to\\nunderestimate me. All troops, advance!!"
  }
 ]

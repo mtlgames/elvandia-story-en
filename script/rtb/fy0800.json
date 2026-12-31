@@ -4,130 +4,130 @@
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「あ、あの紋章は、\\n四天王のドロイゼンの軍です！」",
-  "en": ""
+  "en": "Th-That crest! It’s the army of Droysen,\\none of the Four Heavenly Kings!"
  },
  {
   "id": "fy0800.49",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「四天王といえば、\\nゲネスが誇る最強軍の一つ…。\\n手ごわいですぞ！」",
-  "en": ""
+  "en": "The Four Heavenly Kings command some of the mightiest\\narmies Genes can boast… This will be a hard fight!"
  },
  {
   "id": "fy0800.51",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「かといって、ここで逃げる訳にもいかない。\\n一気に攻めるぞ！」",
-  "en": ""
+  "en": "Even so, we can’t run away now. We’ll strike hard and fast!"
  },
  {
   "id": "fy0800.55",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ア、アシュレイ、\\n戻ってきてくれたか！」",
-  "en": ""
+  "en": "A-Ashley! You’ve come back to us!"
  },
  {
   "id": "fy0800.59",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「味方は苦戦しています。このままでは…」",
-  "en": ""
+  "en": "Our allies are hard-pressed. If this goes on…"
  },
  {
   "id": "fy0800.69",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「サイーデ様、どうかなされたのですか？」",
-  "en": ""
+  "en": "Saide-sama, is something the matter?"
  },
  {
   "id": "fy0800.71",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「わ、私は…。ドリー、私はどうしていた？」",
-  "en": ""
+  "en": "I… I… Dolly, what has happened to me?"
  },
  {
   "id": "fy0800.73",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「き、記憶が戻ったのですか？」",
-  "en": ""
+  "en": "H-Has your memory come back?"
  },
  {
   "id": "fy0800.75",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「カストール、カストールを救わなければ…」",
-  "en": ""
+  "en": "Kastol… I must save Kastol…"
  },
  {
   "id": "fy0800.77",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「そのカストールが\\nゲネスの軍勢に攻め込まれているのです！」",
-  "en": ""
+  "en": "The Genes army is attacking Kastol at this very moment!"
  },
  {
   "id": "fy0800.79",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「な、なんと、私も力になります！」",
-  "en": ""
+  "en": "Wh-What? Then I shall lend my strength as well!"
  },
  {
   "id": "fy0800.81",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「えっ、そんな体で、大丈夫ですか？」",
-  "en": ""
+  "en": "What? Are you sure you’re all right, in your condition?"
  },
  {
   "id": "fy0800.83",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「私は闇魔法が使えます。お任せください」",
-  "en": ""
+  "en": "I can wield dark magic. Leave it to me."
  },
  {
   "id": "fy0800.85",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ここは助勢をお願いしては？」",
-  "en": ""
+  "en": "Perhaps we should accept her help?"
  },
  {
   "id": "fy0800.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった…では、サイーデさん、\\n頼みます！」",
-  "en": ""
+  "en": "All right… Then we’re counting on you, Saide-san!"
  },
  {
   "id": "fy0800.88",
   "box": "banner",
   "jp": "サイーデが仲間になりました",
-  "en": ""
+  "en": "Saide joined your party!"
  },
  {
   "id": "fy0800.90",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ちーっ、このままでは勝てん、引き揚げだ！」",
-  "en": ""
+  "en": "Tch! We can’t win like this. Fall back!"
  },
  {
   "id": "fy0800.94",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵軍の背後をつく形になりましたね…\\nピンチですがチャンスでもあります！\\nモルデン公をお救いしましょう！",
-  "en": ""
+  "en": "It seems we have come up behind the enemy… We are in a tight\\nspot, but this is also our chance! Let us rescue Lord Morden!"
  },
  {
   "id": "fy0800.97",
   "box": "lose",
   "jp": "アシュレイの死亡\\nモルデン、サイーデの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nMorden or Saide is defeated"
  }
 ]

@@ -3,391 +3,391 @@
   "id": "WH0014.30",
   "box": "title",
   "jp": "もう一人の妹",
-  "en": ""
+  "en": "The Other Sister"
  },
  {
   "id": "WH0014.39",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「こちらです。ここからなら王の間にいけます」",
-  "en": ""
+  "en": "This way. We can reach the king’s chamber from here."
  },
  {
   "id": "WH0014.41",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まずは、ロイシュナー公を説得し、\\n正気に戻ってもらうことが先決」",
-  "en": ""
+  "en": "Our first task is to reason with King\\nLeuschner and bring him back to his senses."
  },
  {
   "id": "WH0014.43",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドーラに会うのはそれからだ」",
-  "en": ""
+  "en": "Only after that do we see Dora."
  },
  {
   "id": "WH0014.45",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「申し訳ありません。\\n私のために…」",
-  "en": ""
+  "en": "I am so sorry. All this on my account…"
  },
  {
   "id": "WH0014.47",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なにを言うんだ、\\n君たちは何も悪いことをしてないじゃないか、\\n救われて当然だよ」",
-  "en": ""
+  "en": "What are you saying? You and your sisters haven’t done\\nanything wrong. Of course you deserve to be saved."
  },
  {
   "id": "WH0014.49",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「こちらです」",
-  "en": ""
+  "en": "This way."
  },
  {
   "id": "WH0014.57",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ロイシュナー様、ロイシュナー様…」",
-  "en": ""
+  "en": "Leuschner-sama. Leuschner-sama…"
  },
  {
   "id": "WH0014.59",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「誰だ？」",
-  "en": ""
+  "en": "Who is there?"
  },
  {
   "id": "WH0014.61",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「セドリックでございます！！」",
-  "en": ""
+  "en": "It is Cedric, sire!!"
  },
  {
   "id": "WH0014.63",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリックだと？\\n脱走したおまえが何故、ここにおる？」",
-  "en": ""
+  "en": "Cedric, you say? You deserted. Why are you here?"
  },
  {
   "id": "WH0014.65",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「陛下にお話があり、参りました…」",
-  "en": ""
+  "en": "I have come because I must speak with Your Majesty…"
  },
  {
   "id": "WH0014.67",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「私を裏切ったものの話など聞きたくはない！」",
-  "en": ""
+  "en": "I have no wish to hear the words of a man who betrayed me!"
  },
  {
   "id": "WH0014.69",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「セドリック様、ここは私に…」",
-  "en": ""
+  "en": "Cedric-sama, pray leave this to me…"
  },
  {
   "id": "WH0014.71",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ロイシュナー様、失礼します」",
-  "en": ""
+  "en": "Leuschner-sama, please pardon the liberty."
  },
  {
   "id": "WH0014.73",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ど、どうしたんだ？私は一体…」",
-  "en": ""
+  "en": "Wh-What happened? What have I been…"
  },
  {
   "id": "WH0014.75",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「正気に戻られたのですか？」",
-  "en": ""
+  "en": "Have you come back to your senses, sire?"
  },
  {
   "id": "WH0014.77",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「何か悪い夢でもみていたような…」",
-  "en": ""
+  "en": "I feel as though I had been in some bad dream…"
  },
  {
   "id": "WH0014.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、次はドーラの番だ！」",
-  "en": ""
+  "en": "Good. Now for Dora!"
  },
  {
   "id": "WH0014.86",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ここが、ドーラの寝室です」",
-  "en": ""
+  "en": "This is Dora’s bedchamber."
  },
  {
   "id": "WH0014.88",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「まずは、忍び込むか！」",
-  "en": ""
+  "en": "First things first, let’s sneak in!"
  },
  {
   "id": "WH0014.90",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「よし、行くぞッ！」",
-  "en": ""
+  "en": "Right, in we go!"
  },
  {
   "id": "WH0014.92",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「？？\\n誰もいない！！」",
-  "en": ""
+  "en": "…!? There’s no one here!!"
  },
  {
   "id": "WH0014.94",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「気付かれたか？」",
-  "en": ""
+  "en": "Did they spot us?"
  },
  {
   "id": "WH0014.96",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「大変だ、城の周りを軍が囲んでいるぞ！」",
-  "en": ""
+  "en": "This is bad. There are troops all around the castle!"
  },
  {
   "id": "WH0014.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このままでは不利だ、\\n外へ出て、ワイツ先生たちと合流しよう！！」",
-  "en": ""
+  "en": "We’re at a disadvantage like this. Let’s get outside\\nand join up with Master Weitz and the others!!"
  },
  {
   "id": "WH0014.104",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「しくじったかドーラ、所詮は女かッ！」",
-  "en": ""
+  "en": "So you have botched it, Dora. Only a woman, after all!"
  },
  {
   "id": "WH0014.106",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「失敗したものは死あるのみ！！」",
-  "en": ""
+  "en": "For those who fail, there is only death!!"
  },
  {
   "id": "WH0014.108",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「死ねッ！」",
-  "en": ""
+  "en": "Die!"
  },
  {
   "id": "WH0014.110",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドーラを…、妹を殺らせはしない…」",
-  "en": ""
+  "en": "I won’t let you kill Dora… I won’t let you kill my sister…"
  },
  {
   "id": "WH0014.112",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「邪魔立てする気かッ！！」",
-  "en": ""
+  "en": "You dare stand in my way!?"
  },
  {
   "id": "WH0014.114",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫か！！サックス！！」",
-  "en": ""
+  "en": "Are you all right!? Sachs!!"
  },
  {
   "id": "WH0014.116",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「サッ…クス…？」",
-  "en": ""
+  "en": "Sa…chs…?"
  },
  {
   "id": "WH0014.118",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「クソッ、おぼえていろッ！！」",
-  "en": ""
+  "en": "Curse you! You have not heard the last of this!!"
  },
  {
   "id": "WH0014.121",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「もしかして、サックス兄さん…」",
-  "en": ""
+  "en": "Can it be… Sachs? My brother…?"
  },
  {
   "id": "WH0014.123",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドーラ、生きていて良かった…」",
-  "en": ""
+  "en": "Dora… I am so glad you were alive…"
  },
  {
   "id": "WH0014.125",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「兄さん、死んじゃいや！！」",
-  "en": ""
+  "en": "Brother, no! Don’t die!!"
  },
  {
   "id": "WH0014.127",
   "box": "msg",
   "speaker": "テス",
   "jp": "「大丈夫、急所は外れています…\\nですが、決して軽傷ではありません…」",
-  "en": ""
+  "en": "It’s all right. The blow missed his vitals…\\nBut it is by no means a light wound…"
  },
  {
   "id": "WH0014.129",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「お願いです、\\nどうかどうか兄さんを助けてください！！」",
-  "en": ""
+  "en": "Please, I beg you! Please, please save my brother!!"
  },
  {
   "id": "WH0014.131",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ああ、必ず助けるとも…\\n彼は大事な仲間だからな」",
-  "en": ""
+  "en": "Yes, we will save him, without fail…\\nHe is one of us, and dear to us all."
  },
  {
   "id": "WH0014.133",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ありがとうございます…\\n私が、こんなことをしたばっかりに…兄さんを」",
-  "en": ""
+  "en": "Thank you… It’s because I did all this… that my brother…"
  },
  {
   "id": "WH0014.135",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドーラさんが悪いのではありません。\\nすべては、ドーラさんやドリーさんの\\n弱みにつけこんだマグダフの仕業です」",
-  "en": ""
+  "en": "You are not to blame, Dora-san. This was all Magdaf’s\\ndoing. He preyed on your weakness, yours and Dolly-san’s."
  },
  {
   "id": "WH0014.137",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドーラさん、ここで命を捨てずに生きて、\\nその証を見つけてください！」",
-  "en": ""
+  "en": "Dora-san, don’t throw your life away here.\\nLive, and find the proof that you were right to!"
  },
  {
   "id": "WH0014.139",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「妹のドリーさんもそうした方が喜びますよ」",
-  "en": ""
+  "en": "Your sister Dolly-san would be happier that way too."
  },
  {
   "id": "WH0014.141",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「…はい、ありがとうございます」",
-  "en": ""
+  "en": "…I will. Thank you."
  },
  {
   "id": "WH0014.158",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「サックスは、\\nドーラさんとここに残った方が良さそうだな…」",
-  "en": ""
+  "en": "Looks like Sachs had better stay here with Dora-san…"
  },
  {
   "id": "WH0014.160",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちはこのまま、ゲネスを目指すのか？」",
-  "en": ""
+  "en": "So do the rest of us just press on to Genes?"
  },
  {
   "id": "WH0014.162",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いや、ここはひとまず、イーティアに戻ろう」",
-  "en": ""
+  "en": "No, for now let’s go back to Etia."
  },
  {
   "id": "WH0014.164",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ルシッドさんやニコラスさんも、\\nあのまま一緒に来てしまってるし…」",
-  "en": ""
+  "en": "Lucid-san and Nicholas-san have ended up\\ncoming all this way with us, after all…"
  },
  {
   "id": "WH0014.166",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「それはありがたい…。\\n実は、故郷のことも心配だったのだ…」",
-  "en": ""
+  "en": "I’d be grateful for that… To tell the truth,\\nI’ve been worried about my hometown…"
  },
  {
   "id": "WH0014.168",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「私も、グラセウムの資料を\\nもう一度見直したいと思っていたんです」",
-  "en": ""
+  "en": "I had been wanting to go over my\\nGlaesum materials once more as well."
  },
  {
   "id": "WH0014.170",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「一番はゲネス軍の編成が\\nまだ見えないということにある…」",
-  "en": ""
+  "en": "The main thing is that we still can’t\\nsee how the Genes army is organized…"
  },
  {
   "id": "WH0014.172",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「さすがはアシュレイ、\\nもう立派な一軍の将だな…」",
-  "en": ""
+  "en": "Well said, Ashley. You have become\\na fine general, fit to lead an army…"
  },
  {
   "id": "WH0014.174",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「私はここに留まり、\\nロイシュナー様に付き従います、お許しを！」",
-  "en": ""
+  "en": "I will remain here and serve at\\nLeuschner-sama’s side. I ask your leave!"
  },
  {
   "id": "WH0014.176",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「当然だ、後は任せたぞ！！」",
-  "en": ""
+  "en": "Of course. We leave things here in your hands!!"
  },
  {
   "id": "WH0014.178",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まずはイーティアだ！」",
-  "en": ""
+  "en": "First stop, Etia!"
  }
 ]

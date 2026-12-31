@@ -3,291 +3,291 @@
   "id": "fs1300.43",
   "box": "lose",
   "jp": "アシュレイの死亡",
-  "en": ""
+  "en": "Ashley is defeated"
  },
  {
   "id": "fs1300.44",
   "box": "lose",
   "jp": "アシュレイの死亡\\nロイシュナー、セドリックの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nLeuschner or Cedric is defeated"
  },
  {
   "id": "fs1300.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「敵はかなりの人数だな…」",
-  "en": ""
+  "en": "There are a lot of them out there…"
  },
  {
   "id": "fs1300.60",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「こっちは、オレたちだけか…。\\nケラソス軍が少しでもいてくれたら、\\n助かるんだが…」",
-  "en": ""
+  "en": "And on our side, there’s only us… It’d be a help if\\nwe had even a few of the Kerasos army with us…"
  },
  {
   "id": "fs1300.62",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「グダグダいってても仕方ない、\\nやるしかねーんじゃねーの」",
-  "en": ""
+  "en": "No use moanin’ about it. We’ve just gotta do it, right?"
  },
  {
   "id": "fs1300.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その通り、少数精鋭で蹴散らそうぜ！！」",
-  "en": ""
+  "en": "Exactly! We’re few, but we’re the best. Let’s send ’em running!!"
  },
  {
   "id": "fs1300.66",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「エルヴァンディアもケラソスも、\\n領民が困っているのを助けるのが\\n私たちの使命でしょ？」",
-  "en": ""
+  "en": "Elvandia or Kerasos, when the people are in\\ntrouble, it’s our duty to help them, right?"
  },
  {
   "id": "fs1300.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エミリアの言う通りだ。\\nその場所に住む民の暮らしが安定しなければ、\\n真の平和はないんだ」",
-  "en": ""
+  "en": "Emilia’s right. Unless the people of a land can\\nlive their lives in safety, there is no true peace."
  },
  {
   "id": "fs1300.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そのためには、\\nどこでも私たちは立ち上がる！」",
-  "en": ""
+  "en": "And for that, we will stand and fight, wherever it may be!"
  },
  {
   "id": "fs1300.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行くぞッ！」",
-  "en": ""
+  "en": "Let’s go!"
  },
  {
   "id": "fs1300.80",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ\\n待たせたな、我がケラソス軍は健在じゃ！」",
-  "en": ""
+  "en": "Ashley, forgive the wait! The army of Kerasos is alive and well!"
  },
  {
   "id": "fs1300.82",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お待たせしました！\\n我らケラソス軍も参戦します！」",
-  "en": ""
+  "en": "Thank you for waiting! We of the Kerasos army will join the battle!"
  },
  {
   "id": "fs1300.84",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリック、\\nゲネスの奴らを蹴散らすぞ！！」",
-  "en": ""
+  "en": "Cedric, let us scatter these Genes dogs!!"
  },
  {
   "id": "fs1300.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私たちも続くぞ！！」",
-  "en": ""
+  "en": "We’ll follow their lead!!"
  },
  {
   "id": "fs1300.90",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「四天王になれずに命が尽きるとは…ククッ」",
-  "en": ""
+  "en": "To die before I could become one of\\nthe Four Heavenly Kings… Heh heh…"
  },
  {
   "id": "fs1300.110",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「みたか、ケラソスの精鋭たちの力を！！」",
-  "en": ""
+  "en": "Behold the might of the finest warriors of Kerasos!!"
  },
  {
   "id": "fs1300.112",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「これでケラソスも平和になります」",
-  "en": ""
+  "en": "Now Kerasos, too, will know peace."
  },
  {
   "id": "fs1300.114",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ、そしてお仲間の方々、\\nこの度は大変世話になった」",
-  "en": ""
+  "en": "Ashley, and all you good companions of\\nhis, you have done us a very great service."
  },
  {
   "id": "fs1300.116",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ワシがふがいないばかりに\\nこんなことになってしまって…」",
-  "en": ""
+  "en": "It was my own weakness that let things come to such a pass…"
  },
  {
   "id": "fs1300.118",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「でももう大丈夫だ、\\nこれからはエルヴァンディアと手を組んで、\\nゲネスを倒す！！」",
-  "en": ""
+  "en": "But all is well now. From this day on, we shall\\njoin hands with Elvandia and defeat Genes!!"
  },
  {
   "id": "fs1300.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ロイシュナー陛下！！」",
-  "en": ""
+  "en": "King Leuschner!!"
  },
  {
   "id": "fs1300.122",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「これからカストールに使者を遣わし、\\n同盟を結ぶつもりだ」",
-  "en": ""
+  "en": "I mean to send an envoy to Kastol now, and form an alliance."
  },
  {
   "id": "fs1300.124",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ロイシュナー陛下、\\n私もアシュレイ様とともにグラセウムを\\n探しに行こうと思います」",
-  "en": ""
+  "en": "King Leuschner, I would like to go with\\nAshley-sama and help him search for the Glaesum."
  },
  {
   "id": "fs1300.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「セドリックさん」",
-  "en": ""
+  "en": "Cedric-san…"
  },
  {
   "id": "fs1300.128",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ケラソスが平和になったのも\\nアシュレイ様たちのお陰です」",
-  "en": ""
+  "en": "It is thanks to Ashley-sama and his\\ncompanions that Kerasos is at peace."
  },
  {
   "id": "fs1300.130",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「次はエルヴァンディアの平和のために\\n立ち上がる番です」",
-  "en": ""
+  "en": "Now it is our turn to stand up for the peace of Elvandia."
  },
  {
   "id": "fs1300.132",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「わかった。その力思う存分使うが良い…」",
-  "en": ""
+  "en": "Very well. Use that strength of yours to your heart’s content…"
  },
  {
   "id": "fs1300.134",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ、グラセウムのことだが、\\nハイタイドの離島にあるときく」",
-  "en": ""
+  "en": "Ashley, about the Glaesum. I hear there\\nis one on a remote island off Hightide."
  },
  {
   "id": "fs1300.136",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「えっ？」",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "fs1300.138",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ジュメ島と呼ばれている島だ」",
-  "en": ""
+  "en": "They call it Jume Island."
  },
  {
   "id": "fs1300.140",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「知っています。太古の昔、白い神グウィンと\\n黒い神ギアランが戦ったと言われる地ですね」",
-  "en": ""
+  "en": "I know of it. They say it’s where the white god Gwyn and\\nthe black god Gialan fought in ancient times, you see."
  },
  {
   "id": "fs1300.142",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「その戦場の跡地に\\n彼らの肉体の一部であった\\nグラセウムがあるという言い伝えがある」",
-  "en": ""
+  "en": "According to legend, on the site of that battlefield\\nlies a Glaesum that was once a part of their bodies."
  },
  {
   "id": "fs1300.144",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「行ってみる価値はあるのではないか？」",
-  "en": ""
+  "en": "Would it not be worth your while to go and see?"
  },
  {
   "id": "fs1300.146",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「ハイタイドまでは、かなりの距離があります。\\nそれにゲネス領を\\n通過しないわけにはいきません」",
-  "en": ""
+  "en": "It is a considerable distance to Hightide. What is more, we\\ncannot get there without passing through Genes territory."
  },
  {
   "id": "fs1300.148",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「これだけの騒ぎを起こした我々が、\\n無事にゲネスを通過出来るかな？」",
-  "en": ""
+  "en": "After all the commotion we’ve caused, I wonder\\nif we can get through Genes in one piece."
  },
  {
   "id": "fs1300.150",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする？」",
-  "en": ""
+  "en": "So, what’ll it be?"
  },
  {
   "id": "fs1300.152",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「決まってるさ、そこにグラセウムがあるなら、\\n行くしかないだろ？」",
-  "en": ""
+  "en": "Isn’t it obvious? If there’s a Glaesum\\nthere, we’ve got to go, don’t we?"
  },
  {
   "id": "fs1300.154",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「そうこなくっちゃね！！」",
-  "en": ""
+  "en": "Now that’s what I like to hear!!"
  },
  {
   "id": "fs1300.156",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「幸運を祈る！！」",
-  "en": ""
+  "en": "I wish you good fortune!!"
  },
  {
   "id": "fs1300.158",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい！！」",
-  "en": ""
+  "en": "Thank you, Your Majesty!!"
  },
  {
   "id": "fs1300.159",
   "box": "banner",
   "jp": "敗北条件が変更されました",
-  "en": ""
+  "en": "The defeat conditions have changed."
  },
  {
   "id": "fs1300.163",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵の数が多いですね…\\n平原での騎馬の移動力は驚異的です\\n敵の移動・攻撃範囲にご注意を！",
-  "en": ""
+  "en": "There are a great many enemies… Cavalry can\\ncover a startling distance on open plains. Please\\nwatch the enemy’s movement and attack range!"
  }
 ]

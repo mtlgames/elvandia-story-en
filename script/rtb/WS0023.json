@@ -3,97 +3,97 @@
   "id": "WS0023.30",
   "box": "title",
   "jp": "対決　マグダフ",
-  "en": ""
+  "en": "Showdown with Magdaf"
  },
  {
   "id": "WS0023.33",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシは、ゲネスの最高統治者。マグダフ…」",
-  "en": ""
+  "en": "I am the supreme ruler of Genes. I am Magdaf…"
  },
  {
   "id": "WS0023.35",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえがマグダフ…」",
-  "en": ""
+  "en": "S-So you’re Magdaf…"
  },
  {
   "id": "WS0023.37",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「我が思いをことごとく妨げたこと、\\n敵ながら天晴れ…」",
-  "en": ""
+  "en": "You have thwarted my designs at every\\nturn. For an enemy, that is admirable…"
  },
  {
   "id": "WS0023.39",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「だが、貴様の命運もここまで…。\\n後は大地の元に還るが良い」",
-  "en": ""
+  "en": "But your luck ends here… Now you may\\nreturn to the earth from which you came."
  },
  {
   "id": "WS0023.41",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そんなことはさせない！！」",
-  "en": ""
+  "en": "I won’t let that happen!!"
  },
  {
   "id": "WS0023.43",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「どうかな？いざっ！！」",
-  "en": ""
+  "en": "Will you not? Have at you!!"
  },
  {
   "id": "WS0023.45",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「我が一撃のもと、天に召されるがいい！」",
-  "en": ""
+  "en": "One blow from me, and heaven shall call you home!"
  },
  {
   "id": "WS0023.48",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「もう手も足もでまい、\\nさあ、一挙にエルヴァンディアを\\n蹂躙するぞ！！」",
-  "en": ""
+  "en": "You can do nothing more against me now.\\nCome, let us trample all Elvandia at a stroke!!"
  },
  {
   "id": "WS0023.51",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「デスティーア、\\nそんなことはとうの前から知っていたぞ…」",
-  "en": ""
+  "en": "Destier, I have known of that for a long time…"
  },
  {
   "id": "WS0023.53",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ドロイゼンが\\nワシの後を狙っていることなどな」",
-  "en": ""
+  "en": "That Droysen has his eye on my place, that is."
  },
  {
   "id": "WS0023.55",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「だが、デスティーア、\\nお前も知らない事実がある」",
-  "en": ""
+  "en": "But there is one fact, Destier, that even you do not know."
  },
  {
   "id": "WS0023.57",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それはドロイゼンより、\\nワシの方が絶対に優れていることが\\nあるということだ」",
-  "en": ""
+  "en": "It is that there is one thing in which I am,\\nbeyond all question, superior to Droysen."
  },
  {
   "id": "WS0023.59",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それゆえ、ドロイゼンはワシには勝てぬのよ」",
-  "en": ""
+  "en": "And that is why Droysen can never defeat me."
  }
 ]

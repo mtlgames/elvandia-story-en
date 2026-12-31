@@ -3,53 +3,53 @@
   "id": "WY0027.30",
   "box": "banner",
   "jp": "ドーラが死亡しました\\nドリーが死亡しました",
-  "en": ""
+  "en": "Dora has died.\\nDolly has died."
  },
  {
   "id": "WY0027.31",
   "box": "banner",
   "jp": "スタンリーと別れました",
-  "en": ""
+  "en": "Stanley has left your party."
  },
  {
   "id": "WY0027.32",
   "box": "title",
   "jp": "マグダフ",
-  "en": ""
+  "en": "Magdaf"
  },
  {
   "id": "WY0027.40",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ここが、ゲネス王の間らしいぞ…」",
-  "en": ""
+  "en": "Looks like this is the throne room of the King of Genes…"
  },
  {
   "id": "WY0027.42",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あそこに玉座がある…」",
-  "en": ""
+  "en": "There’s the throne, over there…"
  },
  {
   "id": "WY0027.44",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「誰かいます…！！」",
-  "en": ""
+  "en": "Someone is here…!!"
  },
  {
   "id": "WY0027.46",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「待ちかねたぞ、アシュレイ」",
-  "en": ""
+  "en": "I have been waiting for you, Ashley."
  },
  {
   "id": "WY0027.51",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「い、いや、まだ一人残っている」",
-  "en": ""
+  "en": "N-No. There is still one left."
  }
 ]

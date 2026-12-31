@@ -3,111 +3,111 @@
   "id": "WS0010.30",
   "box": "title",
   "jp": "殺し屋ステラ",
-  "en": ""
+  "en": "Stella the Killer"
  },
  {
   "id": "WS0010.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「この道はさすがにきついな…」",
-  "en": ""
+  "en": "Gotta say, this road’s a rough one…"
  },
  {
   "id": "WS0010.54",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「われらは許可証を持たない。\\n関所を通ってまともに国境を越えようとしたら、\\n一発で捕まるぞ」",
-  "en": ""
+  "en": "We have no permits. If we tried to cross the border properly,\\nthrough the checkpoint, they’d catch us on the spot."
  },
  {
   "id": "WS0010.56",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「カストールの王子、エルヴァンディアの後継者\\nアシュレイ様でもか？」",
-  "en": ""
+  "en": "Even with Ashley-sama here, Prince of Kastol and heir to Elvandia?"
  },
  {
   "id": "WS0010.58",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「もともと、ケラソスとエルヴァンディアは\\n国家レベルの親交は薄い」",
-  "en": ""
+  "en": "Kerasos and Elvandia have never had close ties as nations."
  },
  {
   "id": "WS0010.60",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「エルヴァンディアが混乱しているなか、\\nその隙にいつ攻め込んできても\\nおかしくないような状況です」",
-  "en": ""
+  "en": "With Elvandia in turmoil, it would be no surprise if\\nKerasos took the opportunity to invade us at any moment."
  },
  {
   "id": "WS0010.62",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「そこへ自ら名乗って乗り込んでいくなんて、\\n人質にしてくれといってるようなもんです」",
-  "en": ""
+  "en": "To march in there and announce who we are\\nwould be as good as asking to be taken hostage."
  },
  {
   "id": "WS0010.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「確かに…。\\nでも女の子たちにはきつくないか？」",
-  "en": ""
+  "en": "Good point… But ain’t this hard on the girls?"
  },
  {
   "id": "WS0010.66",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「大丈夫よ、\\nそんじょそこらの女の子と一緒にしないで…」",
-  "en": ""
+  "en": "I’m fine. Don’t lump me in with just any girl, you know…"
  },
  {
   "id": "WS0010.68",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「私もよ、この程度の山道だったら、\\n修業時代にときどき通っていたから、\\n心配ご無用よ」",
-  "en": ""
+  "en": "Same here. I used to take mountain roads like this now and\\nthen in my training days, so don’t you worry about me."
  },
  {
   "id": "WS0010.70",
   "box": "msg",
   "speaker": "テス",
   "jp": "「わ、私も…大丈夫です…ハァハァ」",
-  "en": ""
+  "en": "I-I’m… all right too… *pant, pant*"
  },
  {
   "id": "WS0010.72",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「テスさん、大丈夫ですか！！」",
-  "en": ""
+  "en": "Tess-san, are you all right!?"
  },
  {
   "id": "WS0010.74",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「！！\\nすごい熱よ、これ以上先には進めないわ」",
-  "en": ""
+  "en": "!! She’s burning up! We can’t go any farther."
  },
  {
   "id": "WS0010.76",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「さすがに\\n普通の女の子にはきつい道中なんだな」",
-  "en": ""
+  "en": "Guess it really is a hard road for a normal girl."
  },
  {
   "id": "WS0010.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、この辺りで休憩しよう…」",
-  "en": ""
+  "en": "All right, let’s rest around here…"
  },
  {
   "id": "WS0010.80",
   "box": "msg",
   "speaker": "？？？",
   "jp": "「待てッ！！」",
-  "en": ""
+  "en": "Stop right there!!"
  }
 ]

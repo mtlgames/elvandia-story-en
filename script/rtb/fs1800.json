@@ -4,82 +4,82 @@
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「手加減はしないからなッ！」",
-  "en": ""
+  "en": "I shan’t go easy on you!"
  },
  {
   "id": "fs1800.46",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「よくも私の美しい肌を傷つけてくれたな！\\nもう容赦はしないよ、全軍、かかれッ！！」",
-  "en": ""
+  "en": "How dare you mar my beautiful skin!\\nNo more mercy! All troops, attack!!"
  },
  {
   "id": "fs1800.50",
   "box": "msg",
   "speaker": "ハーキュリー",
   "jp": "「こんなところで死ぬなんて…。\\n私の美学に反するが…」",
-  "en": ""
+  "en": "To think I should die in a place like\\nthis… It offends my aesthetics…"
  },
  {
   "id": "fs1800.60",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「さあ、祠を開いてみよう」",
-  "en": ""
+  "en": "Now, let’s open the shrine."
  },
  {
   "id": "fs1800.62",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ま、待ってください、ここに何か文字が…」",
-  "en": ""
+  "en": "W-Wait, please! There’s something written here…"
  },
  {
   "id": "fs1800.64",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ここは、グウィンとギアランの争いし地なり。\\n再びここを訪れるもの、その禁を犯さん」",
-  "en": ""
+  "en": "“This is the land where Gwyn and Gialan strove.\\nWhosoever comes here again shall break its ban.”"
  },
  {
   "id": "fs1800.66",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「…だめだ、\\nこれより後は風化していて解読できません」",
-  "en": ""
+  "en": "…It’s no good. Everything after this is too weathered to decipher."
  },
  {
   "id": "fs1800.68",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「どうしますか？」",
-  "en": ""
+  "en": "What shall we do?"
  },
  {
   "id": "fs1800.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここまできたんだ、\\nグラセウムを手に入れない訳にはいかない…」",
-  "en": ""
+  "en": "We’ve come this far. We can’t leave without the Glaesum…"
  },
  {
   "id": "fs1800.72",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうだな、行こうぜ」",
-  "en": ""
+  "en": "True. Let’s go."
  },
  {
   "id": "fs1800.76",
   "box": "msg",
   "speaker": "サックス",
   "jp": "空を飛ぶ敵！？\\n近接武器は届かない恐れがあります\\n弓や魔法のご準備を！",
-  "en": ""
+  "en": "Flying enemies!? I fear that melee weapons may not\\nreach them. Please have your bows and magic ready!"
  },
  {
   "id": "fs1800.79",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

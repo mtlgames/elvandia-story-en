@@ -4,258 +4,258 @@
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「こ、これは！！」",
-  "en": ""
+  "en": "Wh-What is this!!"
  },
  {
   "id": "WY0006.32",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「シャ、シャルル様ー！！」",
-  "en": ""
+  "en": "Ch-Charles-sama!!"
  },
  {
   "id": "WY0006.40",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様、ワイツ先生！！\\nランバント！！」",
-  "en": ""
+  "en": "Charles-sama, Master Weitz!! Lambant!!"
  },
  {
   "id": "WY0006.42",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様－ッ！！」",
-  "en": ""
+  "en": "Charles-sama—!!"
  },
  {
   "id": "WY0006.44",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様、ダメです！！」",
-  "en": ""
+  "en": "Ashley-sama, you mustn’t!!"
  },
  {
   "id": "WY0006.46",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「逃げるんだ！！崩落に巻き込まれる！！」",
-  "en": ""
+  "en": "Run!! You’ll get caught in the collapse!!"
  },
  {
   "id": "WY0006.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様ーッ！！」",
-  "en": ""
+  "en": "Charles-sama—!!"
  },
  {
   "id": "WY0006.50",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「あぶない！！」",
-  "en": ""
+  "en": "Look out!!"
  },
  {
   "id": "WY0006.66",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「さすがはロデリック…。\\nモルセーゴの名に恥じぬ男よ…。みたか、\\nステラ、あれが、我が一族に流れる血の証だ！」",
-  "en": ""
+  "en": "That is Roderick for you… A man worthy of the\\nname Morcego… Did you see, Stella? There is\\nyour proof of the blood that runs in our clan!"
  },
  {
   "id": "WY0006.68",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0006.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「許さない。\\n許さないぞ！」",
-  "en": ""
+  "en": "I won’t forgive you. I’ll never forgive you!"
  },
  {
   "id": "WY0006.72",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「小僧が…。\\nお前の命など欲しくはないわ！」",
-  "en": ""
+  "en": "You brat… I have no use for your life!"
  },
  {
   "id": "WY0006.74",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様ーっ！」",
-  "en": ""
+  "en": "Ashley-sama—!"
  },
  {
   "id": "WY0006.76",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「つまらぬことを…\\nステラ、とどめは任せたぞ」",
-  "en": ""
+  "en": "A pointless gesture… Stella, I leave the finishing blow to you."
  },
  {
   "id": "WY0006.78",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0006.80",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「待て！！」",
-  "en": ""
+  "en": "Hold!!"
  },
  {
   "id": "WY0006.82",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「クッ、新手がきたか…。あの軍勢では勝てん、\\nステラ、行くぞッ！」",
-  "en": ""
+  "en": "Tch, more of them… We can’t beat a\\nforce that size. Stella, we’re leaving!"
  },
  {
   "id": "WY0006.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「申し訳ありません。\\n私の判断ミスで、シャルル様やワイツ先生、\\nランバントを失ってしまいました」",
-  "en": ""
+  "en": "I’m so sorry. Because of my misjudgment, we’ve\\nlost Charles-sama, Master Weitz and Lambant."
  },
  {
   "id": "WY0006.102",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「シャルル様を守るべき立場にありながら…\\nこのヴァルモン、命に代えても償いを…」",
-  "en": ""
+  "en": "I was the one who should have protected Charles-sama…\\nI, Valmont, will atone for it, even at the cost of my life…"
  },
  {
   "id": "WY0006.104",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「いや、アシュレイ、君のミスではない。\\n元はと言えば、娘エミリアの行動から\\n起きたこと、自分を責める必要はない」",
-  "en": ""
+  "en": "No, Ashley, the mistake was not yours. It was my daughter\\nEmilia’s actions that started all this. You need not blame yourself."
  },
  {
   "id": "WY0006.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「しかし…」",
-  "en": ""
+  "en": "But…"
  },
  {
   "id": "WY0006.108",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「大変です！！\\nカストールからの急使がきて、ゲネス軍が\\nカストール領内を侵攻中とのことです」",
-  "en": ""
+  "en": "Terrible news!! An urgent messenger has come from\\nKastol. The Genes army is invading Kastol’s lands!"
  },
  {
   "id": "WY0006.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「な、なにッ！」",
-  "en": ""
+  "en": "Wh-What!?"
  },
  {
   "id": "WY0006.112",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ゲネスの次なる目標はカストールか！」",
-  "en": ""
+  "en": "So the next target of Genes is Kastol!"
  },
  {
   "id": "WY0006.114",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「うん、今すぐカストールへ戻ろう！！」",
-  "en": ""
+  "en": "Right. We’re going back to Kastol, right now!!"
  },
  {
   "id": "WY0006.116",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「私もついていくわ」",
-  "en": ""
+  "en": "I’m coming with you."
  },
  {
   "id": "WY0006.118",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「エ、エミリア？！」",
-  "en": ""
+  "en": "E-Emilia!?"
  },
  {
   "id": "WY0006.120",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイは命の恩人よ、\\n私はエルヴァンディアのブルーマントルの娘、\\nこの事態を黙ってみているわけにはいかない！」",
-  "en": ""
+  "en": "Ashley saved my life. And I’m the daughter of Bluemantle\\nof Elvandia. I can’t just stand by and watch this happen!"
  },
  {
   "id": "WY0006.122",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「でしょ？　お父様」",
-  "en": ""
+  "en": "Can I, Father?"
  },
  {
   "id": "WY0006.124",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「むむむ…。確かに…」",
-  "en": ""
+  "en": "Hrrrm… No, I suppose not…"
  },
  {
   "id": "WY0006.126",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「エミリアは、ぼくらの仲間のなかでも、\\n一番剣術がうまかったから、心配無いですよ」",
-  "en": ""
+  "en": "Emilia was the best of all of us with a\\nsword, so there’s nothing to worry about!"
  },
  {
   "id": "WY0006.128",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな、ワイツ先生が亡くなった今、\\nその意志は仲間で継いでいかねば…」",
-  "en": ""
+  "en": "Yeah. Now that Master Weitz is gone, it’s\\nup to us to carry on what he stood for…"
  },
  {
   "id": "WY0006.130",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「いまやアシュレイ様は我が主。\\nこの上は一命にかえてもお守りいたします！」",
-  "en": ""
+  "en": "Ashley-sama, you are now my master. From this day\\non, I will protect you, even at the cost of my life!"
  },
  {
   "id": "WY0006.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、カストールをなんとしても守るんだ！！」",
-  "en": ""
+  "en": "All right, we’re going to defend Kastol, whatever it takes!!"
  },
  {
   "id": "WY0006.134",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「それでは、気をつけてな」",
-  "en": ""
+  "en": "Then take care out there."
  },
  {
   "id": "WY0006.136",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブルーマントル公、ありがとうございました。\\nカストールの危機を救ってきます！」",
-  "en": ""
+  "en": "Thank you for everything, Lord\\nBluemantle. We’re off to save Kastol!"
  },
  {
   "id": "WY0006.141",
   "box": "msg",
   "speaker": "ロデリック",
   "jp": "「こ、これまでか…。\\nだが、このまま死ぬわけにはいかん！！\\nおまえらも道連れだッ！！」",
-  "en": ""
+  "en": "S-So this is it for me… But I can’t just die\\nlike this!! You’re all coming with me!!"
  }
 ]

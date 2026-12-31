@@ -3,439 +3,439 @@
   "id": "WK0005.24",
   "box": "title",
   "jp": "ラーパスでの嘆願",
-  "en": ""
+  "en": "A Plea in Larpas"
  },
  {
   "id": "WK0005.36",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「平和だな…。\\nここにはまだゲネスの軍は\\n侵攻していないようだ」",
-  "en": ""
+  "en": "Peaceful, ain’t it… Looks like the\\nGenes army hasn’t pushed in here yet."
  },
  {
   "id": "WK0005.38",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブルーマントル公のところへ急ごう」",
-  "en": ""
+  "en": "Let’s hurry to Lord Bluemantle."
  },
  {
   "id": "WK0005.40",
   "box": "msg",
   "speaker": "テス",
   "jp": "「待ってください、あそこに人が倒れています」",
-  "en": ""
+  "en": "Please wait. Someone has collapsed over there."
  },
  {
   "id": "WK0005.42",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「本当だ！！」",
-  "en": ""
+  "en": "You’re right!!"
  },
  {
   "id": "WK0005.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おい、しっかりしろ」",
-  "en": ""
+  "en": "Hey! Hang in there!"
  },
  {
   "id": "WK0005.54",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「は、腹減った…」",
-  "en": ""
+  "en": "S-So hungry…"
  },
  {
   "id": "WK0005.56",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何も食べてないのか？……ム？\\nおまえ、フロロじゃないか！！」",
-  "en": ""
+  "en": "Haven’t you had anything to eat…? Hm? Hey, you’re Frollo!!"
  },
  {
   "id": "WK0005.58",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ス、スタンリー…は、腹減った…」",
-  "en": ""
+  "en": "S-Stanley… I’m s-so hungry…"
  },
  {
   "id": "WK0005.60",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「フロロ、フロロだって！！」",
-  "en": ""
+  "en": "Frollo? Did you say Frollo!?"
  },
  {
   "id": "WK0005.62",
   "box": "msg",
   "speaker": "テス",
   "jp": "「スタンリー様\\nここにパンがあります。これを！」",
-  "en": ""
+  "en": "Stanley-sama, I have some bread here. Please, give him this!"
  },
  {
   "id": "WK0005.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「フロロ、パンだぞ、\\n食べろッ！！」",
-  "en": ""
+  "en": "Frollo, it’s bread! Eat up!!"
  },
  {
   "id": "WK0005.66",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「モグモグ…。\\nあーっ、うまい！！」",
-  "en": ""
+  "en": "Mmph, mmph… Aaah, that’s good!!"
  },
  {
   "id": "WK0005.68",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「スタンリー、アシュレイ\\n良かった、やっと会えたーっ！！」",
-  "en": ""
+  "en": "Stanley! Ashley! Oh, thank goodness, I finally found youuu!!"
  },
  {
   "id": "WK0005.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「や、やっとって、もしかして\\nずっとここで待ってたのか？」",
-  "en": ""
+  "en": "F-Finally? Don’t tell me you’ve been waiting here all this time?"
  },
  {
   "id": "WK0005.72",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「うん、ルーメンが陥落したっていう噂を聞いて\\nいても立っても居られなくなって、\\n魔法学校を飛び出してきたんだ」",
-  "en": ""
+  "en": "Yeah! I heard the rumor that Lumen had fallen, and I just\\ncouldn’t sit still, so I came flying out of the school of magic!"
  },
  {
   "id": "WK0005.74",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「相変わらず、気が早い奴じゃな」",
-  "en": ""
+  "en": "As hasty as ever, eh, my boy?"
  },
  {
   "id": "WK0005.76",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ワイツ先生ッ！！」",
-  "en": ""
+  "en": "Master Weitz!!"
  },
  {
   "id": "WK0005.78",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「だが、その心意気、\\n師として頼もしく思うぞ、フロロ」",
-  "en": ""
+  "en": "But that spirit of yours makes your old teacher proud, Frollo."
  },
  {
   "id": "WK0005.80",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you, sir!"
  },
  {
   "id": "WK0005.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当だよ、\\n頼もしい仲間が加わってくれた…」",
-  "en": ""
+  "en": "It really does. We’ve gained a friend we can count on…"
  },
  {
   "id": "WK0005.84",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「うん、剣術はダメだけど、魔法のことなら\\n任せといてッ！」",
-  "en": ""
+  "en": "Yeah! I’m no good with a sword, but when\\nit comes to magic, just leave it to me!"
  },
  {
   "id": "WK0005.85",
   "box": "banner",
   "jp": "フロロが仲間になりました",
-  "en": ""
+  "en": "Frollo joined your party!"
  },
  {
   "id": "WK0005.87",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「そろそろ、約束のお時間です」",
-  "en": ""
+  "en": "It is nearly time for our appointment."
  },
  {
   "id": "WK0005.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだった、さあ、城へ向かおう！！」",
-  "en": ""
+  "en": "Oh, that’s right. Come on, let’s head for the castle!!"
  },
  {
   "id": "WK0005.97",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「シャルル様、お久しぶりでございます。\\nアシュレイもすっかり立派になられたな」",
-  "en": ""
+  "en": "Charles-sama, it has been a long time. And\\nAshley, what a fine young man you have become."
  },
  {
   "id": "WK0005.99",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ブルーマントル公、\\n突然の訪問の非礼、許されたい」",
-  "en": ""
+  "en": "Lord Bluemantle, please forgive the\\ndiscourtesy of this sudden visit."
  },
  {
   "id": "WK0005.101",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「何をおっしゃいます、\\nエルヴァンディアの皇太子がおいでと分かれば\\nラーパスを挙げ歓迎の式典を開きましたものを」",
-  "en": ""
+  "en": "Think nothing of it. Had I but known that the\\nCrown Prince of Elvandia was coming, all of Larpas\\nwould have held a ceremony to welcome you."
  },
  {
   "id": "WK0005.103",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「このようなお出迎えで失礼をいたしました」",
-  "en": ""
+  "en": "I must apologize for so poor a reception."
  },
  {
   "id": "WK0005.105",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「実は…。おりいって話があるのだが…」",
-  "en": ""
+  "en": "The truth is… there is a matter I wish to discuss with you…"
  },
  {
   "id": "WK0005.107",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「長旅さぞかしお疲れでしょう。\\nまずは、お休みください。\\n私は、用がありますので、少し失礼いたします」",
-  "en": ""
+  "en": "You must be weary from your long journey.\\nPlease, rest first. I have some business to attend\\nto, so I will excuse myself for a moment."
  },
  {
   "id": "WK0005.109",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ブルーマントルはまだ、\\n今回の事を知らないのだろうか？」",
-  "en": ""
+  "en": "Could it be that Bluemantle does\\nnot yet know what has happened?"
  },
  {
   "id": "WK0005.111",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「こういうことには\\n一番迅速に反応するのがブルーマントル公です。\\nそう思うと様子がおかしい…」",
-  "en": ""
+  "en": "Lord Bluemantle is always the quickest to respond to a matter\\nlike this. When I consider that, something seems amiss…"
  },
  {
   "id": "WK0005.113",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「確かに…。\\nブルーマントル公は我が主君・モルデン様と\\nエルヴァンディアの重臣であられるお方…」",
-  "en": ""
+  "en": "Quite so… Lord Bluemantle, together with my own lord,\\nMorden-sama, is one of the chief vassals of Elvandia…"
  },
  {
   "id": "WK0005.115",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「その方の耳に今回のことが\\n伝わってきていないとは考えにくい…」",
-  "en": ""
+  "en": "It’s hard to believe that word of all this\\nhasn’t reached the ears of such a man…"
  },
  {
   "id": "WK0005.117",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「俺が探りをいれてこよう。こういうのは、\\n得意なんでな」",
-  "en": ""
+  "en": "I’ll go have a sniff around. This kinda thing’s what I’m good at."
  },
  {
   "id": "WK0005.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「頼む」",
-  "en": ""
+  "en": "Please do."
  },
  {
   "id": "WK0005.123",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「エミリアの行方はまだわからんのか？」",
-  "en": ""
+  "en": "Is there still no word of where Emilia has gone?"
  },
  {
   "id": "WK0005.125",
   "box": "msg",
   "speaker": "部下",
   "jp": "「ハッ、捜索範囲を広げてはいるのですが…\\nまだ…」",
-  "en": ""
+  "en": "No, my lord. We are widening the search, but… nothing yet…"
  },
  {
   "id": "WK0005.127",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「いったいどこへ行ったんだ……」",
-  "en": ""
+  "en": "Where in the world can she have gone……"
  },
  {
   "id": "WK0005.129",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「一人で遠乗りになど出かけるから…。\\n何かに巻き込まれたのだろうか…」",
-  "en": ""
+  "en": "If only she had not gone out riding so far on her own…\\nCould she have been caught up in something…?"
  },
  {
   "id": "WK0005.133",
   "box": "msg",
   "speaker": "部下",
   "jp": "「今、このような矢文が！！」",
-  "en": ""
+  "en": "My lord, this message just came, tied to an arrow!!"
  },
  {
   "id": "WK0005.135",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「エミリア姫の命は我らの手にある。\\n姫を助けて欲しくば、\\nゲネスに無条件降伏せよ」",
-  "en": ""
+  "en": "“Lady Emilia’s life is in our hands. If you want\\nher saved, surrender to Genes unconditionally.”"
  },
  {
   "id": "WK0005.137",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「その意志を示すため、ブルーマントル一人で、\\n白旗を掲げ、グウィンの斧を持参した上、\\n日暮れ前にルインの森へ来い！」",
-  "en": ""
+  "en": "“As proof of your intent, Bluemantle is to come\\nalone to Ruin Forest before sundown, under a\\nwhite flag, and bring the Axe of Gwyn!”"
  },
  {
   "id": "WK0005.139",
   "box": "msg",
   "speaker": "部下",
   "jp": "「エミリア様がゲネスの手に！！」",
-  "en": ""
+  "en": "Emilia-sama is in the hands of Genes!!"
  },
  {
   "id": "WK0005.141",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「…く、くそッ、ゲネスの奴らめ、\\nこんな卑怯な手を使ってくるとは…」",
-  "en": ""
+  "en": "…D-Damn them! To think those Genes\\ncurs would stoop to so foul a trick…"
  },
  {
   "id": "WK0005.143",
   "box": "msg",
   "speaker": "部下",
   "jp": "「閣下、姫の命には代えられません。\\n今すぐ準備をして、現場へ…」",
-  "en": ""
+  "en": "My lord, nothing is worth more than the lady’s life.\\nLet us make ready at once and go to the place…"
  },
  {
   "id": "WK0005.145",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「いや、支度は無用だ」",
-  "en": ""
+  "en": "No. There is no need to make ready."
  },
  {
   "id": "WK0005.147",
   "box": "msg",
   "speaker": "部下",
   "jp": "「エッ？」",
-  "en": ""
+  "en": "My lord?"
  },
  {
   "id": "WK0005.149",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ワシもエルヴァンディアの重臣にして、\\nラーパスを預かる身、\\n個人的な問題に民を巻き込むわけにはいかぬ…」",
-  "en": ""
+  "en": "I am a chief vassal of Elvandia, and Larpas is in my\\ncharge. I cannot drag my people into a personal matter…"
  },
  {
   "id": "WK0005.151",
   "box": "msg",
   "speaker": "部下",
   "jp": "「そ、そんな…」",
-  "en": ""
+  "en": "B-But, my lord…"
  },
  {
   "id": "WK0005.153",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「ゆ、許せ…。エミリア」",
-  "en": ""
+  "en": "F-Forgive me… Emilia."
  },
  {
   "id": "WK0005.155",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WK0005.165",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…そういうことだったのか…」",
-  "en": ""
+  "en": "…So that’s what was going on…"
  },
  {
   "id": "WK0005.167",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうする？アシュレイ」",
-  "en": ""
+  "en": "What do we do, Ashley?"
  },
  {
   "id": "WK0005.169",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「決まってるじゃないか、\\nエミリアを救い出しにいくのさ！」",
-  "en": ""
+  "en": "Isn’t it obvious? We’re going to go and rescue Emilia!"
  },
  {
   "id": "WK0005.171",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「でも、ブルーマントル公一人で\\n森に来るようにということでしたが…」",
-  "en": ""
+  "en": "But the message said that Lord Bluemantle\\nwas to come to the forest alone…"
  },
  {
   "id": "WK0005.173",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「仮面をつけて、白旗を揚げていれば、\\n敵は気付くまい？」",
-  "en": ""
+  "en": "If I wear a mask and carry a white flag,\\nthe enemy won’t notice, will they?"
  },
  {
   "id": "WK0005.175",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私が、エミリアを救い出したら、\\nすぐに援護を頼む」",
-  "en": ""
+  "en": "As soon as I’ve got Emilia out, I want you all to back me up."
  },
  {
   "id": "WK0005.177",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そういうことか。任せとけっ！」",
-  "en": ""
+  "en": "So that’s the plan. Leave it to me!"
  },
  {
   "id": "WK0005.179",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「奴らを騙すのか…。\\nちと、好かんな…」",
-  "en": ""
+  "en": "So we’re to deceive them… I can’t say I much care for it, my boy…"
  },
  {
   "id": "WK0005.181",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ここは作戦の是非を問うている場合では\\nありません。\\n今はエミリア様を助けだすことが先決」",
-  "en": ""
+  "en": "This is no time to debate the rights and wrongs of\\nthe plan. Rescuing Emilia-sama must come first."
  },
  {
   "id": "WK0005.183",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よしッ、今すぐ、現場に向かうぞ！！」",
-  "en": ""
+  "en": "All right, let’s head there right now!!"
  }
 ]

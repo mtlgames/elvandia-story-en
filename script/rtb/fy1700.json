@@ -4,200 +4,200 @@
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「おい、ジュメ島ってのは\\nどうやっていくんだ？」",
-  "en": ""
+  "en": "Hey, this Jume Island. How’re we supposed to get there?"
  },
  {
   "id": "fy1700.46",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「古文書によると、\\nハイタイドの港から船で行くのが\\n一番近いとかいてありますが…」",
-  "en": ""
+  "en": "According to the ancient text, the shortest\\nway is by ship from the port of Hightide…"
  },
  {
   "id": "fy1700.48",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「でも、ハイタイドは、\\nゲネスの直轄地になってんじゃないのか？」",
-  "en": ""
+  "en": "But ain’t Hightide under direct Genes rule these days?"
  },
  {
   "id": "fy1700.50",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ましてや、ここからだと\\nゲネス領内を移動しなくちゃならないから、\\n結構しんどいぜ」",
-  "en": ""
+  "en": "And from here we’d have to cross Genes\\nterritory to reach it. That’s a pretty rough trip."
  },
  {
   "id": "fy1700.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだな、何かいい方法はないかな？」",
-  "en": ""
+  "en": "True. Isn’t there some better way?"
  },
  {
   "id": "fy1700.54",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「待て！！」",
-  "en": ""
+  "en": "Hold it right there!!"
  },
  {
   "id": "fy1700.56",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「やっと追い詰めたぜ！　裏切り者が！」",
-  "en": ""
+  "en": "Got you cornered at last, you traitor!"
  },
  {
   "id": "fy1700.58",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「うるせえ、おまえが分け前を\\nちゃんとくれないから、\\nこんなことになるんだ！」",
-  "en": ""
+  "en": "Ah, shut it! If you’d paid me my fair\\nshare, it never would’ve come to this!"
  },
  {
   "id": "fy1700.60",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おまえをゲネス軍に復帰させてやったのは、\\nこのデミアン様だぞ、おとなしく金を返せ！」",
-  "en": ""
+  "en": "Who d’you think got you back into the Genes army? Me,\\nDemian-sama! Now be a good boy and give back the money!"
  },
  {
   "id": "fy1700.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうやら一人はゲネス軍らしいぞ」",
-  "en": ""
+  "en": "Looks like one of ’em’s from the Genes army."
  },
  {
   "id": "fy1700.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、片方を助けるぞ！」",
-  "en": ""
+  "en": "Right, let’s help the other one!"
  },
  {
   "id": "fy1700.72",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「お、おまえら、何のマネだ？」",
-  "en": ""
+  "en": "H-Hey, what d’you lot think you’re doing?"
  },
  {
   "id": "fy1700.74",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「オレ様はゲネス軍だぞ、それを知ってて、\\n邪魔をするつもりじゃねーだろうな？」",
-  "en": ""
+  "en": "The great Demian’s with the Genes army! You wouldn’t be\\nthinking of getting in my way, knowing that, would you?"
  },
  {
   "id": "fy1700.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネス軍だからこそ、邪魔するのさ！」",
-  "en": ""
+  "en": "You bein’ with the Genes army is\\nexactly why we’re gettin’ in your way!"
  },
  {
   "id": "fy1700.78",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「なんだと！！　野郎どもやっちまえ！！」",
-  "en": ""
+  "en": "What was that!? Boys, get ’em!!"
  },
  {
   "id": "fy1700.80",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「こ、こいつら強ぇじゃねーか！\\nここはひとまず退散だ…」",
-  "en": ""
+  "en": "Th-These guys are tough, dammit! Time to clear out for now…"
  },
  {
   "id": "fy1700.92",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「助かった…俺はシーワード、\\n元ゲネス軍所属だ…」",
-  "en": ""
+  "en": "You saved my skin… I’m Seward, formerly of the Genes army…"
  },
  {
   "id": "fy1700.94",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「元ということは辞めたのか？」",
-  "en": ""
+  "en": "Formerly? So you quit?"
  },
  {
   "id": "fy1700.96",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ああ、ついさっきな…。\\nあのデミアン野郎が上官づらしたのが\\n気にくわなくてよ」",
-  "en": ""
+  "en": "Yeah, just a little while ago… I couldn’t stand that rat\\nDemian lording it over me like he was some big officer."
  },
  {
   "id": "fy1700.98",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ところであんたらは？」",
-  "en": ""
+  "en": "So, who are you folks?"
  },
  {
   "id": "fy1700.100",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「我々は、\\nエルヴァンディアを救うために旅をしている者だ。\\nこちらはカストールのアシュレイ様」",
-  "en": ""
+  "en": "We are traveling to save Elvandia. This is Ashley-sama of Kastol."
  },
  {
   "id": "fy1700.102",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「アシュレイだって、噂は聞いてるぜ、\\nかなりの賞金首らしいな」",
-  "en": ""
+  "en": "Ashley, eh? I’ve heard about you. They\\nsay there’s quite a price on your head."
  },
  {
   "id": "fy1700.104",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「オレたちを売るかい？」",
-  "en": ""
+  "en": "Gonna sell us out?"
  },
  {
   "id": "fy1700.106",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「オレは、恩をアダで返すような男じゃねーぜ」",
-  "en": ""
+  "en": "I’m not the kind of man who pays\\nback a good turn with a bad one, pal."
  },
  {
   "id": "fy1700.108",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「助けてもらった礼をしたい、\\nこの先にオレが生まれた村があるんだ、\\n寄ってってくれ」",
-  "en": ""
+  "en": "I want to thank you for saving me. The village\\nI was born in is just up ahead. Come on by."
  },
  {
   "id": "fy1700.110",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ちょうど疲れていたところだ、助かるよ」",
-  "en": ""
+  "en": "We were just gettin’ tired. That’d be a real help."
  },
  {
   "id": "fy1700.114",
   "box": "msg",
   "speaker": "サックス",
   "jp": "状況はよく分かりませんが、\\nゲネス兵に追われている男がいます\\n助けましょう！",
-  "en": ""
+  "en": "I am not sure what is going on, but there is a man\\nbeing chased by Genes soldiers. Let’s help him!"
  },
  {
   "id": "fy1700.117",
   "box": "clear",
   "jp": "防衛（シーワード）\\nボス撃破",
-  "en": ""
+  "en": "Defend Seward\\nDefeat the boss"
  },
  {
   "id": "fy1700.118",
   "box": "lose",
   "jp": "アシュレイの死亡\\nシーワードの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nSeward is defeated"
  }
 ]

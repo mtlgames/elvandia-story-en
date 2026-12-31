@@ -4,118 +4,118 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おい、ブラン。\\n本当にここで間違いないんだろうな？」",
-  "en": ""
+  "en": "Hey, Blanc. You’re really sure this is the place?"
  },
  {
   "id": "fy1100.50",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ああ、奴らはこの森の中に消えていった…」",
-  "en": ""
+  "en": "Yeah. They disappeared into these woods…"
  },
  {
   "id": "fy1100.52",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「特にアジトらしい感じでもないが…」",
-  "en": ""
+  "en": "It does not look much like a hideout to me…"
  },
  {
   "id": "fy1100.54",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「ようこそ、我がモルセーゴのアジトへ」",
-  "en": ""
+  "en": "Welcome to the hideout of the Morcego."
  },
  {
   "id": "fy1100.56",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「お、おまえはトリンガー！！」",
-  "en": ""
+  "en": "Y-You’re Tringer!!"
  },
  {
   "id": "fy1100.58",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「よくぞアジトを見つけたと褒めてやろう。\\nだが、これまでだ」",
-  "en": ""
+  "en": "You found our hideout. I’ll give you credit\\nfor that. But this is as far as you go."
  },
  {
   "id": "fy1100.60",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「かかれッ！」",
-  "en": ""
+  "en": "Get them!"
  },
  {
   "id": "fy1100.70",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「クッ、まさか、ここまでやるとは…」",
-  "en": ""
+  "en": "Ngh… I never thought they’d get this far…"
  },
  {
   "id": "fy1100.72",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「ステラ、ここはお前が防げッ！」",
-  "en": ""
+  "en": "Stella, you hold them off here!"
  },
  {
   "id": "fy1100.74",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「いいな！」",
-  "en": ""
+  "en": "Understood!?"
  },
  {
   "id": "fy1100.76",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1100.78",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「邪魔だ、そこをどけ！」",
-  "en": ""
+  "en": "You’re in the way. Move it!"
  },
  {
   "id": "fy1100.80",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1100.82",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんとか言ったらどうだ！！」",
-  "en": ""
+  "en": "Say something, why don’t ya!!"
  },
  {
   "id": "fy1100.84",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fy1100.86",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「あくまでも手向かう気か、仕方ない！！」",
-  "en": ""
+  "en": "So you’re gonna fight us to the end,\\nhuh? Then we’ve got no choice!!"
  },
  {
   "id": "fy1100.90",
   "box": "msg",
   "speaker": "サックス",
   "jp": "相手はモルセーゴ…いたるところに\\n罠が仕掛けられているはずです\\n気をつけて進軍してください！",
-  "en": ""
+  "en": "Our opponents are the Morcego… There are sure to\\nbe traps all over the place. Please advance with care!"
  }
 ]

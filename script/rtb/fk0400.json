@@ -4,382 +4,382 @@
   "box": "msg",
   "speaker": "テス",
   "jp": "「こんな山間の修道院で、\\n何もおもてなしできませんが\\nどうかゆっくりとお休みください」",
-  "en": ""
+  "en": "We are only a convent up here in the mountains, and we\\nhave little to offer you, but please, rest as long as you like."
  },
  {
   "id": "fk0400.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます。\\nこんなに大勢で押しかけて\\nもうしわけありません」",
-  "en": ""
+  "en": "Thank you very much. I’m sorry for\\ndescending on you in such numbers."
  },
  {
   "id": "fk0400.55",
   "box": "msg",
   "speaker": "テス",
   "jp": "「いいえ、エルヴァンディアの平和を守るために\\n少しでもお力になれるのなら、\\nいかようにもお使いください」",
-  "en": ""
+  "en": "Not at all. If we can be of even a little help in protecting the\\npeace of Elvandia, please make use of us however you wish."
  },
  {
   "id": "fk0400.57",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「恩にきます」",
-  "en": ""
+  "en": "We are much obliged to you."
  },
  {
   "id": "fk0400.59",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いよいよ、明日はラーパスだな。\\nオレたちに\\nブルーマントル公を説得できるだろうか…」",
-  "en": ""
+  "en": "So tomorrow we finally reach Larpas. Do you think\\nwe’ll be able to persuade Lord Bluemantle…?"
  },
  {
   "id": "fk0400.61",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ここまできて、\\n四の五の言ってもしょうがないぜ、\\n当たって砕けろだ」",
-  "en": ""
+  "en": "We’ve come this far. No use moanin’\\nabout it now. Let’s just go for broke."
  },
  {
   "id": "fk0400.63",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ははは、それはそうだな。\\nそういえば、ラーパスといえば、\\n郊外に魔法学校があったな」",
-  "en": ""
+  "en": "Haha, you’ve got a point. Come to think of it, isn’t\\nthere a school of magic on the outskirts of Larpas?"
  },
  {
   "id": "fk0400.65",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「フロロのことだろ、実は、\\nオレも気になっていたんだ…」",
-  "en": ""
+  "en": "You mean Frollo, right? Truth is, he’s been on my mind too…"
  },
  {
   "id": "fk0400.67",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「フロロの奴、\\nワイツ先生から剣術を教わった仲間じゃ、\\n一番ヘタクソだったからなぁ…」",
-  "en": ""
+  "en": "Ol’ Frollo… Of all of us who learned the sword\\nfrom Master Weitz, he was the worst by a mile…"
  },
  {
   "id": "fk0400.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「でも、自分から魔法使いになるって\\n言い出したときには驚いたけど…」",
-  "en": ""
+  "en": "Still, it was a surprise when he announced\\nhe was going to become a mage…"
  },
  {
   "id": "fk0400.71",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それからラーパスの魔法学校へ行ったんだよ、\\nしばらく会ってないな…。\\nラーパスで会えるといいな」",
-  "en": ""
+  "en": "And then he went off to that school of magic in Larpas.\\nAin’t seen him in a while… Hope we run into him there."
  },
  {
   "id": "fk0400.73",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ…」",
-  "en": ""
+  "en": "Yeah…"
  },
  {
   "id": "fk0400.79",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「大変です！！」",
-  "en": ""
+  "en": "Sir, we have trouble!!"
  },
  {
   "id": "fk0400.81",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「何者かが修道院の周囲を\\n取り囲んでいるようです」",
-  "en": ""
+  "en": "Someone appears to have surrounded the convent."
  },
  {
   "id": "fk0400.83",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネスの手のものか？」",
-  "en": ""
+  "en": "Is it Genes’ men?"
  },
  {
   "id": "fk0400.85",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「わかりません。このままでは攻め込まれます」",
-  "en": ""
+  "en": "I do not know. If we do nothing, they will break in."
  },
  {
   "id": "fk0400.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それでは、修道院に迷惑がかかる。\\nここは外に出て戦おう！」",
-  "en": ""
+  "en": "That would put the convent in danger.\\nLet’s go outside and fight them there!"
  },
  {
   "id": "fk0400.89",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「よし、みんなに召集をかけよう！！」",
-  "en": ""
+  "en": "All right, let’s round everybody up!!"
  },
  {
   "id": "fk0400.95",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな準備はいいなッ！」",
-  "en": ""
+  "en": "Is everyone ready!?"
  },
  {
   "id": "fk0400.97",
   "box": "msg",
   "speaker": "テス",
   "jp": "「お待ちください。どうか\\n私にも何かお手伝いをさせてください」",
-  "en": ""
+  "en": "Please wait. I beg you, allow me to help in some way as well."
  },
  {
   "id": "fk0400.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「テスさん、お気持ちはありがたいですが、\\n相手がどんな奴らかもわかりません。\\nここは室内に留まっていてください」",
-  "en": ""
+  "en": "I appreciate the thought, Tess-san, but we don’t\\neven know who we’re up against. Please stay inside."
  },
  {
   "id": "fk0400.101",
   "box": "msg",
   "speaker": "テス",
   "jp": "「大丈夫です。\\n私には、少し魔法の心得があります。\\nきっとお役に立ちます」",
-  "en": ""
+  "en": "I will be all right. I know a little magic.\\nI am sure that I can be of use to you."
  },
  {
   "id": "fk0400.103",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こうまでテスさんが言うんだ、\\n連れていってあげようぜ」",
-  "en": ""
+  "en": "If Tess-san wants it this badly, come on, let’s take her along."
  },
  {
   "id": "fk0400.105",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「およばずながら、このスタンリーが\\nテスさんをお守りもうしあげます」",
-  "en": ""
+  "en": "Humble though my skills may be, I,\\nStanley, shall protect you, Tess-san."
  },
  {
   "id": "fk0400.107",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "fk0400.109",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「判りました、\\nでも決して戦いの前面には出ないでくださいね」",
-  "en": ""
+  "en": "All right. But please, whatever\\nhappens, don’t go up to the front line."
  },
  {
   "id": "fk0400.111",
   "box": "msg",
   "speaker": "テス",
   "jp": "「はい…」",
-  "en": ""
+  "en": "Yes, I understand…"
  },
  {
   "id": "fk0400.112",
   "box": "banner",
   "jp": "テスが仲間になりました",
-  "en": ""
+  "en": "Tess joined your party!"
  },
  {
   "id": "fk0400.116",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「おやおや、修道院なんで、\\n女だけかと思ったら、\\n男がゾロゾロと出てきたよ」",
-  "en": ""
+  "en": "Well, well. Here I thought a convent’d be all\\nwomen, and out come the men by the dozen."
  },
  {
   "id": "fk0400.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえたちもゲネスの手のものか？」",
-  "en": ""
+  "en": "Are you working for Genes too?"
  },
  {
   "id": "fk0400.122",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「ゲネス？？\\nいったい、何の事だい？」",
-  "en": ""
+  "en": "Genes?? What in the world are you on about, love?"
  },
  {
   "id": "fk0400.124",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「あたしの名前はジャー。\\nこの辺じゃちっとは名の知れた盗賊だよ」",
-  "en": ""
+  "en": "The name’s Jarre. I’m a bandit, and I’ve made\\na bit of a name for myself in these parts."
  },
  {
   "id": "fk0400.126",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ジャー……。\\n次々と村や教会を襲っている女首領の盗賊団が\\nいるという噂を聞いたことがあります」",
-  "en": ""
+  "en": "Jarre… I have heard rumors of a band of thieves, led by a\\nwoman, that attacks one village and church after another."
  },
  {
   "id": "fk0400.128",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「そこまで知っているなら話は早い、\\nとっとと貰うものだけ貰っていくよ！」",
-  "en": ""
+  "en": "If you know that much, this’ll be quick.\\nI’ll just take what I came for and be off!"
  },
  {
   "id": "fk0400.130",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうはさせん！」",
-  "en": ""
+  "en": "We won’t let you!"
  },
  {
   "id": "fk0400.132",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「まずはおまえたちを血祭りにしてくれるよ！」",
-  "en": ""
+  "en": "Then I’ll start by makin’ a bloody example of you lot!"
  },
  {
   "id": "fk0400.136",
   "box": "msg",
   "speaker": "ジャー",
   "jp": "「どうやらあたしも年貢の納め時のようだね…」",
-  "en": ""
+  "en": "Looks like it’s time I paid what I owe, love…"
  },
  {
   "id": "fk0400.148",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「テスさん、怪我はないか？」",
-  "en": ""
+  "en": "Tess-san, you ain’t hurt, are you?"
  },
  {
   "id": "fk0400.150",
   "box": "msg",
   "speaker": "テス",
   "jp": "「はい、スタンリー様のお陰で\\nかすり傷一つありませんでした…」",
-  "en": ""
+  "en": "No. Thanks to you, Stanley-sama, I\\ndo not have so much as a scratch…"
  },
  {
   "id": "fk0400.152",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「良かった…」",
-  "en": ""
+  "en": "Thank goodness…"
  },
  {
   "id": "fk0400.154",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ジャーは、\\nどうやらゲネスの者ではないらしいな」",
-  "en": ""
+  "en": "It looks like Jarre wasn’t with Genes after all."
  },
  {
   "id": "fk0400.156",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「さしものゲネスもここまでは手が\\n回っていないと見える」",
-  "en": ""
+  "en": "I daresay even Genes hasn’t got its hands on things this far out."
  },
  {
   "id": "fk0400.158",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「でも先を急ぐにこしたことはありません」",
-  "en": ""
+  "en": "Even so, it would be best to press on as soon as we can."
  },
  {
   "id": "fk0400.160",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだな、まずは一眠りして、\\n明日朝早く出発しよう」",
-  "en": ""
+  "en": "You’re right. Let’s get some sleep first,\\nthen set out early tomorrow morning."
  },
  {
   "id": "fk0400.162",
   "box": "msg",
   "speaker": "テス",
   "jp": "「アシュレイ様、皆様、お願いです。\\n私も、ラーパスへ行くお手伝いを\\nさせてもらえないでしょうか？」",
-  "en": ""
+  "en": "Ashley-sama, everyone, I have a request. Would\\nyou allow me to help you on your way to Larpas?"
  },
  {
   "id": "fk0400.164",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「えっ？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "fk0400.166",
   "box": "msg",
   "speaker": "テス",
   "jp": "「実は、私の生まれ故郷は、ラーパスなのです。\\nまだ、知り合いも数多くおりますし、\\nきっとお役に立てると思います」",
-  "en": ""
+  "en": "You see, Larpas is the place where I was born. I still have many\\nacquaintances there, and I am sure that I could be of help to you."
  },
  {
   "id": "fk0400.168",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それは名案、いいだろ?」",
-  "en": ""
+  "en": "Now that’s a great idea. It’s fine, right?"
  },
  {
   "id": "fk0400.170",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが…」",
-  "en": ""
+  "en": "But…"
  },
  {
   "id": "fk0400.172",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「スタンリーの下心は別として\\n仲間が傷ついたときに手を差し伸べる人間が\\n居てくれた方がこれからの道中もいいはずじゃ」",
-  "en": ""
+  "en": "Stanley’s ulterior motives aside, the road ahead will go easier\\nwith someone along to lend a hand when a friend is wounded, eh?"
  },
  {
   "id": "fk0400.174",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ワイツ先生！！」",
-  "en": ""
+  "en": "Master Weitz!!"
  },
  {
   "id": "fk0400.176",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうですね、ここはテスさんにも仲間に\\nくわわってもらいましょう」",
-  "en": ""
+  "en": "You’re right. Let’s have Tess-san join us, then."
  },
  {
   "id": "fk0400.178",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "fk0400.182",
   "box": "msg",
   "speaker": "サックス",
   "jp": "盗賊！　奴らは所持品を盗みに来ます！\\n囲まれると身ぐるみ剥がされ兼ねません\\n進軍は慎重にするべきでしょう",
-  "en": ""
+  "en": "Bandits! They will come to steal your belongings! If\\nthey surround you, they may well strip you of\\neverything. I believe we should advance with caution."
  },
  {
   "id": "fk0400.185",
   "box": "lose",
   "jp": "アシュレイの死亡\\nシャルルの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nCharles is defeated"
  }
 ]

@@ -4,243 +4,243 @@
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「この先に遺跡がある…！！」",
-  "en": ""
+  "en": "The ruins are just up ahead…!!"
  },
  {
   "id": "fh2500.42",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そこまでだ、アシュレイ」",
-  "en": ""
+  "en": "That is far enough, Ashley."
  },
  {
   "id": "fh2500.44",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフか！！」",
-  "en": ""
+  "en": "So it is you, Magdaf!!"
  },
  {
   "id": "fh2500.46",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あ、あいつが…。マグダフ…」",
-  "en": ""
+  "en": "Th-That’s him… Magdaf…"
  },
  {
   "id": "fh2500.60",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「まだ生きておったのかエルパランス、\\nその老骨にムチうってこんな所まで来るとは、\\n褒めてやろう」",
-  "en": ""
+  "en": "So you are still alive, Elparance. You whipped those old\\nbones of yours all the way out here? I commend you."
  },
  {
   "id": "fh2500.62",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「おまえの死に顔を見るまでは死なぬ！！」",
-  "en": ""
+  "en": "I will not die until I have seen your dead face!!"
  },
  {
   "id": "fh2500.64",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ほざいたことを！！\\nおまえとワシの力の差、\\nとくと見せてくれよう！」",
-  "en": ""
+  "en": "Bold talk!! Then let me show you, very thoroughly,\\nthe difference between your power and mine!"
  },
  {
   "id": "fh2500.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「おまえにこの世界を渡しはしないぞ！」",
-  "en": ""
+  "en": "I won’t let you have this world!"
  },
  {
   "id": "fh2500.68",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「生意気な…。\\nどうやら、おまえがアシュレイらしいな」",
-  "en": ""
+  "en": "Insolent… So you must be Ashley."
  },
  {
   "id": "fh2500.70",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「良い面構えをしているが、\\n所詮ワシの敵ではない！\\nおとなしくカストールの田舎へ帰るがいい！」",
-  "en": ""
+  "en": "You have a good face, but you are no match for me in the\\nend! Be a good boy and go home to the backwoods of Kastol!"
  },
  {
   "id": "fh2500.72",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そうはさせないぞ、マグダフ！！」",
-  "en": ""
+  "en": "You will not have your way, Magdaf!!"
  },
  {
   "id": "fh2500.74",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ほう、誰かと思えば、\\n愚かな息子・カイではないか。\\nそれに役立たずのタウンゼンも一緒か！」",
-  "en": ""
+  "en": "Oh? And who should it be but Kai, my foolish\\nson. And that useless Townsend is with him!"
  },
  {
   "id": "fh2500.76",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「我が父でも、\\nあなたの行いを許すわけにはいかない！！」",
-  "en": ""
+  "en": "Even if you are my father, I cannot forgive what you are doing!!"
  },
  {
   "id": "fh2500.78",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえはワシの後を継ぐ者と思っておったが、\\nその能力が無いとわかったとき、見捨てたのだ、\\nとうに親でも子でもないわ」",
-  "en": ""
+  "en": "I once thought you would succeed me. When I learned\\nthat you did not have the ability, I cast you aside. We\\nhave long since ceased to be father and son."
  },
  {
   "id": "fh2500.80",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「な、なんと！！」",
-  "en": ""
+  "en": "Wh-What a thing to say!!"
  },
  {
   "id": "fh2500.82",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「全員ここで滅びよ！\\nキャストル、行けッ！」",
-  "en": ""
+  "en": "You will all perish here! Castell, go!"
  },
  {
   "id": "fh2500.84",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「ハッ、雑魚どもは\\nマグダフ親衛隊キャストルにお任せください」",
-  "en": ""
+  "en": "Yes, my lord! Leave these small fry to Castell of Magdaf’s Guard!"
  },
  {
   "id": "fh2500.86",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「頼んだぞ、\\nワシはここから高みの見物としよう」",
-  "en": ""
+  "en": "I am counting on you. I shall enjoy the view from up here."
  },
  {
   "id": "fh2500.88",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「かしこまりました！かかれッ！！」",
-  "en": ""
+  "en": "As you command! Get them!!"
  },
  {
   "id": "fh2500.90",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「マ、マグダフ様、申し訳ありませぬ！」",
-  "en": ""
+  "en": "M-Magdaf-sama, forgive me!"
  },
  {
   "id": "fh2500.92",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「キャストルがやられるとは…。\\nどうやら、少しは骨のある者たちのようだな…」",
-  "en": ""
+  "en": "So Castell has fallen… It seems these\\npeople have some backbone after all…"
  },
  {
   "id": "fh2500.94",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ワシの力を見せてくれよう！」",
-  "en": ""
+  "en": "Allow me to show you my power!"
  },
  {
   "id": "fh2500.96",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「す、凄い力だ！\\nこのままではやられる！」",
-  "en": ""
+  "en": "Wh-What incredible power! We’re done for at this rate!"
  },
  {
   "id": "fh2500.98",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ここはワシに任せるのだ！」",
-  "en": ""
+  "en": "Leave this to me!"
  },
  {
   "id": "fh2500.100",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様！！」",
-  "en": ""
+  "en": "Elparance-sama!!"
  },
  {
   "id": "fh2500.102",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「こい、マグダフ、ワシが相手だ！」",
-  "en": ""
+  "en": "Come, Magdaf! I am your opponent!"
  },
  {
   "id": "fh2500.104",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「老いた体で、ワシに勝てるか！」",
-  "en": ""
+  "en": "Do you think you can defeat me with that worn-out old body!?"
  },
  {
   "id": "fh2500.115",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もはや、体の限界か…。せめて一撃！！」",
-  "en": ""
+  "en": "So my body is already at its limit… Then one blow, at least!!"
  },
  {
   "id": "fh2500.117",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ウワーッ！！」",
-  "en": ""
+  "en": "Waaagh!!"
  },
  {
   "id": "fh2500.119",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「どうだ、マグダフ、参った…か…」",
-  "en": ""
+  "en": "What do you say, Magdaf? Do you… yield…"
  },
  {
   "id": "fh2500.121",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様ッ！」",
-  "en": ""
+  "en": "Elparance-sama!"
  },
  {
   "id": "fh2500.123",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ど、どうやらこの勝負、ワシの勝ちのようだな…」",
-  "en": ""
+  "en": "I-It seems that this match is mine…"
  },
  {
   "id": "fh2500.125",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「…クッ…こちらのダメージも大きいようだ…。\\nこのままではワシももたん」",
-  "en": ""
+  "en": "…Ngh… But I too have taken heavy damage…\\nIf this goes on, I will not last either."
  },
  {
   "id": "fh2500.129",
   "box": "msg",
   "speaker": "サックス",
   "jp": "マグダフは高みの見物か\\nこうなったらしかたありません、\\n部下を叩いて親玉を引きずり出しましょう",
-  "en": ""
+  "en": "So Magdaf means to watch from on high. Then we have no\\nchoice. Let us strike down his men and drag their master out."
  },
  {
   "id": "fh2500.132",
   "box": "lose",
   "jp": "アシュレイの死亡\\nエルパランスの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nElparance is defeated"
  }
 ]

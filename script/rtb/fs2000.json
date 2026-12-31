@@ -4,111 +4,111 @@
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「用意はいいか？」",
-  "en": ""
+  "en": "Is everything ready?"
  },
  {
   "id": "fs2000.55",
   "box": "msg",
   "speaker": "部下",
   "jp": "「はい、全員配置に着きました」",
-  "en": ""
+  "en": "Yes, sir. Everyone is in position."
  },
  {
   "id": "fs2000.57",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「アシュレイたちは、かなりのてだれ揃いだ。\\n心してかかれ！」",
-  "en": ""
+  "en": "Ashley’s lot are all seasoned fighters. Do not let your guard down!"
  },
  {
   "id": "fs2000.59",
   "box": "msg",
   "speaker": "部下",
   "jp": "「はい！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "fs2000.61",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「フフフ、\\nこれでアシュレイたちを一網打尽にできれば、\\nゲネス御用達商人は間違いなしだ」",
-  "en": ""
+  "en": "Heh heh heh. If I can catch Ashley and all his friends in\\none haul, I am sure to be made official merchant to Genes."
  },
  {
   "id": "fs2000.63",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「そうはさせない…」",
-  "en": ""
+  "en": "I won’t let you…"
  },
  {
   "id": "fs2000.65",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「誰だ？」",
-  "en": ""
+  "en": "Who’s there?"
  },
  {
   "id": "fs2000.67",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボクらは、そんなに間抜けじゃない！」",
-  "en": ""
+  "en": "We’re not that stupid!"
  },
  {
   "id": "fs2000.69",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「お、おまえは、奴らの仲間の女か！\\nク、クソッ、ばれていたのか！！」",
-  "en": ""
+  "en": "Y-You’re that girl who’s with them!\\nD-Damn it, they were on to me!!"
  },
  {
   "id": "fs2000.71",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「こうなりゃ、やるしかない！！\\nかかれ！」",
-  "en": ""
+  "en": "Then there’s nothing else for it!! Get them!"
  },
  {
   "id": "fs2000.77",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「か、壁から敵が！！」",
-  "en": ""
+  "en": "Th-They’re comin’ outta the walls!!"
  },
  {
   "id": "fs2000.79",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「みたか！　商人だと思って私をなめるなよ！」",
-  "en": ""
+  "en": "See that!? That’ll teach you to look down\\non me just because I’m a merchant!"
  },
  {
   "id": "fs2000.81",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「仕掛けはこんなもんじゃないぞ！」",
-  "en": ""
+  "en": "And I’ve got plenty more tricks where that came from!"
  },
  {
   "id": "fs2000.87",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「ここまできて、こうなりゃ、\\n巻き添えにするまでだ！」",
-  "en": ""
+  "en": "If it’s come to this, then I’m taking you all down with me!"
  },
  {
   "id": "fs2000.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「屋敷が壊れるぞ！　みんな外へ逃げろッ！」",
-  "en": ""
+  "en": "The mansion’s coming down! Everyone, get outside!!"
  },
  {
   "id": "fs2000.93",
   "box": "msg",
   "speaker": "サックス",
   "jp": "この屋敷…どうやら仕掛けが\\n多数あるようです　お気をつけ下さい！\\n逃げるダンカンを追いましょう！",
-  "en": ""
+  "en": "This mansion… It seems to be full of traps. Please be\\ncareful! Let us go after Duncan before he escapes!"
  }
 ]

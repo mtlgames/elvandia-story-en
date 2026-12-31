@@ -4,33 +4,33 @@
   "box": "msg",
   "speaker": "？？？",
   "jp": "「・・・・・・」",
-  "en": ""
+  "en": "……"
  },
  {
   "id": "ft0300.82",
   "box": "msg",
   "speaker": "？？？",
   "jp": "「・・・・・・」",
-  "en": ""
+  "en": "……"
  },
  {
   "id": "ft0300.88",
   "box": "msg",
   "speaker": "サックス",
   "jp": "接近戦、魔法、弓の順で固まって進めば\\n敵に攻撃を集中する事が出来ます\\n油断すると左右から攻撃を受けるのでご注意を",
-  "en": ""
+  "en": "If we advance close together, with melee first, then magic,\\nthen bows, we can focus our attacks on the enemy. Please\\nstay alert, or we will be attacked from left and right."
  },
  {
   "id": "ft0300.90",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "一列縦隊になるので、前衛は防御の硬い者を、\\n後衛は投射や魔法が得意な者を配置するのじゃ\\n左右を突かれぬ様、注意するが良かろう",
-  "en": ""
+  "en": "You will be in single file, so put those with hard defenses in\\nfront, and those good at missiles or magic in the rear. You\\nwould do well to take care not to be struck from left or right."
  },
  {
   "id": "ft0300.93",
   "box": "clear",
   "jp": "制圧",
-  "en": ""
+  "en": "Seize"
  }
 ]

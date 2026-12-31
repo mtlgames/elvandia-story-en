@@ -3,384 +3,384 @@
   "id": "WK0004.24",
   "box": "title",
   "jp": "カストール帰還",
-  "en": ""
+  "en": "Return to Kastol"
  },
  {
   "id": "WK0004.47",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイよ、よくぞ戻ってきた。\\nシャルル様もご無事でなによりです」",
-  "en": ""
+  "en": "Ashley, my boy, you’ve done well to come back.\\nAnd Charles-sama, I am most glad to see you safe."
  },
  {
   "id": "WK0004.49",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「モルデン、\\n私は、父上を救えなかった…」",
-  "en": ""
+  "en": "Morden, I could not save my father…"
  },
  {
   "id": "WK0004.51",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「国王陛下のことは残念ですが…。\\n今は過去を悔いているときではありません」",
-  "en": ""
+  "en": "His Majesty’s death is a grievous loss… But\\nthis is no time to dwell on what is past."
  },
  {
   "id": "WK0004.53",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「エルヴァンディアをどう救うかを\\n考えるのが先決です！」",
-  "en": ""
+  "en": "First we must think how we are to save Elvandia!"
  },
  {
   "id": "WK0004.55",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「…。その通りだ、世話をかける」",
-  "en": ""
+  "en": "… You are quite right. I am sorry to trouble you."
  },
  {
   "id": "WK0004.57",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「必ずやエルヴァンディアを取り戻しましょう。長旅で\\nお疲れでしょう。まずはゆっくりとお休みください。\\nサックス、シャルル様をお連れしろ」",
-  "en": ""
+  "en": "We will win Elvandia back, I promise you. You must be\\nweary from your long journey. Please rest first, and\\ntake your time. Sachs, show Charles-sama to his room."
  },
  {
   "id": "WK0004.59",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「はい…」",
-  "en": ""
+  "en": "Yes, my lord…"
  },
  {
   "id": "WK0004.61",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイ、ワイツ、スタンリー、\\nランバント、ご苦労だった」",
-  "en": ""
+  "en": "Ashley, Weitz, Stanley, Lambant. Well done, all of you."
  },
  {
   "id": "WK0004.63",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、勝手な行動をしてしまい、\\n申し訳ありませんでした」",
-  "en": ""
+  "en": "Father, I am sorry for acting on my own like that."
  },
  {
   "id": "WK0004.65",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「一度言い出したら、どんなことを言っても\\n聞かないお前のことだ。\\nこうなることはわかっていたさ」",
-  "en": ""
+  "en": "Once you’ve set your mind on a thing, you won’t listen to a\\nword anyone says. I knew full well it would come to this."
  },
  {
   "id": "WK0004.67",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「それゆえ、モルデン公は、\\n私やスタンリーを遣わしたのだ」",
-  "en": ""
+  "en": "And that is why Lord Morden sent\\nStanley and me after you, my boy."
  },
  {
   "id": "WK0004.69",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ま、それだけアシュレイ一人じゃ\\n心配だったってことだな」",
-  "en": ""
+  "en": "Well, guess that’s how worried he\\nwas ’bout you goin’ it alone, Ashley."
  },
  {
   "id": "WK0004.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なにをっ！！\\nおまえだって、まだ半人前のくせに！！」",
-  "en": ""
+  "en": "What was that!? You’re still only half a swordsman yourself!!"
  },
  {
   "id": "WK0004.73",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえよりは、\\n一つ年上だし、腕も立つぜ」",
-  "en": ""
+  "en": "I’m a year older than you, and I’m better with a blade too."
  },
  {
   "id": "WK0004.75",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「コラッ、２人とも、\\n言い争いをしている時ではないぞ！！」",
-  "en": ""
+  "en": "Now, now, that’s enough, both of you! This is no time to squabble!!"
  },
  {
   "id": "WK0004.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あっ、はい」",
-  "en": ""
+  "en": "Ah… Yes, Master Weitz."
  },
  {
   "id": "WK0004.79",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「申し訳ありません」",
-  "en": ""
+  "en": "Sorry, sir."
  },
  {
   "id": "WK0004.81",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アッハッハッ\\nアシュレイもスタンリーも\\n師匠の前では形無しだな…」",
-  "en": ""
+  "en": "Hah hah hah! Ashley, Stanley, neither of you\\nstands a chance in front of your master…"
  },
  {
   "id": "WK0004.83",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「モルデン閣下\\nこれからどのようにしていけば…」",
-  "en": ""
+  "en": "My lord Morden, how ought we to proceed from here…?"
  },
  {
   "id": "WK0004.85",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ゲネスがどういう真意で、エルヴァンディアに\\n攻め込んだのかを知ることが大切だが…。\\nそれはなかなか難しい…」",
-  "en": ""
+  "en": "We need to know what Genes is truly after in attacking\\nElvandia… But that won’t be easy to find out…"
  },
  {
   "id": "WK0004.87",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「今は、カストールや残った都市国家の領主と\\n協力して、エルヴァンディアの体制を\\n維持することが先決だろう」",
-  "en": ""
+  "en": "For now, what matters most is to work with the lords of Kastol\\nand the remaining city-states, and keep Elvandia standing."
  },
  {
   "id": "WK0004.89",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「まずは、隣国ラーパスに使者を出して、\\n協力体制を整えるのが得策だと考えますが…」",
-  "en": ""
+  "en": "I’d say our best move is to send an envoy to our\\nneighbor, Larpas, and arrange to join forces…"
  },
  {
   "id": "WK0004.91",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ブルーマントルのところか…。\\nあいつはワシと共にエルヴァンディアを\\n背負ってきた男だ…」",
-  "en": ""
+  "en": "To Bluemantle, you mean… He and I have carried\\nElvandia on our backs together, that man…"
  },
  {
   "id": "WK0004.93",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「こんな時こそ、最も頼りになるかもしれぬ…」",
-  "en": ""
+  "en": "At a time like this, there may be no one we can count on more…"
  },
  {
   "id": "WK0004.95",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「では、早速に使者を送りましょう」",
-  "en": ""
+  "en": "Then let us send an envoy right away."
  },
  {
   "id": "WK0004.97",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「本来なら、ワシが直々に出向いて、\\n話をすればいいのだが…。この非常事態だ、\\n今はカストールを離れるわけにはいかぬ…」",
-  "en": ""
+  "en": "By rights I should go and speak to him in person… But\\nwith this emergency upon us, I can’t leave Kastol now…"
  },
  {
   "id": "WK0004.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、ここは私に行かせてください！！」",
-  "en": ""
+  "en": "Father, please let me go!!"
  },
  {
   "id": "WK0004.101",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「アシュレイ？！」",
-  "en": ""
+  "en": "Ashley!?"
  },
  {
   "id": "WK0004.103",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルヴァンディア存亡のこの時、\\nじっとしてはいられません…」",
-  "en": ""
+  "en": "The very survival of Elvandia is at stake.\\nI cannot sit still at a time like this…"
  },
  {
   "id": "WK0004.105",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「だが、おまえのような子供で、\\nブルーマントルが説得できるのか？」",
-  "en": ""
+  "en": "But can a child like you talk Bluemantle round?"
  },
  {
   "id": "WK0004.107",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブルーマントル公は何度もお会いしてますし、\\nラーパスまでの道のりも判っています」",
-  "en": ""
+  "en": "I have met Lord Bluemantle many\\ntimes, and I know the way to Larpas."
  },
  {
   "id": "WK0004.109",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「これは、遊びではない、交渉事なのだ！\\nおまえはカストールを代表していくのだぞ！」",
-  "en": ""
+  "en": "This is no game, it’s a negotiation! You would\\nbe going as the representative of Kastol!"
  },
  {
   "id": "WK0004.111",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それゆえ、\\n父上の息子である私でなければダメなのです。\\n私にこの役目をお任せください」",
-  "en": ""
+  "en": "That is exactly why it has to be me, your\\nson. Please, entrust this task to me."
  },
  {
   "id": "WK0004.113",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「むむむ…」",
-  "en": ""
+  "en": "Hrrrm…"
  },
  {
   "id": "WK0004.115",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ハッハッハッ、\\n閣下、ここは閣下の負けですな…」",
-  "en": ""
+  "en": "Hah hah hah! I daresay you’ve lost this one, my lord…"
  },
  {
   "id": "WK0004.117",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ワイツ…」",
-  "en": ""
+  "en": "Weitz…"
  },
  {
   "id": "WK0004.119",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「アシュレイの眼には、\\n決意の表れたる力がみなぎっております。\\nもはや、何人もその意志を変えられますまい」",
-  "en": ""
+  "en": "Ashley’s eyes are brimming with the strength of a mind\\nmade up. There’s not a soul alive who could change it now."
  },
  {
   "id": "WK0004.121",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「それにアシュレイの言う通り、\\nモルデン閣下の代理となれば、\\nご子息が最適でしょう」",
-  "en": ""
+  "en": "Besides, it’s just as Ashley says. If someone is to stand\\nin for you, Lord Morden, who better than your son?"
  },
  {
   "id": "WK0004.123",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「し、しかし…」",
-  "en": ""
+  "en": "B-But…"
  },
  {
   "id": "WK0004.125",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「私も同行すれば問題あるまい」",
-  "en": ""
+  "en": "There should be no difficulty if I go with him."
  },
  {
   "id": "WK0004.127",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様ッ！！」",
-  "en": ""
+  "en": "Charles-sama!!"
  },
  {
   "id": "WK0004.129",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「私もエルヴァンディア国王の息子、\\n国王亡き後、この国を守らねばならぬ立場だ」",
-  "en": ""
+  "en": "I, too, am the son of the king of Elvandia. Now that\\nthe king is gone, it falls to me to protect this country."
  },
  {
   "id": "WK0004.131",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「その役目を家臣に任せて、\\nただ、安穏と待っている訳にはいかぬ」",
-  "en": ""
+  "en": "I cannot leave that duty to my vassals\\nand simply wait here in comfort."
  },
  {
   "id": "WK0004.133",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「私もアシュレイとともにラーパスに向かい、\\nブルーマントルに援助を頼もう」",
-  "en": ""
+  "en": "I will go to Larpas with Ashley, and ask Bluemantle for his aid."
  },
  {
   "id": "WK0004.135",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「で、ですが…」",
-  "en": ""
+  "en": "B-But, Your Highness…"
  },
  {
   "id": "WK0004.137",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「やれやれ、これはモルデン公の完敗ですな。\\nここは一つ若い力に賭けてみましょう」",
-  "en": ""
+  "en": "Well, well. A total defeat for Lord Morden. What do\\nyou say we take a gamble on the strength of youth, eh?"
  },
  {
   "id": "WK0004.139",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ワ、ワイツ！！」",
-  "en": ""
+  "en": "W-Weitz!!"
  },
  {
   "id": "WK0004.141",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「シャルル様、アシュレイ、この役目、\\nエルヴァンディアの存亡がかかっております。\\nしかと頼みましたぞ！」",
-  "en": ""
+  "en": "Charles-sama, Ashley, the survival of Elvandia\\nrests on this task. I’m counting on you both!"
  },
  {
   "id": "WK0004.143",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、ありがとうございます」",
-  "en": ""
+  "en": "Thank you, Father."
  },
  {
   "id": "WK0004.145",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ブルーマントルを必ず説得してみせよう」",
-  "en": ""
+  "en": "I shall persuade Bluemantle, whatever it takes."
  },
  {
   "id": "WK0004.147",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「しゃーねぇな、\\nシャルル様とアシュレイが行くのなら、\\nオレがいなくちゃな」",
-  "en": ""
+  "en": "Can’t be helped, then. If Charles-sama and\\nAshley are goin’, they’ll need me along."
  },
  {
   "id": "WK0004.149",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「我々もシャルル様に従います」",
-  "en": ""
+  "en": "We, too, shall follow Charles-sama."
  },
  {
   "id": "WK0004.151",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「お目付け役も必要だろう。\\n若いものだけでは心もとないからな…」",
-  "en": ""
+  "en": "They’ll want someone to keep an eye on them, too.\\nI’d be uneasy leaving it all to the youngsters…"
  },
  {
   "id": "WK0004.153",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「方々、頼みましたぞ！！」",
-  "en": ""
+  "en": "I’m counting on you, one and all!!"
  }
 ]

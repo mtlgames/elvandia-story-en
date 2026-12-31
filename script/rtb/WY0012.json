@@ -3,397 +3,397 @@
   "id": "WY0012.30",
   "box": "title",
   "jp": "イーティア解放",
-  "en": ""
+  "en": "Liberation of Etia"
  },
  {
   "id": "WY0012.37",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ルーメンが敵に奪い返されたらしいですな」",
-  "en": ""
+  "en": "I hear the enemy has taken Lumen back, my lord."
  },
  {
   "id": "WY0012.39",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「そのようだな…」",
-  "en": ""
+  "en": "So it would seem…"
  },
  {
   "id": "WY0012.41",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「大方、コランタンが小役人癖を出して、\\n警備を怠っていたせいでしょう」",
-  "en": ""
+  "en": "No doubt Corentin behaved like the petty\\nofficial he is, and neglected the guard."
  },
  {
   "id": "WY0012.43",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「だが、グラセウムのありかを示す古文書は無事、\\nマグダフ様の手に渡ったようだ…」",
-  "en": ""
+  "en": "Even so, the ancient text that shows where Glaesum lies\\nappears to have reached Magdaf-sama’s hands safely…"
  },
  {
   "id": "WY0012.45",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「これで、グラセウムの増産も可能になり、\\n一挙に軍事力も上がってこよう」",
-  "en": ""
+  "en": "With that, we shall be able to produce more Glaesum,\\nand our military might will rise in one great leap."
  },
  {
   "id": "WY0012.47",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ほう、それは朗報ですな」",
-  "en": ""
+  "en": "Oh? That is splendid news, my lord."
  },
  {
   "id": "WY0012.49",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「…マグダフ様が事態を重く見て、\\nあの四天王を召集したのだ」",
-  "en": ""
+  "en": "…Magdaf-sama takes a grave view of the situation, and he\\nhas summoned none other than the Four Heavenly Kings."
  },
  {
   "id": "WY0012.51",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「いくらワシが側近とはいえ、\\nそろそろ手柄を立てねば、\\n地位も危うくなるというものだ…」",
-  "en": ""
+  "en": "I may be his closest aide, but if I don’t distinguish myself\\nbefore long, even my own position will be in danger…"
  },
  {
   "id": "WY0012.53",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ここは私にお任せください。\\n万が一、カストールの奴らがきたら、\\n一網打尽にしてみせます」",
-  "en": ""
+  "en": "Please leave this place to me. If by any chance the Kastol rabble\\nshould come here, I shall round up every last one of them."
  },
  {
   "id": "WY0012.55",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「期待しておるぞ！」",
-  "en": ""
+  "en": "I expect great things of you!"
  },
  {
   "id": "WY0012.57",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ハッ、私は所用がありますゆえ、\\nこれにて失礼いたします」",
-  "en": ""
+  "en": "Yes, my lord! I have some business to\\nattend to, so if you will excuse me."
  },
  {
   "id": "WY0012.59",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「やれやれ、彼ら軍人は、\\n仲間意識というものが全く欠如しておる。\\n誰もが一番になりたいとしか思っておらんわ」",
-  "en": ""
+  "en": "Good grief. These soldiers haven’t the slightest notion of\\ncomradeship. Not one of them thinks of anything but being on top."
  },
  {
   "id": "WY0012.61",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「そういうワシもその一人だがな…」",
-  "en": ""
+  "en": "Not that I’m any different, of course…"
  },
  {
   "id": "WY0012.71",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ふふん。お前がレジスタンスのリーダーか」",
-  "en": ""
+  "en": "Heh heh. So you’re the leader of the Resistance?"
  },
  {
   "id": "WY0012.73",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0012.75",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「うまく地下にもぐっていたようだが、\\nこの俺が来たからにはそうはいかぬ。\\nさあ、仲間の居場所を吐いてもらおうか！」",
-  "en": ""
+  "en": "You did well to stay underground, but that ends now that I’m\\nhere. Come, why don’t you tell me where your friends are?"
  },
  {
   "id": "WY0012.77",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0012.79",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「強情な奴だな。\\nまあいい、誰かこいつを牢屋に放り込め！」",
-  "en": ""
+  "en": "Stubborn, aren’t you? Very well. Somebody throw him in a cell!"
  },
  {
   "id": "WY0012.81",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ゲーリング様の手前、あまり時間は\\nかけられぬというのに…。ここで手柄をあげれば、\\nあるいは四天王の一角に食い込めるやもしれん」",
-  "en": ""
+  "en": "With Gehring-sama watching, I can’t take too\\nlong over this… If I score a success here, I might\\neven work my way into the Four Heavenly Kings."
  },
  {
   "id": "WY0012.83",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「アルガント様！\\n捜していた人物らしき女を\\n市街で捕まえました！」",
-  "en": ""
+  "en": "Argant-sama! We’ve caught a woman in\\ntown who looks to be the one you were after!"
  },
  {
   "id": "WY0012.85",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「そうか！\\n後でゆっくりと取り調べるとするか…\\nひとまず牢に入れておけッ！」",
-  "en": ""
+  "en": "Is that so! I’ll take my time questioning\\nher later… Put her in a cell for now!"
  },
  {
   "id": "WY0012.95",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんとか潜り込めたな、\\nさあ、どうやって手がかりを捜すか…」",
-  "en": ""
+  "en": "We’ve managed to slip in. Now,\\nhow do we go about finding a clue…"
  },
  {
   "id": "WY0012.97",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「オレの武術仲間のルシッドという奴が\\nイーティアに居るはずなのだが…」",
-  "en": ""
+  "en": "There’s a guy called Lucid I used to train\\nwith. He’s supposed to be here in Etia…"
  },
  {
   "id": "WY0012.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どうしても所在がわからないんだ…」",
-  "en": ""
+  "en": "But I just can’t find out where he is…"
  },
  {
   "id": "WY0012.101",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「イーティアの忠臣だった奴なら、\\n反乱を起して殺されたかもしれねーな…」",
-  "en": ""
+  "en": "If he was loyal to Etia, he might’ve\\nstarted a revolt and got himself killed…"
  },
  {
   "id": "WY0012.103",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「奴ほどの腕前でそんなことはない！」",
-  "en": ""
+  "en": "No way! Not a fighter as good as him!"
  },
  {
   "id": "WY0012.113",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ドリーさん、ドリーさんじゃありませんか？」",
-  "en": ""
+  "en": "Dolly-san? Aren’t you Dolly-san?"
  },
  {
   "id": "WY0012.115",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「あ、あなたはティトー？」",
-  "en": ""
+  "en": "Oh! Are you… Tito?"
  },
  {
   "id": "WY0012.117",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「やっぱりドリーさんだ！！」",
-  "en": ""
+  "en": "I knew it, it is Dolly-san!!"
  },
  {
   "id": "WY0012.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「誰だい？」",
-  "en": ""
+  "en": "Who’s this?"
  },
  {
   "id": "WY0012.121",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「ゲネスに住んでいた時に取引をしていた\\n商人の息子さんです。\\nお父さんは元気？」",
-  "en": ""
+  "en": "He is the son of a merchant we did business\\nwith when I lived in Genes. Is your father well?"
  },
  {
   "id": "WY0012.123",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「さあ？父は相変わらず行商生活で…。\\nぼくは、魔法使いになるため、\\nここへ修業しにきたんですが…」",
-  "en": ""
+  "en": "I’m not sure. He’s still on the road peddling, same as always…\\nI came here to train, because I want to become a mage, but…"
  },
  {
   "id": "WY0012.125",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「下宿先のルシッドさんが\\nゲネス軍に捕まってしまって、\\nどうしようかと思ってたとこなんです」",
-  "en": ""
+  "en": "The Genes army arrested Lucid-san, the man I’m\\nlodging with, and I was just wondering what to do."
  },
  {
   "id": "WY0012.127",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ルシッドがゲネスに捕まったって！？」",
-  "en": ""
+  "en": "Genes has got Lucid!?"
  },
  {
   "id": "WY0012.129",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「そうなんです。ゲネスを批判する人たちは、\\nみんな捕まってしまいました」",
-  "en": ""
+  "en": "That’s right. Everyone who spoke out\\nagainst Genes has been arrested."
  },
  {
   "id": "WY0012.131",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「そして、城内の牢屋に入れられたんです…」",
-  "en": ""
+  "en": "And then they were put in the dungeon inside the castle…"
  },
  {
   "id": "WY0012.133",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…スタンリーの友達なら、\\n助け出すしかないな」",
-  "en": ""
+  "en": "…If he’s a friend of Stanley’s, then we’ve got to rescue him."
  },
  {
   "id": "WY0012.135",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ああ、なんとかしたい」",
-  "en": ""
+  "en": "Yeah. I’ve gotta do something for him."
  },
  {
   "id": "WY0012.137",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「城に入る秘密の通路は知っています。\\nそこを通れば、\\n牢屋のある場所までいくのは簡単です」",
-  "en": ""
+  "en": "I know a secret passage into the castle. If we go\\nthrough there, it’s easy to get to where the cells are."
  },
  {
   "id": "WY0012.139",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、行くぞ！」",
-  "en": ""
+  "en": "All right, let’s go!"
  },
  {
   "id": "WY0012.141",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「お願いです、ぼくも連れてってください！」",
-  "en": ""
+  "en": "Please, take me with you too!"
  },
  {
   "id": "WY0012.143",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「えっ？」",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "WY0012.145",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「まだ未熟とはいえ、\\nボクも魔法使いのはしくれです」",
-  "en": ""
+  "en": "I may still have a lot to learn, but I’m\\na mage too, even if only a small one!"
  },
  {
   "id": "WY0012.147",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「お世話になったルシッドさんの\\nお役に立ちたいんです」",
-  "en": ""
+  "en": "Lucid-san has been so good to me,\\nand I want to be of some help to him."
  },
  {
   "id": "WY0012.149",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「どうかお願いします！」",
-  "en": ""
+  "en": "Please, I’m begging you!"
  },
  {
   "id": "WY0012.151",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「気持ちはよく判ったよ。\\nよし、一緒に来たまえ」",
-  "en": ""
+  "en": "I understand how you feel. All right, come along with us."
  },
  {
   "id": "WY0012.153",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much!"
  },
  {
   "id": "WY0012.154",
   "box": "banner",
   "jp": "ティトーが仲間になりました",
-  "en": ""
+  "en": "Tito joined your party!"
  },
  {
   "id": "WY0012.162",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「どうだ、少しは話す気になったか？」",
-  "en": ""
+  "en": "Well? Do you feel a little more like talking now?"
  },
  {
   "id": "WY0012.164",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「何も話すことなどありません」",
-  "en": ""
+  "en": "I have nothing to say to you."
  },
  {
   "id": "WY0012.166",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「嘘をつけ、おまえがある人物とともに、\\nゲネスを密かに脱出したことは\\nすでに調べている」",
-  "en": ""
+  "en": "Liar. We’ve already looked into it. You slipped out\\nof Genes in secret, together with a certain person."
  },
  {
   "id": "WY0012.168",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「その人物は誰なのだ？」",
-  "en": ""
+  "en": "And who is that person, hm?"
  },
  {
   "id": "WY0012.170",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0012.172",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「おとなしく吐けば命だけは助けてやる…。\\nだが…」",
-  "en": ""
+  "en": "Be good and confess, and I’ll spare your life at least… But…"
  },
  {
   "id": "WY0012.174",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「そうでないときは、分ってるだろうな？」",
-  "en": ""
+  "en": "If you don’t, you know what happens then, don’t you?"
  },
  {
   "id": "WY0012.176",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  }
 ]

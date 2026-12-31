@@ -3,244 +3,244 @@
   "id": "WY0020.30",
   "box": "title",
   "jp": "罠",
-  "en": ""
+  "en": "Trap"
  },
  {
   "id": "WY0020.57",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「本当ですよ、信じてください」",
-  "en": ""
+  "en": "It’s the truth, I tell you. Please believe me."
  },
  {
   "id": "WY0020.59",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうしたんです？ダンカンさん」",
-  "en": ""
+  "en": "What’s the matter, Duncan-san?"
  },
  {
   "id": "WY0020.61",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「いやね、\\n私が言っていることが\\n信じてもらえないんですよ」",
-  "en": ""
+  "en": "Well, you see, they simply won’t believe what I’m telling them."
  },
  {
   "id": "WY0020.63",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「コイツは守銭奴、金が一番の商人だからな。\\n口からでまかせを言っているとしか思えんのだ」",
-  "en": ""
+  "en": "This guy’s a penny-pincher, a merchant who puts money\\nfirst. All I can figure is he’s making it up as he goes along."
  },
  {
   "id": "WY0020.65",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうそう、この間も、敵の手前で\\n急降下するような矢を\\n売りつけやがったんだ」",
-  "en": ""
+  "en": "That’s right. Just the other day he palmed off some\\narrows on me that nose-dived right in front of the enemy."
  },
  {
   "id": "WY0020.67",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「あれはたまたま不良品だっただけで…」",
-  "en": ""
+  "en": "Those just happened to be defective, that’s all…"
  },
  {
   "id": "WY0020.69",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「何なの？\\nダンカンさんの言っていることって」",
-  "en": ""
+  "en": "What is it? What’s Duncan-san been saying?"
  },
  {
   "id": "WY0020.71",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「この近くのモスカって場所に、\\nグラセウムを多く産出している鉱山があるらしいんだ」",
-  "en": ""
+  "en": "He says there’s this mine that turns out loads\\nof Glaesum, at a place near here called Mosca."
  },
  {
   "id": "WY0020.73",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ゲネス軍はそこでグラセウムを\\n量産しているっていうんだけど…」",
-  "en": ""
+  "en": "And he says the Genes army’s turning\\nout tons of Glaesum there, but, um…"
  },
  {
   "id": "WY0020.75",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「えっ、それホントなの？」",
-  "en": ""
+  "en": "What, is that true?"
  },
  {
   "id": "WY0020.77",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「だから何度も言ってるでしょ、\\n正真正銘の鉱山なんですから」",
-  "en": ""
+  "en": "How many times must I say it? It is a genuine, bona fide mine."
  },
  {
   "id": "WY0020.79",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「ハイタイドで捕まる前に見たんですから、\\n間違いありません」",
-  "en": ""
+  "en": "I saw it for myself before I was captured\\nin Hightide. There’s no mistake."
  },
  {
   "id": "WY0020.81",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「もし、それが本当だとしたら、\\n叩いておく必要があるな」",
-  "en": ""
+  "en": "If that is true, we need to strike it."
  },
  {
   "id": "WY0020.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、回り道をしても行くべきだ」",
-  "en": ""
+  "en": "Yes. We should go, even if it’s out of our way."
  },
  {
   "id": "WY0020.85",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「本気か？ アシュレイ」",
-  "en": ""
+  "en": "You serious, Ashley?"
  },
  {
   "id": "WY0020.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、ここはダンカンさんを信じようと思う…」",
-  "en": ""
+  "en": "Yes. I think we should trust Duncan-san on this…"
  },
  {
   "id": "WY0020.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今の私たちには、マグダフを倒すために、\\n闇のグラセウムが必要なんだ！」",
-  "en": ""
+  "en": "To defeat Magdaf, we need Dark Glaesum right now!"
  },
  {
   "id": "WY0020.91",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ア、アシュレイ…」",
-  "en": ""
+  "en": "A-Ashley…"
  },
  {
   "id": "WY0020.93",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「決まったな…行ってみるか…」",
-  "en": ""
+  "en": "That settles it… Let’s go have a look…"
  },
  {
   "id": "WY0020.100",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「奴らの動きはどうだ？」",
-  "en": ""
+  "en": "What are they up to?"
  },
  {
   "id": "WY0020.102",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「はい、作戦通り、\\nこの鉱山に向かって進軍中です」",
-  "en": ""
+  "en": "They are marching on this mine, sir, just as we planned."
  },
  {
   "id": "WY0020.104",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ククク、ここが罠だとも知らずに\\nノコノコとやってくるとは…\\n愚か者めが…」",
-  "en": ""
+  "en": "Heh heh heh. Strolling right along, without\\nthe least idea that this is a trap… What fools…"
  },
  {
   "id": "WY0020.106",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「鉱山の偽装は完璧だろうな？」",
-  "en": ""
+  "en": "The mine is disguised to perfection, I trust?"
  },
  {
   "id": "WY0020.108",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ハッ、ぬかりありません」",
-  "en": ""
+  "en": "Yes, sir. Nothing has been overlooked."
  },
  {
   "id": "WY0020.110",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「奴らの吠えづらが目に浮かぶようだ…」",
-  "en": ""
+  "en": "I can just picture the howling faces they will make…"
  },
  {
   "id": "WY0020.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここがダンカンの言っていた鉱山か…」",
-  "en": ""
+  "en": "So this is the mine Duncan was talking about…"
  },
  {
   "id": "WY0020.115",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「本当にここはグラセウムの産出地なのだろうか？」",
-  "en": ""
+  "en": "You think Glaesum really comes from here?"
  },
  {
   "id": "WY0020.117",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それらしい感じはするけどな…」",
-  "en": ""
+  "en": "It does look the part…"
  },
  {
   "id": "WY0020.129",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そろそろ良さそうだぜ、シーワード！」",
-  "en": ""
+  "en": "I’d say that’s about long enough, Seward!"
  },
  {
   "id": "WY0020.131",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「おう、引き揚げるとするか！」",
-  "en": ""
+  "en": "Right, let’s pull out!"
  },
  {
   "id": "WY0020.133",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ククッ、逃がすかッ！」",
-  "en": ""
+  "en": "Heh heh, you’re not getting away!"
  },
  {
   "id": "WY0020.135",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「うおっ！」",
-  "en": ""
+  "en": "Uwagh!"
  },
  {
   "id": "WY0020.137",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「シーワード、セドリックッ！！」",
-  "en": ""
+  "en": "Seward! Cedric!!"
  },
  {
   "id": "WY0020.139",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「本隊は逃がしてしまったが、\\nまあ、次の手は打ってある…フフフフ」",
-  "en": ""
+  "en": "The main force got away, but no matter. The next\\nmove’s already been made… Heh heh heh heh."
  }
 ]

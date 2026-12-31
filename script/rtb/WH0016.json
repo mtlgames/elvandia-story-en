@@ -3,195 +3,195 @@
   "id": "WH0016.30",
   "box": "title",
   "jp": "四天王の力",
-  "en": ""
+  "en": "The Four Heavenly Kings’ Might"
  },
  {
   "id": "WH0016.37",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「イーティアはまだなの？」",
-  "en": ""
+  "en": "Aren’t we in Etia yet?"
  },
  {
   "id": "WH0016.39",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「もう少しだ…頑張れ！」",
-  "en": ""
+  "en": "Just a little further… Hang in there!"
  },
  {
   "id": "WH0016.55",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おーい、今戻ったぞ！」",
-  "en": ""
+  "en": "Heeey, we’re back!"
  },
  {
   "id": "WH0016.57",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「遅いぜ、もう少し前に来てくれよ」",
-  "en": ""
+  "en": "You’re late! Couldn’t you have shown up a bit sooner?"
  },
  {
   "id": "WH0016.59",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「それは無理だぜ、\\nここまで来るのも大変だったんだから」",
-  "en": ""
+  "en": "No chance. Had a hard enough time just gettin’ this far."
  },
  {
   "id": "WH0016.61",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「敵の大軍がものすごい勢いで追いかけてくる。\\nもうすぐ追いつかれる…」",
-  "en": ""
+  "en": "A huge enemy army is coming after us at a\\nterrific pace. They’ll catch up any moment…"
  },
  {
   "id": "WH0016.63",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんてこった！！」",
-  "en": ""
+  "en": "You’ve gotta be kidding me!!"
  },
  {
   "id": "WH0016.65",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「それは四天王かもしれませんな」",
-  "en": ""
+  "en": "That may well be the Four Heavenly Kings."
  },
  {
   "id": "WH0016.67",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「四天王？」",
-  "en": ""
+  "en": "The Four Heavenly Kings?"
  },
  {
   "id": "WH0016.69",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「タイロン、ハーキュリー、デスティーア、\\nそしてドロイゼン。マグダフが誇る\\n最精鋭部隊の将軍たちですじゃ」",
-  "en": ""
+  "en": "Tyrone, Hercule, Destier and Droysen. They are the\\ngenerals who command the finest troops Magdaf can boast."
  },
  {
   "id": "WH0016.71",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「彼らは恐ろしい力を持っています。\\n今の私たちでは\\n太刀打ちできないかもしれません」",
-  "en": ""
+  "en": "They possess fearsome power. As we are\\nnow, I fear we may be no match for them."
  },
  {
   "id": "WH0016.73",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ルシッドさん、我々を追撃してくる部隊とは、\\nその四天王のうちの誰ですか？」",
-  "en": ""
+  "en": "Lucid-san, the force chasing us… which\\nof the Four Heavenly Kings is leading it?"
  },
  {
   "id": "WH0016.75",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「さあな。俺はやつらを知らんからな。\\nしかし、今まで戦ったやつ等とは\\n明らかに違う何かを感じたぞ」",
-  "en": ""
+  "en": "Who knows? I’ve never met them. But I did sense something,\\nand it was clearly different from anyone we’ve fought so far."
  },
  {
   "id": "WH0016.77",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「アシュレイ、こうしてはおれんぞ。\\n今は無駄な戦いで戦力を減じてはならん。\\nイーティアへ急ぐのじゃ」",
-  "en": ""
+  "en": "Ashley, we cannot linger here. We must not waste our\\nstrength on a needless battle now. Make haste for Etia."
  },
  {
   "id": "WH0016.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました！\\nみんな、そういうことだ。\\n先を急ぐぞ！！」",
-  "en": ""
+  "en": "Yes, sir! You heard him, everyone. We press on, fast!!"
  },
  {
   "id": "WH0016.81",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いいか、体力のある者は後詰に回り、\\n無い者は前にいけ！\\n先頭はワイツ先生、お願いします」",
-  "en": ""
+  "en": "Listen! Those with strength to spare, cover the rear. Those\\nwithout, move up front! Master Weitz, please take the lead."
  },
  {
   "id": "WH0016.83",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「わかった！テス、タウンゼン、フロロ、\\nわしに付いてまいれ！！」",
-  "en": ""
+  "en": "Understood! Tess, Townsend, Frollo, follow me!!"
  },
  {
   "id": "WH0016.97",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ありがとう、君たちが来てくれなかったら、\\n危なかった…」",
-  "en": ""
+  "en": "Thank you. Had you not come, we\\nwould have been in grave danger…"
  },
  {
   "id": "WH0016.99",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「怪我の養生で遅れ、申し訳ありません…」",
-  "en": ""
+  "en": "I am so sorry we are late. My wound took time to heal…"
  },
  {
   "id": "WH0016.101",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「私も兄とともにお手伝いさせてください…」",
-  "en": ""
+  "en": "Please, let me help you too, together with my brother…"
  },
  {
   "id": "WH0016.103",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「我々もお供します」",
-  "en": ""
+  "en": "We will accompany you as well."
  },
  {
   "id": "WH0016.105",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「一緒に行かせてください！！」",
-  "en": ""
+  "en": "Please let us go with you!!"
  },
  {
   "id": "WH0016.107",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう！！」",
-  "en": ""
+  "en": "Thank you, all of you!!"
  },
  {
   "id": "WH0016.113",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「ほう！なかなか統制がとれているな。\\nこれではモルセーゴが苦労したはずだ」",
-  "en": ""
+  "en": "Well, now! They’re a pretty disciplined bunch.\\nNo wonder Morcego had such a hard time."
  },
  {
   "id": "WH0016.115",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「このまま攻めるのもいいが、\\nここはもう一度態勢を整え、\\n一気にせめるとするか…」",
-  "en": ""
+  "en": "I could just keep up the attack, but no… Let’s regroup\\nonce more, then hit ’em with everything at once…"
  },
  {
   "id": "WH0016.117",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！わかりました」",
-  "en": ""
+  "en": "Yes, sir! Understood!"
  },
  {
   "id": "WH0016.119",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「今度こそ、逃がしはしないぞ！！」",
-  "en": ""
+  "en": "Next time, they’re not getting away!!"
  }
 ]

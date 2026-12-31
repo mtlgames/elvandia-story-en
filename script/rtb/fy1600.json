@@ -4,82 +4,82 @@
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「潔く出てきたか！　アシュレイ」",
-  "en": ""
+  "en": "So you’ve come out like a man! Ashley!"
  },
  {
   "id": "fy1600.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「こんな所で、戦うのか、\\n市民に迷惑がかかるぞ！」",
-  "en": ""
+  "en": "You want to fight in a place like this?\\nThe townspeople will get hurt!"
  },
  {
   "id": "fy1600.50",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「ケラソスの奴らのことなんか、知ったことか！\\nいずれは、ゲネスの植民地となる身、\\nしれたことよ」",
-  "en": ""
+  "en": "What do I care about the people of Kerasos! They’ll be\\na colony of Genes sooner or later. They don’t matter!"
  },
  {
   "id": "fy1600.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんて奴だ！」",
-  "en": ""
+  "en": "How can you say that!"
  },
  {
   "id": "fy1600.54",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「ま、せいぜい神に祈りでも捧げておけ！」",
-  "en": ""
+  "en": "Well, go on and say your prayers, for all the good it’ll do you!"
  },
  {
   "id": "fy1600.56",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ア、アシュレイはどこ？」",
-  "en": ""
+  "en": "Wh-Where’s Ashley?"
  },
  {
   "id": "fy1600.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ジェシカ！！」",
-  "en": ""
+  "en": "Jessica!!"
  },
  {
   "id": "fy1600.62",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「助けにきたわよ！」",
-  "en": ""
+  "en": "I’m here to save you!"
  },
  {
   "id": "fy1600.64",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがたい！」",
-  "en": ""
+  "en": "Thank goodness!"
  },
  {
   "id": "fy1600.65",
   "box": "banner",
   "jp": "ジェシカが仲間になりました",
-  "en": ""
+  "en": "Jessica joined your party!"
  },
  {
   "id": "fy1600.69",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「オレが倒れても、\\nゲネスとケラソスとの同盟は残るぞ…。\\nここ、ケラソスには闇のグラセウムもあるからな…」",
-  "en": ""
+  "en": "Even if I fall, the alliance between Genes and Kerasos will\\nremain… And here in Kerasos, there’s Dark Glaesum too…"
  },
  {
   "id": "fy1600.73",
   "box": "msg",
   "speaker": "サックス",
   "jp": "市民の危険を顧みないとは…　許せません！\\nアシュレイ様、蹴散らしてやりましょう！\\n相手は戦士系、弓や魔法が有効です",
-  "en": ""
+  "en": "To show no regard for the townspeople’s safety…\\nUnforgivable! Let us scatter them, Ashley-sama!\\nThey are fighters, so bows and magic will work well."
  }
 ]

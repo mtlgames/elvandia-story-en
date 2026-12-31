@@ -4,55 +4,55 @@
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おお、野郎ども、奴らの首を持って、\\nそれを手土産にして、\\nゲネス軍に加えてもらうぞ」",
-  "en": ""
+  "en": "All right, boys, we take their heads, bring ’em along\\nas a present, and get ourselves into the Genes army!"
  },
  {
   "id": "fh1500.44",
   "box": "msg",
   "speaker": "盗賊",
   "jp": "「それにしても、お頭、\\nよくこの情報がわかりましたね」",
-  "en": ""
+  "en": "Still, boss, how’d you ever get wind of this?"
  },
  {
   "id": "fh1500.46",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「なんせ、四天王のタイロンは\\nギャング時代の仲間だからな、\\n奴がこの話を教えてくれたのよ」",
-  "en": ""
+  "en": "’Cause Tyrone of the Four Heavenly Kings is an old pal from\\nmy gang days, that’s how. He’s the one who tipped me off."
  },
  {
   "id": "fh1500.48",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「奴もうまくマグダフに取り入りやがって、\\nうまくやりやがったもんだ」",
-  "en": ""
+  "en": "Wormed his way in with Magdaf, he did.\\nLucky bastard’s done all right for himself."
  },
  {
   "id": "fh1500.50",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「おれもそろそろ、その恩恵に与るときさ」",
-  "en": ""
+  "en": "’Bout time I got my share of the gravy too."
  },
  {
   "id": "fh1500.52",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「行くぞ！！」",
-  "en": ""
+  "en": "Let’s go!!"
  },
  {
   "id": "fh1500.56",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「タイロンのようになりたかったぜ…」",
-  "en": ""
+  "en": "I wanted to be like Tyrone…"
  },
  {
   "id": "fh1500.60",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "移動できる箇所が狭い上に、\\n弓兵が多数配置されておるな\\n素早い進軍を心がけるがよかろう",
-  "en": ""
+  "en": "There is little room to move, and they have posted a great\\nmany archers. You would do well to advance swiftly."
  }
 ]

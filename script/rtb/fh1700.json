@@ -4,89 +4,89 @@
   "box": "msg",
   "speaker": "カイ",
   "jp": "「アシュレイ様、\\nエルパランス様の祈りが終わるまで、\\nゲネスを教会に近づけないでください」",
-  "en": ""
+  "en": "Ashley-sama, until Elparance-sama’s prayer is finished,\\nplease do not let Genes come near the church."
  },
  {
   "id": "fh1700.54",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった！\\nみんな、教会を取り囲むようにして\\n陣形を整えるんだ！！」",
-  "en": ""
+  "en": "Got it! Everyone, get into formation in a ring around the church!!"
  },
  {
   "id": "fh1700.56",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おい！ルネとオーランドは\\n俺と一緒に教会の入り口を守ろう！」",
-  "en": ""
+  "en": "Hey! Renée, Orlando, come guard the church entrance with me!"
  },
  {
   "id": "fh1700.58",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「わかりました！」",
-  "en": ""
+  "en": "Yes, sir!"
  },
  {
   "id": "fh1700.60",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「まかせとけ！\\n久々にルシッドと一緒に戦えるぞ！！」",
-  "en": ""
+  "en": "Leave it to me! It’s been ages since I got to fight alongside Lucid!!"
  },
  {
   "id": "fh1700.61",
   "box": "banner",
   "jp": "ルネが仲間になりました\\nオーランドが仲間になりました",
-  "en": ""
+  "en": "Renée joined your party!\\nOrlando joined your party!"
  },
  {
   "id": "fh1700.65",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「奴らはイーティアに逃げこんだようだな、\\n丁度いい。一挙に始末してやる！」",
-  "en": ""
+  "en": "Looks like they’ve run off into Etia. Suits\\nme fine. I’ll finish ’em all off in one go!"
  },
  {
   "id": "fh1700.67",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「アシュレイ様、\\nグラセウムの合成が出来ました！」",
-  "en": ""
+  "en": "Ashley-sama, the Glaesum fusion is complete!"
  },
  {
   "id": "fh1700.69",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「これをアシュレイ様の剣につけてください！」",
-  "en": ""
+  "en": "Please set this in your sword, Ashley-sama!"
  },
  {
   "id": "fh1700.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これが光のグラセウムの力か！！」",
-  "en": ""
+  "en": "So this is the power of the Light Glaesum!!"
  },
  {
   "id": "fh1700.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「凄い！！　これならタイロンも倒せるぞ！！」",
-  "en": ""
+  "en": "Incredible!! With this, we can beat even Tyrone!!"
  },
  {
   "id": "fh1700.76",
   "box": "msg",
   "speaker": "タイロン",
   "jp": "「な、なぜだ、四天王のオレが、あんな小僧に…」",
-  "en": ""
+  "en": "H-How…? I’m one of the Four Heavenly\\nKings… How could a brat like that…"
  },
  {
   "id": "fh1700.80",
   "box": "msg",
   "speaker": "サックス",
   "jp": "今度のタイロンも強敵です…！\\nグラセウムの合成が完了するまで、\\n何とか耐えるのです！",
-  "en": ""
+  "en": "Tyrone is a formidable foe this time as well…! We must find\\na way to hold out until the Glaesum fusion is complete!"
  }
 ]

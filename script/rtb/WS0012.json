@@ -3,635 +3,635 @@
   "id": "WS0012.30",
   "box": "title",
   "jp": "疑惑の姉妹",
-  "en": ""
+  "en": "The Suspicious Sisters"
  },
  {
   "id": "WS0012.45",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「ここで荷の取り引きを行います」",
-  "en": ""
+  "en": "This is where we handle the goods."
  },
  {
   "id": "WS0012.47",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「マーリオか、ご苦労であった」",
-  "en": ""
+  "en": "Marlio, is it? You have done well."
  },
  {
   "id": "WS0012.49",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「これはこれは、ドリー様直々のお見えとは…\\nおそれいります」",
-  "en": ""
+  "en": "My, my, Dolly-sama, that you should\\ncome in person… I’m most honored."
  },
  {
   "id": "WS0012.51",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「姉上が所望のものも持ってきたであろうな？」",
-  "en": ""
+  "en": "I trust you have also brought what my sister asked for?"
  },
  {
   "id": "WS0012.53",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「はい、確かに…」",
-  "en": ""
+  "en": "Yes, I have it right here…"
  },
  {
   "id": "WS0012.55",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「それはなにより。ン？…\\n後ろに控えているのは見慣れぬ顔だな？」",
-  "en": ""
+  "en": "Excellent. Hm…? I do not know the\\nfaces of those waiting behind you."
  },
  {
   "id": "WS0012.57",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「私の知り合いの旅の者にございます…」",
-  "en": ""
+  "en": "They are travelers, acquaintances of mine…"
  },
  {
   "id": "WS0012.59",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「旅の者か…。ケラソスは他国と違い、\\n平和な国だ、ゆるりと過ごすがよい…」",
-  "en": ""
+  "en": "Travelers, are they… Unlike other lands, Kerasos is a\\npeaceful country. Enjoy your stay at your leisure…"
  },
  {
   "id": "WS0012.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます…」",
-  "en": ""
+  "en": "Thank you very much…"
  },
  {
   "id": "WS0012.63",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「下がってよいぞ…」",
-  "en": ""
+  "en": "You may withdraw…"
  },
  {
   "id": "WS0012.65",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ドリー様、ちょっとお耳を…」",
-  "en": ""
+  "en": "Dolly-sama, a word in your ear…"
  },
  {
   "id": "WS0012.67",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「…何！！」",
-  "en": ""
+  "en": "…What!!"
  },
  {
   "id": "WS0012.69",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「そこの旅の者、待てッ！」",
-  "en": ""
+  "en": "You there, travelers! Halt!"
  },
  {
   "id": "WS0012.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なにか？」",
-  "en": ""
+  "en": "Is something the matter?"
  },
  {
   "id": "WS0012.73",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「おまえたち、入国許可証を持っているのか？」",
-  "en": ""
+  "en": "You people. Do you have entry permits?"
  },
  {
   "id": "WS0012.75",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0012.77",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「どうやら、図星のようだな。\\n街中で騒ぎを起こしたのもおまえたちらしい」",
-  "en": ""
+  "en": "It seems I have hit the mark. And it was you who\\ncaused that disturbance in the town, I hear."
  },
  {
   "id": "WS0012.79",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「お、お待ちください、それには訳が…」",
-  "en": ""
+  "en": "P-Please wait! There’s a reason for that…"
  },
  {
   "id": "WS0012.81",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「どんな訳だぁ？？」",
-  "en": ""
+  "en": "Oh yeah? What kinda reason??"
  },
  {
   "id": "WS0012.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえは？」",
-  "en": ""
+  "en": "Y-You’re…!"
  },
  {
   "id": "WS0012.85",
   "box": "msg",
   "speaker": "デミアン",
   "jp": "「さっきはよくも恥をかかせてくれたなぁ…」",
-  "en": ""
+  "en": "You sure made a fool outta me back there, didn’t ya…"
  },
  {
   "id": "WS0012.87",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「怪しい密入国者め、\\nこのまま帰すわけにはいかぬ、\\n取り押さえろッ！！」",
-  "en": ""
+  "en": "Suspicious foreigners, sneaking into our\\ncountry! I cannot let you leave. Seize them!!"
  },
  {
   "id": "WS0012.89",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ハッ！！」",
-  "en": ""
+  "en": "Yes, ma’am!!"
  },
  {
   "id": "WS0012.94",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「なに、密入国者が！！」",
-  "en": ""
+  "en": "What, people have entered the country illegally!?"
  },
  {
   "id": "WS0012.96",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「はい、どうやら、他国の者らしいです。\\nかなり腕の立つものとか…」",
-  "en": ""
+  "en": "Yes, sister. It seems they come from another\\nland. I hear they are very skilled fighters…"
  },
  {
   "id": "WS0012.98",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「もしや、マグダフ様がおっしゃっていた、\\nエルヴァンディアの者かもしれぬ…」",
-  "en": ""
+  "en": "Perhaps they are the ones from Elvandia,\\nof whom Magdaf-sama spoke…"
  },
  {
   "id": "WS0012.100",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「で、でも何の目的のため？」",
-  "en": ""
+  "en": "B-But for what purpose?"
  },
  {
   "id": "WS0012.102",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「我らの計画が漏れることはまず無いと思うが…」",
-  "en": ""
+  "en": "I hardly think that our plan could have leaked…"
  },
  {
   "id": "WS0012.104",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「少々事を急ぐ必要がありそうだな…」",
-  "en": ""
+  "en": "Still, it seems we shall have to hurry matters along a little…"
  },
  {
   "id": "WS0012.106",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「姉上、\\nロイシュナーに一刻も早く\\nゲネスとの同盟を進言されませ…」",
-  "en": ""
+  "en": "Sister, you must advise Leuschner to ally\\nwith Genes as soon as you possibly can…"
  },
  {
   "id": "WS0012.108",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「相判った…」",
-  "en": ""
+  "en": "I understand…"
  },
  {
   "id": "WS0012.116",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「トホホホホ\\n私まで捕まってしまうとは…」",
-  "en": ""
+  "en": "Oh, woe is me… To think they’d lock me up as well…"
  },
  {
   "id": "WS0012.118",
   "box": "msg",
   "speaker": "ティトー",
   "jp": "「そんなにビクビクするなよ、\\nこーなった以上、\\nジタバタしても仕方ねーじゃん」",
-  "en": ""
+  "en": "Don’t be such a scaredy-cat. Now that it’s\\ncome to this, no use kickin’ up a fuss, is there?"
  },
  {
   "id": "WS0012.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「申し訳ありません。\\nこんな目にあわせるとは\\n思ってもいなかったのですが…」",
-  "en": ""
+  "en": "I’m so sorry. I never imagined I would\\nput you through something like this…"
  },
  {
   "id": "WS0012.122",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「やっぱり、カストールのアシュレイだって\\n名乗った方が良かったかも…」",
-  "en": ""
+  "en": "Maybe we should’ve just told them\\nyou’re Ashley of Kastol after all…"
  },
  {
   "id": "WS0012.124",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「！！\\nカストールのアシュレイ様！！\\nもしや、モルデン公のご子息の…」",
-  "en": ""
+  "en": "!! Ashley-sama of Kastol!! Then you must be Lord Morden’s son…"
  },
  {
   "id": "WS0012.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい、その通りです」",
-  "en": ""
+  "en": "Yes, I am."
  },
  {
   "id": "WS0012.128",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「お父上にはいつもお世話になっております。\\nエルヴァンディアがこんな事にならなかったら、\\nお訪ねしていたところですが…」",
-  "en": ""
+  "en": "Your father has always been so good to me. If\\nall this hadn’t happened to Elvandia, I would\\nhave been paying him a visit about now, but…"
  },
  {
   "id": "WS0012.130",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私たちが至らないばかりに\\nみなさんにご迷惑をかけてしまい、\\n申し訳ありません」",
-  "en": ""
+  "en": "It is because we fell short that all of you\\nhave been put to such trouble. I’m sorry."
  },
  {
   "id": "WS0012.132",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「何をおっしゃいます、悪いのはゲネスです。\\nエルヴァンディアでは被害を被っただけです」",
-  "en": ""
+  "en": "What are you saying, sir? It’s Genes that’s\\nto blame. Elvandia is only the victim here."
  },
  {
   "id": "WS0012.134",
   "box": "msg",
   "speaker": "マーリオ",
   "jp": "「でもこのままではどうにもなりませんな…。\\nなんとかここから出られれば良いのですが…」",
-  "en": ""
+  "en": "Still, we can’t do a thing as we are, can we…\\nIf only there were some way out of here…"
  },
  {
   "id": "WS0012.142",
   "box": "msg",
   "speaker": "牢屋番の兵",
   "jp": "「セドリック様、どうかなされたのですか？」",
-  "en": ""
+  "en": "Cedric-sama, is something the matter?"
  },
  {
   "id": "WS0012.144",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0012.146",
   "box": "msg",
   "speaker": "牢屋番の兵",
   "jp": "「…ウッ」",
-  "en": ""
+  "en": "…Ugh!"
  },
  {
   "id": "WS0012.148",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「早くここから出てください。\\n脱出路は用意してあります」",
-  "en": ""
+  "en": "Come out of there, quickly. I have an escape route ready."
  },
  {
   "id": "WS0012.150",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ど、どういうこと？」",
-  "en": ""
+  "en": "Wh-What’s going on?"
  },
  {
   "id": "WS0012.152",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「カストールのアシュレイ様を\\nお助けにあがりました…」",
-  "en": ""
+  "en": "I have come to rescue Ashley-sama of Kastol…"
  },
  {
   "id": "WS0012.154",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「？！」",
-  "en": ""
+  "en": "!?"
  },
  {
   "id": "WS0012.156",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「時間がありません。お早く」",
-  "en": ""
+  "en": "We do not have much time. Please hurry."
  },
  {
   "id": "WS0012.158",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここは彼の言う通りにしてみよう、行くぞ！」",
-  "en": ""
+  "en": "Let’s try doing as he says. Come on!"
  },
  {
   "id": "WS0012.163",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ここまで来ればもう大丈夫です」",
-  "en": ""
+  "en": "Now that we have come this far, you are safe."
  },
  {
   "id": "WS0012.165",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう。\\nでも、君は何者だ？」",
-  "en": ""
+  "en": "Thank you. But who are you?"
  },
  {
   "id": "WS0012.167",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「覚えておいででしょうか？\\n昔、カストールのワイツ先生の元で\\n一緒に修業したセドリックでございます」",
-  "en": ""
+  "en": "Do you remember me, sir? I am Cedric. We trained\\ntogether long ago under Master Weitz in Kastol."
  },
  {
   "id": "WS0012.169",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……。\\n思い出した！あのセドリックさんか！？」",
-  "en": ""
+  "en": "…… I remember now! You’re that Cedric-san!?"
  },
  {
   "id": "WS0012.171",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「はい、お懐かしゅうございます。\\n先ほど、牢に連行されてくところを見て、\\nもしや！と思いましたが…」",
-  "en": ""
+  "en": "Yes, sir. It has been far too long. When I saw you being taken\\nto the dungeon earlier, I wondered if it might be you…"
  },
  {
   "id": "WS0012.173",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「アシュレイ様だとわかり、\\n行動を起こしました」",
-  "en": ""
+  "en": "Once I was certain that it was you, Ashley-sama, I took action."
  },
  {
   "id": "WS0012.175",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだったのか…。感謝する…」",
-  "en": ""
+  "en": "So that’s what happened… You have my thanks…"
  },
  {
   "id": "WS0012.177",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ワイツ先生のことは聞いています。\\n残念なことでしたが、すべてはゲネスを\\n倒すために犠牲になったと思っています」",
-  "en": ""
+  "en": "I have heard about Master Weitz. It is a great pity, but I\\nbelieve he gave his life so that Genes could be defeated."
  },
  {
   "id": "WS0012.179",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当に残念なことだ。ときにセドリック、\\n確か君は、ロイシュナー公付きの\\n武官じゃなかったのか…」",
-  "en": ""
+  "en": "It truly is. By the way, Cedric, weren’t you\\nan officer attached to King Leuschner…?"
  },
  {
   "id": "WS0012.181",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「はい、少し前までは確かにそうでした。\\nでも、ドーラ様がお傍につかれ」",
-  "en": ""
+  "en": "Yes, until a short while ago I was. But then\\nDora-sama came to His Majesty’s side…"
  },
  {
   "id": "WS0012.183",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「妹君のドリー様が政事に\\n口を出すようになってから、\\n私はその任から外され、閑職に廻されました」",
-  "en": ""
+  "en": "Once her younger sister Dolly-sama began to meddle in affairs of\\nstate, I was removed from my post and shunted off to an idle one."
  },
  {
   "id": "WS0012.185",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「あの姉妹は、王妃を亡くされて落ち込んでいた\\nロイシュナー様に近づき、\\n言葉巧みにロイシュナー様を手に入れました」",
-  "en": ""
+  "en": "Leuschner-sama was in despair at losing the\\nQueen. Those sisters approached him, and with\\ntheir clever words they won Leuschner-sama over."
  },
  {
   "id": "WS0012.187",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「その結果、ロイシュナー様は\\n政事から遠ざかり、すべては、\\nあの姉妹が決めるようになったのです」",
-  "en": ""
+  "en": "As a result, Leuschner-sama withdrew from affairs of\\nstate, and those sisters came to decide everything."
  },
  {
   "id": "WS0012.189",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そして、どうやら、あの姉妹は、ケラソスを\\nゲネスに売り飛ばすことを決めたようです」",
-  "en": ""
+  "en": "And now it seems those sisters have\\ndecided to sell Kerasos off to Genes."
  },
  {
   "id": "WS0012.191",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ゲネスにだって！！」",
-  "en": ""
+  "en": "To Genes!?"
  },
  {
   "id": "WS0012.193",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お願いです、ケラソスをどうか、\\nあの姉妹の手からお救いください」",
-  "en": ""
+  "en": "I beg you, please save Kerasos from the hands of those sisters."
  },
  {
   "id": "WS0012.195",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…わかった。でも、どうする？\\n私たちだけではなかなか近づけないぞ！」",
-  "en": ""
+  "en": "…All right. But how? We won’t get\\nanywhere near them on our own!"
  },
  {
   "id": "WS0012.197",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「仲間が今、反乱分子の段取りをつけています。\\n明日、ゲネスの高官がロイシュナーと\\n同盟の締結をするため、やってくるようです」",
-  "en": ""
+  "en": "My comrades are organizing the rebels as we speak.\\nTomorrow, it seems, a high official of Genes will\\ncome to conclude an alliance with King Leuschner."
  },
  {
   "id": "WS0012.199",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「その時を狙って、クーデターを起こします」",
-  "en": ""
+  "en": "That is the moment we will choose to launch our coup."
  },
  {
   "id": "WS0012.201",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった。その時に\\n一緒に行動すればいいんだね」",
-  "en": ""
+  "en": "I understand. So we should act together\\nwith you when the time comes."
  },
  {
   "id": "WS0012.203",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「はい、なんとしても\\nゲネスとの同盟は避けねばなりません。\\nよろしくお願いします。では、のちほど…」",
-  "en": ""
+  "en": "Yes, sir. We must prevent an alliance with Genes, whatever\\nit takes. I am counting on you. Until later, then…"
  },
  {
   "id": "WS0012.204",
   "box": "banner",
   "jp": "セドリックが仲間になりました",
-  "en": ""
+  "en": "Cedric joined your party!"
  },
  {
   "id": "WS0012.206",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「…大丈夫かしら、何か心配だわ」",
-  "en": ""
+  "en": "…Will it be all right, I wonder? Something about this worries me."
  },
  {
   "id": "WS0012.208",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…スタンリーたちがいてくれると\\n心強いんだが、\\nブランが彼らとうまく連絡がつくといいな」",
-  "en": ""
+  "en": "…It would be reassuring to have Stanley and the others\\nhere. I hope Blanc manages to get in touch with them."
  },
  {
   "id": "WS0012.219",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ゲーリング様、おひさしゅうございます。\\nマグダフ様の側近であられるゲーリング様、\\n自らお越しとは、恐れ入ります」",
-  "en": ""
+  "en": "It has been a long time, Gehring-sama. That you,\\nGehring-sama, so close an aide to Magdaf-sama,\\nshould come in person… I am humbled."
  },
  {
   "id": "WS0012.221",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「今回の役目、ご苦労であった。\\nさすがはマグダフ様が目を\\nかけられただけのことはある」",
-  "en": ""
+  "en": "You have done well in this task. I would expect no\\nless of one on whom Magdaf-sama has set his eye."
  },
  {
   "id": "WS0012.223",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ありがとうございます。\\nマグダフ様はお変わりありませんか？」",
-  "en": ""
+  "en": "You are too kind. Is Magdaf-sama keeping well?"
  },
  {
   "id": "WS0012.225",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ああ、最近は、エルヴァンディアの残党どもが\\n各地でウロチョロしているようだが、\\nま、モノの数ではないわ…」",
-  "en": ""
+  "en": "Yes. Of late the remnants of Elvandia have been scurrying about\\nhere and there, but, well, they hardly count for anything…"
  },
  {
   "id": "WS0012.227",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「ドーラ様、ドリー様。\\nロイシュナー陛下がお見えにございます」",
-  "en": ""
+  "en": "Dora-sama, Dolly-sama. His Majesty King Leuschner has arrived."
  },
  {
   "id": "WS0012.229",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ロイシュナー陛下、お久しぶりでございます。\\nマグダフの代理として参りました、\\nゲーリングにございます」",
-  "en": ""
+  "en": "Your Majesty King Leuschner, it has been a long\\ntime. I am Gehring, here as Magdaf’s representative."
  },
  {
   "id": "WS0012.231",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「役目、ご苦労であった…」",
-  "en": ""
+  "en": "Your service… is appreciated…"
  },
  {
   "id": "WS0012.233",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「何かと政情不安の折、\\nドーラやドリーの助言を受けて、\\nゲネスとの同盟を結ぶことにした」",
-  "en": ""
+  "en": "In this time of political unrest, I have taken the advice of\\nDora and Dolly… and decided to form an alliance with Genes."
  },
  {
   "id": "WS0012.235",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「さすがは、ロイシュナー様。\\n賢明なご決断です。\\nでは早速、この書類に署名を…」",
-  "en": ""
+  "en": "I would expect no less of you, Leuschner-sama. A most wise\\ndecision. Now then, if you would sign this document at once…"
  },
  {
   "id": "WS0012.237",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お待ちください！！」",
-  "en": ""
+  "en": "Please wait!!"
  },
  {
   "id": "WS0012.239",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリック！？」",
-  "en": ""
+  "en": "Cedric!?"
  },
  {
   "id": "WS0012.241",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「この者たちに騙されてはいけません！\\nこのままゲネスと手を結べば、\\nケラソスは滅びます！！」",
-  "en": ""
+  "en": "You must not be deceived by these people! If we join\\nhands with Genes now, Kerasos will be destroyed!!"
  },
  {
   "id": "WS0012.243",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「何を臣下の分際で！！\\n誰かおらぬか！！」",
-  "en": ""
+  "en": "You forget your place, vassal!! Guards! Is no one there!?"
  },
  {
   "id": "WS0012.245",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「おまえらの手の者はすべて捕らえた。\\n呼んでも無駄だ！」",
-  "en": ""
+  "en": "Every one of your people has been captured.\\nCall all you like, no one will come!"
  },
  {
   "id": "WS0012.247",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「さあ、それはどうかしら？」",
-  "en": ""
+  "en": "Oh? I wonder about that…"
  },
  {
   "id": "WS0012.249",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「我ら姉妹をなめるな。かかれッ！」",
-  "en": ""
+  "en": "Do not take us sisters lightly. Get them!"
  }
 ]

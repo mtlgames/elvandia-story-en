@@ -3,111 +3,111 @@
   "id": "WK0006.24",
   "box": "title",
   "jp": "運命の時",
-  "en": ""
+  "en": "The Moment of Fate"
  },
  {
   "id": "WK0006.38",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ここから先は断崖の一本道だ、\\n慎重に行こうぜ」",
-  "en": ""
+  "en": "From here on it’s a single path along the\\ncliffs. Let’s take it nice and careful."
  },
  {
   "id": "WK0006.40",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ねえ、どうしてわざわざ、\\nこんな危ない道を通るの？\\n他にももっと安全な道があるのに…」",
-  "en": ""
+  "en": "Hey, why are we going out of our way to take such a\\ndangerous path? There are other, safer roads, you know…"
  },
  {
   "id": "WK0006.42",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ワシもその方が得策だと言ったんじゃが…」",
-  "en": ""
+  "en": "I did say that would be the wiser course, you know…"
  },
  {
   "id": "WK0006.44",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうも思ったんですが、ブルーマントル公は\\n一刻も早くエミリアに会いたいと思いまして」",
-  "en": ""
+  "en": "I thought so too, but I felt that Lord Bluemantle\\nwould want to see Emilia as soon as he possibly could."
  },
  {
   "id": "WK0006.46",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「そういう優しいところが\\nアシュレイのいいところだな」",
-  "en": ""
+  "en": "That kindness is one of your finest qualities, Ashley."
  },
  {
   "id": "WK0006.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you, Your Highness."
  },
  {
   "id": "WK0006.56",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お、おまえはこの間の…」",
-  "en": ""
+  "en": "Y-You’re the one from the other day…"
  },
  {
   "id": "WK0006.58",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「この間は、ゲオープが欲をかいたお陰で\\nしくじったが、今度は、モルセーゴが相手だ、\\nここで死んでもらう」",
-  "en": ""
+  "en": "Last time, Georp got greedy and botched it.\\nThis time you face the Morcego. You die here."
  },
  {
   "id": "WK0006.60",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「モルセーゴだと！」",
-  "en": ""
+  "en": "The Morcego, you say!?"
  },
  {
   "id": "WK0006.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「知っているのか？」",
-  "en": ""
+  "en": "You know of them?"
  },
  {
   "id": "WK0006.64",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ゲネスに伝わる伝説の暗殺集団です。\\n狙った標的はどんな状況でも\\n必ずしとめるといわれる…」",
-  "en": ""
+  "en": "They are a legendary band of assassins from Genes. It is said that,\\nwhatever the circumstances, they never fail to kill their target…"
  },
  {
   "id": "WK0006.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そいつらが何故…」",
-  "en": ""
+  "en": "Why would people like that…"
  },
  {
   "id": "WK0006.68",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「おまえとシャルルの命を貰いにきたからだ！」",
-  "en": ""
+  "en": "Because we’ve come to take your life, and Charles’s!"
  },
  {
   "id": "WK0006.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WK0006.72",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「うまい具合にここにやってきてくれたぜ！」",
-  "en": ""
+  "en": "You walked right into our hands. Couldn’t be better!"
  }
 ]

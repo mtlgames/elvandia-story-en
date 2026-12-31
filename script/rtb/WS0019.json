@@ -3,104 +3,104 @@
   "id": "WS0019.30",
   "box": "title",
   "jp": "再びハイタイドへ",
-  "en": ""
+  "en": "Back to Hightide"
  },
  {
   "id": "WS0019.33",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「船のことは心配いらねーぜ、\\nここからはボートで陸地に渡れば安全なはずだ」",
-  "en": ""
+  "en": "Don’t you worry about the ship. If we take a\\nboat to shore from here, we oughta be safe."
  },
  {
   "id": "WS0019.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「本当にありがとう。\\n沖に流されたステラも救えたし…。\\nなんと礼を言っていいのか…」",
-  "en": ""
+  "en": "Thank you so much. We even managed to save Stella, after\\nshe was swept out to sea… I don’t know how to thank you…"
  },
  {
   "id": "WS0019.50",
   "box": "msg",
   "speaker": "フェイキン",
   "jp": "「いいってこった、それより、\\n他の連中はどこへ行ったんだろう？」",
-  "en": ""
+  "en": "No sweat. More important, where’d the rest of ’em get to?"
  },
  {
   "id": "WS0019.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「判らない、でもドロイゼンは去り際に\\nハイタイドへ来いといっていた…」",
-  "en": ""
+  "en": "I don’t know. But when Droysen left,\\nhe told us to come to Hightide…"
  },
  {
   "id": "WS0019.54",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「…ということはここに居るってことか…。\\nまずは探してみるしかないな…」",
-  "en": ""
+  "en": "…So they’re here someplace, then…\\nGuess all we can do is start lookin’…"
  },
  {
   "id": "WS0019.56",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボクが先に行って探ってくる…」",
-  "en": ""
+  "en": "I’ll go ahead and look around…"
  },
  {
   "id": "WS0019.58",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「大丈夫か？」",
-  "en": ""
+  "en": "You gonna be okay?"
  },
  {
   "id": "WS0019.60",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「少しきついけど、\\nお姉ちゃんたちを見つけなくちゃ…」",
-  "en": ""
+  "en": "It’s a little hard, but I have to find the big sisters…"
  },
  {
   "id": "WS0019.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「頼んだよ！」",
-  "en": ""
+  "en": "We’re counting on you!"
  },
  {
   "id": "WS0019.65",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「エミリアたちの居場所がわかったよ、\\n港の先の灯台にある地下牢だ」",
-  "en": ""
+  "en": "I found out where Emilia and the others are. A\\ndungeon, under the lighthouse past the harbor."
  },
  {
   "id": "WS0019.67",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そんなところに閉じ込められていたのか…」",
-  "en": ""
+  "en": "So that’s where they’ve been locked up…"
  },
  {
   "id": "WS0019.69",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「なんでもドロイゼンは、\\nゲネス本国に戻っているらしいよ」",
-  "en": ""
+  "en": "They say Droysen has gone back to the Genes homeland."
  },
  {
   "id": "WS0019.71",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「助け出すなら、今じゃないか？」",
-  "en": ""
+  "en": "If we’re gonna bust ’em out, ain’t now the time?"
  },
  {
   "id": "WS0019.73",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだな、行くぞッ！！」",
-  "en": ""
+  "en": "You’re right. Let’s go!!"
  }
 ]

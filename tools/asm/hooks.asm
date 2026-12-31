@@ -138,6 +138,10 @@ LOG_BODY equ 0x30
 .org 0x00162CF0
 	addiu s1, s0, LOG_BODY
 
+; ---- movies: English captions over the pictures
+.org 0x00160E28
+	jal   movie_frame
+
 ; ---- new code
 .headersize SEG - 0x00390000
 .org SEG
@@ -292,6 +296,66 @@ pad_like:
 	ld    s0, 8(sp)
 	jr    ra
 	addiu sp, sp, 0x10
+
+; draws one picture of a movie, then the captions of that picture (tools/movies.py): the arguments of draw_movie
+; (layer a0, position a1, scale a2, colour a3, 0, 0, 0)
+CAPTIONS   equ 0x0058E000       ; rows of 32: u16 movie, first, last, 0; u32 colour, text; f32 x, y, z, 1
+STAFF_ROLL equ 0x7302           ; 's' << 8 | 2
+movie_frame:
+	addiu sp, sp, -0x30
+	sd    ra, 0(sp)
+	sd    s0, 8(sp)
+	sd    s1, 0x10(sp)
+	sd    s2, 0x18(sp)
+	sd    s3, 0x20(sp)
+	move  s0, a0
+	lui   t4, 0x47
+	lb    s1, -0x0C30(t4)       ; 0x46F3D0 movie letter
+	lw    t5, -0x0C24(t4)       ; 0x46F3DC movie number
+	sll   s1, s1, 8
+	or    s1, s1, t5
+	addiu t4, zero, STAFF_ROLL
+	bne   s1, t4, @@draw
+	nop
+	lui   t4, 0x3F38            ; 0.71875: 460 x 322, a black band of 126 lines below for the English
+	sw    t4, 0(a2)
+	sw    t4, 4(a2)
+	lui   t4, 0x42B4            ; 90.0
+	sw    t4, 0(a1)
+@@draw:
+	jal   0x00222C88            ; draw_movie
+	nop
+	lui   t4, 0x3E
+	lw    s2, 0x50F0(t4)        ; pictures shown so far
+	lui   s3, hi(CAPTIONS)
+	addiu s3, s3, lo(CAPTIONS)
+@@row:
+	lhu   t4, 0(s3)
+	beqz  t4, @@done
+	nop
+	bne   t4, s1, @@next
+	lhu   t5, 2(s3)
+	lhu   t6, 4(s3)
+	slt   t5, s2, t5
+	bnez  t5, @@next
+	slt   t6, t6, s2
+	bnez  t6, @@next
+	move  a0, s0
+	addiu a1, s3, 0x10
+	addiu a2, s3, 8
+	jal   0x00200F50            ; draw_fmt(layer, position, colour, text)
+	lw    a3, 0x0C(s3)
+@@next:
+	b     @@row
+	addiu s3, s3, 0x20
+@@done:
+	ld    ra, 0(sp)
+	ld    s0, 8(sp)
+	ld    s1, 0x10(sp)
+	ld    s2, 0x18(sp)
+	ld    s3, 0x20(sp)
+	jr    ra
+	addiu sp, sp, 0x30
 
 code_end:
 .close

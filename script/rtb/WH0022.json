@@ -3,272 +3,272 @@
   "id": "WH0022.30",
   "box": "title",
   "jp": "最大の危機",
-  "en": ""
+  "en": "The Greatest Crisis"
  },
  {
   "id": "WH0022.47",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「なんとか逃げ切ったな…」",
-  "en": ""
+  "en": "Looks like we managed to get away…"
  },
  {
   "id": "WH0022.49",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「おい、アシュレイ、\\n一体どうしちまったんだ！」",
-  "en": ""
+  "en": "Hey, Ashley, what the heck’s gotten into you!?"
  },
  {
   "id": "WH0022.51",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「判断を誤るなんて、\\nいつもは冷静沈着なおまえらしくないぞ！」",
-  "en": ""
+  "en": "Makin’ a bad call like that… It ain’t like\\nyou! You’re always so cool and collected!"
  },
  {
   "id": "WH0022.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「す、すまない…」",
-  "en": ""
+  "en": "I-I’m sorry…"
  },
  {
   "id": "WH0022.55",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「あまりアシュレイを責めるでない、\\nここの所、いろいろあってアシュレイも\\n疲れているんだろう…」",
-  "en": ""
+  "en": "Do not be too hard on Ashley. A great deal has\\nhappened of late, and I daresay he is tired as well…"
  },
  {
   "id": "WH0022.57",
   "box": "msg",
   "speaker": "テス",
   "jp": "「ワイツ様のおっしゃる通りです。\\n顔色がよくありません…」",
-  "en": ""
+  "en": "It is just as Weitz-sama says. He does not look at all well…"
  },
  {
   "id": "WH0022.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちもアシュレイに頼りすぎていたかもな…。\\nこれだけの軍勢になったんだ、\\nこっちも助けてやんなきゃ…」",
-  "en": ""
+  "en": "Maybe we’ve been leanin’ on Ashley too much… We’re a pretty\\nbig army now. The rest of us have gotta help him out too…"
  },
  {
   "id": "WH0022.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WH0022.63",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「どうだろう、少しでも、アシュレイの負担を\\n軽くするために、合議制で進めてみては？」",
-  "en": ""
+  "en": "How about this? To lighten the load on Ashley a\\nlittle, why don’t we try deciding things by council?"
  },
  {
   "id": "WH0022.65",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「うむ、いまはそれしかあるまい」",
-  "en": ""
+  "en": "Hmm. For now, that is all we can do."
  },
  {
   "id": "WH0022.72",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「…どうだ？手筈はわかっただろうな」",
-  "en": ""
+  "en": "…Well? You know the plan, I trust."
  },
  {
   "id": "WH0022.74",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ああ、坑道の中に誘い込んで\\n挟み撃ちにすればいいんだろう？」",
-  "en": ""
+  "en": "Yeah, yeah. We lure them into the tunnels\\nand hit them from both sides, right?"
  },
  {
   "id": "WH0022.76",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「奴らはオレの攻撃を\\n受けてかなり弱体化している。\\nとどめを刺すのなら、今だ！」",
-  "en": ""
+  "en": "My attack has left them badly weakened.\\nIf we’re to finish them, it’s now!"
  },
  {
   "id": "WH0022.78",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「頼んだぞ、しっかりやれよ」",
-  "en": ""
+  "en": "I’m counting on you. Do it right."
  },
  {
   "id": "WH0022.80",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「なんだよ」",
-  "en": ""
+  "en": "What’s his problem?"
  },
  {
   "id": "WH0022.82",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「最前線から呼び出されたと思ったら、\\n機甲旅団のお手伝いか…。\\nまったく四天王をなんだと思ってるんだよ！」",
-  "en": ""
+  "en": "They call me back from the front lines, and for what?\\nTo be the Armored Brigade’s little helper… What do\\nthey think the Four Heavenly Kings are for!?"
  },
  {
   "id": "WH0022.84",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「マグダフ様の直属だからって、\\n偉そうに……」",
-  "en": ""
+  "en": "Just because he answers straight to\\nMagdaf-sama, he acts so high and mighty…"
  },
  {
   "id": "WH0022.86",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「…ン？待てよ、ここでボクが\\nエルグランより先に奴らを倒せば、もしかしたら、\\nその手柄で、機甲旅団を任されるかもしれない」",
-  "en": ""
+  "en": "…Hm? Wait a second. If I beat them here before\\nElgran does, maybe they’ll reward me by\\nputting me in charge of the Armored Brigade."
  },
  {
   "id": "WH0022.88",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「よーし、そうと決まれば…」",
-  "en": ""
+  "en": "Okaaay, if that’s how it is…"
  },
  {
   "id": "WH0022.101",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「さすがにここまでは追いかけてこないようね」",
-  "en": ""
+  "en": "Looks like even they won’t chase us this far in."
  },
  {
   "id": "WH0022.103",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「一息つける」",
-  "en": ""
+  "en": "We can catch our breath."
  },
  {
   "id": "WH0022.105",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「すげえところだな、無数に坑道がある」",
-  "en": ""
+  "en": "This place is somethin’ else. There’s no end of tunnels."
  },
  {
   "id": "WH0022.107",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ここはギアランが修行を積んだ地で、\\nギアランが滅んだ時、その魂がこの地を目指して\\n飛び散ったと言われている場所です」",
-  "en": ""
+  "en": "This is where Gialan is said to have trained. When Gialan perished,\\nthey say, that shattered soul came flying toward this very place."
  },
  {
   "id": "WH0022.109",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「今はどうやら、廃鉱のようですね…」",
-  "en": ""
+  "en": "These days it appears to be an abandoned mine…"
  },
  {
   "id": "WH0022.111",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「あっ、あそこにいるのは、ゲネス兵です！！」",
-  "en": ""
+  "en": "Ah! Over there! Those are Genes soldiers!!"
  },
  {
   "id": "WH0022.113",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「もしかしたら、\\nここでもまだグラセウムの産出が\\n行われているやもしれん…」",
-  "en": ""
+  "en": "It may be that Glaesum is still being mined here, even now…"
  },
  {
   "id": "WH0022.115",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「奴ら、坑道に入っていくぞ」",
-  "en": ""
+  "en": "They’re heading into a tunnel."
  },
  {
   "id": "WH0022.117",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「追いかけてみるか？」",
-  "en": ""
+  "en": "Shall we go after them?"
  },
  {
   "id": "WH0022.119",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そうだな、もしグラセウムがあれば、\\n奪うことも出来るからな…」",
-  "en": ""
+  "en": "Yeah. If they’ve got any Glaesum, we can take it off their hands…"
  },
  {
   "id": "WH0022.136",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「生きておるか！！」",
-  "en": ""
+  "en": "Are you all still alive!?"
  },
  {
   "id": "WH0022.138",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「なんとか…」",
-  "en": ""
+  "en": "Just about…"
  },
  {
   "id": "WH0022.140",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「てごわい奴だ…。\\nエルグラン」",
-  "en": ""
+  "en": "He’s a tough customer… that Elgran."
  },
  {
   "id": "WH0022.142",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「助かった…」",
-  "en": ""
+  "en": "We are saved…"
  },
  {
   "id": "WH0022.144",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「どうも決断が遅れているような気がする…」",
-  "en": ""
+  "en": "I can’t help feeling our decisions have been coming too slowly…"
  },
  {
   "id": "WH0022.146",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「やはり、アシュレイの指揮が必要なようだ…」",
-  "en": ""
+  "en": "It seems we need Ashley in command after all…"
  },
  {
   "id": "WH0022.148",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイ、すまないが、頼む！！」",
-  "en": ""
+  "en": "Sorry to ask this of you, Ashley, but we need you!!"
  },
  {
   "id": "WH0022.150",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった！！　ありがとう、みんな…」",
-  "en": ""
+  "en": "All right!! Thank you, everyone…"
  },
  {
   "id": "WH0022.152",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「必ずゲネスを倒すんだ！」",
-  "en": ""
+  "en": "We will defeat Genes, no matter what!"
  }
 ]

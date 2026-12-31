@@ -3,293 +3,293 @@
   "id": "WS0014.30",
   "box": "title",
   "jp": "一兵士の心",
-  "en": ""
+  "en": "A Soldier’s Heart"
  },
  {
   "id": "WS0014.37",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「アルガントの軍が全滅しただと！！\\nゲーリング、これは一体どういうことだ？」",
-  "en": ""
+  "en": "Argant’s army has been wiped out, you\\nsay!? Gehring, what is the meaning of this?"
  },
  {
   "id": "WS0014.39",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「すべては\\nカストールのアシュレイの仕業と思われます」",
-  "en": ""
+  "en": "It would all appear to be the work of Ashley of Kastol."
  },
  {
   "id": "WS0014.41",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「カストールのアシュレイだと…！！\\nもしや、あの血筋の息子か！！」",
-  "en": ""
+  "en": "Ashley of Kastol, you say…!! Could he be a son of that bloodline!?"
  },
  {
   "id": "WS0014.43",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ハッ、兄の方は始末したのですが、\\n双子の弟の方は、生き残っておりました」",
-  "en": ""
+  "en": "Yes, my lord. We disposed of the elder brother,\\nbut the younger of the twins has survived."
  },
  {
   "id": "WS0014.45",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「しかも、奴らの手には、\\nトリンガーから奪ったグラセウムがあります」",
-  "en": ""
+  "en": "What is more, they have in their hands\\nthe Glaesum they took from Tringer."
  },
  {
   "id": "WS0014.47",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「なに！！あのグラセウムは、\\nギアランの杖ほどではないにしろ、\\n雑魚では倒せん、何か対策を打たねばならぬ」",
-  "en": ""
+  "en": "What!? That Glaesum may be no equal to the\\nStaff of Gialan, but mere rabble will never defeat\\nit. We must take some measure against them."
  },
  {
   "id": "WS0014.49",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「すでに刺客は放っております…」",
-  "en": ""
+  "en": "I have already sent an assassin after them…"
  },
  {
   "id": "WS0014.51",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おお、そうか…。\\nさすがはゲーリング」",
-  "en": ""
+  "en": "Oh, have you…? I would expect no less of you, Gehring."
  },
  {
   "id": "WS0014.53",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「刺客に選ばれた者は世をはかなみ、\\nその行き場を失っております…」",
-  "en": ""
+  "en": "The man chosen for the task has despaired\\nof the world, and has nowhere left to go…"
  },
  {
   "id": "WS0014.55",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「奴ならば、アシュレイ一行の命、\\n見事に奪ってくれるでしょう…」",
-  "en": ""
+  "en": "He is just the man to take the lives of Ashley\\nand his party, and take them splendidly…"
  },
  {
   "id": "WS0014.57",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「それは楽しみだ…」",
-  "en": ""
+  "en": "I look forward to it…"
  },
  {
   "id": "WS0014.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「この辺りならいいだろう」",
-  "en": ""
+  "en": "This looks like a good spot."
  },
  {
   "id": "WS0014.70",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「もう暑くて死にそうだぜ、\\nここは水辺もあるから助かるな」",
-  "en": ""
+  "en": "Man, I’m dyin’ in this heat. Good thing there’s water here."
  },
  {
   "id": "WS0014.72",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「といっても裸になって、水浴びなんてしないでね、\\n女の子もいるんだから」",
-  "en": ""
+  "en": "All right, but no stripping off for a swim,\\nyou hear? There are girls here, you know."
  },
  {
   "id": "WS0014.74",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そんなことしねーよ」",
-  "en": ""
+  "en": "I ain’t gonna do that."
  },
  {
   "id": "WS0014.76",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おい、誰か流されてくるぞ」",
-  "en": ""
+  "en": "Hey, there’s someone drifting down the river."
  },
  {
   "id": "WS0014.78",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WS0014.92",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「まだ、息があるわ、蘇生処置をしてみる！」",
-  "en": ""
+  "en": "Still breathing! I’ll try to bring her round!"
  },
  {
   "id": "WS0014.94",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WS0014.96",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「…しっかりして！！」",
-  "en": ""
+  "en": "…Come on, stay with me!!"
  },
  {
   "id": "WS0014.98",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「…う、うん…」",
-  "en": ""
+  "en": "…Mm… Mmm…"
  },
  {
   "id": "WS0014.100",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「気がついたか、コイツは！！\\nル、ルネじゃないか！！」",
-  "en": ""
+  "en": "You’re awake? Hey, wait, this is… R-Renée! It’s Renée!!"
  },
  {
   "id": "WS0014.102",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「知り合いなのか？」",
-  "en": ""
+  "en": "Someone you know?"
  },
  {
   "id": "WS0014.104",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「知り合いも何も…。\\nオレが弓を教えた子供だ！！」",
-  "en": ""
+  "en": "Know her? I’ll say I do… This is the child I taught to use a bow!!"
  },
  {
   "id": "WS0014.106",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「う、うーん、ここはどこ？」",
-  "en": ""
+  "en": "Mm, mmm… Where am I?"
  },
  {
   "id": "WS0014.108",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「しっかりしろ、ルネ！\\nオレだ、ルシッドだ！！」",
-  "en": ""
+  "en": "Stay with us, Renée! It’s me, Lucid!!"
  },
  {
   "id": "WS0014.110",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「ル、ルシッド…。\\nなんで、ここにいるの？」",
-  "en": ""
+  "en": "L-Lucid… Why are you here?"
  },
  {
   "id": "WS0014.112",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「なんでじゃない！おまえこそ、\\nどうして川に流されていたんだ！」",
-  "en": ""
+  "en": "Never mind why I’m here! What about you?\\nWhat were you doing floating down a river!?"
  },
  {
   "id": "WS0014.114",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「旅の最中に崖から落ちて…。\\nそこからここに流れ着いたんだよ」",
-  "en": ""
+  "en": "I fell off a cliff on my journey… Then the river carried me here."
  },
  {
   "id": "WS0014.116",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうだったのか…でも怪我はないようだな」",
-  "en": ""
+  "en": "So that’s what happened… You don’t seem to be hurt, at least."
  },
  {
   "id": "WS0014.118",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「うん…」",
-  "en": ""
+  "en": "Yeah…"
  },
  {
   "id": "WS0014.120",
   "box": "msg",
   "speaker": "テス",
   "jp": "「少し休んで…」",
-  "en": ""
+  "en": "Please, rest a little…"
  },
  {
   "id": "WS0014.122",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「ありがとう…」",
-  "en": ""
+  "en": "Thank you…"
  },
  {
   "id": "WS0014.130",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おい、なんかこの川、変じゃねーか？」",
-  "en": ""
+  "en": "Hey, ain’t there somethin’ funny about this river?"
  },
  {
   "id": "WS0014.132",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「そうかな？」",
-  "en": ""
+  "en": "You think so?"
  },
  {
   "id": "WS0014.134",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「次第に水かさが\\n増しているような気がするんだが…」",
-  "en": ""
+  "en": "I dunno, it feels like the water’s risin’ bit by bit…"
  },
  {
   "id": "WS0014.136",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「そういわれてみると…！！」",
-  "en": ""
+  "en": "Now that you mention it…!!"
  },
  {
   "id": "WS0014.145",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ウワッ！！\\n川が氾濫したぞ！！」",
-  "en": ""
+  "en": "Whoa!! The river’s flooding!!"
  },
  {
   "id": "WS0014.147",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「みんな、足を取られるなッ！！」",
-  "en": ""
+  "en": "Everybody, don’t let it sweep you off your feet!!"
  },
  {
   "id": "WS0014.149",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「大丈夫、でもここから動けない！！」",
-  "en": ""
+  "en": "I’m all right, but I can’t move from here!!"
  },
  {
   "id": "WS0014.151",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「そこにいたとは好都合だぜッ！」",
-  "en": ""
+  "en": "Caught you right where I want you!"
  }
 ]

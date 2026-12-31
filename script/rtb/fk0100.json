@@ -4,243 +4,243 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ついてきているか、サックス？」",
-  "en": ""
+  "en": "Are you keeping up, Sachs?"
  },
  {
   "id": "fk0100.51",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「はい、なんとか…。\\nお城からかなり来ましたね」",
-  "en": ""
+  "en": "Yes, just about… We have come a long way from the castle."
  },
  {
   "id": "fk0100.53",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、もう夜が明ける。\\nこの峠を越えたところで一休みしよう」",
-  "en": ""
+  "en": "Yeah, it’s almost dawn. Let’s take a rest once we’re over this pass."
  },
  {
   "id": "fk0100.59",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「そこに居るのは、カストールの者か？」",
-  "en": ""
+  "en": "You there! You from Kastol?"
  },
  {
   "id": "fk0100.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いかにも…おまえは誰だ？」",
-  "en": ""
+  "en": "We are… And who are you?"
  },
  {
   "id": "fk0100.65",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「おまえになぞ、名乗る必要はない」",
-  "en": ""
+  "en": "I don’t gotta give my name to the likes of you."
  },
  {
   "id": "fk0100.67",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「無礼な！\\nこの方はカストール公のご子息\\nアシュレイ様であらせられるぞ！」",
-  "en": ""
+  "en": "How dare you! You stand before\\nAshley-sama, son of the Lord of Kastol!"
  },
  {
   "id": "fk0100.69",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「アシュレイだと！\\nそうか、おまえがあのアシュレイか…」",
-  "en": ""
+  "en": "Ashley, ya say!? So you’re that Ashley, are ya…"
  },
  {
   "id": "fk0100.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私のことを知っているのか？」",
-  "en": ""
+  "en": "You’ve heard of me?"
  },
  {
   "id": "fk0100.73",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「カストールの跡取り息子は、\\n少々てごわいから気をつけろと言われてきたが、\\nそいつに会えるとは…オレはついてるぜッ！」",
-  "en": ""
+  "en": "They told me to watch out for the heir of Kastol, said he’s a bit of\\na handful. And here I run right into him… This is my lucky day!"
  },
  {
   "id": "fk0100.75",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「オレは、ゲネス軍所属、オズワルド…」",
-  "en": ""
+  "en": "The name’s Oswald, of the Genes army…"
  },
  {
   "id": "fk0100.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ゲネス軍だと？\\nカストールには何の用だ？」",
-  "en": ""
+  "en": "The Genes army!? What business do you have in Kastol?"
  },
  {
   "id": "fk0100.79",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「カストールに眠る秘宝をいただきにきた、\\nそれを手に入れれば、\\nこんな身分とはおさらばだ！」",
-  "en": ""
+  "en": "I’m here for the secret treasure that’s sleepin’ in Kastol.\\nOnce I get my hands on that, it’s goodbye to this lousy rank!"
  },
  {
   "id": "fk0100.81",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「オレの野望を邪魔するやつは、\\nかたづけるまでだ！かかれ！」",
-  "en": ""
+  "en": "Anyone who gets in my way gets cut down! Get ’em!"
  },
  {
   "id": "fk0100.95",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイ、\\nアシュレイは無事か！」",
-  "en": ""
+  "en": "Ashley! Ashley, you all right!?"
  },
  {
   "id": "fk0100.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「スタンリー、ランバント、\\nワイツ先生も！！」",
-  "en": ""
+  "en": "Stanley! Lambant! And you too, Master Weitz!!"
  },
  {
   "id": "fk0100.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「水臭いぜ、\\n親友の俺に黙っていっちまうなんて！」",
-  "en": ""
+  "en": "That’s cold, runnin’ off without a word to your best friend!"
  },
  {
   "id": "fk0100.101",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「申し訳ない…。スタンリー、\\n君まで巻き込むなんて…」",
-  "en": ""
+  "en": "I’m sorry… I never meant to drag you into this too, Stanley…"
  },
  {
   "id": "fk0100.103",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「言い訳なしだ、俺もルーメンへ行くぜ」",
-  "en": ""
+  "en": "No excuses. I’m goin’ to Lumen too."
  },
  {
   "id": "fk0100.105",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ワシも同行するぞ！！」",
-  "en": ""
+  "en": "And I am coming along as well, my boy!!"
  },
  {
   "id": "fk0100.107",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「このエルヴァンディアの危機を\\nみすみす放っておくのは偲び難い。\\n少しでも弟子の役に立てれば本望だ」",
-  "en": ""
+  "en": "I can’t very well stand by and watch while\\nElvandia is in peril, now can I? If I can be of even a\\nlittle use to my pupils, I’ll ask for nothing more."
  },
  {
   "id": "fk0100.109",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you, Master Weitz."
  },
  {
   "id": "fk0100.111",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「私もお供させてください。\\nこれはモルデン公のご意思でもあります」",
-  "en": ""
+  "en": "Please allow me to accompany you as well,\\nsir. This is also the will of Lord Morden."
  },
  {
   "id": "fk0100.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上の？」",
-  "en": ""
+  "en": "My father’s?"
  },
  {
   "id": "fk0100.115",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「はい、アシュレイ様は、\\n自分が止めても必ずルーメンに\\n向かわれるだろうとおっしゃりました」",
-  "en": ""
+  "en": "Yes, sir. He said that you would surely set out for\\nLumen, Ashley-sama, even if he tried to stop you."
  },
  {
   "id": "fk0100.117",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「その時には、私がお供するように\\nおおせつかってまいりました」",
-  "en": ""
+  "en": "He gave me orders that, when you did, I was to go with you."
  },
  {
   "id": "fk0100.119",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「さすがは、モルデン公、全部お見通しじゃわい」",
-  "en": ""
+  "en": "Ha! That’s Lord Morden for you. Saw\\nright through the lot of us, he did, eh?"
  },
  {
   "id": "fk0100.121",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな、恩に着る。まずは、\\nこいつらをカストールの地に入れるな！」",
-  "en": ""
+  "en": "I’m in your debt, everyone. First things\\nfirst: don’t let these men set foot in Kastol!"
  },
  {
   "id": "fk0100.122",
   "box": "banner",
   "jp": "スタンリーが仲間になりました\\nワイツが仲間になりました\\nランバントが仲間になりました",
-  "en": ""
+  "en": "Stanley joined your party!\\nWeitz joined your party!\\nLambant joined your party!"
  },
  {
   "id": "fk0100.126",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「クッ、クッソ、このオズワルドさまが\\nこんなところでやられるとは…」",
-  "en": ""
+  "en": "D-Dammit… The great Oswald-sama, done in at a place like this…"
  },
  {
   "id": "fk0100.128",
   "box": "msg",
   "speaker": "オズワルド",
   "jp": "「お、おまえらも\\nいずれ同じ道を辿ることになる…。\\nすべてはゲネスのものになるのだ！！」",
-  "en": ""
+  "en": "Y-You’ll all go the same way… sooner or\\nlater… Everything’s gonna belong to Genes!!"
  },
  {
   "id": "fk0100.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「手ごわかった。まさかこんなところまで\\nゲネスの手が伸びていようとは…」",
-  "en": ""
+  "en": "That was a tough fight. I never thought the reach\\nof Genes would stretch all the way out here…"
  },
  {
   "id": "fk0100.136",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「ということは、\\nルーメンはもっと悲惨なことに、\\n先を急ぎましょう！」",
-  "en": ""
+  "en": "Then matters in Lumen must be far worse. Let us hurry on, sir!"
  },
  {
   "id": "fk0100.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ！！」",
-  "en": ""
+  "en": "Right!!"
  },
  {
   "id": "fk0100.142",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵自体はたいしたことはありませんが\\n油断は禁物です\\n囲まれないように注意してください",
-  "en": ""
+  "en": "These enemies are nothing special, but let us not get\\ncareless. Please be careful not to get surrounded."
  }
 ]

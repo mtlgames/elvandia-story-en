@@ -4,313 +4,313 @@
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「みんな、大丈夫か？」",
-  "en": ""
+  "en": "Is everyone all right?"
  },
  {
   "id": "fy2100.52",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「かなりのダメージを受けたが、\\nとりあえずは生き残っている…」",
-  "en": ""
+  "en": "We took a lot of damage, but we’re alive, for the moment…"
  },
  {
   "id": "fy2100.54",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「だが、セドリックとシーワードが…」",
-  "en": ""
+  "en": "But Cedric and Seward…"
  },
  {
   "id": "fy2100.56",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「どういうことなんだ？\\nやっぱり罠だったじゃねーか、\\nだから守銭奴は信用できねーんだ」",
-  "en": ""
+  "en": "What the hell’s going on? It was a trap after all!\\nThat’s why you can’t trust a damn penny-pincher!"
  },
  {
   "id": "fy2100.58",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「私が商人だということで、\\n嘘をついたというのですか！！」",
-  "en": ""
+  "en": "So because I’m a merchant, I must\\nhave lied. Is that what you’re saying!?"
  },
  {
   "id": "fy2100.60",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「いくらお金にシビアだからって、\\nそれで人を判断されては困ります！」",
-  "en": ""
+  "en": "I may be strict about money, but I\\nwon’t have people judge me by that!"
  },
  {
   "id": "fy2100.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「喧嘩をしている場合じゃない、\\nなんとかここから脱出する方法を\\n考えなくては…」",
-  "en": ""
+  "en": "This is no time to fight. We have\\nto think of some way out of here…"
  },
  {
   "id": "fy2100.64",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「まんまとひっかかったようだな、アシュレイ」",
-  "en": ""
+  "en": "You walked straight into it, didn’t you, Ashley."
  },
  {
   "id": "fy2100.68",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「お、おまえは、ゲーリング！！」",
-  "en": ""
+  "en": "Y-You are… Gehring!!"
  },
  {
   "id": "fy2100.70",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ほう、ワシの事を知っている奴が、\\nおまえの仲間にもいるとは…」",
-  "en": ""
+  "en": "Oh? So you have someone among your\\ncompanions who knows who I am…"
  },
  {
   "id": "fy2100.72",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「いかにも、ワシは、\\nマグダフ様の側近のゲーリングだ」",
-  "en": ""
+  "en": "I am indeed Gehring, aide to Magdaf-sama."
  },
  {
   "id": "fy2100.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マグダフの側近だって！！」",
-  "en": ""
+  "en": "Magdaf’s aide!?"
  },
  {
   "id": "fy2100.76",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「お前の噂はもう\\nゲネス本国まで聞こえているぞ」",
-  "en": ""
+  "en": "Word of you has already reached the Genes homeland, you know."
  },
  {
   "id": "fy2100.78",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ゲネスが落としたルーメンを\\nこの短期間で奪還したことは褒めてやろう」",
-  "en": ""
+  "en": "You took back Lumen, which Genes had captured,\\nin so short a time. For that much I shall praise you."
  },
  {
   "id": "fy2100.80",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「だが、おまえの命運もここまで…。\\n最後に言い残すことはないか？」",
-  "en": ""
+  "en": "But here your luck runs out… Do you have any last words?"
  },
  {
   "id": "fy2100.82",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「あったとしても地上までは届くまい！\\n死ねッ！」",
-  "en": ""
+  "en": "Not that they would ever reach the surface! Die!"
  },
  {
   "id": "fy2100.86",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ガスコネイドよ、\\nいよいよとどめを刺すときがきたぞ」",
-  "en": ""
+  "en": "Gasconade, the time has finally come to finish them off."
  },
  {
   "id": "fy2100.88",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「わかりました。\\nわたくしにお任せください」",
-  "en": ""
+  "en": "Understood. Kindly leave it to me."
  },
  {
   "id": "fy2100.90",
   "box": "msg",
   "speaker": "ハイタワー＆ゼノ",
   "jp": "「サイーデ様、お助けに参りました！」",
-  "en": ""
+  "en": "Saide-sama, we have come to your rescue!"
  },
  {
   "id": "fy2100.92",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ハイタワー、ゼノ！！　生きていたのか！」",
-  "en": ""
+  "en": "Hightower, Zeno!! You are alive!"
  },
  {
   "id": "fy2100.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あの者たちは？」",
-  "en": ""
+  "en": "Who are they?"
  },
  {
   "id": "fy2100.96",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「ハイタワーとゼノ、\\n共にサイーデ様の家臣、お味方です」",
-  "en": ""
+  "en": "Hightower and Zeno. Both are Saide-sama’s\\nretainers. They are on our side."
  },
  {
   "id": "fy2100.98",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「敵は崩れだしたぞ、今が勝負だ！」",
-  "en": ""
+  "en": "The enemy’s startin’ to crumble. Now’s our chance!"
  },
  {
   "id": "fy2100.99",
   "box": "banner",
   "jp": "ハイタワーが仲間になりました\\nゼノが仲間になりました",
-  "en": ""
+  "en": "Hightower joined your party!\\nZeno joined your party!"
  },
  {
   "id": "fy2100.101",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「くっ、とんだ邪魔が入った…。作戦は失敗だ」",
-  "en": ""
+  "en": "Ngh, what a time for someone to interfere… The plan has failed."
  },
  {
   "id": "fy2100.105",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ま、待てゲーリング、\\nオレを置いていくなーッ！！」",
-  "en": ""
+  "en": "W-Wait, Gehring! Don’t leave me heeere!!"
  },
  {
   "id": "fy2100.107",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ハイタワー、ゼノ、よく来てくれました」",
-  "en": ""
+  "en": "Hightower, Zeno, I am so glad you came."
  },
  {
   "id": "fy2100.123",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「サイーデ様もご無事でなりよりでございます」",
-  "en": ""
+  "en": "And we are truly glad to see you safe, Saide-sama."
  },
  {
   "id": "fy2100.125",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「遭難事故にあってから、\\n噂を訪ね歩き、やっと探し当てました…」",
-  "en": ""
+  "en": "Ever since the accident we have gone from\\nrumor to rumor, and at last we have found you…"
  },
  {
   "id": "fy2100.127",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「他の者たちは？」",
-  "en": ""
+  "en": "What of the others?"
  },
  {
   "id": "fy2100.129",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「残念ながら…」",
-  "en": ""
+  "en": "I regret to say…"
  },
  {
   "id": "fy2100.131",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「…そうですか…」",
-  "en": ""
+  "en": "…I see…"
  },
  {
   "id": "fy2100.133",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私はアシュレイ、この軍を統率している者だ…\\n二人の働きで窮地を救われた。礼を言う」",
-  "en": ""
+  "en": "I am Ashley, the commander of this army… The two of\\nyou got us out of a desperate spot. You have my thanks."
  },
  {
   "id": "fy2100.135",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「あ、あなたがアシュレイ様！！」",
-  "en": ""
+  "en": "Y-You are Ashley-sama!?"
  },
  {
   "id": "fy2100.137",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ン？」",
-  "en": ""
+  "en": "Hm?"
  },
  {
   "id": "fy2100.139",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「い、いえ、\\n各地で噂は耳にしていたものですから…」",
-  "en": ""
+  "en": "N-No, I just… I have heard so much about you, all over the land…"
  },
  {
   "id": "fy2100.141",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ところで君たちは？」",
-  "en": ""
+  "en": "And who might you be?"
  },
  {
   "id": "fy2100.143",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「私たちはサイーデ様に\\nお仕えする者にございます。\\n以後、お見知りおきを…」",
-  "en": ""
+  "en": "We are in the service of Saide-sama. We\\nare honored to make your acquaintance…"
  },
  {
   "id": "fy2100.145",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「サイーデ様は\\n記憶を無くされておいでだったんです。\\n今は除々に戻りつつありますが…」",
-  "en": ""
+  "en": "Saide-sama had lost her memory, you see.\\nIt is slowly coming back to her now, but…"
  },
  {
   "id": "fy2100.147",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「えっ、記憶が戻ってきたのですか？」",
-  "en": ""
+  "en": "What, your memory’s been coming back?"
  },
  {
   "id": "fy2100.149",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「はい、ドリーやドーラ、\\nゲネスでの暮らしなどが少しずつ…」",
-  "en": ""
+  "en": "Yes. Dolly and Dora, my life in Genes…\\nIt returns to me little by little…"
  },
  {
   "id": "fy2100.151",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「少しでいいから、話してくれないかな？」",
-  "en": ""
+  "en": "Could you tell us about it? Even just a little?"
  },
  {
   "id": "fy2100.153",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「申し訳ありません。\\n今少しお待ちいただけますか…お願いです」",
-  "en": ""
+  "en": "I am sorry. Might I ask you to wait a while longer…? Please."
  },
  {
   "id": "fy2100.155",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。今は先を急ぎましょう！」",
-  "en": ""
+  "en": "I understand. For now, let’s hurry on!"
  },
  {
   "id": "fy2100.159",
   "box": "msg",
   "speaker": "サックス",
   "jp": "高台に弓兵が待ち構えています\\nこの地形では近接戦闘ができません！\\n弓や魔法のご準備を！",
-  "en": ""
+  "en": "Archers are lying in wait on the high ground. On this terrain we\\ncannot fight at close range! Please have bows and magic ready!"
  }
 ]

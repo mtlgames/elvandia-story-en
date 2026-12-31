@@ -3,55 +3,55 @@
   "id": "WS0013.30",
   "box": "title",
   "jp": "ケラソス攻防戦",
-  "en": ""
+  "en": "The Battle for Kerasos"
  },
  {
   "id": "WS0013.39",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ゲーリング閣下、アルガント将軍、\\n部隊の配備が整いました」",
-  "en": ""
+  "en": "Lord Gehring, General Argant, the troops are in position."
  },
  {
   "id": "WS0013.41",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ご苦労、まさかとは思ったが、\\n将軍の手勢を潜ませておいてよかったわい」",
-  "en": ""
+  "en": "Good work. I hardly thought it would come to this, but\\nI did well to keep the General’s men hidden nearby."
  },
  {
   "id": "WS0013.43",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「さすがはゲーリング様、\\nなあに、ケラソス軍が強兵とはいえ、\\n我が部隊は、四天王に次ぐ最強の軍隊です」",
-  "en": ""
+  "en": "As shrewd as ever, Gehring-sama. Not to worry.\\nThe Kerasos army may be strong, but my unit is the\\nmightiest there is after the Four Heavenly Kings."
  },
  {
   "id": "WS0013.45",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「エルヴァンディアの残党など、恐れるに足りません」",
-  "en": ""
+  "en": "The remnants of Elvandia are nothing to fear, sir."
  },
  {
   "id": "WS0013.47",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「アルガント将軍は、やはり頼もしいわい。\\nケラソス占領の暁には、\\n四天王の一人と交代してもらうとするか…」",
-  "en": ""
+  "en": "General Argant, you are a man to rely on, as\\nalways. Once Kerasos is ours, perhaps I shall have\\nyou replace one of the Four Heavenly Kings…"
  },
  {
   "id": "WS0013.49",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ほ、本当ですか？\\n全力を挙げてケラソス軍を叩きのめします！！」",
-  "en": ""
+  "en": "D-Do you mean it, sir? I will crush the\\nKerasos army with everything I have!!"
  },
  {
   "id": "WS0013.51",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「任せたぞ、朗報を期待しておる」",
-  "en": ""
+  "en": "I leave it to you. I look forward to good news."
  }
 ]

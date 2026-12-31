@@ -16,8 +16,10 @@ import archives
 import check_rom
 import extract
 import font
+import gfx
 import insert
 import marker
+import movies
 from disc import DISC
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -122,6 +124,9 @@ def edited(data, text):
         out = insert.hooked(elf, tmp)
     entries = json.loads((extract.SCRIPT / "elf.json").read_text(encoding="utf-8"))
     where = insert.put_strings(elf, out, entries, text)
+    if text is english:
+        captions, at = movies.table(), insert.CAPTIONS - insert.SEG + insert.SEG_OFF
+        out[at:at + len(captions)] = captions
     names = {extract.encode(e["jp"]): e
              for e in json.loads((extract.SCRIPT / "names.json").read_text(encoding="utf-8"))}
     scripts = {}
@@ -160,6 +165,10 @@ def build(output, text):
     shutil.rmtree(edit, ignore_errors=True)
     (edit / "data").mkdir(parents=True)
     elf, packs, where = edited(data, text)
+    if text is english:
+        for name in ("dmap", "status"):
+            packs.setdefault(name, {}).update(gfx.textures(members(data, name, gfx.wanted)))
+        print(f"pictures: {sum(p.endswith('.tm2') for pack in packs.values() for p in pack)} redrawn")
     (edit / "slpm_665.85").write_bytes(elf)
     sources = ["slpm_665.85"]
     for name, changes in packs.items():

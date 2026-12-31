@@ -4,132 +4,132 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「これが遺跡？なんて広いの！！」",
-  "en": ""
+  "en": "These are the ruins? They’re huge!!"
  },
  {
   "id": "fh0900.53",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ン？なんだ？あいつ等は！」",
-  "en": ""
+  "en": "Hm? What’s this? Who are those people!?"
  },
  {
   "id": "fh0900.55",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「もしかして、盗賊かな？」",
-  "en": ""
+  "en": "You don’t think they’re thieves, do you?"
  },
  {
   "id": "fh0900.57",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「えっ？！盗賊がすでに遺跡に？」",
-  "en": ""
+  "en": "What!? There are thieves in the ruins already?"
  },
  {
   "id": "fh0900.65",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「野郎ども！邪魔者が入ってきたぞ！！」",
-  "en": ""
+  "en": "Look sharp, boys! We’ve got company, and they’re in our way!!"
  },
  {
   "id": "fh0900.67",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「あ、あれは？」",
-  "en": ""
+  "en": "Wh-Who is that?"
  },
  {
   "id": "fh0900.69",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ン？トルボラだ」",
-  "en": ""
+  "en": "Hm? That’s Tolbora."
  },
  {
   "id": "fh0900.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「知っているのか？あいつを」",
-  "en": ""
+  "en": "You know him?"
  },
  {
   "id": "fh0900.73",
   "box": "msg",
   "speaker": "ニコラス",
   "jp": "「ええ、弓使いのトルボラという男です。\\nしかし盗賊にまで落ちぶれていたとは‥‥」",
-  "en": ""
+  "en": "Yes, he is a bowman by the name of Tolbora.\\nBut I had no idea he had sunk to being a thief…"
  },
  {
   "id": "fh0900.75",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おおぃ、トルボラ。\\nそんなところで何をしてるんだぁ！」",
-  "en": ""
+  "en": "Heeey, Tolbora! What are you doing in a place like that!?"
  },
  {
   "id": "fh0900.77",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「ゲッ！ルシッドにニコラス！\\nまずいやつ等が来ちまったもんだ」",
-  "en": ""
+  "en": "Ack! Lucid, and Nicholas too! Of all\\nthe people who could’ve shown up…"
  },
  {
   "id": "fh0900.79",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「おい、野郎ども、\\n先にあいつらをやっつけろ！」",
-  "en": ""
+  "en": "Hey, boys! Take care of that lot first!"
  },
  {
   "id": "fh0900.91",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「痛てて！ルシッド、助けてくれ。\\nお願いだ、許してくれ」",
-  "en": ""
+  "en": "Ow, ow, ow! Lucid, help me! Please, I’m beggin’ you, let me go!"
  },
  {
   "id": "fh0900.93",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった。元々悪い人間では無さそうだし…」",
-  "en": ""
+  "en": "All right. He doesn’t seem like a bad person at heart…"
  },
  {
   "id": "fh0900.95",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「アシュレイ様がそうおっしゃるなら。\\nでも、誰に頼まれたか話せば\\n助けてやらんでもないぞ」",
-  "en": ""
+  "en": "If you say so, Ashley-sama. But you, tell us who hired\\nyou, and we might just see our way to sparing you."
  },
  {
   "id": "fh0900.97",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「モルセーゴのトリンガーってやつだよ。\\nやつに光のグラセウムを\\n探すように言われたんだ！」",
-  "en": ""
+  "en": "It was a guy called Tringer, from the Morcego! He’s\\nthe one who told me to look for the Light Glaesum!"
  },
  {
   "id": "fh0900.99",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何！モルセーゴだと？\\nまだ、やつ等はここにいるのか？！」",
-  "en": ""
+  "en": "What!? The Morcego? Are those guys still here!?"
  },
  {
   "id": "fh0900.101",
   "box": "msg",
   "speaker": "トルボラ",
   "jp": "「もういねぇよ。\\nとっくにどこかへ行っちまった」",
-  "en": ""
+  "en": "Nah, not anymore. They cleared off somewhere ages ago."
  },
  {
   "id": "fh0900.105",
   "box": "msg",
   "speaker": "サックス",
   "jp": "弓兵と工兵が多く配置されているようです\\nうかつに近づいては、いつも以上に危険です",
-  "en": ""
+  "en": "The enemy seems to have posted many archers\\nand sappers. Approaching them carelessly\\nwould be even more dangerous than usual."
  }
 ]

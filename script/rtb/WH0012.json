@@ -3,501 +3,501 @@
   "id": "WH0012.30",
   "box": "title",
   "jp": "カストールの危機",
-  "en": ""
+  "en": "Kastol in Peril"
  },
  {
   "id": "WH0012.44",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「さあ、カストールまでもう一息だ。\\nタウンゼンさん、皆さん、大丈夫ですか？」",
-  "en": ""
+  "en": "Come on, just a little farther to Kastol.\\nTownsend-san, everyone, are you all right?"
  },
  {
   "id": "WH0012.46",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「お心遣いありがとうございます。\\nもう城壁が見えてきましたので、\\n皆も元気になりました」",
-  "en": ""
+  "en": "Thank you for your concern. Now that the castle\\nwalls are in sight, everyone’s spirits have lifted."
  },
  {
   "id": "WH0012.48",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ここは、自分たちの国だからな、\\n斥候も必要ないだろう」",
-  "en": ""
+  "en": "This is our own country, so I guess we won’t need any scouts."
  },
  {
   "id": "WH0012.50",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あれっ？向こうから誰か走ってくる。\\nあれはジェシカじゃない？！」",
-  "en": ""
+  "en": "Huh? There’s somebody running this way. Hey, isn’t that Jessica!?"
  },
  {
   "id": "WH0012.52",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ほんとだ。あれはジェシカだ。\\nお～い、ジェシカ～！」",
-  "en": ""
+  "en": "Hey, you’re right. That’s Jessica. Heeey, Jessicaaa!"
  },
  {
   "id": "WH0012.66",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「アシュレイ、スタンリー、フロロ！！\\n大変よ、大変なのよ！」",
-  "en": ""
+  "en": "Ashley, Stanley, Frollo!! It’s terrible, just terrible!"
  },
  {
   "id": "WH0012.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「落ち着けよ、ジェシカ。\\n大変だけじゃ分からないよ」",
-  "en": ""
+  "en": "Calm down, Jessica. “It’s terrible” doesn’t tell us anything."
  },
  {
   "id": "WH0012.70",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「だいたいお前いままで何してたんだ？」",
-  "en": ""
+  "en": "What’ve you been up to all this time, anyway?"
  },
  {
   "id": "WH0012.72",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「旅の途中で、戦争になって、\\n急いでカストールへ戻ってきたのよ」",
-  "en": ""
+  "en": "I was off traveling when the war broke\\nout, so I came rushing back to Kastol."
  },
  {
   "id": "WH0012.74",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「その後\\nあんたたちの留守を守ってたんだから」",
-  "en": ""
+  "en": "And I’ve been looking after the place for you lot ever since!"
  },
  {
   "id": "WH0012.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その留守番のお前が、\\nなんでここに来たんだ？」",
-  "en": ""
+  "en": "So if you’re lookin’ after the place, what’re you doing out here?"
  },
  {
   "id": "WH0012.78",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「あんたたちを呼びに来たのよ！」",
-  "en": ""
+  "en": "I came to get you, of course!"
  },
  {
   "id": "WH0012.80",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「カストールに何かあったのか？」",
-  "en": ""
+  "en": "Has something happened in Kastol?"
  },
  {
   "id": "WH0012.82",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「カストールが攻められちゃうのよ！」",
-  "en": ""
+  "en": "Kastol’s about to be attacked!"
  },
  {
   "id": "WH0012.84",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「どこから？どうして？そしていつ？\\nお前寝ぼけてるんだろう」",
-  "en": ""
+  "en": "Who by? What for? And when? You’re still half asleep, ain’t ya?"
  },
  {
   "id": "WH0012.86",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ケラソスよ！ケラソスが中立を破棄し、\\nカストールに宣戦布告してきたのよ！！」",
-  "en": ""
+  "en": "It’s Kerasos! Kerasos has thrown out its\\nneutrality and declared war on Kastol!!"
  },
  {
   "id": "WH0012.88",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんだって！\\n中立国のケラソスが宣戦布告？！」",
-  "en": ""
+  "en": "What!? Kerasos, a neutral country, has declared war!?"
  },
  {
   "id": "WH0012.90",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「敵はすぐそこ。国境付近に陣取っているって」",
-  "en": ""
+  "en": "The enemy’s right on our doorstep. They\\nsay they’ve made camp near the border."
  },
  {
   "id": "WH0012.92",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかった。すぐに戻ろう。\\nしかしジェシカ、\\n何故私たちがここに来たことが分かったんだ？」",
-  "en": ""
+  "en": "All right. We’re going back at once. But\\nJessica, how did you know that we’d be here?"
  },
  {
   "id": "WH0012.94",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「この間、カストールに\\nとても偉そうなおじいさんが来てね‥‥」",
-  "en": ""
+  "en": "Well, the other day, this very\\nimportant-looking old man came to Kastol…"
  },
  {
   "id": "WH0012.96",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「エルパランス様だ！」",
-  "en": ""
+  "en": "That’s Elparance-sama!"
  },
  {
   "id": "WH0012.98",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「そう、その人が、ここは近いうちに\\n必ず大きな危機に見舞われるって言ったのよ」",
-  "en": ""
+  "en": "Right, him. And he said that a great\\ncrisis was sure to strike us before long."
  },
  {
   "id": "WH0012.100",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「それで私が迎えにきたのよ」",
-  "en": ""
+  "en": "So I came out to fetch you."
  },
  {
   "id": "WH0012.102",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「すごい！\\nエルパランス様は未来を予知してたんだ」",
-  "en": ""
+  "en": "Wow! Elparance-sama saw into the future!"
  },
  {
   "id": "WH0012.104",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「事情はわかった。ジェシカ、\\n良く知らせてくれた」",
-  "en": ""
+  "en": "Now I understand. Thanks for letting us know, Jessica."
  },
  {
   "id": "WH0012.106",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「わしらは戻るしかないが、\\nご老体、みなさんはどうなさる？」",
-  "en": ""
+  "en": "We have no choice but to go back. But what\\nwill you and your people do, good sir?"
  },
  {
   "id": "WH0012.108",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「わし等には皆様しか\\n頼るところがございません。\\nご一緒いたします」",
-  "en": ""
+  "en": "We have no one to turn to but all of you. We will go with you."
  },
  {
   "id": "WH0012.110",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なあに、大丈夫だって、爺さん。\\nカストールはケラソスなんかに\\nびくともしないさ」",
-  "en": ""
+  "en": "Aw, don’t you worry, old-timer. Kastol ain’t\\ngonna budge an inch for the likes of Kerasos."
  },
  {
   "id": "WH0012.112",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「でもね、一緒に来るゲネスの将軍は\\nアルガントって言う\\nすごい強いやつらしいわよ」",
-  "en": ""
+  "en": "But listen, there’s a Genes general coming with them,\\ncalled Argant, and they say he’s incredibly strong."
  },
  {
   "id": "WH0012.114",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ゲネスのだって！」",
-  "en": ""
+  "en": "A Genes general!?"
  },
  {
   "id": "WH0012.116",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「つまり、ケラソスは中立を\\n破棄しただけではなく、\\nゲネス側と同盟を結んだということか？！」",
-  "en": ""
+  "en": "So Kerasos hasn’t just thrown out its neutrality,\\nit’s gone and made an alliance with Genes!?"
  },
  {
   "id": "WH0012.118",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「とにかく、こうしてはおられん。\\n城に戻って作戦を立てようではないか」",
-  "en": ""
+  "en": "In any case, we cannot stand about here. Let\\nus get back to the castle and draw up a plan."
  },
  {
   "id": "WH0012.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その通りだ。みんな急ぐぞ！城に戻ろう！」",
-  "en": ""
+  "en": "He’s right. Hurry, everyone! Back to the castle!"
  },
  {
   "id": "WH0012.121",
   "box": "banner",
   "jp": "ジェシカが仲間になりました",
-  "en": ""
+  "en": "Jessica joined your party!"
  },
  {
   "id": "WH0012.129",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「強を誇ったケラソスもあっと言う間に\\n我がゲネスに下りおったわ…」",
-  "en": ""
+  "en": "Kerasos boasted of its might, and yet it bowed\\nto us, to Genes, in the blink of an eye…"
  },
  {
   "id": "WH0012.131",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「これでカストールを落とせば、\\nあのいまいましい四天王の鼻を\\nあかせるというものだ」",
-  "en": ""
+  "en": "Now, once I take Kastol, I shall finally wipe the\\nsmirks off those accursed Four Heavenly Kings."
  },
  {
   "id": "WH0012.133",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「功名をあせってはならぬぞ。\\nアルガント将軍」",
-  "en": ""
+  "en": "Do not be too hasty in your pursuit of glory, General Argant."
  },
  {
   "id": "WH0012.135",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「わかっております。\\n私はただゲネスの繁栄のみを願っておる者。\\n自身の功名など‥‥」",
-  "en": ""
+  "en": "I am well aware, my lord. I wish for nothing but the\\nprosperity of Genes. My own glory is no more than…"
  },
  {
   "id": "WH0012.137",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「それでは即刻、総攻撃を開始することだ」",
-  "en": ""
+  "en": "Then you will launch an all-out attack at once."
  },
  {
   "id": "WH0012.139",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「カストールを落とせば、\\nその方が願わずとも、\\n栄達は思いのままのはず…」",
-  "en": ""
+  "en": "If you take Kastol, you will be able to rise as high\\nas you please, whether you wish for it or not…"
  },
  {
   "id": "WH0012.141",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「わしはひとまず、\\nマバロに戻るゆえ、よろしく頼むぞ」",
-  "en": ""
+  "en": "I am returning to Mavaro for the time\\nbeing. I leave this in your hands."
  },
  {
   "id": "WH0012.143",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「承知。なあに、\\n２日もあれば陥落させてみせましょう」",
-  "en": ""
+  "en": "Understood. Why, give me two days, and I will have it fall for you."
  },
  {
   "id": "WH0012.145",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「努々、油断するなよ」",
-  "en": ""
+  "en": "See that you do not let your guard down."
  },
  {
   "id": "WH0012.149",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「ゲーリング閣下も心配性だな、\\nワシも見くびられたもんだ…」",
-  "en": ""
+  "en": "His Excellency Gehring is such a worrier.\\nTo think how little he makes of me…"
  },
  {
   "id": "WH0012.151",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「それにしても、ケラソスのロイシュナーめ。\\n宣戦布告などと言うまどろっこしいことを」",
-  "en": ""
+  "en": "Still, that Leuschner of Kerasos. Declaring\\nwar, of all the roundabout things to do…"
  },
  {
   "id": "WH0012.153",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「女狐に篭絡されても、\\n武人の誇りだけは\\n無くさなかったというわけか…」",
-  "en": ""
+  "en": "So even with that vixen twisting him around her finger,\\nhe hung on to his pride as a warrior, if nothing else…"
  },
  {
   "id": "WH0012.155",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「奇襲など、\\nケラソスの誇りが許さんとほざきおったわ」",
-  "en": ""
+  "en": "He had the gall to tell me that the pride of\\nKerasos would not allow a surprise attack."
  },
  {
   "id": "WH0012.157",
   "box": "msg",
   "speaker": "アルガント",
   "jp": "「まあ、戦うのはこのわしじゃ。\\nよし、伝令、前線に総攻撃開始を指令しろ！」",
-  "en": ""
+  "en": "Well, I am the one doing the fighting. Messenger!\\nOrder the front line to begin the all-out attack!"
  },
  {
   "id": "WH0012.159",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！かしこまりました」",
-  "en": ""
+  "en": "Yes, sir! At once, sir!"
  },
  {
   "id": "WH0012.178",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「カストールのアシュレイ様はどなたですか？」",
-  "en": ""
+  "en": "Which of you is Ashley-sama of Kastol?"
  },
  {
   "id": "WH0012.180",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「私の名はセドリック。\\nケラソスのロイシュナー王に仕える者です」",
-  "en": ""
+  "en": "My name is Cedric. I serve King Leuschner of Kerasos."
  },
  {
   "id": "WH0012.182",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「何！裏切り者のケラソス！！」",
-  "en": ""
+  "en": "What!? Kerasos, those traitors!!"
  },
  {
   "id": "WH0012.184",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お待ちください。正確には、\\n元ケラソス軍所属といいましょうか…」",
-  "en": ""
+  "en": "Please wait. To be precise, I should say that\\nI formerly belonged to the Kerasos army…"
  },
  {
   "id": "WH0012.186",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「どういうことだ？」",
-  "en": ""
+  "en": "What do you mean by that?"
  },
  {
   "id": "WH0012.188",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「実はケラソス軍から脱走してきたのです」",
-  "en": ""
+  "en": "The truth is, I have deserted from the Kerasos army."
  },
  {
   "id": "WH0012.190",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お願いです。ケラソスをゲネスの手から\\n取り戻すことに力をおかしください！！」",
-  "en": ""
+  "en": "I beg you. Please lend us your strength to\\ntake Kerasos back from the hands of Genes!!"
  },
  {
   "id": "WH0012.192",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「詳しく話を聞かせてください」",
-  "en": ""
+  "en": "Please, tell us everything."
  },
  {
   "id": "WH0012.194",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ケラソスのロイシュナー王は、\\nゲネスから送り込まれた女狐によって、\\nたぶらかされてしまったのです」",
-  "en": ""
+  "en": "King Leuschner of Kerasos has been\\nbewitched by a vixen sent to us from Genes."
  },
  {
   "id": "WH0012.196",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「政権は、もう女狐の思うがままです。\\nカストールとの同盟破棄、\\n宣戦布告もその女狐の仕業です」",
-  "en": ""
+  "en": "The government now does whatever the vixen wants. Breaking\\nthe alliance with Kastol and declaring war were also her doing."
  },
  {
   "id": "WH0012.198",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「稀代の賢王と謳われたロイシュナー王が\\nそんなことになっていようとは‥‥。\\nおいたわしや」",
-  "en": ""
+  "en": "King Leuschner, praised as the wisest king of his\\nage, brought to such a state… The poor man."
  },
  {
   "id": "WH0012.200",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「このままではケラソスはお終いです。\\nどうかお力をお貸しください」",
-  "en": ""
+  "en": "If this goes on, Kerasos is finished. Please, lend us your strength."
  },
  {
   "id": "WH0012.202",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「どうする？アシュレイ」",
-  "en": ""
+  "en": "What’ll we do, Ashley?"
  },
  {
   "id": "WH0012.204",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「世界の安定がなければ、カストールや\\nエルヴァンディアの安定もないと思うがな…」",
-  "en": ""
+  "en": "If the world isn’t stable, I don’t think\\nKastol or Elvandia will be, either…"
  },
  {
   "id": "WH0012.206",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「その通りです、それが出来るのは、\\nアシュレイ様だけかと…」",
-  "en": ""
+  "en": "Quite so, and I believe that only\\nAshley-sama can bring that about…"
  },
  {
   "id": "WH0012.208",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。ケラソスに行きます！」",
-  "en": ""
+  "en": "All right. We’ll go to Kerasos!"
  },
  {
   "id": "WH0012.210",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ありがとうございます」",
-  "en": ""
+  "en": "Thank you very much."
  },
  {
   "id": "WH0012.212",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「われわれも、ケラソスが救われるまで\\nアシュレイ様にお仕えいたします！」",
-  "en": ""
+  "en": "We, too, will serve you, Ashley-sama, until Kerasos is saved!"
  },
  {
   "id": "WH0012.214",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よろしくお願いします」",
-  "en": ""
+  "en": "We’ll be counting on you."
  },
  {
   "id": "WH0012.216",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「私も行くわよ、仲間なんだからね」",
-  "en": ""
+  "en": "I’m coming too, you know. I’m one of the gang, after all!"
  },
  {
   "id": "WH0012.218",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう！　いざ、ケラソスへ！！」",
-  "en": ""
+  "en": "Thank you! Now, on to Kerasos!!"
  },
  {
   "id": "WH0012.219",
   "box": "banner",
   "jp": "セドリックが仲間になりました",
-  "en": ""
+  "en": "Cedric joined your party!"
  }
 ]

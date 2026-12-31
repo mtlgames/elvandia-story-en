@@ -3,138 +3,138 @@
   "id": "WY0026.30",
   "box": "banner",
   "jp": "ハイタワーが死亡しました\\nゼノが死亡しました",
-  "en": ""
+  "en": "Hightower has died.\\nZeno has died."
  },
  {
   "id": "WY0026.31",
   "box": "title",
   "jp": "想いの連鎖",
-  "en": ""
+  "en": "A Chain of Feelings"
  },
  {
   "id": "WY0026.44",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「とうとう来たのね…」",
-  "en": ""
+  "en": "We’re finally here…"
  },
  {
   "id": "WY0026.46",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ここまで苦しかったし、犠牲も多かった…」",
-  "en": ""
+  "en": "It’s been a hard road, and it cost us a lot of lives…"
  },
  {
   "id": "WY0026.48",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「大軍がこちらに迫ってきます」",
-  "en": ""
+  "en": "A large army is closing in on us."
  },
  {
   "id": "WY0026.50",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「！！\\nゲネスの援軍か？」",
-  "en": ""
+  "en": "!! Genes reinforcements?"
  },
  {
   "id": "WY0026.52",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「いや、違う、あの旗印は…。\\nケラソスの軍勢だッ！！」",
-  "en": ""
+  "en": "No, it ain’t them. That banner… It’s the army of Kerasos!!"
  },
  {
   "id": "WY0026.54",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ケラソスだと…。何故、今頃？」",
-  "en": ""
+  "en": "Kerasos…? Why would they turn up now?"
  },
  {
   "id": "WY0026.60",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「よくやった、\\nここから先は我がケラソスが引き受けよう！」",
-  "en": ""
+  "en": "Well done. From here on, my Kerasos shall take over!"
  },
  {
   "id": "WY0026.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どういうことですか？」",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "WY0026.64",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ここから先は、私が指揮を執り、マグダフを倒す！」",
-  "en": ""
+  "en": "From here on, I shall take command, and I shall defeat Magdaf!"
  },
  {
   "id": "WY0026.66",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おっしゃっている意味が判りませんが…」",
-  "en": ""
+  "en": "I’m afraid I don’t understand what you mean, my lord…"
  },
  {
   "id": "WY0026.70",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ここからは、実力者の出番ということだ！」",
-  "en": ""
+  "en": "I mean that from here on, it is time for those with real power!"
  },
  {
   "id": "WY0026.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そういう訳にはいきません！」",
-  "en": ""
+  "en": "I cannot allow that!"
  },
  {
   "id": "WY0026.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「我が軍の邪魔をするなら、\\n例え、ロイシュナー公といえども\\n倒すまでです」",
-  "en": ""
+  "en": "If you get in the way of my army, I will\\nstrike you down, Lord Leuschner or not."
  },
  {
   "id": "WY0026.76",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイ！！」",
-  "en": ""
+  "en": "Ashley!!"
  },
  {
   "id": "WY0026.85",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、大丈夫？」",
-  "en": ""
+  "en": "Ashley, are you all right?"
  },
  {
   "id": "WY0026.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私は、なんともない、大丈夫だ…」",
-  "en": ""
+  "en": "There is nothing wrong with me. I am fine…"
  },
  {
   "id": "WY0026.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今は、ただ、\\nマグダフを倒すことだけを考えたいんだ！！」",
-  "en": ""
+  "en": "Right now, defeating Magdaf is the\\nonly thing I want to think about!!"
  },
  {
   "id": "WY0026.91",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだ、マグダフを倒さねば…。\\nすべては終わらない！！」",
-  "en": ""
+  "en": "Yes. I must defeat Magdaf… or none of this will ever end!!"
  }
 ]

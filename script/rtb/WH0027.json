@@ -3,125 +3,125 @@
   "id": "WH0027.30",
   "box": "title",
   "jp": "蘇る亡霊",
-  "en": ""
+  "en": "Phantoms Reborn"
  },
  {
   "id": "WH0027.49",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これがマグダフの居る宮殿…」",
-  "en": ""
+  "en": "So this is the palace where Magdaf lives…"
  },
  {
   "id": "WH0027.51",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「以前は豪華な建物だったんだが、いつのまに…」",
-  "en": ""
+  "en": "It used to be one hell of a fancy place. When did it get like this…?"
  },
  {
   "id": "WH0027.53",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「立派な建築物も戦争では無用のもの…\\nそれが戦争だ」",
-  "en": ""
+  "en": "Even a splendid building is of no use in wartime… Such is war."
  },
  {
   "id": "WH0027.55",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「カイ、どうしたの？顔色悪いわよ」",
-  "en": ""
+  "en": "Kai, what’s wrong? You look pale."
  },
  {
   "id": "WH0027.57",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「すみません、\\n私がうまく合成出来ないばかりに\\n進軍が遅れて…」",
-  "en": ""
+  "en": "I am sorry. Our advance has been delayed,\\nall because I cannot manage the fusion…"
  },
  {
   "id": "WH0027.59",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「気にするな、\\nなんでも最初からうまく行くとは\\n限らないさ…」",
-  "en": ""
+  "en": "Don’t let it get to you. Nothin’ ever\\ngoes right from the very start…"
  },
  {
   "id": "WH0027.61",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「でも、グラセウムの合成が出来なければ、\\nマグダフは倒せません…」",
-  "en": ""
+  "en": "But unless I can fuse the Glaesum, we cannot defeat Magdaf…"
  },
  {
   "id": "WH0027.63",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「それもそうだろうが、\\nだからといって焦る必要もなかろう…」",
-  "en": ""
+  "en": "That may well be so, but it is no reason to be hasty…"
  },
  {
   "id": "WH0027.65",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「そうだ、いざとなったら仲間がいる。\\nおまえ一人で抱え込むこともあるまい」",
-  "en": ""
+  "en": "Indeed. If it comes to that, you have your\\ncomrades. You need not carry it all by yourself."
  },
  {
   "id": "WH0027.67",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「はい…」",
-  "en": ""
+  "en": "Yes, sir…"
  },
  {
   "id": "WH0027.80",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「意外だったな…。\\nこんなにあっさり中に入れるなんて…」",
-  "en": ""
+  "en": "That was unexpected… I didn’t think we’d get inside this easily…"
  },
  {
   "id": "WH0027.82",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「また何かあるのか…」",
-  "en": ""
+  "en": "They got somethin’ else waitin’ for us, ya think…?"
  },
  {
   "id": "WH0027.84",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あっ！！」",
-  "en": ""
+  "en": "Ah!!"
  },
  {
   "id": "WH0027.86",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「どうしたの？」",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "WH0027.88",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「わっ！あそこに見えるのはタイロン！」",
-  "en": ""
+  "en": "Waah! That’s Tyrone over there!"
  },
  {
   "id": "WH0027.90",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ま、まさか…」",
-  "en": ""
+  "en": "N-No, it can’t be…"
  },
  {
   "id": "WH0027.92",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ほ、本当だよ」",
-  "en": ""
+  "en": "It’s t-true!"
  }
 ]

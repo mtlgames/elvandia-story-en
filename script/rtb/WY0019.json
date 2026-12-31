@@ -3,272 +3,272 @@
   "id": "WY0019.30",
   "box": "title",
   "jp": "ハイタイドの地下牢",
-  "en": ""
+  "en": "The Hightide Dungeon"
  },
  {
   "id": "WY0019.46",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「アシュレイ、アシュレイ…」",
-  "en": ""
+  "en": "Ashley, Ashley…"
  },
  {
   "id": "WY0019.48",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ン、あっ…」",
-  "en": ""
+  "en": "Nn, ah…"
  },
  {
   "id": "WY0019.50",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「良かった、気がついて…」",
-  "en": ""
+  "en": "Good, you’re awake…"
  },
  {
   "id": "WY0019.52",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「…ドーラさん、ここはどこですか？」",
-  "en": ""
+  "en": "…Dora-san, where are we?"
  },
  {
   "id": "WY0019.54",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「どうやら、ジュメ島で津波にあった後、\\nオレたちだけ、ゲネス軍に収容されて、\\nハイタイドの地下牢に連れてこられたようだ」",
-  "en": ""
+  "en": "Looks like after the tidal wave hit us at Jume\\nIsland, the Genes army picked up just the few of\\nus and hauled us off to the Hightide dungeon."
  },
  {
   "id": "WY0019.56",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「それでみんな散り散りに…」",
-  "en": ""
+  "en": "So that’s how we all got split up…"
  },
  {
   "id": "WY0019.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「４人だけか…他の仲間は？」",
-  "en": ""
+  "en": "Only four of us… What about the others?"
  },
  {
   "id": "WY0019.60",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「わかりません…\\nなんせ、ここは日の光も\\n当たらない地下牢ですから…」",
-  "en": ""
+  "en": "I don’t know… This is a dungeon,\\nafter all. Not even daylight gets in…"
  },
  {
   "id": "WY0019.62",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「もし、お隣の牢の方…」",
-  "en": ""
+  "en": "Pardon me, you there in the next cell…"
  },
  {
   "id": "WY0019.64",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「もしや、カストールの皇子\\nアシュレイ様ではありませんか？」",
-  "en": ""
+  "en": "Might you be Ashley-sama, the young lord of Kastol?"
  },
  {
   "id": "WY0019.66",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「確かに私はアシュレイだが…」",
-  "en": ""
+  "en": "I am Ashley, yes…"
  },
  {
   "id": "WY0019.68",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「やっぱり、アシュレイ様でしたか…」",
-  "en": ""
+  "en": "Ashley-sama! I knew it…"
  },
  {
   "id": "WY0019.70",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「私はダンカンというケチな商人でございます」",
-  "en": ""
+  "en": "The name’s Duncan. Just a small-time merchant, if you please."
  },
  {
   "id": "WY0019.72",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「ダンカンだって、あの守銭奴の悪徳商人か！」",
-  "en": ""
+  "en": "Duncan!? That penny-pinching crook of a merchant!?"
  },
  {
   "id": "WY0019.74",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「守銭奴とは心外な、\\n商売上手といってください」",
-  "en": ""
+  "en": "Penny-pinching? You wound me!\\nKindly call it a good head for business."
  },
  {
   "id": "WY0019.76",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「で、ソイツがなんのようなんだ？」",
-  "en": ""
+  "en": "So what’s a guy like that want with us?"
  },
  {
   "id": "WY0019.78",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「もし、ここから抜け出せることが\\n出来たときは、\\n私も連れていってもらえませんか？」",
-  "en": ""
+  "en": "If you should ever find a way out of\\nhere, might I ask you to take me along?"
  },
  {
   "id": "WY0019.80",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「お礼は幾らでもはずみます。お願いします」",
-  "en": ""
+  "en": "I’ll reward you as handsomely as you like. I beg of you."
  },
  {
   "id": "WY0019.82",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「困ったな、お願いされても、\\n私たちもどうすることも\\nできないのが現状だからな…」",
-  "en": ""
+  "en": "That’s a problem. You can ask, but the truth is\\nthere’s nothing we can do for ourselves right now…"
  },
  {
   "id": "WY0019.84",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「うるせーぞ、静かにしろッ！」",
-  "en": ""
+  "en": "Pipe down in there! Quiet!"
  },
  {
   "id": "WY0019.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あ、あれは？」",
-  "en": ""
+  "en": "Wh-Who’s that?"
  },
  {
   "id": "WY0019.88",
   "box": "msg",
   "speaker": "ダンカン",
   "jp": "「牢番のカドルッスです、もう２０年もの間、\\n牢番をやってるんです」",
-  "en": ""
+  "en": "That’s Caderousse, the jailer. He’s been\\nat it for twenty years now, he has."
  },
  {
   "id": "WY0019.90",
   "box": "msg",
   "speaker": "ヴァンサン",
   "jp": "「カドルッス、カドルッスはいるか？」",
-  "en": ""
+  "en": "Caderousse! Is Caderousse here?"
  },
  {
   "id": "WY0019.92",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「あっ、これはヴァンサン様」",
-  "en": ""
+  "en": "Oh, if it isn’t Vincent-sama."
  },
  {
   "id": "WY0019.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ヴァンサンだって！！\\n私たちがイーティアで\\n撃退したあのヴァンサンか？」",
-  "en": ""
+  "en": "Vincent!? The same Vincent we drove off in Etia?"
  },
  {
   "id": "WY0019.96",
   "box": "msg",
   "speaker": "シーワード",
   "jp": "「もしかして、\\n我々のことに気付いてやってきたんじゃ…」",
-  "en": ""
+  "en": "Maybe he’s found out about us and come to have a look…"
  },
  {
   "id": "WY0019.98",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「おい、新入りをヴァンサン様がお呼びだ、\\nすぐに連れてこい」",
-  "en": ""
+  "en": "Hey, Vincent-sama’s calling for the new\\nprisoners! Bring ’em here, and be quick about it!"
  },
  {
   "id": "WY0019.100",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！」",
-  "en": ""
+  "en": "Sir!"
  },
  {
   "id": "WY0019.108",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「アシュレイ？アシュレイ？」",
-  "en": ""
+  "en": "Ashley? Ashley?"
  },
  {
   "id": "WY0019.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私たちにゲネス兵の知り合いはいないぞ」",
-  "en": ""
+  "en": "We don’t know any Genes soldiers."
  },
  {
   "id": "WY0019.112",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「オレだよ、アシュレイ」",
-  "en": ""
+  "en": "It’s me, Ashley."
  },
  {
   "id": "WY0019.114",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「スタンリー！！」",
-  "en": ""
+  "en": "Stanley!!"
  },
  {
   "id": "WY0019.116",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえたちが、ここに囚われているのを\\n聞いて助けにきたんだ。早くしろ！」",
-  "en": ""
+  "en": "I heard you were locked up in here,\\nso I came to get you out. Hurry it up!"
  },
  {
   "id": "WY0019.118",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう…」",
-  "en": ""
+  "en": "Thank you…"
  },
  {
   "id": "WY0019.120",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ぐずぐずしていると、\\nカドルッスの奴にバレちまう、早く出ろ！」",
-  "en": ""
+  "en": "Dawdle around and that Caderousse\\nis gonna catch on. Come on, out!"
  },
  {
   "id": "WY0019.122",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「なにしてるんだ、早くしろっ！」",
-  "en": ""
+  "en": "What’re you doing in there? Get a move on!"
  },
  {
   "id": "WY0019.124",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「へい、ただ今！」",
-  "en": ""
+  "en": "Aye, comin’ right away!"
  },
  {
   "id": "WY0019.126",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、早く！！」",
-  "en": ""
+  "en": "Come on, quick!!"
  }
 ]

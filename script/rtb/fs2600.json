@@ -4,75 +4,75 @@
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ここがマグダフの要塞か…」",
-  "en": ""
+  "en": "So this is Magdaf’s fortress…"
  },
  {
   "id": "fs2600.52",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「本当に城だったのが、嘘のようだ…」",
-  "en": ""
+  "en": "It is hard to believe that this was ever really a castle…"
  },
  {
   "id": "fs2600.54",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「もうそこまでだ、\\nこれ以上は先へはいかせん！」",
-  "en": ""
+  "en": "That is far enough. You will go no further!"
  },
  {
   "id": "fs2600.56",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「我々、マグダフ親衛隊が相手になる！！」",
-  "en": ""
+  "en": "You will face us, Magdaf’s Guard!!"
  },
  {
   "id": "fs2600.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「邪魔するな、\\nこれ以上は犠牲を出したくない！！」",
-  "en": ""
+  "en": "Stay out of our way. I don’t want any more lives to be lost!!"
  },
  {
   "id": "fs2600.60",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「マグダフ様は、この世の宝、\\nおまえたちに手は出させない！！」",
-  "en": ""
+  "en": "Magdaf-sama is the treasure of this world.\\nWe will not let you lay a hand on him!!"
  },
  {
   "id": "fs2600.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あくまでも邪魔をするのか！\\nならば、倒すのみだ！！」",
-  "en": ""
+  "en": "You insist on standing in our way!? Then\\nwe have no choice but to beat you!!"
  },
  {
   "id": "fs2600.66",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「なぜ、おまえたちには\\nマグダフ様のお気持ちが判らないのだ…」",
-  "en": ""
+  "en": "Why can you people not understand\\nwhat is in Magdaf-sama’s heart…?"
  },
  {
   "id": "fs2600.68",
   "box": "msg",
   "speaker": "キャストル",
   "jp": "「マグダフ様は、ギアランの神の力を使って、\\nこの国に平安を取り戻そうとしているだけなのに」",
-  "en": ""
+  "en": "Magdaf-sama is only trying to bring peace back\\nto this land, using the power of the god Gialan…"
  },
  {
   "id": "fs2600.72",
   "box": "msg",
   "speaker": "サックス",
   "jp": "ついにゲネスまで来ましたね…\\n小細工は通用しないでしょう、\\n正面から各個撃破！これです！",
-  "en": ""
+  "en": "So we have come all the way to Genes at last… Small\\ntricks will not work here. We should attack head-on\\nand defeat them one by one! That is the way!"
  },
  {
   "id": "fs2600.75",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

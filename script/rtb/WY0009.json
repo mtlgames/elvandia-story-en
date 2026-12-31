@@ -3,342 +3,342 @@
   "id": "WY0009.24",
   "box": "title",
   "jp": "大賢者の告白",
-  "en": ""
+  "en": "The Great Sage’s Confession"
  },
  {
   "id": "WY0009.34",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様、大丈夫ですか！！」",
-  "en": ""
+  "en": "Elparance-sama, are you all right!?"
  },
  {
   "id": "WY0009.36",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「う、うむ…。そなたは？」",
-  "en": ""
+  "en": "Y-Yes… And who might you be?"
  },
  {
   "id": "WY0009.38",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「カストールのアシュレイと申します。\\n今回の戦争を解決するため、\\nご相談にまいりました」",
-  "en": ""
+  "en": "My name is Ashley, of Kastol. We have come\\nto seek your counsel on how to end this war."
  },
  {
   "id": "WY0009.40",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「おお、あの勇者モルデンの息子か？」",
-  "en": ""
+  "en": "Ah, the son of Morden, the hero?"
  },
  {
   "id": "WY0009.42",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父をご存知なのですか？」",
-  "en": ""
+  "en": "You know my father?"
  },
  {
   "id": "WY0009.44",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ああ、先の戦争の時、やはりここを訪ねてきた…\\n遠い昔のことだ…」",
-  "en": ""
+  "en": "I do. He too came to see me here, during\\nthe last war… It was a long time ago…"
  },
  {
   "id": "WY0009.46",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「お主たちが、わざわざワシの元を訪ねてきた\\n理由はわかっていた…」",
-  "en": ""
+  "en": "I knew why you had come all this way to see me…"
  },
  {
   "id": "WY0009.48",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「本当ですか？さすが、エルパランス様！！」",
-  "en": ""
+  "en": "Really? Wow, that’s Elparance-sama for you!!"
  },
  {
   "id": "WY0009.50",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシの持っている物が役立つと思い、\\n結界を解き、\\n準備をしておいたのだが…」",
-  "en": ""
+  "en": "I thought that a thing in my possession might be of\\nuse to you, so I lowered the barrier and made ready…"
  },
  {
   "id": "WY0009.52",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「その隙をマグダフの手下にやられてしまった」",
-  "en": ""
+  "en": "And in that moment, Magdaf’s underling caught me off guard."
  },
  {
   "id": "WY0009.54",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「マグダフ…」",
-  "en": ""
+  "en": "Magdaf…"
  },
  {
   "id": "WY0009.56",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「あやつが世界を手中に収めるために\\n起こしたのが今回の戦争じゃ…」",
-  "en": ""
+  "en": "It was he who started this war, so that he\\nmight hold the whole world in his hands…"
  },
  {
   "id": "WY0009.58",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「奴はその野望のため、\\nワシの持つギアランの杖を奪っていった…」",
-  "en": ""
+  "en": "And for the sake of that ambition, he\\nhas robbed me of the Staff of Gialan…"
  },
  {
   "id": "WY0009.60",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ギアランの杖？」",
-  "en": ""
+  "en": "The Staff of Gialan?"
  },
  {
   "id": "WY0009.62",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「この世界を作り出した神は、\\n黒い神ギアランと白い神グウィンという」",
-  "en": ""
+  "en": "The gods who made this world are called Gialan,\\nthe black god, and Gwyn, the white god."
  },
  {
   "id": "WY0009.64",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「グウィンとギアランは\\n世界の支配を巡って争った結果、\\n双方その体が粉々に砕かれた」",
-  "en": ""
+  "en": "Gwyn and Gialan fought for dominion over the world, and\\nin the end the bodies of both were shattered to pieces."
  },
  {
   "id": "WY0009.66",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖こそ、ギアランの心臓の欠片、\\n『闇のグラセウム』を埋め込んだ、\\nこの世界で最も強力な武器のひとつだ」",
-  "en": ""
+  "en": "Set into the Staff of Gialan is a shard of Gialan’s heart, a “Dark\\nGlaesum.” It is one of the most powerful weapons in this world."
  },
  {
   "id": "WY0009.68",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「古より、\\n時の権力者の手から手へこの杖が渡り歩き、\\n幾多の戦乱が起こった原因とも言われている」",
-  "en": ""
+  "en": "Since ancient times the staff has passed from\\nthe hands of one ruler to the next. It is said\\nto have been the cause of a great many wars."
  },
  {
   "id": "WY0009.70",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「杖の力は、\\n歳月を経るごとに徐々にではあるが弱くなっていく…」",
-  "en": ""
+  "en": "The power of the staff does wane,\\nlittle by little, as the years go by…"
  },
  {
   "id": "WY0009.72",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかし、杖を手にしたのが、\\n大魔術師マグダフとあらば、話は別…」",
-  "en": ""
+  "en": "But if the one who holds it is the great\\nsorcerer Magdaf, that is another matter…"
  },
  {
   "id": "WY0009.74",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「奴の力とギアランの杖が合わされば国一つくらい、\\n簡単に奪い取ることが出来るじゃろう…」",
-  "en": ""
+  "en": "With his power and the Staff of Gialan joined together,\\nhe could seize a whole country with ease, I fear…"
  },
  {
   "id": "WY0009.81",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「その杖をさっきの奴らが…」",
-  "en": ""
+  "en": "And those guys just now made off with that staff…"
  },
  {
   "id": "WY0009.83",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「杖を取り返せばよいのだが、\\nもはや不可能だろう…」",
-  "en": ""
+  "en": "If only we could take it back… But I fear that is no longer possible…"
  },
  {
   "id": "WY0009.85",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「かといって、このままにしておくことは出来ぬ。\\nマグダフに対抗しうる力をなんとかしなくてはならぬ…」",
-  "en": ""
+  "en": "Even so, we cannot leave matters as they are. We must\\nsomehow find a power that can stand against Magdaf…"
  },
  {
   "id": "WY0009.87",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「何か方法はあるのですか？」",
-  "en": ""
+  "en": "Is there some way to do that?"
  },
  {
   "id": "WY0009.89",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「唯一方法があるとすれば…」",
-  "en": ""
+  "en": "If there is one way, and one way only…"
  },
  {
   "id": "WY0009.91",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「闇のグラセウムを集めることじゃ」",
-  "en": ""
+  "en": "It is to gather Dark Glaesum."
  },
  {
   "id": "WY0009.93",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ギアランの杖はとてつもなく強力じゃ、\\nそれに匹敵するグラセウムはどこにあるかもわからぬ」",
-  "en": ""
+  "en": "The Staff of Gialan is powerful beyond measure. As for a\\nGlaesum to equal it, no one knows where such a thing might be."
  },
  {
   "id": "WY0009.95",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「しかし、闇のグラセウムを集め、\\n力で対抗していく必要がある」",
-  "en": ""
+  "en": "Nevertheless, you must gather Dark\\nGlaesum, and meet his power with power."
  },
  {
   "id": "WY0009.97",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「闇のグラセウムを集めることこそ、\\nギアランの杖に対抗できる唯一の手段なのじゃ」",
-  "en": ""
+  "en": "Gathering Dark Glaesum is the one and only\\nmeans of standing against the Staff of Gialan."
  },
  {
   "id": "WY0009.99",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「ワシは疲れた…\\nいささか、長生きをしすぎたようじゃ…」",
-  "en": ""
+  "en": "I am weary… I have lived a little too long, it seems…"
  },
  {
   "id": "WY0009.101",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「もう、ここから動くのは無理かもしれん…」",
-  "en": ""
+  "en": "I may never be able to leave this place again…"
  },
  {
   "id": "WY0009.103",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「この役目、お主たちに託すしかないようだ…」",
-  "en": ""
+  "en": "I have no choice but to entrust this task to you…"
  },
  {
   "id": "WY0009.115",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わかりました。\\n自分たちの力で闇のグラセウムを捜して、\\nマグダフを倒します！」",
-  "en": ""
+  "en": "I understand. We will find the Dark Glaesum with\\nour own strength, and we will defeat Magdaf!"
  },
  {
   "id": "WY0009.117",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「頼んだぞ、少し休ませてくれ…」",
-  "en": ""
+  "en": "I am counting on you. Now, let me rest a little…"
  },
  {
   "id": "WY0009.119",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「エルパランス様ッ」",
-  "en": ""
+  "en": "Elparance-sama!"
  },
  {
   "id": "WY0009.121",
   "box": "msg",
   "speaker": "テス",
   "jp": "「大丈夫、休まれているだけです」",
-  "en": ""
+  "en": "Do not worry. He is only resting."
  },
  {
   "id": "WY0009.123",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「世界を救うか…大変な役目になったな…」",
-  "en": ""
+  "en": "Saving the world, huh… That’s one\\nheck of a job we’ve been handed…"
  },
  {
   "id": "WY0009.125",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「でもさ、闇のグラセウムって\\nどこにあるんだろう？」",
-  "en": ""
+  "en": "But, um, where do you think we’d find Dark Glaesum?"
  },
  {
   "id": "WY0009.127",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「手がかりはあります…」",
-  "en": ""
+  "en": "There is a clue…"
  },
  {
   "id": "WY0009.129",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「エッ？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "WY0009.131",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「エルヴァンディアの王都・ルーメンに\\nグラセウムのありかを示した古文書が\\nあると聞いています」",
-  "en": ""
+  "en": "I have heard that in Lumen, the royal capital of Elvandia, there\\nis an ancient text that shows where Glaesum can be found."
  },
  {
   "id": "WY0009.133",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「それを見れば、\\n闇のグラセウムのありかがわかるやもしれません…」",
-  "en": ""
+  "en": "If we could see it, we might learn where the Dark Glaesum lies…"
  },
  {
   "id": "WY0009.135",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「しかし、\\nルーメンは今やゲネスの占領下にあります」",
-  "en": ""
+  "en": "But Lumen is now under Genes occupation."
  },
  {
   "id": "WY0009.137",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「かといって、\\n闇雲にグラセウムを探すわけにもいかないし…」",
-  "en": ""
+  "en": "Yeah, but we can’t go huntin’ for Glaesum blind, either…"
  },
  {
   "id": "WY0009.139",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「行ってみるしかないわね…」",
-  "en": ""
+  "en": "Then we’ll just have to go and see, won’t we…"
  },
  {
   "id": "WY0009.141",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「苦しめられているエルヴァンディアの民も\\n救い出したいです！！」",
-  "en": ""
+  "en": "I also wish to free the people of Elvandia from their suffering!!"
  },
  {
   "id": "WY0009.143",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、ルーメンへ行くぞ！」",
-  "en": ""
+  "en": "All right, we’re going to Lumen!"
  }
 ]

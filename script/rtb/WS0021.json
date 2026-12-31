@@ -3,433 +3,433 @@
   "id": "WS0021.30",
   "box": "title",
   "jp": "死闘・ゲーリング",
-  "en": ""
+  "en": "Fight to the Death: Gehring"
  },
  {
   "id": "WS0021.39",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「こ、これはゲーリング様！！」",
-  "en": ""
+  "en": "G-Gehring-sama!!"
  },
  {
   "id": "WS0021.41",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「作業は順調だろうな？」",
-  "en": ""
+  "en": "I trust the work is going smoothly?"
  },
  {
   "id": "WS0021.43",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はい、次々とグラセウムを掘り出しています」",
-  "en": ""
+  "en": "Yes, sir. We are digging up one Glaesum after another."
  },
  {
   "id": "WS0021.45",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ここは、\\nこの大陸でも有数なグラセウムの産出地だ。\\n徹底的に掘り出すんだ」",
-  "en": ""
+  "en": "This is one of the richest sources of Glaesum on\\nthe whole continent. Dig out every last piece!"
  },
  {
   "id": "WS0021.47",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「はっ！！」",
-  "en": ""
+  "en": "Yes, sir!!"
  },
  {
   "id": "WS0021.49",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「このままの調子でグラセウムが産出されれば、\\nエルヴァンディアの残党どもなど、\\n赤子の手をひねるようなものだ」",
-  "en": ""
+  "en": "If the Glaesum keeps coming out at this rate, dealing with\\nthe remnants of Elvandia will be like twisting a baby’s arm."
  },
  {
   "id": "WS0021.51",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「そして、いつかはマグダフを倒し、\\nワシが頂点へと立つ日も近いわ…フフフ」",
-  "en": ""
+  "en": "And then, one day, I shall bring down Magdaf. The day\\nI stand at the very top is not far off… Heh heh heh."
  },
  {
   "id": "WS0021.53",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「ドロイゼン将軍がお見えです」",
-  "en": ""
+  "en": "General Droysen is here to see you, sir."
  },
  {
   "id": "WS0021.55",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「なに！！　ドロイゼンが！！」",
-  "en": ""
+  "en": "What!? Droysen, here!?"
  },
  {
   "id": "WS0021.57",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「マグダフ様からの指令を持ってまいりました」",
-  "en": ""
+  "en": "I have brought orders from Magdaf-sama."
  },
  {
   "id": "WS0021.59",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様の？　なんだ？」",
-  "en": ""
+  "en": "From Magdaf-sama? What are they?"
  },
  {
   "id": "WS0021.61",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「エルヴァンディアの残党、\\n現在、ゲネスの首都・マバロを目指し、進軍中、\\n気をつけられたし…」",
-  "en": ""
+  "en": "“The remnants of Elvandia are now on the march toward\\nMavaro, the capital of Genes. Be on your guard…”"
  },
  {
   "id": "WS0021.63",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ご忠告、痛みいる。\\n近いうちに大量のグラセウムを持参すると\\n伝えてくれッ！」",
-  "en": ""
+  "en": "I am much obliged for the warning. Tell him that I shall\\nbring him a great quantity of Glaesum before long!"
  },
  {
   "id": "WS0021.65",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「マグダフ様は、\\nゲーリング様のことを側近中の側近とお考えです」",
-  "en": ""
+  "en": "Magdaf-sama regards you as the closest\\nof all his close aides, Gehring-sama."
  },
  {
   "id": "WS0021.67",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「だからこそ、\\nこの重要な鉱山を\\nゲーリング様の直轄にしているのです」",
-  "en": ""
+  "en": "That is precisely why he has placed this vital\\nmine under your direct control, Gehring-sama."
  },
  {
   "id": "WS0021.69",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「そんなことは、\\nドロイゼン将軍に言われずともわかっておる」",
-  "en": ""
+  "en": "I hardly need you to tell me that, General Droysen."
  },
  {
   "id": "WS0021.71",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様がまだ、ゲネスに来たての頃、\\nまだ一地方官吏だった我輩とともに、手を取り合い、\\nゲネスの改革を夢見て、共に歩んできた仲だ」",
-  "en": ""
+  "en": "When Magdaf-sama was new to Genes and I, Gehring,\\na mere local official, we joined hands, dreamed of\\nreforming Genes, and walked that road together."
  },
  {
   "id": "WS0021.73",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ワシが、マグダフ様の一番の理解者でもあり、\\n協力者でもあるのだ」",
-  "en": ""
+  "en": "No one understands Magdaf-sama better\\nthan I, and no one has done more to aid him."
  },
  {
   "id": "WS0021.75",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「若輩の私が差し出がましいことを申しました」",
-  "en": ""
+  "en": "It was presumptuous of me to speak so, young as I am."
  },
  {
   "id": "WS0021.77",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「よいよい、時にドロイゼン将軍、\\n用はこれだけではあるまい？」",
-  "en": ""
+  "en": "Never mind, never mind. By the way, General\\nDroysen, surely that is not all you came for?"
  },
  {
   "id": "WS0021.79",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ゲーリング閣下の軍勢の一部を、\\n北の戦線へ廻していただきたいと思うのですが…」",
-  "en": ""
+  "en": "I would like to ask that you send a part of your\\nforces to the northern front, Lord Gehring…"
  },
  {
   "id": "WS0021.81",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「ワ、ワシの直轄軍をか？」",
-  "en": ""
+  "en": "M-My own personal troops?"
  },
  {
   "id": "WS0021.83",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「はい、これはマグダフ様のご意向でもあります」",
-  "en": ""
+  "en": "Yes. This is also the wish of Magdaf-sama."
  },
  {
   "id": "WS0021.85",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ゲーリング様なら、\\n一部の兵がいなくても問題は無いだろうと…」",
-  "en": ""
+  "en": "He said that you of all people, Gehring-sama, would\\nhave no trouble doing without a few of your men…"
  },
  {
   "id": "WS0021.87",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「…、ムムム、\\nま、その程度ではビクともせんがな」",
-  "en": ""
+  "en": "…Hrmmm. Well, a trifle like that will not shake me in the least."
  },
  {
   "id": "WS0021.89",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ありがとうございます。\\nでは、早速に…」",
-  "en": ""
+  "en": "Thank you very much. In that case, I shall see to it at once…"
  },
  {
   "id": "WS0021.91",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「任務ご苦労…」",
-  "en": ""
+  "en": "Good work…"
  },
  {
   "id": "WS0021.93",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マグダフ様は、一体何を考えておられるのだ？\\nここは戦略上、重要な拠点であると\\n判っておられるはずなのに…」",
-  "en": ""
+  "en": "What in the world is Magdaf-sama thinking? He must\\nknow that this is a place of great strategic importance…"
  },
  {
   "id": "WS0021.113",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここが古文書に書かれていた鉱山か…」",
-  "en": ""
+  "en": "So this is the mine from the ancient text…"
  },
  {
   "id": "WS0021.115",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「本当にここはグラセウムの産出地なのだろうか？」",
-  "en": ""
+  "en": "Is this really a place where Glaesum is found, I wonder?"
  },
  {
   "id": "WS0021.117",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「それらしい感じはするけどな…」",
-  "en": ""
+  "en": "It does have that sort of feel to it…"
  },
  {
   "id": "WS0021.120",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「矢文だ！！」",
-  "en": ""
+  "en": "A letter, tied to an arrow!!"
  },
  {
   "id": "WS0021.122",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「鉱山の防備は手薄になった、好機到来」",
-  "en": ""
+  "en": "“The mine’s defenses are now thin. Your chance has come.”"
  },
  {
   "id": "WS0021.124",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「メッセージか…一体誰が？」",
-  "en": ""
+  "en": "A message, huh… But who from?"
  },
  {
   "id": "WS0021.126",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「本当に手薄なのか、どうなんだろう」",
-  "en": ""
+  "en": "Are the defenses really thin, though? I dunno…"
  },
  {
   "id": "WS0021.128",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「古文書といい、矢文といい、\\n誰かに操られているとしか思えないが……」",
-  "en": ""
+  "en": "First the ancient text, now this arrow letter. I can’t\\nhelp thinking that someone is pulling our strings…"
  },
  {
   "id": "WS0021.130",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「でも、誰が何のために、情報をくれるのかしら？」",
-  "en": ""
+  "en": "But who would give us information\\nlike this, and what for, I wonder?"
  },
  {
   "id": "WS0021.132",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「わからない。\\nでも、ここは嘘かもしれないけど、\\n事実なら、避けて通れない」",
-  "en": ""
+  "en": "I don’t know. It could all be a lie. But\\nif it’s true, we can’t just pass it by."
  },
  {
   "id": "WS0021.134",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これ以上、グラセウムをゲネスの手に\\n渡すわけにはいかないんだ！」",
-  "en": ""
+  "en": "We can’t let any more Glaesum fall into the hands of Genes!"
  },
  {
   "id": "WS0021.136",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だから、一挙にここに居るゲネスを倒す！」",
-  "en": ""
+  "en": "So we’ll defeat all the Genes forces here in one blow!"
  },
  {
   "id": "WS0021.142",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ここが鉱山内部みたいだね…」",
-  "en": ""
+  "en": "Looks like this is the inside of the mine…"
  },
  {
   "id": "WS0021.144",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あちらこちらで、\\nグラセウムの産出作業を行っているみたいだ」",
-  "en": ""
+  "en": "Seems they’re diggin’ for Glaesum all over the place."
  },
  {
   "id": "WS0021.146",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「よし、片っ端から奪いとるんだ！」",
-  "en": ""
+  "en": "All right, let’s grab every last bit of it!"
  },
  {
   "id": "WS0021.148",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「おまえら、何をしている？」",
-  "en": ""
+  "en": "Hey, you! What are you doing?"
  },
  {
   "id": "WS0021.150",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「見りゃ判るだろ、お宝を奪いにきたのさ！」",
-  "en": ""
+  "en": "Ain’t it obvious? We’re here to steal the treasure!"
  },
  {
   "id": "WS0021.152",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「不法侵入者だ！！」",
-  "en": ""
+  "en": "Intruders!!"
  },
  {
   "id": "WS0021.159",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「なにッ、ゲーリングが！！」",
-  "en": ""
+  "en": "What!? Gehring has…!!"
  },
  {
   "id": "WS0021.161",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ハッ、私が立ち去ったすぐ後に、\\nアシュレイらに攻め込まれ、あえなく…」",
-  "en": ""
+  "en": "Yes, my lord. Soon after I left, Ashley and\\nhis men attacked, and he fell without…"
  },
  {
   "id": "WS0021.163",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「そ、そうか、あのゲーリングが…」",
-  "en": ""
+  "en": "I-I see. So Gehring, of all men…"
  },
  {
   "id": "WS0021.165",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「こちらの兵力は充分に足りているので、\\n一部を他の戦線に廻すようにとおっしゃられて…」",
-  "en": ""
+  "en": "He told me that he had more than enough troops, and\\nthat I should send part of them to the other fronts…"
  },
  {
   "id": "WS0021.167",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「それがアダになったように思われます…」",
-  "en": ""
+  "en": "I fear that proved his undoing…"
  },
  {
   "id": "WS0021.169",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ヌヌヌ…。アシュレイめ…\\nごくろうだったドロイゼン、\\nデスティーアを呼んでくれぬか？」",
-  "en": ""
+  "en": "Grrr… Curse you, Ashley… You have done\\nwell, Droysen. Would you send Destier to me?"
  },
  {
   "id": "WS0021.171",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「はっ…」",
-  "en": ""
+  "en": "Yes, my lord…"
  },
  {
   "id": "WS0021.174",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「マグダフ様がお呼びだぞ」",
-  "en": ""
+  "en": "Magdaf-sama is asking for you."
  },
  {
   "id": "WS0021.176",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ゲーリングをうまくはめたね」",
-  "en": ""
+  "en": "You set Gehring up nicely, didn’t you?"
  },
  {
   "id": "WS0021.178",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「！！」",
-  "en": ""
+  "en": "!!"
  },
  {
   "id": "WS0021.180",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「わかってるよ。\\n僕も四天王のはしくれさ、でも野望はない…」",
-  "en": ""
+  "en": "Oh, I know. I’m one of the Four Heavenly Kings too,\\nfor what it’s worth. But I don’t have any ambitions…"
  },
  {
   "id": "WS0021.182",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「それに何かとマグダフ様の権力を笠に着る\\nゲーリングの奴は嫌いだったしね…」",
-  "en": ""
+  "en": "Besides, I never liked that Gehring, always throwing\\nMagdaf-sama’s power around as if it were his own…"
  },
  {
   "id": "WS0021.184",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「ぼくがアシュレイを倒してきたら、\\n君とボクの時代だね…」",
-  "en": ""
+  "en": "Once I’ve gone and beaten Ashley, it’ll\\nbe our time, won’t it? Yours and mine…"
  },
  {
   "id": "WS0021.186",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「デスティーア…」",
-  "en": ""
+  "en": "Destier…"
  },
  {
   "id": "WS0021.188",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「フフフ、\\n今からアシュレイと会えるのが楽しみだよ」",
-  "en": ""
+  "en": "Hee hee hee. I can’t wait to meet Ashley."
  }
 ]

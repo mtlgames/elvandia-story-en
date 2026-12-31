@@ -1,0 +1,42 @@
+movie	start	end	speaker	jp	en
+m00	2.4	4.8	attendant (off screen)	アシュレイ様、アシュレイ様、	Ashley-sama. Ashley-sama!
+m00	4.9	7.5	attendant (off screen)	宴の準備が整いました。	The banquet is ready.
+m00	7.8	10.1	attendant (off screen)	もう皆様お待ちでございます。	Everyone is already waiting for you.
+m00	10.4	13.1	attendant (off screen)	昨夜遅くのご到着でお疲れでしょうが、	I know you must be tired, arriving so late last night,
+m00	13.2	15.9	attendant (off screen)	どうか起きてくださいませ。	but please, you must wake up.
+m01	0.4	2.1	Ashley	大丈夫か？　エミリア	Are you all right, Emilia?
+m01	2.2	3.6	Emilia	大丈夫か、じゃないでしょ？	What do you mean, “all right”?
+m01	3.7	6.3	Emilia	久々に会ったのに、助けられたんじゃ様になんないわよ	We finally meet again, and you have to rescue me? So much for looking good.
+m01	6.4	8.2	Ashley	悪い、悪い	Sorry, sorry.
+m01	8.3	11.1	Ashley	相変わらずのおてんばぶりだな	Still as much of a tomboy as ever, I see.
+m01	13.0	15.9	Stanley	それがエミリアの取り柄だよな	That’s the best thing about Emilia, right?
+m01	16.0	17.9	Emilia	もう、スタンリーまで！	Oh, not you too, Stanley!
+m01	18.2	20.6	Ashley	さあ、城へ戻ろう	Come on, let’s head back to the castle.
+m04	4.2	8.3	Tyrone	ゲネス軍北部方面司令官タイロン、	Tyrone, commander of the Genes Army’s northern front,
+m04	8.4	9.8	Tyrone	ただいま到着した	reporting in.
+m04	9.9	12.7	Hercule	南部方面司令官ハーキュリー	Hercule, commander of the southern front.
+m04	12.8	15.2	Destier	西部方面司令官デスティーアだ	Destier, commander of the western front.
+m04	15.4	18.9	Droysen	ゲネス東部方面司令官ドロイゼンです	Droysen, commander of the Genes eastern front.
+m05	9.5	11.4	Ashley	父上、ご無事ですか？	Father, are you all right?
+m05	11.5	13.0	Morden	アシュレイ！	Ashley!
+m05	14.2	15.7	Emilia	お父様！	Father!
+m05	15.9	19.2	Bluemantle	エミリア、本当にエミリアなのか？	Emilia… Is it really you, Emilia?
+m05	19.7	21.3	Ashley	なんとか戻ってきました。	We made it back.
+m05	21.4	23.5	Ashley	力を合わせ、ゲネス軍を倒しましょう！	Let’s join forces and defeat the Genes Army!
+m05	23.6	25.2	Morden	うむ、分かった！	Very well!
+m07	3.3	6.6	Hercule	やっとご到着ですか。待ちかねましたよ。	So you have arrived at last. I was growing tired of waiting.
+m07	6.7	10.4	Hercule	空から精一杯のおもてなしを致しましょう。	Allow me to welcome you from the skies with all the hospitality I can offer.
+m07	10.7	16.0	Stanley	戦略の天才だかなんだか知らないが、こんな子供騙しの手で俺たちを倒せると思ってるのか？	I don’t care if you’re some genius strategist. You think you can beat us with a cheap trick like this?
+m07	16.4	18.9	Hercule	なかなか威勢がよろしいようで。	My, what spirited guests.
+m07	19.0	23.0	Hercule	それではまず、前菜から召し上がっていただこう。	Then let us begin with the appetizers.
+m08	7.0	7.9	Stanley	気をつけろ！	Watch out!
+m08	8.0	9.6	Stanley	巻き込まれるぞ！	You’ll get dragged in!
+m08	10.7	11.4	Emilia	アシュレイ！	Ashley!
+m08	11.5	13.0	Emilia	捕まって！	Grab my hand!
+m08	20.6	22.4	Ashley	エミリア…	Emilia…
+m08	34.8	36.4	Emilia	アシュレイー！	Ashley!
+m08	36.8	39.5	Emilia	アシュレイー！！	Ashleyyy!!
+m11	5.1	9.8	attendant	アシュレイ陛下、式典の準備が整いましてございます	Your Majesty, King Ashley, all is ready for the ceremony.
+m11	11.2	13.0	Ashley	うん、すぐ行く	Good. I’ll be right there.
+m11	22.6	23.6	Ashley	これでいい、	This is right.
+m11	23.7	26.4	Ashley	これでいいんだ	This is how it has to be.

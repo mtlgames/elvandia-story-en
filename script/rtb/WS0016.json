@@ -3,327 +3,327 @@
   "id": "WS0016.30",
   "box": "title",
   "jp": "村を救えッ！",
-  "en": ""
+  "en": "Save the Village!"
  },
  {
   "id": "WS0016.62",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「さすがにハイタイドまでの道のりは長いな…\\n手持ちの食料では不足で、とうとう現地調達か…」",
-  "en": ""
+  "en": "It certainly is a long road to Hightide… The food we brought\\nis not enough, and now we are down to finding it as we go…"
  },
  {
   "id": "WS0016.64",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「アシュレイの用心深さには、頭が下がるよ。\\nゲネスを横切っていけば早いのにさ」",
-  "en": ""
+  "en": "Gotta take my hat off to Ashley for bein’ so careful.\\nIt’d be quicker to cut straight across Genes, though."
  },
  {
   "id": "WS0016.66",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「まあ、そういうなよ、アシュレイだって、\\nこれだけの人数を率いている身だ、\\n慎重になるのは当然さ」",
-  "en": ""
+  "en": "Aw, don’t be like that. Ashley’s got all these\\npeople to lead. ’Course he’s gonna be cautious."
  },
  {
   "id": "WS0016.68",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「あーあお腹空いた…」",
-  "en": ""
+  "en": "Aaaw, I’m hungry…"
  },
  {
   "id": "WS0016.70",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「急げ、みんな腹を空かせてまってるぞ」",
-  "en": ""
+  "en": "Let’s hurry. Everyone’s waiting for us on an empty stomach."
  },
  {
   "id": "WS0016.72",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「アシュレイ様が、自ら食料調達など、\\nなさらなくても良かったのではないですか？」",
-  "en": ""
+  "en": "Ashley-sama, surely there was no need\\nfor you to go looking for food yourself?"
  },
  {
   "id": "WS0016.74",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「仲間のため、部下のためなら、\\n自ら先頭に立って行動するのが、\\nアシュレイらしいところよ」",
-  "en": ""
+  "en": "If it’s for his friends or his men, he’s the\\nfirst one out in front. That’s Ashley all over."
  },
  {
   "id": "WS0016.76",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「地図によれば、\\nこの辺りに村があったはずだが…」",
-  "en": ""
+  "en": "According to the map, there should be a village around here…"
  },
  {
   "id": "WS0016.79",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「あ、危ないッ！」",
-  "en": ""
+  "en": "L-Look out!"
  },
  {
   "id": "WS0016.81",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あの森の陰から、射かけてきたぞ！」",
-  "en": ""
+  "en": "Someone’s shootin’ at us from behind those trees!"
  },
  {
   "id": "WS0016.83",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「いた、こいつだ！」",
-  "en": ""
+  "en": "Found him! Here’s our man!"
  },
  {
   "id": "WS0016.85",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「いてて、何すんだよ」",
-  "en": ""
+  "en": "Ow, ow! What’re you doing!?"
  },
  {
   "id": "WS0016.87",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おまえ、ゲネスの奴か？」",
-  "en": ""
+  "en": "You with Genes?"
  },
  {
   "id": "WS0016.89",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ゲネスなんて知らねーよ！」",
-  "en": ""
+  "en": "I don’t know anything about any Genes!"
  },
  {
   "id": "WS0016.91",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「じゃあ、\\nどうしてアシュレイ様を狙ったんだ？」",
-  "en": ""
+  "en": "Then why did you take aim at Ashley-sama?"
  },
  {
   "id": "WS0016.93",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「おまえら、ミスト村を襲う悪党どもだろ。\\nだから、その親玉を狙ったんだ！」",
-  "en": ""
+  "en": "You’re the villains who keep attacking Mist Village,\\naren’t you? That’s why I went for your boss!"
  },
  {
   "id": "WS0016.95",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「俺たちは悪党なんかじゃないぞ、\\nはるばるカストールから旅をしている者だ」",
-  "en": ""
+  "en": "We ain’t villains! We’re travelers, come all the way from Kastol."
  },
  {
   "id": "WS0016.97",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「えっ、それは本当なのか？」",
-  "en": ""
+  "en": "Huh? Is that true?"
  },
  {
   "id": "WS0016.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、今は旅の食料を調達するため、\\n食べ物を分けてくれる村を\\n探していたところなんだ」",
-  "en": ""
+  "en": "Yes. We need food for our journey, so we were just\\nlooking for a village that could share some with us."
  },
  {
   "id": "WS0016.101",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「…そうだったのか、ごめんなさい。\\nオレの勘違いだ」",
-  "en": ""
+  "en": "…Oh, so that was it. I’m sorry. I got it all wrong."
  },
  {
   "id": "WS0016.103",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オレはてっきりミスト村を襲ってきた\\n悪党だとばかり思ってた」",
-  "en": ""
+  "en": "I was sure you were the villains\\nwho’ve been attacking Mist Village."
  },
  {
   "id": "WS0016.105",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オレの名前はオーランド、\\n村でも一番の弓使いさ」",
-  "en": ""
+  "en": "My name’s Orlando. I’m the best archer in the whole village!"
  },
  {
   "id": "WS0016.107",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ここ数年、この辺りの村に悪党どもが現れて、\\n村の食料を次々と奪っていくんだ」",
-  "en": ""
+  "en": "These past few years, villains have been turning up at the villages\\naround here and taking all our food, one place after another."
  },
  {
   "id": "WS0016.109",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「オレの父ちゃんや兄ちゃんたち、\\n村の男たちがみんなで立ち向かっていったけど、\\nみんな殺されてしまった…」",
-  "en": ""
+  "en": "My dad, my big brothers, all the men of the village went\\nout together to stand up to them. But they were all killed…"
  },
  {
   "id": "WS0016.111",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「残っている男子もほとんどいないのが現状だ」",
-  "en": ""
+  "en": "The way things are now, there’s hardly a man or boy left."
  },
  {
   "id": "WS0016.113",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ひどいな…」",
-  "en": ""
+  "en": "That is terrible…"
  },
  {
   "id": "WS0016.115",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そうか？そんなのはどこも同じさ」",
-  "en": ""
+  "en": "Ya think so? It’s the same all over."
  },
  {
   "id": "WS0016.117",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「そんなことはない、少なくともケラソスでは、\\n追いはぎなんぞいないはずだ」",
-  "en": ""
+  "en": "That is not true. In Kerasos, at least,\\nthere should be no highwaymen."
  },
  {
   "id": "WS0016.119",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「政事が乱れれば、一番迷惑するのは、領民だ、\\nそして、弱い者に圧力がかかる…」",
-  "en": ""
+  "en": "When the government goes bad, it’s the common folk who\\nget the worst of it. And it’s the weak who get squeezed…"
  },
  {
   "id": "WS0016.121",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「オレはカストールで、\\n政事に反発して生きてきたからよく判る」",
-  "en": ""
+  "en": "I know all about it. Back in Kastol, I lived\\nmy life kickin’ against the government."
  },
  {
   "id": "WS0016.123",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「オレの場合は、アシュレイと出会ったお陰で、\\n改心したがな…」",
-  "en": ""
+  "en": "In my case, I met Ashley, and thanks to him I changed my ways…"
  },
  {
   "id": "WS0016.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブラン…」",
-  "en": ""
+  "en": "Blanc…"
  },
  {
   "id": "WS0016.127",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そういうことだ、悪いがオレは、\\n村に行って夜盗退治に付き合うぜ」",
-  "en": ""
+  "en": "So that’s how it is. Sorry, but I’m goin’ to the\\nvillage to help ’em get rid of those night raiders."
  },
  {
   "id": "WS0016.129",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「先を急ぐなら、俺を置いていってくれ」",
-  "en": ""
+  "en": "If you’re in a hurry, go on without me."
  },
  {
   "id": "WS0016.131",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんだよ、カッコつけやがって…」",
-  "en": ""
+  "en": "Oh, come on, quit tryin’ to look cool…"
  },
  {
   "id": "WS0016.133",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「そうよ、私たちの性格知ってるくせに…」",
-  "en": ""
+  "en": "Really! You know perfectly well what we’re like…"
  },
  {
   "id": "WS0016.135",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「そうだな、ここで急いでも仕方あるまい」",
-  "en": ""
+  "en": "True enough. No sense in rushing on from here."
  },
  {
   "id": "WS0016.137",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「一部の民を救えない奴が\\n国中の領民を救えるか…だな」",
-  "en": ""
+  "en": "If a man cannot save even a few of the people, how can\\nhe save the people of a whole country…? Is that it?"
  },
  {
   "id": "WS0016.139",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「み、みんな…」",
-  "en": ""
+  "en": "Y-You guys…"
  },
  {
   "id": "WS0016.141",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ということだ、\\nみなで村を襲う悪党どもを倒そう！」",
-  "en": ""
+  "en": "Well, there you have it. Let’s all go and beat\\nthe villains who are attacking the village!"
  },
  {
   "id": "WS0016.143",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ありがとうございます、村はすぐそこです」",
-  "en": ""
+  "en": "Thank you very much! The village is just over there."
  },
  {
   "id": "WS0016.144",
   "box": "banner",
   "jp": "オーランドが仲間になりました",
-  "en": ""
+  "en": "Orlando joined your party!"
  },
  {
   "id": "WS0016.152",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ごらんの通りだ、\\n奴らは収穫のこの時期を狙ってくる。\\nなんとか守りたいんだ」",
-  "en": ""
+  "en": "It’s just like you see. They come for us now, at\\nharvest time. I want to protect this place somehow."
  },
  {
   "id": "WS0016.154",
   "box": "msg",
   "speaker": "農民",
   "jp": "「奴らが、奴らがきたよ！！」",
-  "en": ""
+  "en": "It’s them! They’re here!!"
  },
  {
   "id": "WS0016.156",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なにッ！　もう来たのか！」",
-  "en": ""
+  "en": "What!? They’re here already!?"
  },
  {
   "id": "WS0016.158",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「早速守備につけッ！\\nなんとしても村を守りきるんだ！！」",
-  "en": ""
+  "en": "Everyone, to your posts, now! We’ve got\\nto protect this village, whatever it takes!!"
  }
 ]

@@ -136,6 +136,18 @@ L.on_exec(0x0015FD94, function()
   end
 end)
 
+-- MOVIE='m07' with SCENE='ending_staffroll': any movie instead (play_movie(prefix, number, skippable) at 0x00160C08);
+-- the log then pairs emulated frames with the player's own frame counter
+if MOVIE then
+  L.on_exec(0x00160C08, function()
+    pcsx2.set_reg("a0", MOVIE:byte(1))
+    pcsx2.set_reg("a1", tonumber(MOVIE:sub(2)))
+  end)
+  L.on_frame(function(n)
+    if n % 60 == 0 then L.log("MOVIE " .. n .. " " .. peek32(0x003E50F0)) end
+  end)
+end
+
 -- Hook 2: Post-NewGame state patch (0x0015FFC4, right after 0x0015EF88 init and before set_game_mode(0x2D))
 L.on_exec(0x0015FFC4, function()
   if cfg and cfg.kind == "wmap" and not newgame_patch_done then

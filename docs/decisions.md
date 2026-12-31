@@ -15,4 +15,6 @@ D1-D3 and D5-D8 are the owner's standing answers, given in the harness prompt. D
 | D5 | 2026-12-31 | Graphics text left in Japanese | none (default), list | Translate all (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version |
 | D6 | 2026-12-31 | Specs and plans | need approval, pre-approved | Pre-approved, every checkpoint; commit and push to main at each phase end. Never `gh release create`, never change repo visibility: the run ends at a built, verified release zip |
 | D7 | 2026-12-31 | Review agent for independent reviews | claude, codex, opencode, antigravity | codex, through the skill's `review_agent.py` |
+| D9 | 2026-12-31 | Spellings of Kastol, Lumen, Genes, Magdaf (agent's default under D2, not asked) | natural Western (Castor, Geness, Magduff), or the only published English spellings | The published ones (English Wikipedia's Elvandia Story page and pages citing it); no official English cast list exists. Every other name: natural Western spelling, in `glossary.md` |
+| D10 | 2026-12-31 | Review agent, replaces D7 | - | `claude:claude-sonnet-5-6`, given in the harness prompt; codex no longer |
 | D8 | 2026-12-31 | Existing saves, memory cards or savestates | - | None provided; build the debug tool as usual |

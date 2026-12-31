@@ -3,103 +3,103 @@
   "id": "WY0025.30",
   "box": "banner",
   "jp": "マチルダが死亡しました\\nテスが死亡しました\\nティトーが死亡しました",
-  "en": ""
+  "en": "Matilda has died.\\nTess has died.\\nTito has died."
  },
  {
   "id": "WY0025.31",
   "box": "title",
   "jp": "アシュレイの覚醒",
-  "en": ""
+  "en": "Ashley Awakens"
  },
  {
   "id": "WY0025.43",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、大丈夫かな？」",
-  "en": ""
+  "en": "Do you think Ashley’s all right?"
  },
  {
   "id": "WY0025.45",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「大丈夫なわけねーだろ、母親を亡くしたんだ、\\nショックに決まってるじゃねーか…」",
-  "en": ""
+  "en": "Course he ain’t all right. He lost his\\nmother. Who wouldn’t be in shock…"
  },
  {
   "id": "WY0025.47",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「でも、アシュレイは一軍の将なんだ、\\nしっかりしてもらわないと…」",
-  "en": ""
+  "en": "But Ashley’s the general of an army.\\nWe need him to pull himself together…"
  },
  {
   "id": "WY0025.49",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「生き残った兵の話では、\\nアシュレイは母親を亡くし、\\nかなり落ち込んでいるそうだ…」",
-  "en": ""
+  "en": "According to the soldiers who survived, Ashley\\nhas lost his mother and is in very low spirits…"
  },
  {
   "id": "WY0025.51",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「これはまたとない好機、\\n一気に押しつぶすぞ！」",
-  "en": ""
+  "en": "We will never get a better chance. Crush them in one blow!"
  },
  {
   "id": "WY0025.64",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「大丈夫か？アシュレイ」",
-  "en": ""
+  "en": "You all right, Ashley?"
  },
  {
   "id": "WY0025.66",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ドロイゼンにやられた時はダメかと思ったわ…」",
-  "en": ""
+  "en": "When Droysen struck you, I thought we’d lost you…"
  },
  {
   "id": "WY0025.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「心配かけてごめん…。\\nでももう大丈夫、\\n私には誰にも負けない力があるから…」",
-  "en": ""
+  "en": "Sorry I worried you… But I’m all right now.\\nI have a power that no one can beat…"
  },
  {
   "id": "WY0025.70",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「えっ？」",
-  "en": ""
+  "en": "Huh?"
  },
  {
   "id": "WY0025.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「母上が残したこの短剣さ、\\nここには闇のグラセウムがあった…」",
-  "en": ""
+  "en": "It’s this dagger my mother left me. There was Dark Glaesum in it…"
  },
  {
   "id": "WY0025.74",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ジュメ島で手に入れたグラセウムと\\nこの短剣のグラセウムが私にはある、\\n必ずマグダフを倒す！！」",
-  "en": ""
+  "en": "I have the Glaesum we took on Jume Island, and the Glaesum\\nin this dagger. I will defeat Magdaf, no matter what!!"
  },
  {
   "id": "WY0025.76",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そう、その意気だぜ！」",
-  "en": ""
+  "en": "Yeah, that’s the spirit!"
  },
  {
   "id": "WY0025.78",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行くぞ、マバロへ！！」",
-  "en": ""
+  "en": "Let’s go! To Mavaro!!"
  }
 ]

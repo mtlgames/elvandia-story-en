@@ -3,216 +3,216 @@
   "id": "WH0013.30",
   "box": "title",
   "jp": "兄妹の再会",
-  "en": ""
+  "en": "Siblings Reunited"
  },
  {
   "id": "WH0013.52",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「申し訳ありません。こんな遠回りの道で…」",
-  "en": ""
+  "en": "I am sorry to take you by such a roundabout road…"
  },
  {
   "id": "WH0013.54",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「奴らに気付かれないためには、\\nこのようなルートしかなくて…」",
-  "en": ""
+  "en": "A route like this is the only way to keep them from noticing us…"
  },
  {
   "id": "WH0013.56",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「旅には慣れてるさ、ところで、\\nその女狐の正体はどんな奴なんだ？」",
-  "en": ""
+  "en": "We’re used to traveling. So, this vixen, who is she really?"
  },
  {
   "id": "WH0013.58",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「ドーラとドリーという姉妹です。\\n元は踊り子だったのですが、たちまちのうちに\\nロイシュナー様に気に入られ、宮殿に入りました」",
-  "en": ""
+  "en": "They are two sisters, Dora and Dolly. They used to be dancers, but\\nthey soon won Leuschner-sama’s favor and moved into the palace."
  },
  {
   "id": "WH0013.60",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドーラとドリーですって！！」",
-  "en": ""
+  "en": "Dora and Dolly, did you say!?"
  },
  {
   "id": "WH0013.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうした？サックス」",
-  "en": ""
+  "en": "What is it, Sachs?"
  },
  {
   "id": "WH0013.64",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「い、いえ…」",
-  "en": ""
+  "en": "N-No, it is nothing…"
  },
  {
   "id": "WH0013.66",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「奴らは魔法を使うようです。\\nそれでロイシュナー様を操っている…」",
-  "en": ""
+  "en": "They appear to use magic. That is how\\nthey are controlling Leuschner-sama…"
  },
  {
   "id": "WH0013.68",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「魔法ですか…だったら、\\nマグダフの手の者かもしれませんな…」",
-  "en": ""
+  "en": "Magic, you say… Then they may well be in the service of Magdaf…"
  },
  {
   "id": "WH0013.70",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「マグダフの？」",
-  "en": ""
+  "en": "Magdaf’s?"
  },
  {
   "id": "WH0013.72",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「マグダフは、大魔法使いです。\\n多くの手下も育てているんです」",
-  "en": ""
+  "en": "Magdaf is a great wizard. He has\\ntrained a good many followers as well."
  },
  {
   "id": "WH0013.74",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ドーラとドリーもその一人という訳か…」",
-  "en": ""
+  "en": "So Dora and Dolly are two of ’em, huh…"
  },
  {
   "id": "WH0013.76",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「気をつけるのに越したことはないな…。！！」",
-  "en": ""
+  "en": "We cannot be too careful, then… !!"
  },
  {
   "id": "WH0013.78",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「どうしました？」",
-  "en": ""
+  "en": "What’s the matter?"
  },
  {
   "id": "WH0013.80",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「か、体が動かん…」",
-  "en": ""
+  "en": "M-My body… It will not move…"
  },
  {
   "id": "WH0013.82",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「お、おれもだ…」",
-  "en": ""
+  "en": "M-Mine neither…"
  },
  {
   "id": "WH0013.86",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドリー！！」",
-  "en": ""
+  "en": "Dolly!!"
  },
  {
   "id": "WH0013.88",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「ごめんね、ドーラ姉さん、\\n二人でケラソスを治めて、\\n行方不明の兄さんを捜そうといっていたのに…」",
-  "en": ""
+  "en": "I’m sorry, Dora. We said we’d rule Kerasos together,\\nyou and I, and look for our missing brother…"
  },
  {
   "id": "WH0013.90",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「許して…」",
-  "en": ""
+  "en": "Forgive me…"
  },
  {
   "id": "WH0013.92",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドリー！！ドリー！！！」",
-  "en": ""
+  "en": "Dolly!! Dolly!!!"
  },
  {
   "id": "WH0013.107",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうしたんだ！！」",
-  "en": ""
+  "en": "What’s wrong!?"
  },
  {
   "id": "WH0013.109",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「ドリーが言っていた兄は私なんです‥‥」",
-  "en": ""
+  "en": "The brother Dolly spoke of… is me…"
  },
  {
   "id": "WH0013.111",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんだって！！」",
-  "en": ""
+  "en": "What did you say!?"
  },
  {
   "id": "WH0013.113",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「私たち兄妹は、幼い頃、洪水に遭い、\\n散り散りになってしまったんです」",
-  "en": ""
+  "en": "When we were small, my sisters and I were caught in a flood.\\nWe were scattered, each of us swept away from the others."
  },
  {
   "id": "WH0013.115",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「以来、ずっと行方知れずでした…。\\nまさか、こんな形で再会するなんて…」",
-  "en": ""
+  "en": "I never learned what became of them…\\nTo think we would meet again like this…"
  },
  {
   "id": "WH0013.117",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「知らなかったとはいえ、すまなかった…」",
-  "en": ""
+  "en": "We didn’t know, but even so… I’m sorry, Sachs…"
  },
  {
   "id": "WH0013.119",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「妹も元から悪の世界に\\n手を染めた訳ではあるまい。\\nすべてはマグダフの仕業と諦めよ」",
-  "en": ""
+  "en": "Your sister would not have set foot in the world of evil of\\nher own accord. Accept that all of this was Magdaf’s doing."
  },
  {
   "id": "WH0013.121",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「もちろんでございます‥‥」",
-  "en": ""
+  "en": "Of course, sir…"
  },
  {
   "id": "WH0013.123",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「せめて姉君だけでも何とかしなくては…」",
-  "en": ""
+  "en": "We must find some way to save the elder sister, at the very least…"
  },
  {
   "id": "WH0013.125",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ああ、その通りだ、\\n難しいがサックスのためにも\\nやらなければならない！！」",
-  "en": ""
+  "en": "Yes, you’re right. It’ll be difficult, but\\nwe have to do it, for Sachs’s sake too!!"
  }
 ]

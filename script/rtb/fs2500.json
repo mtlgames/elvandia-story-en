@@ -4,97 +4,97 @@
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「アシュレイ、アシュレイはまだか？」",
-  "en": ""
+  "en": "Ashley! Is Ashley not here yet?"
  },
  {
   "id": "fs2500.55",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「遅くなり、申し訳ありません。\\nただ今到着しました」",
-  "en": ""
+  "en": "I am sorry to be so late. We have just arrived."
  },
  {
   "id": "fs2500.57",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「お久しゅうございます。\\n無事、戻ってまいりました」",
-  "en": ""
+  "en": "It has been a long time, Your Majesty. I have returned safely."
  },
  {
   "id": "fs2500.59",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「セドリックか、よくぞ無事であった」",
-  "en": ""
+  "en": "Is that you, Cedric? How good to see you safe!"
  },
  {
   "id": "fs2500.61",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「敵の様子はどうです？」",
-  "en": ""
+  "en": "How does the enemy look?"
  },
  {
   "id": "fs2500.65",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「思ったよりも数が少ないのが\\n却って不気味な気もするのだが…」",
-  "en": ""
+  "en": "There are fewer of them than I expected, and I\\nmust say that only makes me the more uneasy…"
  },
  {
   "id": "fs2500.67",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さすがのゲネスももう駒が\\n残ってないんじゃねーのか？」",
-  "en": ""
+  "en": "Maybe even Genes has finally run outta pieces to play, eh?"
  },
  {
   "id": "fs2500.69",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「い、いや、そんなはずはない、何かがある…」",
-  "en": ""
+  "en": "N-No, that can’t be. There’s something going on…"
  },
  {
   "id": "fs2500.71",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「疑っていてもはじまらん。攻めるぞ！」",
-  "en": ""
+  "en": "Doubting will get us nowhere. We attack!"
  },
  {
   "id": "fs2500.79",
   "box": "msg",
   "speaker": "ロイシュナー",
   "jp": "「ハッ！急に部隊がっ！？」",
-  "en": ""
+  "en": "What!? Troops, all of a sudden!?"
  },
  {
   "id": "fs2500.81",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「かかったわ、我が機甲旅団の必殺技、\\nアリジゴク、そのまま囲い込まれ、\\n滅びるがいい！」",
-  "en": ""
+  "en": "You have fallen for it! This is the Antlion, the deadliest tactic\\nof my Armored Brigade. Now be surrounded and perish!"
  },
  {
   "id": "fs2500.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そういうことだったのか！\\nみんな心してかかれ！」",
-  "en": ""
+  "en": "So that’s what it was! Everyone, be on your guard and attack!"
  },
  {
   "id": "fs2500.87",
   "box": "msg",
   "speaker": "エルグラン",
   "jp": "「マグダフ様、\\nエルヴァンディアは強ぉございます。\\nど、どうかご油断めされるな…」",
-  "en": ""
+  "en": "Magdaf-sama, Elvandia is strong indeed. I\\nb-beg you, do not let down your guard…"
  },
  {
   "id": "fs2500.91",
   "box": "msg",
   "speaker": "サックス",
   "jp": "敵のこの布陣は…？\\nなぜこんなに少ないのでしょうか、\\n十分罠に気をつけて進軍してください！",
-  "en": ""
+  "en": "What is this formation…? Why are there so few of them, I\\nwonder? Please watch carefully for traps as you advance!"
  }
 ]

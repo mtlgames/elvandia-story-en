@@ -4,81 +4,81 @@
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おい！お前たち、何をしている！」",
-  "en": ""
+  "en": "Hey! What d’you lot think you’re doin’!?"
  },
  {
   "id": "fh1100.50",
   "box": "msg",
   "speaker": "テス",
   "jp": "「大丈夫ですか？\\nみなさん。怪我人はいませんか？！」",
-  "en": ""
+  "en": "Are you all right, everyone? Is anybody hurt!?"
  },
  {
   "id": "fh1100.52",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「なんだ！あんたたちは、\\nあたいの稼ぎの邪魔をするんじゃないよ！」",
-  "en": ""
+  "en": "What the!? Who’re you? Don’t go\\ngetting in the way of my business!"
  },
  {
   "id": "fh1100.54",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ご老人、もう大丈夫じゃ。\\n後はこの者たちに任せよ！」",
-  "en": ""
+  "en": "You are safe now, good sir. Leave the rest to these youngsters!"
  },
  {
   "id": "fh1100.56",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「女子供を襲うなんて\\n山賊の風上にもおけないやつらだ！」",
-  "en": ""
+  "en": "Goin’ after women and kids? You people\\nare a disgrace to bandits everywhere!"
  },
  {
   "id": "fh1100.58",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「正義面しやがって！\\nお前等が戦争なんかするから、\\nあたい等みたいなのが生まれるんじゃないか！」",
-  "en": ""
+  "en": "Don’t act so high and mighty! It’s ’cause your kind go and\\nhave your wars that there’s people like us in the first place!"
  },
  {
   "id": "fh1100.60",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「みんな！こいつらから先に殺っちまいな！！」",
-  "en": ""
+  "en": "Boys! Kill this lot first!!"
  },
  {
   "id": "fh1100.62",
   "box": "msg",
   "speaker": "山賊",
   "jp": "「へい！姉御」",
-  "en": ""
+  "en": "You got it, boss lady!"
  },
  {
   "id": "fh1100.63",
   "box": "banner",
   "jp": "タウンゼンが仲間になりました",
-  "en": ""
+  "en": "Townsend joined your party!"
  },
  {
   "id": "fh1100.67",
   "box": "msg",
   "speaker": "リギア",
   "jp": "「あたいだって、\\n本当は普通に生きてみたかったよ‥‥」",
-  "en": ""
+  "en": "Even I… really wanted to live a normal life…"
  },
  {
   "id": "fh1100.71",
   "box": "msg",
   "speaker": "サックス",
   "jp": "合流してタウンゼンを助けましょう！\\nどうにか近道できればいいのですが…",
-  "en": ""
+  "en": "Let us join up with Townsend and save him!\\nIf only we could find some kind of shortcut…"
  },
  {
   "id": "fh1100.74",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  }
 ]

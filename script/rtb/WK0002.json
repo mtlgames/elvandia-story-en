@@ -3,257 +3,257 @@
   "id": "WK0002.24",
   "box": "title",
   "jp": "王都陥落",
-  "en": ""
+  "en": "The Fall of the Royal Capital"
  },
  {
   "id": "WK0002.38",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ひ、ひどい！！\\n街がグチャグチャじゃないか…」",
-  "en": ""
+  "en": "Th-This is awful!! The whole city is in ruins…"
  },
  {
   "id": "WK0002.40",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「予想しておったより、ひどい状況だな…」",
-  "en": ""
+  "en": "This is a grim business. Worse than I had expected…"
  },
  {
   "id": "WK0002.42",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こんな状況で、王宮は大丈夫なんだろうか…」",
-  "en": ""
+  "en": "With things this bad out here, ya think the palace is all right…?"
  },
  {
   "id": "WK0002.44",
   "box": "msg",
   "speaker": "ランバント",
   "jp": "「ここに留まっていては、目立ちます。\\n裏道から王宮へ向かいましょう！」",
-  "en": ""
+  "en": "If we stay here, we will be seen. Let us\\nmake for the palace by the back streets!"
  },
  {
   "id": "WK0002.52",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「アシュレイ様、\\nアシュレイ様ではありませんか？」",
-  "en": ""
+  "en": "Ashley-sama! Is that not Ashley-sama?"
  },
  {
   "id": "WK0002.54",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ヴァルモン、\\n護衛隊隊長のヴァルモンじゃないか？」",
-  "en": ""
+  "en": "Valmont! Captain Valmont of the Royal Guard, is that you?"
  },
  {
   "id": "WK0002.56",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「よくぞご無事で…」",
-  "en": ""
+  "en": "Thank goodness you are safe…"
  },
  {
   "id": "WK0002.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「君こそ、でグットウッド陛下は？」",
-  "en": ""
+  "en": "And you. But what of His Majesty King Goodwood?"
  },
  {
   "id": "WK0002.60",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WK0002.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なぜ、黙っている…。\\n？！…。ま、まさか…」",
-  "en": ""
+  "en": "Why don’t you answer me…? Wait…!? Y-You can’t mean…"
  },
  {
   "id": "WK0002.64",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「も、申し訳ございません。\\n陛下はゲネスの刺客の手にかかり…」",
-  "en": ""
+  "en": "F-Forgive me. His Majesty fell to a Genes assassin…"
  },
  {
   "id": "WK0002.66",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「命を落とされました…」",
-  "en": ""
+  "en": "He has lost his life…"
  },
  {
   "id": "WK0002.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「な、なんということだ…」",
-  "en": ""
+  "en": "H-How could this happen…"
  },
  {
   "id": "WK0002.70",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「私が陛下のお傍を離れた一瞬の隙に、\\nゲネスの手の者が陛下の命を…」",
-  "en": ""
+  "en": "I left His Majesty’s side for only a moment, and\\nin that moment an agent of Genes took his life…"
  },
  {
   "id": "WK0002.74",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「へ、陛下ッ！！」",
-  "en": ""
+  "en": "Y-Your Majesty!!"
  },
  {
   "id": "WK0002.76",
   "box": "msg",
   "speaker": "グットウッド",
   "jp": "「ヴァルモンか…。\\nま、まさか、\\nあのゲネスが攻め入ってこようとは…」",
-  "en": ""
+  "en": "Is that you, Valmont…? T-To think that\\nGenes, of all lands, would invade us…"
  },
  {
   "id": "WK0002.78",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「お気をたしかに！！」",
-  "en": ""
+  "en": "Stay with me, Your Majesty!!"
  },
  {
   "id": "WK0002.80",
   "box": "msg",
   "speaker": "グットウッド",
   "jp": "「ワシはもう助かるまい…。\\nシャルルを頼む…」",
-  "en": ""
+  "en": "I am past saving… Look after Charles…"
  },
  {
   "id": "WK0002.82",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「へ、陛下ッ！！」",
-  "en": ""
+  "en": "Y-Your Majesty!!"
  },
  {
   "id": "WK0002.90",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「陛下は、陛下はもう居ないのか…」",
-  "en": ""
+  "en": "His Majesty… His Majesty is really gone…"
  },
  {
   "id": "WK0002.92",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「申し訳ありません…」",
-  "en": ""
+  "en": "Forgive me…"
  },
  {
   "id": "WK0002.94",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「残念だ、だが、\\n先ほどの話からすると、まだ、\\nシャルル皇太子はご存命なのだな？」",
-  "en": ""
+  "en": "A sad loss. But from what you’ve just told us,\\nCrown Prince Charles is still alive, is he not?"
  },
  {
   "id": "WK0002.96",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「はい、グットウッド陛下が殺される現場には\\nいらっしゃられなかったので…\\nおそらくご存命と思われます」",
-  "en": ""
+  "en": "Yes. He was not present when His Majesty King Goodwood\\nwas killed… I believe that he is most likely alive."
  },
  {
   "id": "WK0002.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「よし、いまはシャルル様を探し出すんだ！\\n心当たりはないか？」",
-  "en": ""
+  "en": "All right. Right now, we have to find Charles-sama!\\nDo you have any idea where he might be?"
  },
  {
   "id": "WK0002.100",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「申し訳ありません、私には特に…」",
-  "en": ""
+  "en": "Forgive me. Nothing comes to mind…"
  },
  {
   "id": "WK0002.102",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「ただ、シャルル様には、\\n私の部下の近衛兵がついています。\\nそう簡単には敵の手にかかるはずはありません」",
-  "en": ""
+  "en": "But some of my own men, royal guards, are with\\nCharles-sama. He would not fall into enemy hands so easily."
  },
  {
   "id": "WK0002.104",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「ならば心強い、\\nしかし多勢に無勢、ましてシャルル様は皇太子、\\n一刻も早く見つけねば…」",
-  "en": ""
+  "en": "That’s heartening. But they’re badly outnumbered,\\nand Charles-sama is the crown prince, no less. We\\nmust find him without a moment’s delay…"
  },
  {
   "id": "WK0002.106",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「！！\\n私に心当たりがあります！」",
-  "en": ""
+  "en": "…!! I think I know where he is!"
  },
  {
   "id": "WK0002.108",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まだ子供の頃の記憶なんですが…。\\nシャルル皇太子と一緒に暮らすようになって、\\nよくかくれんぼをしました」",
-  "en": ""
+  "en": "It’s a memory from when I was still a child…\\nAfter I came to live with Crown Prince Charles,\\nwe often played hide-and-seek together."
  },
  {
   "id": "WK0002.110",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その時、\\nいつもシャルル様は隠れる場所が決まってたんです」",
-  "en": ""
+  "en": "And whenever we did, Charles-sama always hid in the same place."
  },
  {
   "id": "WK0002.112",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「それはどこだ？」",
-  "en": ""
+  "en": "So where’s that?"
  },
  {
   "id": "WK0002.114",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「王宮の裏側の薪小屋です。\\nシャルル様はいつもそこに隠れていた…」",
-  "en": ""
+  "en": "The woodshed behind the palace. That\\nwas always where Charles-sama hid…"
  },
  {
   "id": "WK0002.116",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「確かに…。シャルル様の部屋からなら、\\n薪小屋は、身を隠しやすいはずです」",
-  "en": ""
+  "en": "Indeed… From Charles-sama’s chambers, the\\nwoodshed would be an easy place to hide."
  },
  {
   "id": "WK0002.118",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「探してみる価値はありそうだな…」",
-  "en": ""
+  "en": "Then I daresay it’s worth a look…"
  },
  {
   "id": "WK0002.120",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「薪小屋へ急ぎましょう！」",
-  "en": ""
+  "en": "Let’s hurry to the woodshed!"
  },
  {
   "id": "WK0002.121",
   "box": "banner",
   "jp": "ヴァルモンが仲間になりました",
-  "en": ""
+  "en": "Valmont joined your party!"
  }
 ]

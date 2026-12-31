@@ -3,202 +3,202 @@
   "id": "WY0011.30",
   "box": "title",
   "jp": "アジト急襲",
-  "en": ""
+  "en": "Raid on the Hideout"
  },
  {
   "id": "WY0011.38",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「これで、マグダフ様にも顔が立つ…\\nよくやったぞ、ステラ…」",
-  "en": ""
+  "en": "Now I can face Magdaf-sama with\\nmy head high… Good work, Stella…"
  },
  {
   "id": "WY0011.40",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0011.42",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「相変わらず、愛想の無い奴だ。\\nそうなったのもおまえがミスをしたせいだ、\\n仕方なかろう…」",
-  "en": ""
+  "en": "Unfriendly as ever. You’re only like this because\\nyou made a mistake. It couldn’t be helped…"
  },
  {
   "id": "WY0011.44",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「一度失敗したものには体で制裁を。\\n二度、失敗したものは命で制裁を。\\nというのが我がモルセーゴの掟だからな」",
-  "en": ""
+  "en": "Fail once, and you pay with your body. Fail twice, and\\nyou pay with your life. That is the law of the Morcego."
  },
  {
   "id": "WY0011.46",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「…」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "WY0011.48",
   "box": "msg",
   "speaker": "手下",
   "jp": "「お頭、外に敵が現れました！！」",
-  "en": ""
+  "en": "Boss, there are enemies outside!!"
  },
  {
   "id": "WY0011.50",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「なんだと、\\nこのアジトをかぎつけた奴がいたのか！」",
-  "en": ""
+  "en": "What? Someone sniffed out this hideout!?"
  },
  {
   "id": "WY0011.52",
   "box": "msg",
   "speaker": "トリンガー",
   "jp": "「モルセーゴの力、\\nどれほどのものか見せてくれる…」",
-  "en": ""
+  "en": "I’ll show them just what the Morcego can do…"
  },
  {
   "id": "WY0011.55",
   "box": "msg",
   "speaker": "テス",
   "jp": "「まだ若い女の子なのに…！！」",
-  "en": ""
+  "en": "She is still only a young girl…!!"
  },
  {
   "id": "WY0011.57",
   "box": "msg",
   "speaker": "テス",
   "jp": "「この女の子、魔法をかけられています！」",
-  "en": ""
+  "en": "This girl is under a spell!"
  },
  {
   "id": "WY0011.59",
   "box": "msg",
   "speaker": "テス",
   "jp": "「言葉を発せられないようにされています」",
-  "en": ""
+  "en": "It has taken away her power to speak."
  },
  {
   "id": "WY0011.61",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ど、どいて、ここは私が…」",
-  "en": ""
+  "en": "M-Move, let me see to her…"
  },
  {
   "id": "WY0011.64",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ボ、ボク…」",
-  "en": ""
+  "en": "I… I…"
  },
  {
   "id": "WY0011.66",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「気をしっかり持つのよ！」",
-  "en": ""
+  "en": "Stay with me, now!"
  },
  {
   "id": "WY0011.68",
   "box": "msg",
   "speaker": "ステラ",
   "jp": "「ふ、普通の女の子に生まれたかった…」",
-  "en": ""
+  "en": "I w-wish… I’d been born an ordinary girl…"
  },
  {
   "id": "WY0011.70",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ダ、ダメよッ、死んでは！！」",
-  "en": ""
+  "en": "N-No! You mustn’t die!!"
  },
  {
   "id": "WY0011.87",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「む、むごい…」",
-  "en": ""
+  "en": "Th-That’s just cruel…"
  },
  {
   "id": "WY0011.89",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「モルセーゴは、失敗をすると、\\n制裁を受けると聞いたことがあります…」",
-  "en": ""
+  "en": "I have heard that the Morcego punish those who fail…"
  },
  {
   "id": "WY0011.91",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「この子もそれで、喋れなくなったの？\\nなんてむごい！！」",
-  "en": ""
+  "en": "So that’s why this girl couldn’t speak? How cruel can they be!!"
  },
  {
   "id": "WY0011.93",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「アジト内を徹底的に探しましたが…\\n古文書はありませんでした」",
-  "en": ""
+  "en": "We searched every corner of the hideout…\\nbut the ancient text was not here."
  },
  {
   "id": "WY0011.95",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「先ほどのトリンガーが\\n持ち去ってしまったようです」",
-  "en": ""
+  "en": "It seems that Tringer took it with him when he left."
  },
  {
   "id": "WY0011.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「トリンガーか…。またしても！」",
-  "en": ""
+  "en": "Tringer… He’s done it to us again!"
  },
  {
   "id": "WY0011.99",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「古文書はおそらく、\\nトリンガーの手でマグダフの元に\\n届けられているでしょう…」",
-  "en": ""
+  "en": "By now, Tringer is most likely delivering\\nthe ancient text into Magdaf’s hands…"
  },
  {
   "id": "WY0011.101",
   "box": "msg",
   "speaker": "テス",
   "jp": "「他にグラセウムを捜す手だてはないのですか？」",
-  "en": ""
+  "en": "Is there no other way for us to search for Glaesum?"
  },
  {
   "id": "WY0011.103",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「イーティアは、\\n優秀な学者の集まるところだと聞いています」",
-  "en": ""
+  "en": "I have heard that Etia is a place where the finest scholars gather."
  },
  {
   "id": "WY0011.105",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「あるいは、\\nグラセウムに詳しい学者がいるやもしれません」",
-  "en": ""
+  "en": "There might perhaps be a scholar\\nthere who is well versed in Glaesum."
  },
  {
   "id": "WY0011.107",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そこに賭けるしかなさそうだな…」",
-  "en": ""
+  "en": "Looks like we’ll have to bet on that…"
  },
  {
   "id": "WY0011.109",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアか…」",
-  "en": ""
+  "en": "Etia, then…"
  }
 ]

@@ -3,272 +3,272 @@
   "id": "WY0008.24",
   "box": "title",
   "jp": "カストールの攻防",
-  "en": ""
+  "en": "The Battle for Kastol"
  },
  {
   "id": "WY0008.40",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ゲネスめ、こんな大軍で攻めてくるとは…」",
-  "en": ""
+  "en": "Curse you, Genes… To come at us with an army this size…"
  },
  {
   "id": "WY0008.42",
   "box": "msg",
   "speaker": "衛兵",
   "jp": "「モルデン様、敵の正体がわかりました。\\nゲネス軍東部方面司令官\\nドロイゼン将軍です！」",
-  "en": ""
+  "en": "Morden-sama, we have identified the enemy. It is the\\ncommander of the Genes army’s eastern front, General Droysen!"
  },
  {
   "id": "WY0008.44",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「なに！　ゲネス最強と言われる四天王の一人、\\nドロイゼンか！」",
-  "en": ""
+  "en": "What!? Droysen, one of the Four Heavenly\\nKings, said to be the mightiest in Genes!?"
  },
  {
   "id": "WY0008.46",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「モルデンの年寄りめ。\\nおとなしく城を明け渡せばいいものを」",
-  "en": ""
+  "en": "That old fool Morden. He should have\\nsurrendered the castle quietly."
  },
  {
   "id": "WY0008.48",
   "box": "msg",
   "speaker": "ゲネス兵",
   "jp": "「西から、敵の援軍！\\n紋章からしてカストール公の一子、\\nアシュレイのものと思われますっ！」",
-  "en": ""
+  "en": "Enemy reinforcements from the west! Judging by\\nthe crest, it’s Ashley, son of the Lord of Kastol!"
  },
  {
   "id": "WY0008.50",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「ちっ。\\nぐずぐずしていると、他の将軍どもに\\n足をすくわれかねん」",
-  "en": ""
+  "en": "Tch. If I dawdle here, the other generals may trip me up."
  },
  {
   "id": "WY0008.52",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「このまま全軍突撃！\\n一挙に殲滅するぞ！」",
-  "en": ""
+  "en": "All troops, charge! Wipe them out in one stroke!"
  },
  {
   "id": "WY0008.73",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「よくぞ戻った！！」",
-  "en": ""
+  "en": "You have done well to return!!"
  },
  {
   "id": "WY0008.75",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「帰還が遅れ、申し訳ありません」",
-  "en": ""
+  "en": "I’m sorry we were so late in returning."
  },
  {
   "id": "WY0008.77",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「なんの、\\nカストール存亡の危機、\\nよくぞ救ってくれた…」",
-  "en": ""
+  "en": "Not at all. Kastol’s very survival was at stake, and you saved us…"
  },
  {
   "id": "WY0008.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、実は…」",
-  "en": ""
+  "en": "Father, the truth is…"
  },
  {
   "id": "WY0008.81",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「何も言うな、すべては\\nブルーマントルから急使が来て聞いている。\\nどんなことになろうと、おまえはワシの息子だ…」",
-  "en": ""
+  "en": "Say nothing. A messenger came from Bluemantle, and I have\\nheard everything. Whatever happens, you are my son…"
  },
  {
   "id": "WY0008.83",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上ッ！」",
-  "en": ""
+  "en": "Father!"
  },
  {
   "id": "WY0008.85",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「しかし、あれだけの力をよくぞ、\\nこの短い期間でつけたものだな」",
-  "en": ""
+  "en": "Still, to have gained such strength in\\nso short a time… Well done, my son."
  },
  {
   "id": "WY0008.87",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここにいるサイーデさんたちが、\\n助けてくれなかったら、\\n私もやられていました」",
-  "en": ""
+  "en": "If Saide-san and the others here had not\\ncome to our aid, I would have fallen too."
  },
  {
   "id": "WY0008.89",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「突然、記憶が戻り、カストールが危ないと\\nドリーに告げられ、矢も盾もたまらず、\\n攻撃に参加した次第です…アッ…」",
-  "en": ""
+  "en": "My memory returned all at once, and Dolly told me Kastol was\\nin danger. I could not sit still, and so I joined the attack… Ah…"
  },
  {
   "id": "WY0008.91",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「サイーデ様、しっかりしてください」",
-  "en": ""
+  "en": "Saide-sama! Please, hold on!"
  },
  {
   "id": "WY0008.93",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「急なことでお疲れなのであろう、休まれよ」",
-  "en": ""
+  "en": "It was all so sudden. You must be exhausted. Go and rest."
  },
  {
   "id": "WY0008.95",
   "box": "msg",
   "speaker": "ドリー",
   "jp": "「では、お言葉に甘えまして、\\nさっ、サイーデ様…」",
-  "en": ""
+  "en": "Then we shall gratefully accept\\nyour kindness. Come, Saide-sama…"
  },
  {
   "id": "WY0008.97",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「どうして仮面を？」",
-  "en": ""
+  "en": "Why does she wear that mask?"
  },
  {
   "id": "WY0008.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ドリーさんの話では、ご自分で被られ、\\n魔法で施錠したらしいのですが、\\n詳しいことは…」",
-  "en": ""
+  "en": "According to Dolly-san, she put it on herself\\nand locked it with magic. As for the details…"
  },
  {
   "id": "WY0008.101",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「なにやら訳ありのようだな…」",
-  "en": ""
+  "en": "She has her reasons, it seems…"
  },
  {
   "id": "WY0008.103",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「しかし、ゲネスの攻撃は凄まじかった、\\n本当に危なかった…」",
-  "en": ""
+  "en": "But that Genes attack was ferocious. We\\ncame very close to losing everything…"
  },
  {
   "id": "WY0008.105",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「今後、ゲネスはどのような攻撃を\\n仕掛けてくるのでしょうか？」",
-  "en": ""
+  "en": "What manner of attack will Genes\\nlaunch against us next, I wonder?"
  },
  {
   "id": "WY0008.107",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「わからん。だが、こちらも\\nじっと手をこまねいている訳にはいかぬ。\\n何か対策を考えねば…」",
-  "en": ""
+  "en": "I don’t know. But we can’t just sit here with our arms\\nfolded, either. We must find some way to counter them…"
  },
  {
   "id": "WY0008.109",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「サイーデさん、寝ていないとダメよ」",
-  "en": ""
+  "en": "Saide-san, you have to stay in bed!"
  },
  {
   "id": "WY0008.111",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「大切なことを思い出したのです。\\nお聞きいただけますか？」",
-  "en": ""
+  "en": "I have remembered something important. Will you hear me out?"
  },
  {
   "id": "WY0008.113",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「どんなことだ？」",
-  "en": ""
+  "en": "What is it?"
  },
  {
   "id": "WY0008.115",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ゲネスとエルヴァンディアとの戦争を\\n回避する鍵は、\\nエルパランスに相談することです」",
-  "en": ""
+  "en": "The key to averting war between Genes and\\nElvandia is to seek the counsel of Elparance."
  },
  {
   "id": "WY0008.117",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「エルパランス？\\nもしかして大賢者エルパランス様のことじゃ…」",
-  "en": ""
+  "en": "Elparance? Um, you don’t mean the\\nGreat Sage, Elparance-sama, do you…?"
  },
  {
   "id": "WY0008.119",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「はい、エルパランス様が戦争の\\n真相を知ってるということを、カストールの皆様に\\n告げることこそ、戦争を解決することだと…」",
-  "en": ""
+  "en": "Yes. Elparance-sama knows the truth behind this war. To tell\\nthe people of Kastol so is the very thing that will resolve it…"
  },
  {
   "id": "WY0008.121",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「かすかに蘇った記憶がそういっているのです」",
-  "en": ""
+  "en": "That is what the faint memories that came back to me are saying."
  },
  {
   "id": "WY0008.123",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「ううむ…」",
-  "en": ""
+  "en": "Hrmm…"
  },
  {
   "id": "WY0008.125",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「エルパランスは、齢１８０を超えるという\\n伝説の賢者。幾多の戦争の変遷も知っている。\\nあるいは今回のことも…」",
-  "en": ""
+  "en": "Elparance is a sage of legend, said to be more than\\n180 years old. He has seen many a war come and\\ngo. He may well know something of this one…"
  },
  {
   "id": "WY0008.127",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、私はエルパランス様の元へ向かいます」",
-  "en": ""
+  "en": "Father, I will go to Elparance-sama."
  },
  {
   "id": "WY0008.129",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「それしかあるまい。\\nワシは、カストールを離れる訳にはいかん。\\nおまえに頼むしかない」",
-  "en": ""
+  "en": "There’s no other way. I cannot leave\\nKastol. You’re the only one I can ask."
  },
  {
   "id": "WY0008.131",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「お任せください！」",
-  "en": ""
+  "en": "Please, leave it to me!"
  },
  {
   "id": "WY0008.133",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「みなの者、アシュレイを\\n助けてやってくれ、頼む！」",
-  "en": ""
+  "en": "All of you, lend Ashley your strength. I beg you!"
  }
 ]

@@ -3,200 +3,200 @@
   "id": "WH0026.30",
   "box": "banner",
   "jp": "エルパランスが死亡しました",
-  "en": ""
+  "en": "Elparance has died."
  },
  {
   "id": "WH0026.31",
   "box": "title",
   "jp": "頼れる援軍",
-  "en": ""
+  "en": "Reinforcements to Rely On"
  },
  {
   "id": "WH0026.50",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「そんなに落ち込むなよ…」",
-  "en": ""
+  "en": "Come on, don’t take it so hard…"
  },
  {
   "id": "WH0026.52",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「…無理だよ、エルパランス様が死んだんだよ」",
-  "en": ""
+  "en": "…How can I not? Elparance-sama’s dead, you know…"
  },
  {
   "id": "WH0026.54",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「おまけにグラセウムも足りない、\\nもう世界はマグダフのものだわ…」",
-  "en": ""
+  "en": "And we don’t have enough Glaesum, either.\\nThe world already belongs to Magdaf…"
  },
  {
   "id": "WH0026.56",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「確かに…そうかもしれない。\\nでも、まだ何かあるはずだ、\\nマグダフを倒すための何か…秘策が…」",
-  "en": ""
+  "en": "Maybe… you’re right. But there must still be something.\\nSomething to defeat Magdaf… some secret plan…"
  },
  {
   "id": "WH0026.58",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「前方に敵軍発見！！」",
-  "en": ""
+  "en": "Enemy forces sighted ahead!!"
  },
  {
   "id": "WH0026.60",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「何だと！！」",
-  "en": ""
+  "en": "What!?"
  },
  {
   "id": "WH0026.62",
   "box": "msg",
   "speaker": "セドリック",
   "jp": "「紋章からして、機甲旅団と思われます」",
-  "en": ""
+  "en": "Judging by the crest, I believe it is the Armored Brigade."
  },
  {
   "id": "WH0026.64",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「エルグランか…。マグダフめ、\\nとどめを刺しにきたな…」",
-  "en": ""
+  "en": "Elgran, huh… So Magdaf’s come to finish us off, damn him…"
  },
  {
   "id": "WH0026.66",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「どうする？アシュレイ」",
-  "en": ""
+  "en": "What do we do, Ashley?"
  },
  {
   "id": "WH0026.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「このまま黙ってやられるわけにはいかない。\\n戦おう！」",
-  "en": ""
+  "en": "We can’t just stand here and let them beat us. We’ll fight!"
  },
  {
   "id": "WH0026.81",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「父上、ブルーマントル公、\\n本当によく来てくださいました…」",
-  "en": ""
+  "en": "Father, Lord Bluemantle, I’m truly grateful that you came…"
  },
  {
   "id": "WH0026.83",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「まさかこんな状況になっているとはな…\\n間に合ってよかった」",
-  "en": ""
+  "en": "I never imagined that things had come\\nto this… I am glad we were in time."
  },
  {
   "id": "WH0026.85",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「ありがとうございます。\\nでも、もうどうすることも出来なくて…」",
-  "en": ""
+  "en": "Thank you so much. But there’s nothing we can do anymore…"
  },
  {
   "id": "WH0026.87",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「エルパランス様も亡くなってしまったし…」",
-  "en": ""
+  "en": "And Elparance-sama’s passed away, too…"
  },
  {
   "id": "WH0026.89",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「なんと、あの大賢者エルパランス様が！！」",
-  "en": ""
+  "en": "What!? The Great Sage himself, Elparance-sama!?"
  },
  {
   "id": "WH0026.91",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マグダフと闇のグラセウムを争い、\\n敗れてしまいました。その際、エルパランス様も…」",
-  "en": ""
+  "en": "We fought Magdaf over the Dark Glaesum, and\\nwe lost. And in that battle, Elparance-sama…"
  },
  {
   "id": "WH0026.93",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「そうだったのか…」",
-  "en": ""
+  "en": "So that is what happened…"
  },
  {
   "id": "WH0026.95",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「確かに大賢者の死は悲しいことだ。\\nだが、アシュレイ、まだあきらめるのは早いぞ」",
-  "en": ""
+  "en": "The death of the Great Sage is indeed a sorrow.\\nBut it is still too soon to give up, Ashley."
  },
  {
   "id": "WH0026.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「えっ？」",
-  "en": ""
+  "en": "What?"
  },
  {
   "id": "WH0026.100",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こ、これは？」",
-  "en": ""
+  "en": "Wh-What’s this?"
  },
  {
   "id": "WH0026.102",
   "box": "msg",
   "speaker": "ブルーマントル",
   "jp": "「カストールとラーパスに代々伝わる光のグラセウムだ、\\n普段は守り神として、神殿に祭られていたのを\\n持ち出してきた」",
-  "en": ""
+  "en": "The Light Glaesum handed down through the generations\\nin Kastol and Larpas. They are enshrined in our temples as\\nguardian deities, but we have brought them out."
  },
  {
   "id": "WH0026.104",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「な、なんと！！　そんなものがあったとは」",
-  "en": ""
+  "en": "Wh-What!! To think that such things existed!"
  },
  {
   "id": "WH0026.106",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「守り神を持ち出したならば、\\nカストールやラーパスに災いが\\n降りかかるやもしれぬ」",
-  "en": ""
+  "en": "Now that we have taken our guardian deities from their\\nplace, misfortune may well befall Kastol and Larpas."
  },
  {
   "id": "WH0026.108",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「だが、エルヴァンディアが\\n崩壊しようとしている\\n今以上の危機はあるだろうか！！」",
-  "en": ""
+  "en": "But could there be any crisis greater than this\\none, with Elvandia on the verge of collapse!?"
  },
  {
   "id": "WH0026.110",
   "box": "msg",
   "speaker": "モルデン",
   "jp": "「さあ、この光のグラセウムを使い、\\nマグダフを倒すのだ！」",
-  "en": ""
+  "en": "Now, take this Light Glaesum and defeat Magdaf!"
  },
  {
   "id": "WH0026.112",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「はい、父上ッ！」",
-  "en": ""
+  "en": "Yes, Father!"
  },
  {
   "id": "WH0026.113",
   "box": "banner",
   "jp": "モルデンが仲間になりました\\nブルーマントルが仲間になりました",
-  "en": ""
+  "en": "Morden joined your party!\\nBluemantle joined your party!"
  }
 ]

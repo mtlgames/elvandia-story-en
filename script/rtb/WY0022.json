@@ -3,342 +3,342 @@
   "id": "WY0022.30",
   "box": "title",
   "jp": "機甲旅団登場",
-  "en": ""
+  "en": "Enter the Armored Brigade"
  },
  {
   "id": "WY0022.42",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ガスコネイドも失ったのか…。\\nゲーリングよ、この失態、責任はどうとるのだ？」",
-  "en": ""
+  "en": "So we have lost Gasconade as well… How do\\nyou intend to answer for this blunder, Gehring?"
  },
  {
   "id": "WY0022.44",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「申し訳ありません…こんなことになるとは」",
-  "en": ""
+  "en": "Forgive me, my lord… I never imagined it would come to this."
  },
  {
   "id": "WY0022.46",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「おまえがこれほどまでに能無しだとは…」",
-  "en": ""
+  "en": "I never imagined you could be this incompetent…"
  },
  {
   "id": "WY0022.48",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マ、マグダフ様、もう一度チャンスを…」",
-  "en": ""
+  "en": "M-Magdaf-sama, I beg you, one more chance…"
  },
  {
   "id": "WY0022.50",
   "box": "msg",
   "speaker": "ゲーリング",
   "jp": "「マ……」",
-  "en": ""
+  "en": "Mag……"
  },
  {
   "id": "WY0022.52",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「しばらく休め、いや、永遠にな…」",
-  "en": ""
+  "en": "Rest a while… or rather, forever…"
  },
  {
   "id": "WY0022.58",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「これからはワシが直接指揮を執る！！」",
-  "en": ""
+  "en": "From now on, I shall take command myself!!"
  },
  {
   "id": "WY0022.60",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「ということだ、ドロイゼン、デスティーア…」",
-  "en": ""
+  "en": "That is how matters stand, Droysen, Destier…"
  },
  {
   "id": "WY0022.62",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「では早速、\\nアシュレイ軍討伐をお命じください」",
-  "en": ""
+  "en": "Then give me the order at once, and I\\nshall go and destroy Ashley’s army."
  },
  {
   "id": "WY0022.64",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「慌てるな、そなたたちは、\\n前線から帰って間もない、\\n少し休養を取るがよい」",
-  "en": ""
+  "en": "Do not be hasty. The two of you are only just back\\nfrom the front. You would do well to rest a little."
  },
  {
   "id": "WY0022.66",
   "box": "msg",
   "speaker": "ドロイゼン",
   "jp": "「それでは、\\nアシュレイ軍はどんどん迫ってきます」",
-  "en": ""
+  "en": "But meanwhile, Ashley’s army will keep closing in on us."
  },
  {
   "id": "WY0022.68",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「安心しろ、すでに手は打ってある…\\nエルグランを送り込んだ」",
-  "en": ""
+  "en": "Set your minds at ease. I have already\\nmade my move… I have sent Elgran."
  },
  {
   "id": "WY0022.70",
   "box": "msg",
   "speaker": "デスティーア",
   "jp": "「えっ、\\nマグダフ様直属のあの機甲旅団をですか？」",
-  "en": ""
+  "en": "What, the Armored Brigade that\\nanswers to you alone, Magdaf-sama?"
  },
  {
   "id": "WY0022.72",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「エルグランなら、仕損じることもあるまい」",
-  "en": ""
+  "en": "Elgran is not one to fail."
  },
  {
   "id": "WY0022.74",
   "box": "msg",
   "speaker": "マグダフ",
   "jp": "「まずはゆるりと観戦しようではないか。\\nワッハッハ」",
-  "en": ""
+  "en": "For now, let us sit back and enjoy the spectacle. Wa ha ha!"
  },
  {
   "id": "WY0022.98",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「サイーデさんってどんな人なのかな？\\n一緒に行動してからも謎だらけなんだけど」",
-  "en": ""
+  "en": "What sort of person is Saide-san, I wonder? We’ve been\\ntraveling together all this time, and she’s still one big mystery."
  },
  {
   "id": "WY0022.100",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「何か訳ありなんでしょ、\\n人の過去をあんまり詮索するもんじゃないわ」",
-  "en": ""
+  "en": "She must have her reasons. It isn’t nice to\\ngo prying into people’s pasts, you know."
  },
  {
   "id": "WY0022.102",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「そうだけど…」",
-  "en": ""
+  "en": "I suppose not, but…"
  },
  {
   "id": "WY0022.104",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「前方に敵、発見！！」",
-  "en": ""
+  "en": "Enemies up ahead!!"
  },
  {
   "id": "WY0022.106",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「今度は誰だ？　残りの四天王か？」",
-  "en": ""
+  "en": "Who is it this time? One of the Four Heavenly Kings we have left?"
  },
  {
   "id": "WY0022.108",
   "box": "msg",
   "speaker": "ドーラ",
   "jp": "「い、いや、あの紋章は…。ま、まさか…」",
-  "en": ""
+  "en": "N-No, that crest… I-It can’t be…"
  },
  {
   "id": "WY0022.110",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「エルグラン、機甲旅団だ！」",
-  "en": ""
+  "en": "Elgran. It’s the Armored Brigade!"
  },
  {
   "id": "WY0022.112",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「機甲旅団ってのは強いのかい？」",
-  "en": ""
+  "en": "This Armored Brigade, are they strong?"
  },
  {
   "id": "WY0022.114",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「強いなんてもんじゃない…まあ、四天王と同格、\\nそれ以上の強さといってもいい」",
-  "en": ""
+  "en": "Strong doesn’t begin to cover it… Let’s say they’re a match\\nfor the Four Heavenly Kings, or even stronger than that."
  },
  {
   "id": "WY0022.116",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「しかし、それは単なる噂だ。\\nなぜなら、機甲旅団が実際に\\n戦っているところなど、誰もみていないからさ」",
-  "en": ""
+  "en": "That’s only a rumor, though. Because, you see, nobody\\nhas ever seen the Armored Brigade actually fight."
  },
  {
   "id": "WY0022.118",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「どういうことだ？」",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "WY0022.120",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「彼らの動きは、すべて秘密裏に行動する。\\nだから、誰にもわからないうちに\\n任務が完了してしまうんだ」",
-  "en": ""
+  "en": "Every move they make is made in secret. So their mission is\\nover and done with before anyone knows a thing about it."
  },
  {
   "id": "WY0022.122",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「それもかなりの大軍なのにな…」",
-  "en": ""
+  "en": "And that’s a large army, mind you…"
  },
  {
   "id": "WY0022.124",
   "box": "msg",
   "speaker": "サックス",
   "jp": "「敵、迫ってきます！」",
-  "en": ""
+  "en": "The enemy is closing in!"
  },
  {
   "id": "WY0022.126",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「まともにやっては勝てない。どうする？」",
-  "en": ""
+  "en": "We can’t win this head-on. What do we do?"
  },
  {
   "id": "WY0022.130",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「アシュレイ様、\\nここは我々に別働隊としての行動を\\nお命じください」",
-  "en": ""
+  "en": "Ashley-sama, please order us to act as a detached force."
  },
  {
   "id": "WY0022.132",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「このまま後退していっては、\\n鉱山の二の舞になる」",
-  "en": ""
+  "en": "If we just keep falling back, it’ll be the mine all over again."
  },
  {
   "id": "WY0022.134",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ここは我々が囮になり、\\n敵の背後をアシュレイに\\nついてもらうしかあるまい」",
-  "en": ""
+  "en": "There’s nothing for it. We act as the bait,\\nand Ashley gets around behind the enemy."
  },
  {
   "id": "WY0022.136",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「作戦は判った…。\\nしかし、敵の実体がよく判らない状況で、\\nそれでいいのか？」",
-  "en": ""
+  "en": "I get the plan… But we hardly know what\\nwe’re up against. You sure about this?"
  },
  {
   "id": "WY0022.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「いや、だからこそ、\\n新しい作戦が必要なのかもしれない、\\nよし、ヴァルモン、頼んだぞ」",
-  "en": ""
+  "en": "No, maybe that’s exactly why we need a new\\nplan. All right, Valmont, I’m counting on you."
  },
  {
   "id": "WY0022.140",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「承知しました」",
-  "en": ""
+  "en": "Understood."
  },
  {
   "id": "WY0022.154",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「なんて敵だ…」",
-  "en": ""
+  "en": "What an enemy…"
  },
  {
   "id": "WY0022.156",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「二手に分けなかったら、\\n全滅していたかもしれない」",
-  "en": ""
+  "en": "If we hadn’t split up, we might’ve all been wiped out."
  },
  {
   "id": "WY0022.158",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ああ。でもそのお陰で、ジェシカやフロロ、\\nルシッドたちを失った…」",
-  "en": ""
+  "en": "Yeah. But it cost us Jessica, and Frollo, and Lucid and the rest…"
  },
  {
   "id": "WY0022.160",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「おい、どうして、\\n気づいた時に進軍しなかったんだ！」",
-  "en": ""
+  "en": "Hey, why didn’t you advance when you saw what was goin’ on!?"
  },
  {
   "id": "WY0022.162",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「あそこで、出て行けば、\\nみんな救えたかもしれなかったんだぞ！」",
-  "en": ""
+  "en": "If we’d gone out there right then, we might’ve saved them all!"
  },
  {
   "id": "WY0022.164",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「だが、それでは奴らは倒せなかったはずだ…」",
-  "en": ""
+  "en": "But then we wouldn’t have beaten the enemy…"
  },
  {
   "id": "WY0022.166",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「し、しかし…」",
-  "en": ""
+  "en": "B-But…"
  },
  {
   "id": "WY0022.168",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「彼らだってこのような事態になることは\\n覚悟の上の志願だった。\\nだから、私は勝機を待った…」",
-  "en": ""
+  "en": "They volunteered knowing full well that it could\\ncome to this. So I waited for our chance to win…"
  },
  {
   "id": "WY0022.170",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「アシュレイ、それじゃあ、彼らは…」",
-  "en": ""
+  "en": "Ashley, then you mean they were…"
  },
  {
   "id": "WY0022.172",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「もうやめましょう」",
-  "en": ""
+  "en": "Let us stop this now."
  },
  {
   "id": "WY0022.174",
   "box": "msg",
   "speaker": "サイーデ",
   "jp": "「ここでそんな話をしても、フロロやヴァルモン、\\nルシッド、ジェシカさんももう戻ってきません…」",
-  "en": ""
+  "en": "Talking about it here will not bring them back. Not\\nFrollo, not Valmont, not Lucid, not Jessica-san…"
  },
  {
   "id": "WY0022.176",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだ。今は、マグダフを倒すことだけだ…」",
-  "en": ""
+  "en": "That’s right. All that matters now is defeating Magdaf…"
  }
 ]

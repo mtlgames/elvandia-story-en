@@ -3,40 +3,40 @@
   "id": "WY0007.24",
   "box": "banner",
   "jp": "シャルルが死亡しました\\nワイツが死亡しました\\nランバントが死亡しました",
-  "en": ""
+  "en": "Charles has died.\\nWeitz has died.\\nLambant has died."
  },
  {
   "id": "WY0007.25",
   "box": "title",
   "jp": "敵国からの逃亡者",
-  "en": ""
+  "en": "Fugitives from the Enemy Land"
  },
  {
   "id": "WY0007.38",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「急げ、急がないとカストールが\\nゲネスの手に落ちてしまう！！」",
-  "en": ""
+  "en": "Hurry! If we don’t, Kastol will fall to Genes!!"
  },
  {
   "id": "WY0007.40",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「故郷を失えば、俺たちの帰る場所が\\n無くなるんだ、急げッ！！」",
-  "en": ""
+  "en": "If we lose our home, we’ll have nowhere\\nto go back to. Come on, move it!!"
  },
  {
   "id": "WY0007.42",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あれを見て、誰かが襲われているわッ！」",
-  "en": ""
+  "en": "Look over there! Somebody’s being attacked!"
  },
  {
   "id": "WY0007.44",
   "box": "msg",
   "speaker": "テス",
   "jp": "「助けましょう！！」",
-  "en": ""
+  "en": "We must help them!!"
  }
 ]

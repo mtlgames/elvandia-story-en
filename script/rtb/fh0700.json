@@ -3,73 +3,73 @@
   "id": "fh0700.44",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fh0700.45",
   "box": "clear",
   "jp": "防衛（カイ）",
-  "en": ""
+  "en": "Defend Kai"
  },
  {
   "id": "fh0700.49",
   "box": "msg",
   "speaker": "パウルス",
   "jp": "「お前達はこの先に進む事はならん！」",
-  "en": ""
+  "en": "You shall go no farther!"
  },
  {
   "id": "fh0700.55",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「こっちはそう言われて、わかりました、\\nと引き下がるわけにはいかないんだよ！」",
-  "en": ""
+  "en": "Yeah, well, we can’t exactly say “Right\\nyou are” and turn around, now can we!"
  },
  {
   "id": "fh0700.57",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「待ってください！\\n彼らと戦ってはいけません！！」",
-  "en": ""
+  "en": "Please wait! You must not fight them!!"
  },
  {
   "id": "fh0700.63",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「これではきりが無い！カイ、\\nなんとかならないのか？」",
-  "en": ""
+  "en": "There’s no end to them! Kai, isn’t there anything you can do?"
  },
  {
   "id": "fh0700.65",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「これから私がある呪文を唱えます。その間\\n動くことが出来ませんので、申し訳ありませんが、\\nどなたか私を守ってください」",
-  "en": ""
+  "en": "I am going to chant a certain spell. I cannot move while I do,\\nso I am sorry to ask, but would someone please protect me?"
  },
  {
   "id": "fh0700.67",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あっ！騎士団の姿が‥‥」",
-  "en": ""
+  "en": "Ah! The knights are…"
  },
  {
   "id": "fh0700.68",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fh0700.72",
   "box": "msg",
   "speaker": "サックス",
   "jp": "霧のせいで視界がよくありませんね\\nうかつな進軍はせず、\\n各個撃破したいところですが…",
-  "en": ""
+  "en": "Visibility is poor in this fog. I would like us to avoid any rash\\nadvance and take the enemy down one at a time, if we can…"
  },
  {
   "id": "fh0700.75",
   "box": "lose",
   "jp": "アシュレイの死亡\\nカイの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nKai is defeated"
  }
 ]

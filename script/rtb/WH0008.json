@@ -3,251 +3,251 @@
   "id": "WH0008.31",
   "box": "title",
   "jp": "レジスタンス",
-  "en": ""
+  "en": "The Resistance"
  },
  {
   "id": "WH0008.56",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「ルシッド様。みんな、なんとか無事です！」",
-  "en": ""
+  "en": "Lucid-sama! Everybody made it through all right, more or less!"
  },
  {
   "id": "WH0008.58",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「ゲネス軍も街から逃げ出したみたい」",
-  "en": ""
+  "en": "Looks like the Genes army’s run away from the town, too!"
  },
  {
   "id": "WH0008.60",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「スタンリー、\\nおかげで助かった。礼を言う」",
-  "en": ""
+  "en": "Stanley, you saved us. I thank you."
  },
  {
   "id": "WH0008.62",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「礼ならば、この方に言ってくれ。\\nカストールの後継者アシュレイ様だ」",
-  "en": ""
+  "en": "If you wanna thank someone, thank this man\\nhere. This is Ashley-sama, heir of Kastol."
  },
  {
   "id": "WH0008.64",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「アシュレイ様、縁もゆかりも無い我々のために‥‥\\nなんとお礼を言ってよいか…」",
-  "en": ""
+  "en": "Ashley-sama, you did all this for us, people you have\\nno ties to at all… I do not know how to thank you…"
  },
  {
   "id": "WH0008.66",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「なんの。お主等こそ正規軍でもないのに\\nあの戦いぶりは見事じゃった。\\nよほど名のある武人と見たが‥」",
-  "en": ""
+  "en": "Think nothing of it. You people aren’t even regular\\nsoldiers, yet you fought splendidly. I daresay you\\nmust be warriors of some renown, eh…?"
  },
  {
   "id": "WH0008.68",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「私は元々、イーティアの官僚でした。\\nゲネスのやり方が気にくわなくて、\\n職を辞し、レジスタンスに参加したのです」",
-  "en": ""
+  "en": "I used to be an official here in Etia. I could not stomach the way\\nGenes does things, so I resigned my post and joined the Resistance."
  },
  {
   "id": "WH0008.70",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「レジスタンスには、さまざまな身分の者が\\n参加しています。商人、職人、農民…」",
-  "en": ""
+  "en": "People from every walk of life have joined the\\nResistance. Merchants, craftsmen, farmers…"
  },
  {
   "id": "WH0008.72",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「おいらは農民の出でね、\\nゲネスの奴らが来てから、年貢がべらぼうに\\n高くなってさ、もう我慢できなくなってよ」",
-  "en": ""
+  "en": "Me, I come from farming folk, and once that Genes lot showed\\nup, the taxes shot sky-high, and, well, I’d just had enough!"
  },
  {
   "id": "WH0008.74",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「こんな子供もいるのか？」",
-  "en": ""
+  "en": "Even a little kid like this?"
  },
  {
   "id": "WH0008.76",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「子供じゃないよ、\\nちゃんと、ルネって名前があるよ」",
-  "en": ""
+  "en": "I’m not a kid! I’ve got a proper name, and it’s Renée!"
  },
  {
   "id": "WH0008.78",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ルネは孤児で、\\n両親がこの戦いで殺されたんです…」",
-  "en": ""
+  "en": "Renée is an orphan. Both her parents were killed in the fighting…"
  },
  {
   "id": "WH0008.80",
   "box": "msg",
   "speaker": "テス",
   "jp": "「そうだったんですか…」",
-  "en": ""
+  "en": "Oh, I see… I am so sorry…"
  },
  {
   "id": "WH0008.82",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「みんな、ゲネスに我慢出来なくなって、\\n立ち上がったんです…」",
-  "en": ""
+  "en": "All of them reached the point where they could\\nnot bear Genes any longer, and they rose up…"
  },
  {
   "id": "WH0008.84",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「ところでみなさんはどうして、\\nイーティアに？」",
-  "en": ""
+  "en": "By the way, what brings all of you to Etia?"
  },
  {
   "id": "WH0008.86",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「イーティアにいると言う\\nグラセウムの研究者に会うためです」",
-  "en": ""
+  "en": "We’ve come to meet a Glaesum researcher who is said to be in Etia."
  },
  {
   "id": "WH0008.88",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「えっ、ニコラスに？\\nあなた方もグラセウムとやらを\\n探しているのですか？」",
-  "en": ""
+  "en": "What, Nicholas? So you are looking for this Glaesum as well?"
  },
  {
   "id": "WH0008.90",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ってことは他にも誰かが？」",
-  "en": ""
+  "en": "As well? You mean somebody else is, too?"
  },
  {
   "id": "WH0008.92",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「いえ、実はグラセウムのことでニコラスは\\nコランタンに捕まりそうになって、\\n郊外へ逃げ出したのです」",
-  "en": ""
+  "en": "No, it is just that Corentin tried to arrest Nicholas\\nover this Glaesum business, so he fled out of town."
  },
  {
   "id": "WH0008.94",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「それでニコラスは今どこに？」",
-  "en": ""
+  "en": "Then where is Nicholas now?"
  },
  {
   "id": "WH0008.96",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「おそらくイーティア北の\\n古い遺跡のそばにある自分の隠れ家に\\n行ったと思いますが」",
-  "en": ""
+  "en": "Most likely he went to his hideaway.\\nIt is near some old ruins north of Etia."
  },
  {
   "id": "WH0008.98",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「その遺跡に私達を\\n案内してもらえないだろうか？」",
-  "en": ""
+  "en": "Could you guide us to those ruins?"
  },
  {
   "id": "WH0008.100",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「それはおやすい御用ですが‥‥\\nゲネスの敗残兵がいると思うと、街が心配で、\\nしばらくは…」",
-  "en": ""
+  "en": "That would be no trouble at all, but… there\\nmay still be Genes stragglers about, and I am\\nworried for the town. For a while, at least…"
  },
  {
   "id": "WH0008.102",
   "box": "msg",
   "speaker": "オーランド",
   "jp": "「大丈夫ですよ。遺跡への行き帰りくらい、\\n我々だけでも街は守れます」",
-  "en": ""
+  "en": "We’ll be fine! Long as it’s just there and back to\\nthe ruins, we can keep the town safe on our own."
  },
  {
   "id": "WH0008.104",
   "box": "msg",
   "speaker": "ルネ",
   "jp": "「そうよ。ルネもしっかり頑張るから」",
-  "en": ""
+  "en": "That’s right! You can count on Renée! I’ll do my very best too!"
  },
  {
   "id": "WH0008.106",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「…。お前たちがそう言うなら、俺は安心して\\nこの方たちを遺跡にお連れしよう」",
-  "en": ""
+  "en": "… If you two say so, then I can take these\\npeople to the ruins with an easy mind."
  },
  {
   "id": "WH0008.108",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「その遺跡は、ここから近いのか？」",
-  "en": ""
+  "en": "Are these ruins close by?"
  },
  {
   "id": "WH0008.110",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「近いには、近いんですがね。\\nはたして、ニコラスが出てくるかどうか‥‥」",
-  "en": ""
+  "en": "Oh, they are close enough. The question\\nis whether Nicholas will come out…"
  },
  {
   "id": "WH0008.112",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「それはどういうこと？」",
-  "en": ""
+  "en": "What do you mean by that?"
  },
  {
   "id": "WH0008.114",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「やつはとんでもない変わり者でね。\\nあまり人が好きじゃないんです」",
-  "en": ""
+  "en": "The man is a terrible eccentric, you\\nsee. He is not very fond of people."
  },
  {
   "id": "WH0008.116",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「なんとか協力してもらえるよう、\\n私からも説得します！」",
-  "en": ""
+  "en": "I’ll talk to him myself, and do what\\nI can to persuade him to help us!"
  },
  {
   "id": "WH0008.118",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「わかりました。ただ、今夜はもう遅い、\\nゆっくり休んで、明日お出かけください」",
-  "en": ""
+  "en": "Very well. But it is late tonight. Please\\nget a good rest, and set out tomorrow."
  },
  {
   "id": "WH0008.120",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「そうさせていただこう。\\nわしも少しばかり疲れた」",
-  "en": ""
+  "en": "We shall do just that. I am a little tired myself."
  },
  {
   "id": "WH0008.122",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ワイツ先生も歳には勝てないか…」",
-  "en": ""
+  "en": "So even Master Weitz can’t beat old age, huh…"
  },
  {
   "id": "WH0008.124",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「うるさい、黙れッ！」",
-  "en": ""
+  "en": "Quiet, you! Not another word!"
  }
 ]

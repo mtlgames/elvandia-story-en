@@ -3,209 +3,209 @@
   "id": "WK0003.25",
   "box": "title",
   "jp": "友との出会い",
-  "en": ""
+  "en": "Meeting a Friend"
  },
  {
   "id": "WK0003.53",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「フーッ、カストールはまだなのか？」",
-  "en": ""
+  "en": "Phew… Are we still not at Kastol?"
  },
  {
   "id": "WK0003.55",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「今はちょうど半分を過ぎた辺りです」",
-  "en": ""
+  "en": "We are just past the halfway point now."
  },
  {
   "id": "WK0003.57",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「山岳ルートなら、距離も短かったのですが、\\nルーメンに向かう途中、\\nゲネスの軍勢に襲われまして…」",
-  "en": ""
+  "en": "The mountain route woulda been shorter, Your Highness,\\nbut Genes troops attacked us there on our way to Lumen…"
  },
  {
   "id": "WK0003.59",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「！！\\nゲネス軍はすでにこんなところにまで…」",
-  "en": ""
+  "en": "…!! The Genes army has already come this far…"
  },
  {
   "id": "WK0003.61",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「おそらくは、\\n手柄を争っての単独行動だと思うが、\\n油断は禁物じゃ」",
-  "en": ""
+  "en": "Most likely they were acting on their own, scrambling\\nfor glory. But we mustn’t let our guard down, eh?"
  },
  {
   "id": "WK0003.63",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「それなら心配無用だぜ」",
-  "en": ""
+  "en": "No need to worry ’bout that."
  },
  {
   "id": "WK0003.65",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ブランか！\\nもしかしたら、会えると思ったが」",
-  "en": ""
+  "en": "Blanc! I had a feeling we might run into you."
  },
  {
   "id": "WK0003.67",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「久しぶりだな。\\n今回は大変なことになっちまったようだな」",
-  "en": ""
+  "en": "Been a while. Sounds like you’ve landed in a real mess this time."
  },
  {
   "id": "WK0003.69",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「アシュレイ、この者は？」",
-  "en": ""
+  "en": "Ashley, who is this man?"
  },
  {
   "id": "WK0003.71",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「シャルル様、\\n私の友人のブランです。\\n元々は山賊だった者ですが…」",
-  "en": ""
+  "en": "Charles-sama, this is my friend Blanc.\\nHe used to be a mountain bandit, but…"
  },
  {
   "id": "WK0003.73",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「さ、山賊だって！？」",
-  "en": ""
+  "en": "A-A bandit, you say!?"
  },
  {
   "id": "WK0003.75",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ふっ、今は正義の山賊だがな…」",
-  "en": ""
+  "en": "Heh, a bandit on the side of justice, these days…"
  },
  {
   "id": "WK0003.77",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「数年前までは、\\nこの辺り一帯を縄張りとする山賊でした」",
-  "en": ""
+  "en": "Until a few years ago, he was a bandit who\\nclaimed this whole area as his territory."
  },
  {
   "id": "WK0003.79",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「といっても、密輸商人や悪徳官吏などから\\n金品を奪い取り、\\nそれを貧しい民たちに分け与えていたのです」",
-  "en": ""
+  "en": "Even so, he only robbed the likes of smugglers and corrupt\\nofficials, and he shared what he took among the poor."
  },
  {
   "id": "WK0003.81",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そんなとき、アシュレイに出会ったのさ。\\nそれで懇々と諭されて、改心したってことだ」",
-  "en": ""
+  "en": "That’s when I met Ashley. He gave me a good long\\ntalkin’-to, and I mended my ways. That’s the story."
  },
  {
   "id": "WK0003.83",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「以来、この辺りの治安を守るのに\\n協力してくれてるんです」",
-  "en": ""
+  "en": "Ever since, he’s been helpin’ us keep the peace around here."
  },
  {
   "id": "WK0003.85",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「そうであったか…。\\nブランとやら、勤めご苦労であった…」",
-  "en": ""
+  "en": "Is that so… Blanc, was it? Your service is appreciated…"
  },
  {
   "id": "WK0003.87",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ご苦労であったなんて…。\\nバカ丁寧な…」",
-  "en": ""
+  "en": "“Your service is appreciated,” he says… Ain’t he fancy…"
  },
  {
   "id": "WK0003.89",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あ、あれ…\\nおまえ、シャルルって言ったよな、\\nも、もしかして…」",
-  "en": ""
+  "en": "H-Hang on… You said your name’s Charles,\\nright? Y-You wouldn’t happen to be…"
  },
  {
   "id": "WK0003.91",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「いかにも、\\nエルヴァンディア国皇太子のシャルルだ」",
-  "en": ""
+  "en": "Indeed. I am Charles, Crown Prince of Elvandia."
  },
  {
   "id": "WK0003.93",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「ま、まさか…\\nこれはとんだ失礼を…」",
-  "en": ""
+  "en": "N-No way… Beg your pardon, I didn’t mean no disrespect…"
  },
  {
   "id": "WK0003.95",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「こういう事態だ、\\n堅苦しいことは抜きにしよう」",
-  "en": ""
+  "en": "In times like these, let us do without the formalities."
  },
  {
   "id": "WK0003.97",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「じゃあ、やはり噂は本当だったんだな」",
-  "en": ""
+  "en": "So the rumors were true after all, huh."
  },
  {
   "id": "WK0003.99",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「噂？」",
-  "en": ""
+  "en": "Rumors?"
  },
  {
   "id": "WK0003.101",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「エルヴァンディアの首都ルーメンが\\nゲネス軍に襲われ、陥落。国王、皇太子は殺され、\\nゲネスの手に落ちたということだ」",
-  "en": ""
+  "en": "They say the Genes army hit Lumen, the capital\\nof Elvandia, and it fell. King and crown prince\\nboth killed, and the whole place in Genes’ hands."
  },
  {
   "id": "WK0003.103",
   "box": "msg",
   "speaker": "ヴァルモン",
   "jp": "「確かに…。国王は亡くなられた。\\nだが、シャルル様はこうして生きておられる」",
-  "en": ""
+  "en": "It is true… The king has passed away.\\nBut Charles-sama, as you see, is alive."
  },
  {
   "id": "WK0003.105",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そうだ、これからはシャルル様を盛り立て\\nエルヴァンディアの再建を図るんだ」",
-  "en": ""
+  "en": "That’s right. From here on, we’ll rally\\naround Charles-sama and rebuild Elvandia."
  },
  {
   "id": "WK0003.107",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「そうか、このブランも及ばずながら\\n力にならしてもらうよ」",
-  "en": ""
+  "en": "Gotcha. Then ol’ Blanc here’ll lend\\nya a hand too, for what it’s worth."
  },
  {
   "id": "WK0003.109",
   "box": "msg",
   "speaker": "シャルル",
   "jp": "「ありがとう」",
-  "en": ""
+  "en": "You have my thanks."
  }
 ]

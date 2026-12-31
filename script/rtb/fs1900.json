@@ -3,249 +3,249 @@
   "id": "fs1900.41",
   "box": "clear",
   "jp": "仲間の救出",
-  "en": ""
+  "en": "Rescue your friends"
  },
  {
   "id": "fs1900.50",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ここが地下牢か…」",
-  "en": ""
+  "en": "So this is the dungeon…"
  },
  {
   "id": "fs1900.52",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「暗くてよく見えないが、\\nところどころに灯りをともしていけば、\\nルートが判るかもしれない」",
-  "en": ""
+  "en": "Too dark to see much. But if we light the lamps here\\nand there as we go, we might figure out the way."
  },
  {
   "id": "fs1900.54",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「誰だ？無断で地下牢に侵入した奴は？」",
-  "en": ""
+  "en": "Who’s there? Who’s come sneaking\\ninto my dungeon without leave?"
  },
  {
   "id": "fs1900.56",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「ここに入ったら最後、\\n囚人であろうが無かろうが\\n二度と出ることはできんぞ！」",
-  "en": ""
+  "en": "Once you’re in here, that’s the end of it! Prisoner\\nor no prisoner, you’ll never get out again!"
  },
  {
   "id": "fs1900.58",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「なぜなら、\\nこのカドルッス様が牢番だからだ！」",
-  "en": ""
+  "en": "And why? Because the jailer here is me, Caderousse-sama!"
  },
  {
   "id": "fs1900.64",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「ま、待ってくれ、オレは敵じゃねえ、味方だ、\\nここから出してくれたら、手伝うぜ」",
-  "en": ""
+  "en": "H-Hey, wait! I’m no enemy, I’m on your\\nside! Let me outta here and I’ll lend a hand."
  },
  {
   "id": "fs1900.65",
   "box": "banner",
   "jp": "ハイタワーが仲間になりました\\nゼノが仲間になりました",
-  "en": ""
+  "en": "Hightower joined your party!\\nZeno joined your party!"
  },
  {
   "id": "fs1900.69",
   "box": "msg",
   "speaker": "カドルッス",
   "jp": "「どうしてだ、暗闇はオレの独壇場のはずなのに…。\\nオレはオレは…」",
-  "en": ""
+  "en": "How? The dark is supposed to be my own private stage… I… I…"
  },
  {
   "id": "fs1900.89",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「どうだ、みんな無事か？」",
-  "en": ""
+  "en": "Well? Is everyone all right?"
  },
  {
   "id": "fs1900.91",
   "box": "msg",
   "speaker": "ジェシカ",
   "jp": "「ええ…」",
-  "en": ""
+  "en": "Yes…"
  },
  {
   "id": "fs1900.93",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「あんな地下牢でどうなるかと思ったけど…\\n本当にありがとう」",
-  "en": ""
+  "en": "I didn’t know what would become of us in\\nthat awful dungeon… Thank you, really."
  },
  {
   "id": "fs1900.95",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「弓も当たらない場所なんで苦労したが、\\n良かった…」",
-  "en": ""
+  "en": "Not even an arrow could find its mark in there, so\\nwe had a hard time of it. But I’m glad you’re safe…"
  },
  {
   "id": "fs1900.97",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「君たちはどうだ？」",
-  "en": ""
+  "en": "What about you two?"
  },
  {
   "id": "fs1900.99",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「暗闇でみえなかったが、あんた、もしかして\\nカストールのアシュレイ皇子じゃねーのか？」",
-  "en": ""
+  "en": "Couldn’t see it in the dark, but you… You wouldn’t\\nbe Ashley, the Prince of Kastol, would you?"
  },
  {
   "id": "fs1900.101",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「えっ、じゃあこの人が…」",
-  "en": ""
+  "en": "Huh? Then this is…"
  },
  {
   "id": "fs1900.103",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「そうだ、マチルダ様の忘れ形見だ…」",
-  "en": ""
+  "en": "That’s right. The child Matilda-sama left behind…"
  },
  {
   "id": "fs1900.105",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マチルダ？」",
-  "en": ""
+  "en": "Matilda?"
  },
  {
   "id": "fs1900.107",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「ゲネス国王の娘・マチルダ様だ…\\nあんたの母親だ」",
-  "en": ""
+  "en": "Matilda-sama, the daughter of the\\nKing of Genes… She was your mother."
  },
  {
   "id": "fs1900.109",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「私の母上か！！」",
-  "en": ""
+  "en": "My mother!?"
  },
  {
   "id": "fs1900.111",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「マチルダ様が嫁ぎ先の北方の国から、\\nお暇を受け、立ち去ったとき」",
-  "en": ""
+  "en": "When Matilda-sama was released from the northern\\ncountry she had married into, and went away…"
  },
  {
   "id": "fs1900.113",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「一緒に行動していたのが、\\nオレとこのゼノだったんだ」",
-  "en": ""
+  "en": "…the ones who traveled with her were me and Zeno here."
  },
  {
   "id": "fs1900.115",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「母上は、母上は今どこに？」",
-  "en": ""
+  "en": "My mother… Where is my mother now?"
  },
  {
   "id": "fs1900.117",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「あっ、うっ…」",
-  "en": ""
+  "en": "Ah… Uh…"
  },
  {
   "id": "fs1900.119",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「残念ながら、もうこの世にはいない…」",
-  "en": ""
+  "en": "I am sorry to say that she is no longer in this world…"
  },
  {
   "id": "fs1900.121",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「旅の途中で、ちょっとした怪我が元で\\n重い病にかかり、そのまま息を引き取った…」",
-  "en": ""
+  "en": "On the journey, a small wound led to a\\ngrave illness. She never recovered from it…"
  },
  {
   "id": "fs1900.123",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「そ、そうだったのか…」",
-  "en": ""
+  "en": "S-So that’s what happened…"
  },
  {
   "id": "fs1900.125",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「マチルダ様は最後まで、\\n二人の息子の行く末を心配しておられた…」",
-  "en": ""
+  "en": "To the very end, Matilda-sama was worried\\nabout what would become of her two sons…"
  },
  {
   "id": "fs1900.127",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「そしてこうも言っていた。\\n二人が必ず、\\nこの世界に平和をもたらしてくれるであろうと…」",
-  "en": ""
+  "en": "And she said this, too. That the two of them\\nwould surely bring peace to this world…"
  },
  {
   "id": "fs1900.129",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「こうして会えたのも、\\nマチルダ様のお導きかもしれぬ…」",
-  "en": ""
+  "en": "It may be that Matilda-sama herself guided us to this meeting…"
  },
  {
   "id": "fs1900.131",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「及ばずながら、\\nアシュレイの手助けをさせてくれるか？\\nなっ、ゼノ」",
-  "en": ""
+  "en": "We may not be much, but will you let us\\nlend you a hand, Ashley? Right, Zeno?"
  },
  {
   "id": "fs1900.133",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「ああ、手伝わせてくれ」",
-  "en": ""
+  "en": "Yeah. Let us help."
  },
  {
   "id": "fs1900.135",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ありがとう。\\n母上の思いはこのアシュレイが必ず…」",
-  "en": ""
+  "en": "Thank you. I, Ashley, will see my\\nmother’s wish fulfilled. I promise…"
  },
  {
   "id": "fs1900.137",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「さあ、行こうぜ、ゲネスを倒しに！！」",
-  "en": ""
+  "en": "Come on, let’s go! Let’s go beat Genes!!"
  },
  {
   "id": "fs1900.138",
   "box": "banner",
   "jp": "勝利条件が変更されました",
-  "en": ""
+  "en": "The victory conditions have changed."
  },
  {
   "id": "fs1900.142",
   "box": "msg",
   "speaker": "サックス",
   "jp": "暗いですね　ジェシカ達は\\nどこに囚われているのでしょう？\\n扉の向こうに何やら気配がしますが…",
-  "en": ""
+  "en": "It is dark in here. Where could Jessica and the others be\\nheld? I sense something on the other side of that door, but…"
  }
 ]

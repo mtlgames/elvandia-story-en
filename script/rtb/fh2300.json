@@ -4,431 +4,431 @@
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「良かった、街があって…」",
-  "en": ""
+  "en": "Thank goodness there was a town…"
  },
  {
   "id": "fh2300.46",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「ゲネスは広いな、ここまで街らしいところは\\n全くといっていいほど、なかったからな」",
-  "en": ""
+  "en": "Genes sure is big. We’ve hardly seen a\\nsingle thing you could call a town till now."
  },
  {
   "id": "fh2300.48",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「とにかくほっとしたわ…\\nこれで、食料や武器の補充も出来るわねっ、\\nアシュレイ」",
-  "en": ""
+  "en": "What a relief, anyway… Now we can stock\\nup on food and weapons too, right, Ashley?"
  },
  {
   "id": "fh2300.58",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「……」",
-  "en": ""
+  "en": "…"
  },
  {
   "id": "fh2300.60",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「アシュレイ、アシュレイってば」",
-  "en": ""
+  "en": "Ashley? Ashley, I’m talking to you!"
  },
  {
   "id": "fh2300.62",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「あっ、ああ、ごめん、ちょっとボーッとしてた」",
-  "en": ""
+  "en": "Oh… Yeah, sorry. I was just daydreaming a little."
  },
  {
   "id": "fh2300.64",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「最近、少しおかしいわよ、\\n突然、怒り出したり、ボーッとしたりして…」",
-  "en": ""
+  "en": "You’ve been a little strange lately, you know. You fly into\\na temper all of a sudden, or you drift off somewhere…"
  },
  {
   "id": "fh2300.66",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「体の具合でも悪いの？」",
-  "en": ""
+  "en": "Are you feeling unwell?"
  },
  {
   "id": "fh2300.68",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「い、いや、大丈夫、なんともないよ」",
-  "en": ""
+  "en": "N-No, I’m fine. It’s nothing at all."
  },
  {
   "id": "fh2300.70",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「でも、なんかヘンよ。\\n最近、特にひどくなっている感じ…」",
-  "en": ""
+  "en": "But something’s not right. I feel like\\nit’s gotten especially bad lately…"
  },
  {
   "id": "fh2300.72",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ちょっと疲れただけさ」",
-  "en": ""
+  "en": "I’m just a little tired."
  },
  {
   "id": "fh2300.74",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ほんと、やっぱり少し休んだほうが…」",
-  "en": ""
+  "en": "Really? Then maybe you should rest for a while after all…"
  },
  {
   "id": "fh2300.76",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「大丈夫ったら、大丈夫だよ！」",
-  "en": ""
+  "en": "I said I’m fine, so I’m fine!"
  },
  {
   "id": "fh2300.78",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「ア、アシュレイ…」",
-  "en": ""
+  "en": "A-Ashley…"
  },
  {
   "id": "fh2300.80",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「ご、ごめん…」",
-  "en": ""
+  "en": "S-Sorry…"
  },
  {
   "id": "fh2300.82",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「いいの、お店や宿屋を探してくるわね」",
-  "en": ""
+  "en": "It’s all right. I’ll go look for some shops and an inn."
  },
  {
   "id": "fh2300.84",
   "box": "msg",
   "speaker": "ブラン",
   "jp": "「あーあー、本当にホッとしたぜ。\\nン？どうしたんだ、ハイタワー」",
-  "en": ""
+  "en": "Ahh, what a load off my mind. Hm? What’s up, Hightower?"
  },
  {
   "id": "fh2300.86",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「…、ん、いや、オレの思い過ごしかもしれん」",
-  "en": ""
+  "en": "…Hm? Nah, maybe I’m just imagining things."
  },
  {
   "id": "fh2300.88",
   "box": "msg",
   "speaker": "テス",
   "jp": "「何か気になることでも？」",
-  "en": ""
+  "en": "Is something bothering you?"
  },
  {
   "id": "fh2300.90",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「こんな街あったかな？と思ってよ」",
-  "en": ""
+  "en": "I was just thinkin’, was there ever a town like this here?"
  },
  {
   "id": "fh2300.92",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「エッ、どういうことだ？」",
-  "en": ""
+  "en": "Huh? What do you mean?"
  },
  {
   "id": "fh2300.94",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「この辺りのことは\\nよく知っているはずなんだが、\\nこの街の記憶が全くないんだ…」",
-  "en": ""
+  "en": "I oughta know this area pretty well, but\\nI’ve got no memory of this town at all…"
  },
  {
   "id": "fh2300.96",
   "box": "msg",
   "speaker": "ゼノ",
   "jp": "「おまえもそうか、オレもだ！！」",
-  "en": ""
+  "en": "You too, huh? Same here!!"
  },
  {
   "id": "fh2300.98",
   "box": "msg",
   "speaker": "ハイタワー",
   "jp": "「知らないで通り過ぎたり、\\n見逃したりするような規模じゃねーんだが…」",
-  "en": ""
+  "en": "And it ain’t the size of place you’d pass\\nby without knowing, or just overlook…"
  },
  {
   "id": "fh2300.100",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「なんか変な街…」",
-  "en": ""
+  "en": "What a weird town…"
  },
  {
   "id": "fh2300.102",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「どういうことだ？」",
-  "en": ""
+  "en": "What do you mean?"
  },
  {
   "id": "fh2300.104",
   "box": "msg",
   "speaker": "エミリア",
   "jp": "「お店も宿屋もみんな閉まっているのよ」",
-  "en": ""
+  "en": "The shops and the inn, they’re all closed!"
  },
  {
   "id": "fh2300.106",
   "box": "msg",
   "speaker": "カイ",
   "jp": "「そういわれてみれば、\\n街の人も見かけないですね」",
-  "en": ""
+  "en": "Now that you mention it, I have not seen any townspeople either."
  },
  {
   "id": "fh2300.108",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「無人の街ってこと？？」",
-  "en": ""
+  "en": "You mean there’s nobody in the whole town??"
  },
  {
   "id": "fh2300.110",
   "box": "msg",
   "speaker": "フロロ",
   "jp": "「なにか…臭うな…」",
-  "en": ""
+  "en": "Something… smells fishy…"
  },
  {
   "id": "fh2300.112",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ようこそ、エルヴァンディアの者たちよ！」",
-  "en": ""
+  "en": "Welcome, people of Elvandia!"
  },
  {
   "id": "fh2300.114",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「おまえは、ガスコネイドではないか！」",
-  "en": ""
+  "en": "You! Can it be Gasconade!?"
  },
  {
   "id": "fh2300.122",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「久しぶりだな、タウンゼン！」",
-  "en": ""
+  "en": "It’s been a while, Townsend!"
  },
  {
   "id": "fh2300.124",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「おまえがこの軍の中に加わっていると聞いて\\n志願したんだ！」",
-  "en": ""
+  "en": "I heard you were part of this army, so I volunteered for the job!"
  },
  {
   "id": "fh2300.126",
   "box": "msg",
   "speaker": "スタンリー",
   "jp": "「奴とはどういう関係なんだ？」",
-  "en": ""
+  "en": "How do you two know each other?"
  },
  {
   "id": "fh2300.128",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「私の弟子だった男です」",
-  "en": ""
+  "en": "He was once my pupil."
  },
  {
   "id": "fh2300.130",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「そうだ、一番優秀な弟子だ」",
-  "en": ""
+  "en": "That’s right. The best pupil he ever had!"
  },
  {
   "id": "fh2300.132",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ああ、素養は一番だったが、\\nそこに溺れ、努力を忘れたおろかな弟子よ」",
-  "en": ""
+  "en": "Yes, in talent you were the best. But you were\\ndrunk on it and forgot to work. A foolish pupil!"
  },
  {
   "id": "fh2300.134",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「なにをいう！！」",
-  "en": ""
+  "en": "What did you say!?"
  },
  {
   "id": "fh2300.136",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「まぁ、いいさ、今はこうしてマグダフ様直属の\\n魔法使いとして、\\nおまえを相手に出来るのだからな」",
-  "en": ""
+  "en": "Ah, who cares? Now I’m a mage who serves\\nMagdaf-sama himself, and I get to take you on."
  },
  {
   "id": "fh2300.138",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「マグダフの！！」",
-  "en": ""
+  "en": "Magdaf’s!!"
  },
  {
   "id": "fh2300.140",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「そうだ、\\nオレはゲネス軍親衛隊のガスコネイドだ！」",
-  "en": ""
+  "en": "That’s right. I’m Gasconade, of the Genes army’s Guard!"
  },
  {
   "id": "fh2300.142",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「そこには、\\n大賢者エルパランスもいるそうじゃないか？」",
-  "en": ""
+  "en": "And I hear you’ve got the Great Sage Elparance with you too, huh?"
  },
  {
   "id": "fh2300.144",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「この街は、\\nおまえたちの墓場として作った特別製だ」",
-  "en": ""
+  "en": "I built this town specially, just for\\nyou. It’s gonna be your graveyard."
  },
  {
   "id": "fh2300.146",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「みんなまとめて、土に還してやるぜ！」",
-  "en": ""
+  "en": "I’ll send the whole lot of you back to the dust!"
  },
  {
   "id": "fh2300.148",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「そろそろ死への儀式を始めるとするか！」",
-  "en": ""
+  "en": "Well, how about we get your death rites started!"
  },
  {
   "id": "fh2300.156",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ガスコネイド、しっかりしろ」",
-  "en": ""
+  "en": "Gasconade, hold on."
  },
  {
   "id": "fh2300.158",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「ハハハ、まだ師匠には勝てねーみたいだ」",
-  "en": ""
+  "en": "Ha ha ha… Looks like I’m still no match for you, Master."
  },
  {
   "id": "fh2300.160",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「おまえは本来優しい性格。\\n闇の魔法を使いこなすタイプではない…」",
-  "en": ""
+  "en": "You were always gentle by nature. You are\\nnot the kind of man to wield dark magic…"
  },
  {
   "id": "fh2300.162",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「えっ、\\nそれで、師匠はオレに光の魔法を教えていたのか…」",
-  "en": ""
+  "en": "Huh…? So that’s why you were teaching me light magic, Master…"
  },
  {
   "id": "fh2300.164",
   "box": "msg",
   "speaker": "エルパランス",
   "jp": "「闇の魔法は威力も大きいが、体力の消耗も早い、\\n生まれつき体の弱かったおまえでは\\n極められんと思ったのじゃろう…」",
-  "en": ""
+  "en": "Dark magic is powerful, but it drains the body\\njust as quickly. You were frail from birth, and he\\nmust have thought you could never master it…"
  },
  {
   "id": "fh2300.166",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「それに気づかず、オレは師匠の元を飛び出し、\\nマグダフへ走ったのか…」",
-  "en": ""
+  "en": "And I never even noticed. I just stormed\\nout on my master and ran to Magdaf…"
  },
  {
   "id": "fh2300.168",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「これもその報いか…」",
-  "en": ""
+  "en": "So this is what I get for it, huh…"
  },
  {
   "id": "fh2300.170",
   "box": "msg",
   "speaker": "ガスコネイド",
   "jp": "「でも最後に師匠に会えてよかったぜ…」",
-  "en": ""
+  "en": "Still, I’m glad I got to see ya one last time, Master…"
  },
  {
   "id": "fh2300.178",
   "box": "msg",
   "speaker": "タウンゼン",
   "jp": "「ガスコネイド、ガスコネイドーッ！！」",
-  "en": ""
+  "en": "Gasconade… Gasconade—!!"
  },
  {
   "id": "fh2300.180",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「また犠牲者を出してしまったな…」",
-  "en": ""
+  "en": "So there’s been one more victim…"
  },
  {
   "id": "fh2300.182",
   "box": "msg",
   "speaker": "ルシッド",
   "jp": "「奴もまた、\\n運命の道筋を少し間違えただけなのにな…」",
-  "en": ""
+  "en": "He was just another man who took a slightly\\nwrong turn on the road fate gave him…"
  },
  {
   "id": "fh2300.184",
   "box": "msg",
   "speaker": "ワイツ",
   "jp": "「そうだ、そういう者を出さないためにも\\n一刻も早く戦争を終わらせなければならん」",
-  "en": ""
+  "en": "Indeed. And if there are to be no more like him,\\nwe must end this war as soon as we possibly can."
  },
  {
   "id": "fh2300.186",
   "box": "msg",
   "speaker": "アシュレイ",
   "jp": "「行くぞ、ゲネスへ！！」",
-  "en": ""
+  "en": "Move out! To Genes!!"
  },
  {
   "id": "fh2300.190",
   "box": "msg",
   "speaker": "サックス",
   "jp": "この街自体が敵の罠とは！\\n敵の魔術師はどこに潜んでいるか\\n分かりません　くれぐれもご注意を",
-  "en": ""
+  "en": "The town itself is an enemy trap! We cannot tell\\nwhere their mage is lurking. Please be very careful."
  },
  {
   "id": "fh2300.193",
   "box": "clear",
   "jp": "敵全滅",
-  "en": ""
+  "en": "Defeat all enemies"
  },
  {
   "id": "fh2300.194",
   "box": "lose",
   "jp": "アシュレイの死亡\\nタウンゼンの死亡",
-  "en": ""
+  "en": "Ashley is defeated\\nTownsend is defeated"
  }
 ]
