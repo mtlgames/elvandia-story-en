@@ -261,7 +261,7 @@
   "room": 9,
   "dup": "elf.43ce98",
   "jp": "進撃選択",
-  "en": "Choose Route"
+  "en": "Select Units"
  },
  {
   "id": "elf.43cea8",
@@ -11717,7 +11717,7 @@
   "room": 8,
   "dup": "elf.46f0e8",
   "jp": "最小",
-  "en": "Lowest"
+  "en": "Low"
  },
  {
   "id": "elf.46f0f0",
@@ -11725,7 +11725,7 @@
   "room": 8,
   "dup": "elf.46f0f0",
   "jp": "最大",
-  "en": "Highest"
+  "en": "High"
  },
  {
   "id": "elf.46f0f8",
