@@ -2157,7 +2157,7 @@
   "room": 32,
   "dup": "elf.43e2b0",
   "jp": "よくわからんが、うまくいったぞ",
-  "en": "Don’t really know how, but it went well."
+  "en": "I am not sure how, but it seems to have gone well."
  },
  {
   "id": "elf.43e2d0",
@@ -2165,7 +2165,7 @@
   "room": 33,
   "dup": "elf.43e2d0",
   "jp": "よくわからんが、これでいいのか？",
-  "en": "Don’t really know about this, but will it do?"
+  "en": "I am not certain about this, but will it suffice?"
  },
  {
   "id": "elf.43e2f8",
