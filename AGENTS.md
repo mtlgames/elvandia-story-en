@@ -18,7 +18,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 
 ## Paths
 - Original: `rom/Elvandia Story (Japan).iso` (gitignored DVD image, 3,714,514,944 bytes; SHA-1 in `rom.sha1`, checked by `tools/check_rom.py`; all hashes: `tools/hash_rom.py FILE`).
-- Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-2 (all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
+- Emulators, this repo's own copies (gitignored; refetch with `tools/skill.py fetch_emu.py <name> --version <tag>`): `tools/pcsx2-headless/` qa-3 (agent-qa 485b7e68; all automated runs), `tools/pcsx2/` v2.8.2 (playing, Qt debugger; portable: empty `portable.ini` beside the exe, `tools/emu-config/PCSX2.ini` into `inis/`), BIOS `tools/bios/ps2-0230j-20080220.bin` (`ps2-bios`).
 - Tools, same way: `tools/mkps2iso/` v1.1.1, `tools/armips/` v0.11.0, `tools/xdelta3/` v3.1.0.
 - Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
 - Text: `script/` (from phase 4). Glossary: `glossary.md`. RE notes index: `docs/re/README.md`. Fonts and licences: `docs/fonts.md`.
