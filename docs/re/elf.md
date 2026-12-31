@@ -31,6 +31,9 @@ All virtual addresses below are for `SLPM_665.85` from `rom.sha1` (3,735,016 byt
   - Only two other instructions in `.text` reference `0x00573900` (`0x0023C5F0`, `0x0023C628` — custom heap/arena init).
   - Adding a second `PT_LOAD` segment at `0x00580000` (e.g. 256 KB–512 KB for relocated English ELF strings and `armips` ASM hooks) and bumping `heap_start` from `0x00573900` to `0x00600000` (and shrinking `heap_size` by `0x8C700`, verifying `0x0023C5F0`/`0x0023C628` in Phase 5) gives **512 KB of guaranteed clean RAM** out of 32 MB.
 
+- **Done in phase 5** (`tools/insert.py`, `tools/asm/hooks.asm`): the second `PT_LOAD` is at `0x00574000..0x00594000` (file offset `0x00390000`), 128 KB, and the heap starts at `0x00594000`. Five places hold the heap start: `0x001002FC`, `0x0020F864`, `0x0023C5F0`, `0x0023C628` and the word at `0x00417BBC`.
+- **Strings no player sees** (part of group `-` in `docs/boxes.tsv`): the memory card library's own prompts (`0x45AED0..0x45AF50`, `0x473B20`) show only when no callback is set at `0x4079C0`. Every real save and load screen sets them (`0x165658`); the exception is game modes `0x12`/`0x13`, opened only by a leftover developer window with "load" and "save" buttons (`0x2EBCB0`). `0x4738D8` goes to the console.
+
 ## Key subsystems in `.text` (verified: disassembly)
 
 | Subsystem | Address(es) | Notes |

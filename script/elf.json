@@ -10384,6 +10384,14 @@
   "en": ""
  },
  {
+  "id": "elf.46e378",
+  "box": "short",
+  "room": 8,
+  "dup": "elf.46e378",
+  "jp": "平地",
+  "en": ""
+ },
+ {
   "id": "elf.46e380",
   "box": "short",
   "room": 8,
@@ -12376,6 +12384,14 @@
   "en": ""
  },
  {
+  "id": "elf.46f7c0",
+  "box": "short",
+  "room": 8,
+  "dup": "elf.46f7c0",
+  "jp": "名前",
+  "en": ""
+ },
+ {
   "id": "elf.46f7c8",
   "box": "short",
   "room": 8,
@@ -12920,6 +12936,22 @@
   "en": ""
  },
  {
+  "id": "elf.46fc28",
+  "box": "short",
+  "room": 6,
+  "dup": "elf.46fc28",
+  "jp": "Ｅ",
+  "en": ""
+ },
+ {
+  "id": "elf.46fd40",
+  "box": "short",
+  "room": 8,
+  "dup": "elf.46fd40",
+  "jp": "Ｌｖ",
+  "en": ""
+ },
+ {
   "id": "elf.4702c8",
   "box": "digit",
   "room": 8,
@@ -13208,6 +13240,14 @@
   "en": ""
  },
  {
+  "id": "elf.471560",
+  "box": "digit",
+  "room": 8,
+  "dup": "elf.471560",
+  "jp": "０",
+  "en": ""
+ },
+ {
   "id": "elf.471568",
   "box": "digit",
   "room": 8,
@@ -13349,6 +13389,14 @@
   "room": 8,
   "dup": "elf.4717b8",
   "jp": "移動",
+  "en": ""
+ },
+ {
+  "id": "elf.471988",
+  "box": "short",
+  "room": 8,
+  "dup": "elf.471988",
+  "jp": "進撃",
   "en": ""
  },
  {

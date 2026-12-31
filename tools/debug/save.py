@@ -291,6 +291,11 @@ def edit_slot(slot_bytes: bytearray, args) -> bytearray:
         struct.pack_into("<I", pl, OFF_PLAYTIME, args.playtime_frames)
     if args.clear_flags is not None:
         pl[OFF_CLEAR_FLAGS] = args.clear_flags & 0xFF
+    if args.title is not None:
+        raw = args.title.encode("cp932")
+        if len(raw) > 31:
+            sys.exit(f"--title is {len(raw)} bytes, the game's field takes 31")
+        pl[0x20:0x40] = raw.ljust(32, b"\0")
     if args.recruit_all:
         # Units 1..34 correspond to bit indices in the recruit bitmask at +0x6248
         struct.pack_into("<II", pl, OFF_RECRUIT_MASK, 0xFFFFFFFE, 0x00000007)
@@ -400,6 +405,7 @@ def main(argv=None) -> int:
     p_edit.add_argument("--chapter", type=int, help="Chapter 1..28")
     p_edit.add_argument("--route", help="Route: K/0 (Common), S/1 (True), H/2 (Shine), Y/3 (Dark)")
     p_edit.add_argument("--gold", type=int, help="Gold amount (0..9999999)")
+    p_edit.add_argument("--title", help="Chapter title on the save slot and goals screen (31 bytes)")
     p_edit.add_argument("--map-id", type=int, help="0=World Map, -1=NG+ clear, else mid-battle map ID")
     p_edit.add_argument("--playtime-frames", type=int, help="Play time in 60fps frames")
     p_edit.add_argument("--clear-flags", type=lambda x: int(x, 0), help="Ending clear bitmask (hex/int)")

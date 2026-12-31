@@ -3,7 +3,8 @@
 Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its SKILL.md and `references/platform-ps2.md` before ROM, text or QA work. `python -X utf8 tools/skill.py <script> ARGS` runs one of its scripts from any shell; never paste a `plugins/cache/<hash>` path.
 
 ## Commands (run from repo root)
-- Build:    `python -X utf8 tools/build.py`  -> build/elvandia_en.iso (Japanese identity build, checks `rom.sha1` first)
+- Build:    `python -X utf8 tools/build.py`  -> build/elvandia_en.iso (checks `rom.sha1` first; `--marker`: every string shows its code, `--identity`: no edits)
+- Fit:      `python -X utf8 tools/fit.py [ID ...]`  (width gate over `script/` and `docs/boxes.tsv`; with IDs: their box and limit in px)
 - Identity: `python -X utf8 -m pytest -q -m dvd tests/test_identity.py` (full rebuild in a temporary directory)
 - Extract:  `python -X utf8 tools/extract.py`  (original disc -> `script/`, keeps existing English)
 - Check:    `python -X utf8 tools/check.py`  (tests + lint; the pre-commit hook runs this; fresh clone: `git config core.hooksPath tools/hooks`)

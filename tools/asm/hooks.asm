@@ -1,0 +1,297 @@
+; Engine hooks for SLPM_665.85, assembled by tools/insert.py onto a copy already grown by the new segment.
+; Addresses and reasons: docs/re/font.md, docs/re/elf.md.
+.ps2
+.open "hooks.elf", 0x000FF000
+
+; ---- memory: a second ELF segment at SEG..HEAP holds this code and the relocated strings; the heap starts after it
+SEG  equ 0x00574000
+HEAP equ 0x00594000
+
+.org 0x001002FC
+	lui   a0, 0x59
+	lui   a1, 0x1A6
+	addiu a0, a0, 0x4000        ; heap start = HEAP
+	addiu a1, a1, -0x4000       ; heap size, still ending at 0x01FF0000
+.org 0x0020F864
+	lui   t7, 0x59
+.org 0x0020F878
+	addiu s1, t7, 0x4000
+.org 0x0023C5F0
+	lui   t7, 0x59
+	addiu t5, t7, 0x4000
+.org 0x0023C628
+	lui   t7, 0x59
+.org 0x0023C630
+	addiu t4, t7, 0x4000
+.org 0x00417BBC
+	.word HEAP                  ; libkernel's own heap pointer
+
+; ---- proportional ASCII: the normal font takes its ASCII glyphs from eng.dat (font 5)
+.org 0x00200B68
+	bnez  t7, 0x00200C7C
+.org 0x00200C1C
+	bnez  t7, 0x00200C7C
+.org 0x00201EF0
+	j     str_width
+	nop
+.org 0x00201F7C
+	nop                         ; chr_width: always proportional
+.org 0x00168124
+	addiu a1, zero, 0x7F        ; "@ n" icon: blank it with 10 px pads, a space is narrower now
+.org 0x00461998
+	.fill 16, 0x7F              ; printf pads numbers with the digit-wide blank, so columns still line up
+.org 0x00461B78
+	.fill 16, 0x7F
+
+; ---- byte counts used as widths: centred banners and list rows, and the item message window
+.org 0x00161884
+	jal   str_cells
+.org 0x001618D8
+	jal   str_cells
+.org 0x0016A42C
+	jal   str_cells
+.org 0x0017D7F8
+	jal   str_pairs
+.org 0x001789E0
+	j     text_size             ; self-sizing windows: system messages, item help, articles
+	nop
+
+; ---- equipment comparison: changed numbers are drawn over the text by coloured copies that blank everything else
+.org 0x001B2658
+	j     pad_like
+	nop
+.org 0x00471B50
+	.byte 0x7F                  ; one blank per replaced digit
+.org 0x00471AF3
+	.byte 0x7F                  ; "%2d ", "%3d ": the blank after the number counts as a digit there
+.org 0x00471B1B
+	.byte 0x7F
+
+; ---- article popup (dictionary, lore): it cut lines after 48 bytes; its line buffer now holds 80, in a bigger frame
+.org 0x0018EA48
+	addiu sp, sp, -0x120
+.org 0x0018EA5C
+	addiu s1, sp, 0xC0
+.org 0x0018EA94
+	addiu s6, zero, 80
+.org 0x0018EBD0
+	addiu sp, sp, 0x120
+.org 0x0018EBE0
+	slti  t7, t5, 80
+
+; ---- yes/no and notice windows: each line is copied, unchecked, to 64 bytes under the saved registers; now 96
+.org 0x00178A40
+	addiu sp, sp, -0x110
+.org 0x00178A98
+	addiu s1, sp, 0xB0
+.org 0x00178B48
+	addiu sp, sp, 0x110
+
+; ---- message window: 159-byte body and 21-byte speaker buffers become 272 and 180 bytes
+MSG_SIZE equ 0x9F0
+BODY     equ 0x8E0              ; was 0x7F0
+SPEAKER  equ 0x7F0              ; was 0x88F
+.org 0x001621FC
+	addiu a0, zero, MSG_SIZE
+.org 0x00162234
+	addiu a2, zero, MSG_SIZE
+.org 0x00162310
+	lb    t7, BODY(t6)
+.org 0x00162398
+	addiu a0, a0, SPEAKER
+.org 0x001623C8
+	sb    zero, BODY(t7)
+.org 0x00162408
+	sb    zero, BODY(t7)
+	sb    zero, BODY+1(t7)
+.org 0x00162454
+	sb    t6, BODY(t7)
+.org 0x00162AE4
+	addiu s1, a0, BODY
+	addiu a1, a0, SPEAKER
+.org 0x00162B08
+	lb    t7, BODY(s0)
+.org 0x00162FD0
+	addiu a0, t7, SPEAKER
+.org 0x00163118
+	addiu a1, a1, SPEAKER
+.org 0x00163130
+	addiu t4, a0, BODY
+.org 0x0016325C
+	sb    zero, BODY(t7)
+.org 0x0016326C
+	sb    zero, SPEAKER(t6)
+
+; ---- message log entries: speaker at 0x0C (36 bytes), body at 0x30 (was 0x21)
+LOG_SIZE equ 0x150
+LOG_BODY equ 0x30
+.org 0x001630EC
+	addiu a0, zero, LOG_SIZE
+.org 0x00163108
+	addiu a2, zero, LOG_SIZE
+.org 0x00163134
+	addiu t3, s0, LOG_BODY-1
+.org 0x0016314C
+	addiu t5, t7, LOG_BODY
+.org 0x00162CE8
+	lb    t7, LOG_BODY(s0)
+.org 0x00162CF0
+	addiu s1, s0, LOG_BODY
+
+; ---- new code
+.headersize SEG - 0x00390000
+.org SEG
+
+; int str_width(const char *s): pixels of the widest line, as draw_str and the "@ n" icon drawer advance
+str_width:
+	move  v0, zero
+	beqz  a0, @@done
+	move  t0, zero
+@@next:
+	lbu   t1, 0(a0)
+	beqz  t1, @@done
+	addiu a0, a0, 1
+	addiu t2, zero, 0x0A
+	beq   t1, t2, @@newline
+	slti  t2, t1, 0x20
+	bnez  t2, @@next
+	slti  t2, t1, 0x80
+	beqz  t2, @@wide
+	addiu t2, zero, 0x40
+	bne   t1, t2, @@ascii
+	lbu   t3, 0(a0)
+	addiu t2, zero, 0x20
+	bne   t3, t2, @@ascii
+	nop
+	lbu   t3, 1(a0)
+	beqz  t3, @@ascii
+	nop
+	addiu a0, a0, 2
+	b     @@next
+	addiu t0, t0, 30            ; icon
+@@ascii:
+	lw    t2, -0x28FC(gp)       ; eng_pro.dat
+	addu  t2, t2, t1
+	lbu   t2, -0x20(t2)
+	b     @@next
+	addu  t0, t0, t2
+@@wide:
+	addiu t2, t1, -0xA0
+	sltiu t2, t2, 0x40
+	bnez  t2, @@next
+	addiu t0, t0, 10            ; half-width kana
+	lbu   t2, 0(a0)
+	beqz  t2, @@next
+	nop
+	addiu a0, a0, 1
+	b     @@next
+	addiu t0, t0, 10            ; Shift-JIS pair: 20 in all
+@@newline:
+	slt   t2, v0, t0
+	movn  v0, t0, t2
+	b     @@next
+	move  t0, zero
+@@done:
+	slt   t2, v0, t0
+	jr    ra
+	movn  v0, t0, t2
+
+; stand-ins for strlen where the code turns bytes into pixels at 10 a byte (half a kanji)
+str_cells:                      ; width / 10, rounded
+	b     cells_by_a1
+	addiu a1, zero, 10
+str_pairs:                      ; 2 * (width / 20, rounded up)
+	addiu a1, zero, 20
+cells_by_a1:
+	addiu sp, sp, -0x10
+	sd    ra, 0(sp)
+	jal   str_width             ; leaves a1 alone
+	nop
+	ld    ra, 0(sp)
+	addiu t0, zero, 20
+	beq   a1, t0, @@up
+	addiu t1, zero, 5
+	addu  v0, v0, t1
+	divu  zero, v0, a1
+	mflo  v0
+	jr    ra
+	addiu sp, sp, 0x10
+@@up:
+	addiu v0, v0, 19
+	divu  zero, v0, a1
+	mflo  v0
+	addu  v0, v0, v0
+	jr    ra
+	addiu sp, sp, 0x10
+
+; void text_size(const char *s, int *cells, int *lines): the widest line in 10 px cells, rounded up
+text_size:
+	addiu sp, sp, -0x10
+	sd    ra, 0(sp)
+	move  t4, a0
+	jal   str_width             ; leaves a1, a2 and t4 alone
+	nop
+	ld    ra, 0(sp)
+	addiu v0, v0, 9
+	addiu t1, zero, 10
+	divu  zero, v0, t1
+	mflo  v0
+	sw    v0, 0(a1)
+	addiu t0, zero, 1
+	addiu t2, zero, 0x0A
+@@next:
+	lbu   t1, 0(t4)
+	nop
+	beqz  t1, @@done
+	nop
+	addiu t4, t4, 1
+	bne   t1, t2, @@next
+	nop
+	b     @@next
+	addiu t0, t0, 1
+@@done:
+	sw    t0, 0(a2)
+	jr    ra
+	addiu sp, sp, 0x10
+
+; void pad_like(char *dst, const char *s): append blanks exactly as wide as s
+pad_like:
+	addiu sp, sp, -0x10
+	sd    ra, 0(sp)
+	sd    s0, 8(sp)
+	move  s0, a0
+	jal   str_width
+	move  a0, a1
+	addiu s0, s0, -1
+@@end:                          ; nop delay slots: the EE can leave a loop this short early
+	addiu s0, s0, 1
+	lb    t0, 0(s0)
+	bnez  t0, @@end
+	nop
+	addiu t1, zero, 0x7F        ; 10 px blank
+@@tens:
+	slti  t2, v0, 10
+	bnez  t2, @@ones
+	addiu t3, zero, 0x7E        ; 1 px blank
+	sb    t1, 0(s0)
+	addiu s0, s0, 1
+	addiu v0, v0, -10
+	b     @@tens
+	nop
+@@ones:
+	blez  v0, @@stop
+	nop
+	sb    t3, 0(s0)
+	addiu s0, s0, 1
+	addiu v0, v0, -1
+	b     @@ones
+	nop
+@@stop:
+	sb    zero, 0(s0)
+	ld    ra, 0(sp)
+	ld    s0, 8(sp)
+	jr    ra
+	addiu sp, sp, 0x10
+
+code_end:
+.close

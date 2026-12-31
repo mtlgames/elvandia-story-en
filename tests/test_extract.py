@@ -48,6 +48,12 @@ def test_elf_roundtrip(sources):
         assert len(raw) < e["room"], e["id"]
 
 
+def test_xrefs_ignore_arithmetic_on_a_finished_address(sources):
+    # 0x001797F0 adds a table's size to its address; read as a lui pair it hit an item description, and moving that
+    # string broke the world map
+    assert 0x001797F0 not in elftext.xrefs(sources[0])[0x00441700]
+
+
 def test_rtb_roundtrip(sources):
     _, scripts = sources
     assert len(scripts) == 167
@@ -108,8 +114,11 @@ def test_elf_coverage(sources):
         at = end + 1
     for va in elftext.xrefs(elf):
         raw = elf[va - elftext.BASE:elf.index(b"\0", va - elftext.BASE)]
-        starts = not elf[va - elftext.BASE - 1]
-        if (starts and elftext.decode(raw) and not elftext.in_number(elf, va, raw)
+        # a string can sit right behind a float; then only wide characters tell it from binary data
+        text = elftext.decode(raw)
+        starts = not elf[va - elftext.BASE - 1] or (
+            va % 4 == 0 and text and not any(c.isascii() for c in text) and not any(a <= va < b for a, b in ends))
+        if (starts and text and not elftext.in_number(elf, va, raw)
                 and va not in have and not inside(va, skip)):
             missed.append((hex(va), elftext.decode(raw)))
     assert not missed, f"{len(missed)}: {missed}"

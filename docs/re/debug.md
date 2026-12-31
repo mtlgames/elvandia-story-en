@@ -33,6 +33,22 @@ All addresses below are **verified** against `SLPM_665.85` (from `rom.sha1`) via
 - **Hook 2 (`0x00270720` inside Ratonga `msg` wait loop)**: right after `0x00162550` returns non-zero (box finished), resets `*(s0 + 0x14) = 0` and forces `$v0 = 0` (yield) while more strings remain in the queue. This replays **any number of arbitrary string IDs** sequentially on a single `msg` call from one cold boot (~60 frames per string; verified 5/5 crisp frames in `work/qa/strview_demo/sheet.png`).
 - **Ready check**: waits for `*(u32*)(*(u32*)0x004748C8) == 0x190` (+40 settle frames for the box slide-in) before shooting `str_<id>.png` and pulsing `circle`.
 
+## Marker build tours
+
+- `python -X utf8 tools/build.py --marker` makes `build/elvandia_marker.iso`: every string shows its own code, filled to its box's limit. `python -X utf8 tools/marker.py 0K3` looks a code up.
+- Its scene states are in `work/states_marker/` (the Warp command with `--rom build/elvandia_marker.iso --out work/states_marker`). A state holds the old code and text, so regenerate them after a build.
+- `tools/debug/tour.py SCENE "circle down circle:120" --out DIR`: key presses from a scene, one shot each, as a contact sheet.
+- `tools/debug/poke.lua`: sets memory or registers during a tour, for screens no warp opens.
+- `tools/debug/put.lua`: the same behind a pointer. Screens it opened:
+  - **Goals screen** (chapter title, win and lose goals): scene `ch2_battle_prep`, menu entry 5. The title is a save field, so set it with `save.py edit --title` or poke `0x36A308`; a script's win goal is the text at `[46ff68]+70` and `+91`.
+  - **Procurement** (`status/hiobtain*.c`, battle prep menu): `ch2_battle_prep` with `WORD='46f708+4=0@40|46f708+0=1F4@40'`. Add `|470e60+7c=0@200|4711a8+14=2@200|4711a8+18=0@200|4711a8+0=64@200|470e60+0=258@200` for the result and the spoken reply (`+14` unit, `+18` kind of result).
+  - **Memory card prompts**: `wmap_save` with `--memcard` and a file of 8,650,752 `FF` bytes.
+- The speaker's nameplate only shows when `msg` and `evsprt` carry the same name, so `strview.py` hides it for any other speaker.
+- `python -X utf8 tools/debug/boxshots.py work/qa/m4 --sheet DIR` picks each box's shot from logged tours and marks its limit in red. **Look at the sheets after changing a limit**: `tools/fit.py` can't tell that a limit is too wide.
+- `tools/debug/drawlog.lua` logs every string drawn with its position; `tools/debug/drawn.py LOGS [--missing]` lists where each string went, or which were never seen.
+- `tools/debug/eedis.py`: disassembles the executable by address, function or caller.
+- **Class change** runs from the world map's item screen (scene `wmap_upgrade`), not in battle: the item context at `*(u32*)0x00471740` needs a level 10 unit at `+0xC90` and a grasseum (item `03 2E` or `03 2F`) at `+0xC94`, then state 6 at `+4`.
+
 ## Save editor (`tools/debug/save.py` & `tools/debug/save_layout.md`)
 
 - Base game-written card captured in-game via World Map -> Save Menu: `work/saves/base.ps2` (`8,650,752` bytes = `16,384 × 528` bytes, `BISLPM-66585/BISLPM-66585-00..12`).

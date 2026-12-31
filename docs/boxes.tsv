@@ -1,0 +1,86 @@
+# Every text box, measured in the game (px at 640 across). Read by tools/fit.py and the skill's boxes.py.
+# lines: most lines the box takes, 0 = as many as the Japanese. strings: executable address ranges
+# (/1 one-line strings only, /n the others), or box= for a script box. A string in two groups takes the smaller width.
+group	wrap	line_max	shot	note	lines	strings
+ticker	px	1400	work/qa/shots/box_ticker.png	scrolling key help at the bottom; loops when wider than the screen	1	37b720-37b830 43bd78-43bd78 43f938-440440
+cmd	px	136	work/qa/shots/box_cmd.png	battle preparation menu, centred	1	43ce88-43cee8 46ec78-46ec90 43ec00-43ec00
+bcmd	px	100	work/qa/shots/box_bcmd.png	battle command menu, centred	1	43cef8-43cf08 46ec80-46ed30 43e0b8-43e0b8 46f198-46f1b8 46f250-46f250
+place	px	200	work/qa/shots/box_place.png	place plate, top right and top left	1	43cf18-43d190 43d860-43d860 46ed38-46ed50
+terrain	px	200	work/qa/shots/box_terrain.png	terrain window, centred	1	43b128-43b188 43d280-43d2d0 46e118-46e430 46ed58-46ee08
+goal	px	200	work/qa/shots/box_goal.png	first goal in the terrain window, centred	1	384aa0-3893e0
+goals	px	270	work/qa/shots/box_goals.png	goal list on the situation screen	0	384aa0-3893e0 43f868-43f8c0
+confirm	px	560	work/qa/shots/box_confirm.png	yes/no question, centred, box sizes itself	0	43ce08-43ce58 43d1a8-43d268 43dfb0-43dfb0 43e0c8-43e0c8 43daf8-43daf8 43e230-43e230 43f8f0-43f910
+buy	px	265	work/qa/shots/box_buy.png	shop yes/no question, from a fixed x	1	43e120-43e138
+yesno	px	58	work/qa/shots/box_yesno.png	answers under a question	1	46ec68-46ec70 46f070-46f070 46f580-46f588 473ab0-473ac8
+popup	px	560	work/qa/shots/box_popup.png	system message, box sizes itself	0	43ba90-43ba90 43c318-43c438 43d800-43d820 43d9a0-43d9a0 43ec60-43ecf0 43f800-43f858 449ca0-449ca0 448b18-448b40 43e090-43e090 43e1a0-43e1c0
+hit	px	250	work/qa/shots/box_hit.png	result over a unit in battle, centred	0	43d7c0-43d7e8
+effect	px	150	work/qa/shots/box_effect.png	special effect on the status and forecast screens	1	43d358-43d7b0 46eee8-46eee8 46efb8-46f018 46f9e0-46f9e0 471ad8-471ad8
+class	px	155	work/qa/shots/box_class.png	class name on the status screen and unit list	1	43d2e8-43d348 46ee10-46eee0 46eef0-46eef8
+name	px	150	work/qa/shots/box_name.png	unit name in lists, forecast and status	1	440728-440cc8 46f5c8-46f668
+itemtype	px	150	work/qa/shots/box_itemtype.png	weapon and item kinds	1	46ef00-46efb0 46eb30-46eb40 43ec50-43ec50
+item	px	158	work/qa/shots/box_item.png	item name before its uses count	1	4412a0-4416f0 442228-4425a8 442d30-442f70 443488-443780 46f9f8-46fad0 43f1d0-43f1e0
+itemhelp	px	350	work/qa/shots/box_itemhelp.png	item description under its values	0	441700-442200 4425b8-442cf8 442f80-443458 443798-443da0
+itemstat	px	118	work/qa/shots/box_itemstat.png	one value in the item window, three to a row	0	443ff8-4440a8 46fae0-46fae0
+compare	px	150	work/qa/shots/box_compare.png	one value in the item comparison window	0	4444d0-4444d0 44a258-44a338 471ae8-471b48
+classhelp	px	530	work/qa/shots/box_classhelp.png	class description on the class change screen, one line each	1	43f1f0-43f7e0
+stathelp	px	460	work/qa/shots/box_stathelp.png	help on the status screen	0	43ed70-43f1b0
+statname	px	75	work/qa/shots/box_statname.png	value name before a number	1	46f2b0-46f2d0 46f2e0-46f2f0 46f2f8-46f300 46f168-46f168 46f288-46f298 471788-4717b8 46f170-46f170
+statname2	px	86	work/qa/shots/box_statname2.png	value name before a number, wide column	1	43ed10-43ed20 449c58-449c68
+head	px	240	work/qa/shots/box_head.png	heading on the status screen	1	43ed40-43ed50 43ec40-43ec40
+head2	px	84	work/qa/shots/box_head2.png	heading before the effect name	1	43ed60-43ed60
+head3	px	115	work/qa/shots/box_head3.png	heading over the weapon levels	1	43ed30-43ed30 441100-441100
+bag	px	270	work/qa/shots/box_bag.png	heading over the items	1	46f2d8-46f2d8
+weaponcol	px	32	work/qa/shots/box_weaponcol.png	weapon level column of the unit list	1	46f890-46f8d0
+statcol	px	44	work/qa/shots/box_statcol.png	value column of the unit list	1	46f7f0-46f820 46f7d0-46f7d0
+statcol2	px	50	work/qa/shots/box_statcol2.png	value column of the unit list	1	46f7d8-46f7e0 46f850-46f860
+statcol3	px	66	work/qa/shots/box_statcol3.png	value column of the unit list	1	46f828-46f840 46f870-46f878 46f888-46f888
+listcol	px	155	work/qa/shots/box_listcol.png	name column of the unit list	1	46f7c0-46f7c8 46f848-46f848 46f868-46f868 46f880-46f880 46f110-46f110 46f258-46f258
+sort	px	88	work/qa/shots/box_sort.png	label before the sort key	1	43d840-43d840
+sortkey	px	60	work/qa/shots/box_sortkey.png	sort key, right-aligned to 490: shares 150 px with its label	1	46f7c0-46f8d0 43d850-43d850
+ribbon	px	106	work/qa/shots/box_ribbon.png	screen title on the paper ribbon, centred	1	4410a0-441100 46eca0-46eca0 43cee8-43cee8 46ec98-46ec98 46ed38-46ed40
+labmenu	px	280	work/qa/shots/box_labmenu.png	Nicholas's menu	1	43d878-43d898 46f060-46f060 43da08-43da08
+labtalk	px	336	work/qa/shots/box_labtalk.png	Nicholas's speech box	2	43d8a8-43d968 43d9c8-43dac0 43db10-43db38 46f078-46f078
+labgod	px	170	work/qa/shots/box_labgod.png	god names under the statues, centred	1	43d9c8-43d9d8
+storylist	px	255	work/qa/shots/box_storylist.png	list of Nicholas's stories	1	448ca0-449968/1
+story	px	460	work/qa/shots/box_story.png	article text	0	448ca0-449968/n
+dictcat	px	142	work/qa/shots/box_dictcat.png	dictionary category	1	4468a8-4468b8 4468e8-446908 4468c8-4468d8 470900-470998 46f048-46f048
+dictlist	px	235	work/qa/shots/box_dictlist.png	dictionary entry list	1	446918-448520/1 46f050-46f050 4468a8-4468d8 470900-470998
+article	px	460	work/qa/shots/box_article.png	dictionary article	0	446918-448520/n
+option	px	260	work/qa/shots/box_option.png	option name	1	43db58-43dc68 46f090-46f0a0 46f140-46f140
+optval	px	50	work/qa/shots/box_optval.png	option value	1	46f0a8-46f108 46f118-46f138 43dcc0-43dcc0
+optwide	px	95	work/qa/shots/box_optwide.png	option value, wide column	1	43dca0-43dcb0 43dc80-43dc90
+opthelp	px	420	work/qa/shots/box_opthelp.png	option description at the top	1	43dcd0-43df50 43df98-43df98
+posname	px	90	work/qa/shots/box_posname.png	screen position window	1	43df78-43df88
+side	px	105	work/qa/shots/box_side.png	side name on the situation screen	1	43dfd8-43dff8
+units	px	80	work/qa/shots/box_units.png	unit count label	1	43e008-43e008
+turns	px	100	work/qa/shots/box_turns.png	label before a number on the situation screen	1	43e018-43e018 43e048-43e058 46f178-46f178
+goalhead	px	260	work/qa/shots/box_goalhead.png	goal headings	1	43e028-43e038
+leader	px	95	work/qa/shots/box_leader.png	label before the leader's name	1	43e068-43e068 46f1f8-46f1f8
+itemask	px	245	work/qa/shots/box_itemask.png	question over the item box	1	43e078-43e078
+space	px	135	work/qa/shots/box_space.png	label before the free space	1	43e0a8-43e0a8
+shoptalk	px	300	work/qa/shots/box_shoptalk.png	shopkeeper's greeting	1	43e0e0-43e0e0
+money	px	60	work/qa/shots/box_money.png	label before an amount	1	43e100-43e100 43e1e8-43e1f8 43e2a0-43e2a0 46f270-46f270 46f148-46f148
+owned	px	110	work/qa/shots/box_owned.png	label before the owned count	1	43e110-43e110
+shoptab	px	32	work/qa/shots/box_shoptab.png	weapon tab, narrow	1	46ef18-46ef20 46f1c8-46f1d8
+shoptab2	px	38	work/qa/shots/box_shoptab2.png	weapon tab	1	46ef30-46ef38 46ef78-46ef78
+shoptab3	px	44	work/qa/shots/box_shoptab3.png	kind tab	1	46f1e0-46f1f0 46f230-46f230
+shopcol	px	170	work/qa/shots/box_shopcol.png	item column	1	46f238-46f238 470de8-470de8
+shopcol2	px	52	work/qa/shots/box_shopcol2.png	number column	1	46f240-46f248 46f268-46f268 470df0-470df8
+shopbag	px	56	work/qa/shots/box_shopbag.png	bag label in the shop	1	46ed08-46ed08 46f1f8-46f1f8
+buyer	px	330	work/qa/shots/box_buyer.png	procurement question and result heading	1	43e150-43e178 43e208-43e208 43e278-43e288
+buying	px	205	work/qa/shots/box_buying.png	first line of the popup while procuring, from the middle to the right edge	1	46f220-46f220
+unit	px	20	work/qa/shots/box_unit.png	unit after a number, or a mark	1	46f030-46f040 46f150-46f150 46f180-46f190 46f2a0-46f2a0 46f208-46f218 46f590-46f590 46f068-46f068
+level	px	26	work/qa/shots/box_level.png	level and HP labels	1	46f158-46f160 470b90-470b90 46fc28-46fd40 46f260-46f260
+digit	px	20	work/qa/shots/box_digit.png	digits and ranks drawn one by one	1	4702c8-470320 471560-4715b8 46f900-46f920
+turn	px	150	work/qa/shots/box_turn.png	turn counter	1	43ec30-43ec30
+savelist	px	300	work/qa/shots/box_savelist.png	load list and cleared-map marks, centred	1	43ec10-43ec10 43ec20-43ec20 449db8-449db8 471988-471988
+memcard	px	535	work/qa/shots/box_memcard.png	memory card message, one line each	1	459ca0-45ae96
+reply	px	520	work/qa/shots/box_reply.png	procurement results, spoken in the dialogue box	1	43e2b0-43ebd8 43db10-43db10
+-	px	0	work/qa/shots/box_-.png	never drawn: no code reads them, or only the developers' console and save test do (docs/re/elf.md)	0	37a9c0-37aa30 43ba78-43ba78 43c078-43c0f0 4467d8-4467d8 473048-473048 45aed0-45af50 4738d8-4738d8 473b20-473b20
+msg	px	520	work/qa/shots/box_msg.png	dialogue	3	box=msg
+plate	px	170	work/qa/shots/box_plate.png	speaker's nameplate	1	box=name
+title	px	255	work/qa/shots/box_title.png	chapter title, after the chapter number: goals screen ribbon, save slot	1	box=title
+banner	px	520	work/qa/shots/box_banner.png	event banner, centred	0	box=banner
+clear	px	200	work/qa/shots/box_clear.png	goal set by a script: terrain window and goal list	0	box=clear
+lose	px	270	work/qa/shots/box_lose.png	defeat condition set by a script	0	box=lose
+digit2	px	14	work/qa/shots/box_digit2.png	digit in a number a script builds, in the dialogue box	1	box=digit

@@ -65,6 +65,7 @@ def test_save_edit_roundtrip(tmp_path):
         chapter=10,
         route="S",
         gold=777777,
+        title="Fall of the Capital",
         map_id=0,
         playtime_frames=123456,
         clear_flags=0x07,
@@ -80,7 +81,9 @@ def test_save_edit_roundtrip(tmp_path):
     mc.save(out_card)
 
     mc2 = savemod.PS2MemCard.load(out_card)
-    info1 = savemod.parse_slot(mc2.read_save_slot(1))
+    slot = mc2.read_save_slot(1)
+    info1 = savemod.parse_slot(slot)
+    assert slot[12 + 0x20:12 + 0x40] == b"Fall of the Capital".ljust(32, b"\0")
     assert info1["crc_ok"] and info1["magic_ok"]
     assert info1["chapter"] == 10
     assert info1["route"] == 1

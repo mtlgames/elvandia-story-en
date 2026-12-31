@@ -33,9 +33,21 @@ Unused backup/viewer copies also sit in `SYSTEM.DAT` (`_kantable.dat`, `_kanji.d
 | `0x00201F78(ch, is_prop)` | Single-char pixel width | If `is_prop != 0`, returns `eng_pro[ch - 0x20]`; else returns `10`. |
 | `0x00200F50` (19 callers), `0x002011D0` (9 callers), `0x00201A68` | High-level `sprintf` + draw wrappers | Format varargs via `0x002B9208` (`vsprintf`) into a stack buffer (`0x400` bytes) and draw. |
 
-## Phase 5 engine spike plan
+## The English engine (phase 5, proven in the marker build)
 
-Because `eng.dat` and `eng_pro.dat` are **already loaded into VRAM and initialized at `0x003C4D50` on every boot**:
-1. Hook `0x00200B48` so when `font_id == 0` receives ASCII (`0x20..0x7E`), it returns the proportional glyph descriptor from `0x003C4D50` (instead of fixed-width `0x003ACE70`), while keeping Shift-JIS (`>= 0x81`) and special icon hooks working.
-2. Hook `0x00201EF0` / `0x00201F78` to measure ASCII bytes via `eng_pro.dat` (still returning `20` for any remaining 2-byte Shift-JIS or `@ X` icon escapes) so centered labels, boxes, and choice menus automatically measure proportional English widths accurately.
-3. Optional font polish: if `eng.dat`'s Cowboy Bebop styling looks out of place or needs tighter widths for Elvandia Story's fantasy UI, we can replace `system/eng.dat` + `system/eng_pro.dat` cleanly with an OFL serif/sans font rendered in the exact same dual-2bpp-in-4bpp format.
+Everything is in `tools/asm/hooks.asm`; `tools/font.py` draws PT Serif into the game's own `eng.dat`/`eng_pro.dat`.
+
+- **Glyphs**: `0x00200B48` hands every ASCII byte of the normal font to the proportional glyph table at `0x003C4D50`. Shift-JIS and the `@ n` button icons still work. `“ ” — … ’ é` sit on ASCII codes the game never prints (`font.SLOTS`).
+- **Blanks**: `0x7F` is a blank as wide as a digit (10 px), used by printf's padding so number columns line up; `0x7E` is a 1 px blank.
+- **Widths**: `str_width` replaces `0x00201EF0` (icons count 30 px).
+- **Byte counts used as widths.** The Japanese code takes 10 px a byte, which is wrong for proportional text. Fixed places:
+  - `0x001789E0(str, *cells, *lines)`, 7 callers: windows that size themselves (system messages, item help, articles). Unfixed, a 67-byte message slid off the left edge.
+  - `strlen` at `0x00161884`, `0x001618D8`, `0x0016A42C`, `0x0017D7F8`: centred banners, list rows, the item message window.
+  - `0x001B2658` in the item comparison, where coloured copies of the changed numbers are drawn over the text (`pad_like`).
+- **Line buffers sized for Japanese**, enlarged in bigger stack frames:
+  - article popup `0x0018EA48`: cut lines at 48 bytes, now 80;
+  - system message and item help `0x00178A40`: copied a line into 64 bytes with no check, now 96;
+  - dialogue window: see the hooks from `0x001621FC`.
+- **System messages** go through `0x00178770(str)`, 512 bytes at most.
+- `printf` at `0x0029B6B8` goes to the developers' console, never the screen: `elf.43ba78` and `elf.43c078..43c0f0` are such lines.
+- **Limits**: `docs/boxes.tsv` has every box, measured. `python -X utf8 tools/fit.py` checks the English against it.

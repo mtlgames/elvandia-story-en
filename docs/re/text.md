@@ -49,7 +49,7 @@ All player-visible text lives in **two binary sources** (plus graphics text in `
 
 ## Extraction (`tools/extract.py` -> `script/`, proof `tests/test_extract.py`)
 
-- `script/elf.json` 1,682 ELF strings, `script/rtb/*.json` 4,392 lines in 155 scripts, `script/names.json` 80 nameplates. Re-running keeps the English.
+- `script/elf.json` 1,688 ELF strings, `script/rtb/*.json` 4,392 lines in 155 scripts, `script/names.json` 80 nameplates. Re-running keeps the English.
 - Exact ELF ranges are `elftext.RANGES` (they add, to the lists below: help bars `0x0037B720`, `ＣＬＥＡＲ` `0x00449DB8`, `%-4s %s→` `0x004444D0`, full-width digits `0x004702C8`/`0x00471568`, `ＨＰ` `0x00471788`, `未使用` `0x00473B20`); developer-only Japanese is `elftext.DEBUG`.
 - `msg(nameplate, body)` is always two literals (4,172 calls). `evsprt(image, nameplate)` carries the same Japanese name, so both take their English from `names.json`: insert them identically.
 - `print` literals are the developers' log, not extracted. Full-width digits in `fh2200`/`fy2000` are box `digit` (number built by concatenation); two `easy_msg` calls concatenate fragments around a variable.

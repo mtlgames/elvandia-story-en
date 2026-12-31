@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/PTSerif-Regular.ttf` | ParaType PT Serif Regular, from Google Fonts | OFL 1.1 (`fonts/PTSerif-OFL.txt`) | yes, as rendered glyphs | all English text: `tools/font.py` draws it into `system/eng.dat` and `eng_pro.dat` | rendered at 17 px into 20×20 cells; digits forced to 10 px |

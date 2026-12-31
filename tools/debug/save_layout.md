@@ -34,6 +34,7 @@ All findings below are **verified** from disassembly of `SLPM_665.85` (`0x0022E1
 | `+0x000C` | `0x0036A2F4` | `u32` | Resume map ID (`0` = World Map, `0xFFFFFFFF` = NG+ clear save, else mid-battle map ID) |
 | `+0x0018` | `0x0036A300` | `u8[2]` | Next `(chapter, route)` |
 | `+0x001A` | `0x0036A302` | `u8` | Difficulty |
+| `+0x0020` | `0x0036A308` | `char[32]` | Chapter title (`SetChapterTitle`), shown on the slot card and the goals screen |
 | `+0x0041` | `0x0036A329` | `u8` | Ashley's level (displayed on the Save/Load slot card; synced from unit 0 `+0x08` on save) |
 | `+0x0144` | `0x0036A42C` | `0x2000` | Serialized Ratonga VM global flags (`0x23E2D0` / `0x23E618`) |
 | `+0x6248` | `0x00370530` | `u32[2]` | Recruited party unit bitmask (`0x1663C0`) |
