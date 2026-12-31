@@ -71,12 +71,18 @@ def width(line, group=""):
 
 def squeezed(entry):
     """The English as the build writes it: a one-line label of the executable that is wider than its box is drawn
-    narrower (squeeze_ctl in tools/asm/hooks.asm), down to NARROWEST."""
+    narrower (squeeze_ctl in tools/asm/hooks.asm), down to NARROWEST. Left-aligned Yes/No choices are padded to the
+    middle of the original Japanese highlight slot (60 px for 3-char, 40 px for 2-char)."""
     en = entry["en"]
     if not entry["id"].startswith("elf.") or not en or re.search(r"[%@]|\\n", en) or not of(entry):
         return en
+    group = of(entry)[0].group
+    if group == "yesno":
+        slot = 60 if len(entry["jp"]) >= 3 else 40
+        pad = max(0, (slot - width(en)) // 2)
+        return "\x7f" * (pad // 10) + "\x7e" * (pad % 10) + en
     px, wide = limits(entry)[0], width(en)
-    scale = px * 32 // wide if wide > px and of(entry)[0].group != "-" else 32
+    scale = px * 32 // wide if wide > px and group != "-" else 32
     return f"{chr(scale - 1)}{en}\x1f" if NARROWEST <= scale < 32 else en
 
 

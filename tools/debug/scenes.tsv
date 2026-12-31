@@ -40,6 +40,7 @@ ch1_battle_menu	0x0046D50C=06	1780
 ch10_dark_map	0x0046D50C=06	1450
 ch10_shine_map	0x0046D50C=06	1450
 ch28_true_map	0x0046D50C=06	1450
+ch26_true_dlg	0x0046D50C=06	1450
 ch2_battle_prep	0x0046D50C=06	1500
 ch11_recruit	0x0046D50C=06	1450
 battle_test_map	0x0046D50C=06	1350

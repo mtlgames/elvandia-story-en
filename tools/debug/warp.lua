@@ -88,8 +88,9 @@ local SCENES = {
   ch10_dark_map     = { kind = "map", ch = 10, route = 3, map_id = 10900 },
   ch10_shine_map    = { kind = "map", ch = 10, route = 2, map_id = 21000 },
   ch28_true_map     = { kind = "map", ch = 28, route = 1, map_id = 2800 },
+  ch26_true_dlg     = { kind = "map", ch = 26, route = 1, map_id = 2600 },
   ch11_recruit      = { kind = "map", ch = 11, route = 1, map_id = 1100 },  -- banner after two messages
-  ch2_battle_prep   = { kind = "map", ch = 2,  route = 0, map_id = 200, skip_event = true },  -- its script sets a win and a lose goal
+  ch2_battle_prep   = { kind = "map", ch = 2,  route = 0, map_id = 200, skip_event = true, title = "The Road to Freedom" },  -- its script sets a win and a lose goal
   battle_test_map   = { kind = "map", ch = 1,  route = 0, map_id = 5 },
 
   -- Ending & credits staff roll (movie/s02.ipu)
@@ -243,6 +244,11 @@ L.on_frame(function(n)
         t0 = n
       elseif cfg.kind == "map" then
         seed_rich_party(cfg.ch, cfg.route, 50000)
+        if cfg.title then
+          poke(0x0036A328, cfg.ch)
+          local t = cfg.title .. string.rep("\0", math.max(1, 32 - #cfg.title))
+          pcsx2.write_bytes(0x0036A308, t:sub(1, 32))
+        end
         poke32(0x0036A2F4, cfg.map_id)
         poke32(tctx + 0xB04, 1)
         poke32(tctx, 0x2328)

@@ -127,16 +127,29 @@ def narration_card(orig, lines):
 
 
 def prologue(orig, text):
-    """One long centred scroll: the lines share the height the Japanese had."""
-    font = face(TEXT, 19)
-    lines = [part for para in text.split(" / ") for part in wrapped(para, font, 500)]
-    pitch = min(24, 508 // len(lines))
-    if pitch < 20:
-        raise ValueError(f"prologue: {len(lines)} lines don't fit")
-    im = Image.new("RGBA", orig.size, (*ink(orig), 0))
-    top = (512 - pitch * len(lines)) // 2
-    for n, line in enumerate(lines):
-        im.alpha_composite(draw(im.size, line, (256, top + pitch * n + 17), font, ink(orig), "ms", glow=2))
+    """22 horizontal strips sliced by the game engine: keep each English line strictly inside its original band."""
+    mask = orig.getchannel("A").point(lambda a: 255 if a > 20 else 0)
+    bands, in_b, y0 = [], False, 0
+    for y in range(orig.height):
+        filled = mask.crop((0, y, orig.width, y + 1)).getbbox() is not None
+        if filled and not in_b:
+            y0, in_b = y, True
+        elif not filled and in_b:
+            bands.append((y0, y))
+            in_b = False
+    if in_b:
+        bands.append((y0, orig.height))
+    font = face(BOLD, 17)
+    lines = [part for para in text.split(" / ") for part in wrapped(para, font, 496)]
+    if len(lines) > len(bands):
+        raise ValueError(f"prologue: {len(lines)} lines, only {len(bands)} strips in telop00.tm2")
+    colour = ink(orig)
+    im = Image.new("RGBA", orig.size, (*colour, 0))
+    for line, (top, bot) in zip(lines, bands):
+        h = bot - top
+        strip = Image.new("RGBA", (orig.width, h), (*colour, 0))
+        strip.alpha_composite(draw((orig.width, h), line, (256, h - 4), font, colour, "ms"))
+        im.paste(strip, (0, top))
     return im
 
 

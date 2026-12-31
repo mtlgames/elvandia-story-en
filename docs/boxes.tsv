@@ -40,7 +40,7 @@ sortkey	px	60	work/qa/shots/box_sortkey.png	sort key, right-aligned to 490: shar
 ribbon	px	106	work/qa/shots/box_ribbon.png	screen title on the paper ribbon, centred	1	4410a0-441100 46eca0-46eca0 43cee8-43cee8 46ec98-46ec98 46ed38-46ed40
 labmenu	px	280	work/qa/shots/box_labmenu.png	Nicholas's menu	1	43d878-43d898 46f060-46f060 43da08-43da08
 labtalk	px	336	work/qa/shots/box_labtalk.png	Nicholas's speech box	2	43d8a8-43d968 43d9c8-43dac0 43db10-43db38 46f078-46f078
-labgod	px	170	work/qa/shots/box_labgod.png	god names under the statues, centred	1	43d9c8-43d9d8
+labgod	px	150	work/qa/shots/box_labgod.png	god names above the statues, inside the 156 px brown plate	1	43d9c8-43d9d8
 storylist	px	255	work/qa/shots/box_storylist.png	list of Nicholas's stories	1	448ca0-449968/1
 story	px	460	work/qa/shots/box_story.png	article text	0	448ca0-449968/n
 dictcat	px	142	work/qa/shots/box_dictcat.png	dictionary category	1	4468a8-4468b8 4468e8-446908 4468c8-4468d8 470900-470998 46f048-46f048
@@ -61,8 +61,8 @@ space	px	135	work/qa/shots/box_space.png	label before the free space	1	43e0a8-43
 shoptalk	px	300	work/qa/shots/box_shoptalk.png	shopkeeper's greeting	1	43e0e0-43e0e0
 money	px	60	work/qa/shots/box_money.png	label before an amount	1	43e100-43e100 43e1e8-43e1f8 43e2a0-43e2a0 46f270-46f270 46f148-46f148
 owned	px	110	work/qa/shots/box_owned.png	label before the owned count	1	43e110-43e110
-shoptab	px	32	work/qa/shots/box_shoptab.png	weapon tab, narrow	1	46ef18-46ef20 46f1c8-46f1d8
-shoptab2	px	38	work/qa/shots/box_shoptab2.png	weapon tab	1	46ef30-46ef38 46ef78-46ef78
+shoptab	px	28	work/qa/shots/box_shoptab.png	weapon tab, narrow	1	46ef18-46ef20 46f1c8-46f1d8
+shoptab2	px	33	work/qa/shots/box_shoptab2.png	weapon tab	1	46ef30-46ef38 46ef78-46ef78
 shoptab3	px	44	work/qa/shots/box_shoptab3.png	kind tab	1	46f1e0-46f1f0 46f230-46f230
 shopcol	px	170	work/qa/shots/box_shopcol.png	item column	1	46f238-46f238 470de8-470de8
 shopcol2	px	52	work/qa/shots/box_shopcol2.png	number column	1	46f240-46f248 46f268-46f268 470df0-470df8
