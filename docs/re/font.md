@@ -41,6 +41,7 @@ Everything is in `tools/asm/hooks.asm`; `tools/font.py` draws PT Serif into the 
 - **Blanks**: `0x7F` is a blank as wide as a digit (10 px), used by printf's padding so number columns line up; `0x7E` is a 1 px blank.
 - **Widths**: `str_width` replaces `0x00201EF0` (icons count 30 px).
 - **Squeezed labels**: control bytes `0x10..0x1F` draw the text after them at (c + 1)/32 of its width, `0x1F` ends that (`squeeze_ctl`, hooked at `0x0020166C`). The build puts them around one-line executable labels wider than their box (`fit.squeezed`, never under 17/32), so names stay whole instead of being abbreviated (D4). Seen working in the weapon shop's tabs.
+- **"Chapter 28: Title"** (第N章): the save slot draws word, number, colon and title at the offsets `0x004719B4`..`C4` (word, number, colon after one digit, colon after two, middle of the title and of the level), moved in `hooks.asm` for the longer word; `slot_number` draws the number in proportional digits and `slot_title` shifts the title 12 px. The goals screen joins them into one line in a 48-byte buffer; `ribbon_width` squeezes it when it is wider than the ribbon (316 px).
 - **Byte counts used as widths.** The Japanese code takes 10 px a byte, which is wrong for proportional text. Fixed places:
   - `0x001789E0(str, *cells, *lines)`, 7 callers: windows that size themselves (system messages, item help, articles). Unfixed, a 67-byte message slid off the left edge.
   - `strlen` at `0x00161884`, `0x001618D8`, `0x0016A42C`, `0x0017D7F8`: centred banners, list rows, the item message window.

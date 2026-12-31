@@ -54,7 +54,8 @@ OFF_MAP_ID = 0x000C        # u32 0=World Map, -1=Clear/NG+, else mid-battle map_
 OFF_NEXT_CH = 0x0018       # u8 next chapter
 OFF_NEXT_ROUTE = 0x0019    # u8 next route
 OFF_DIFFICULTY = 0x001A    # u8 difficulty
-OFF_ASHLEY_LV = 0x0041     # u8 Ashley level shown on Save/Load slot banner
+OFF_SHOWN_CH = 0x0040      # u8 chapter number shown on the slot banner and the goals screen
+OFF_ASHLEY_LV = 0x0041    # u8 Ashley level shown on Save/Load slot banner
 OFF_RECRUIT_MASK = 0x6248  # u32[2] recruited unit bitmask
 OFF_UNITS = 0x62A8         # 34 units x 0x58 bytes (index 0 = Ashley, unit_id=1)
 UNIT_STRIDE = 0x58
@@ -279,6 +280,7 @@ def edit_slot(slot_bytes: bytearray, args) -> bytearray:
     if args.chapter is not None:
         pl[OFF_CHAPTER] = args.chapter
         pl[OFF_NEXT_CH] = args.chapter
+        pl[OFF_SHOWN_CH] = args.chapter
     if args.route is not None:
         r = ROUTES[str(args.route).upper()]
         pl[OFF_ROUTE] = r

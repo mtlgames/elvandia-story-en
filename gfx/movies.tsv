@@ -6,29 +6,29 @@ m00	10.4	13.1	attendant (off screen)	昨夜遅くのご到着でお疲れでし�
 m00	13.2	15.9	attendant (off screen)	どうか起きてくださいませ。	but please, you must wake up.
 m01	0.4	1.7	Ashley	大丈夫か、エミリア？	Are you all right, Emilia?
 m01	1.8	3.3	Emilia	大丈夫か、じゃないでしょ？	What do you mean, “all right”?
-m01	3.4	6.8	Emilia	久々に会ったのに、助けられたんじゃ様になんないわよ	We finally meet again, and you have to rescue me? So much for looking good.
+m01	3.4	6.8	Emilia	久々に会ったのに、助けられたんじゃ様になんないわよ	We finally meet again and you rescue me? So much for looking good.
 m01	6.9	8.5	Ashley	悪い、悪い	Sorry, sorry.
 m01	8.8	11.6	Ashley	相変わらずのおてんばぶりだな	Still as much of a tomboy as ever, I see.
-m01	12.2	13.4	Emilia	ワイツ先生！	Weitz-sensei!
-m01	13.5	15.5	Stanley	それがエミリアの取り柄だからな	Well, that’s the best thing about Emilia.
+m01	12.2	13.4	Emilia	ワイツ先生！	Master Weitz!
+m01	13.5	15.5	Stanley	それがエミリアの取り柄だからな	Hey, that’s the best thing about her!
 m01	15.6	17.7	Emilia	もう、スタンリーまで！	Oh, not you too, Stanley!
 m01	17.8	20.6	Ashley	さあ、城へ戻ろう	Come on, let’s head back to the castle.
-m04	5.1	7.9	Tyrone	ゲネス軍北部方面司令官タイロン、	Tyrone, commander of the Genes Army’s northern front,
+m04	5.1	7.9	Tyrone	ゲネス軍北部方面司令官タイロン、	Tyrone, commander of the Genes army’s northern front,
 m04	8.0	9.4	Tyrone	ただいま到着した	reporting in.
 m04	9.5	12.0	Hercule	南部方面司令官ハーキュリー	Hercule, commander of the southern front.
 m04	12.1	14.7	Destier	西部方面司令官デスティーアだ	Destier, commander of the western front.
-m04	14.8	18.4	Droysen	ゲネス東部方面司令官ドロイゼンです	Droysen, commander of the Genes eastern front.
+m04	14.8	18.4	Droysen	ゲネス東部方面司令官ドロイゼンです	Droysen, commander of the Genes army’s eastern front.
 m05	9.4	11.2	Ashley	父上、ご無事ですか？	Father, are you all right?
 m05	11.5	13.0	Morden	アシュレイ！	Ashley!
 m05	14.2	15.7	Emilia	お父様！	Father!
 m05	15.9	19.2	Bluemantle	エミリア、本当にエミリアなのか？	Emilia… Is it really you, Emilia?
 m05	19.4	20.9	Ashley	なんとか戻ってきました。	We made it back.
-m05	21.0	23.5	Ashley	力を合わせ、ゲネス軍を倒しましょう！	Let’s join forces and defeat the Genes Army!
+m05	21.0	23.5	Ashley	力を合わせ、ゲネス軍を倒しましょう！	Let us join forces and defeat the Genes army!
 m05	23.6	25.2	Morden	うむ、分かった！	Very well!
 m07	3.4	7.1	Hercule	やっとご到着ですか。待ちかねましたよ。	So you have arrived at last. I was growing tired of waiting.
-m07	7.3	10.4	Hercule	空から精一杯のおもてなしを致しましょう。	Allow me to welcome you from the skies with all the hospitality I can offer.
-m07	10.5	12.5	Stanley	戦略の天才だかなんだか知らないが、	Strategic genius or whatever you are, I don’t care.
-m07	12.6	15.8	Stanley	こんな子供騙しの手で俺たちを倒せると思ってるのか？	You think you can beat us with a cheap trick like this?
+m07	7.3	10.4	Hercule	空から精一杯のおもてなしを致しましょう。	Allow me to welcome you from the skies as best I can.
+m07	10.5	12.5	Stanley	戦略の天才だかなんだか知らないが、	Genius strategist or whatever you are,
+m07	12.6	15.8	Stanley	こんな子供騙しの手で俺たちを倒せると思ってるのか？	you reckon you can beat us with a cheap trick like this?
 m07	15.9	18.9	Hercule	なかなか威勢がよろしいようで。	My, what spirited guests.
 m07	19.7	23.2	Hercule	それではまず、前菜から召し上がっていただこう。	Then let us begin with the appetizers.
 m08	7.0	7.9	Stanley	気をつけろ！	Watch out!
@@ -38,17 +38,17 @@ m08	11.5	13.0	Emilia	捕まって！	Grab my hand!
 m08	20.6	22.4	Ashley	エミリア…	Emilia…
 m08	34.8	36.4	Emilia	アシュレイー！	Ashley!
 m08	36.8	39.5	Emilia	アシュレイー！！	Ashleyyy!!
-m09	0.8	2.4	Dolly	ドーラ姉さん！	Dora! My sister!
+m09	0.8	2.4	Dolly	ドーラ姉さん！	Dora! Sister!
 m09	3.7	6.4	Dora	ドリー！　サイーデ様！	Dolly! Saide-sama!
 m09	9.9	11.3	Saide	よくぞ無事だった	I am so glad you are safe.
-m09	11.4	14.6	Dora	事故でサイーデ様たちと離れ離れになってから、	After the accident separated me from you and the others, Saide-sama,
+m09	11.4	14.6	Dora	事故でサイーデ様たちと離れ離れになってから、	Saide-sama, after the accident parted me from you all,
 m09	14.7	16.5	Dora	あてもなく彷徨い、	I wandered with nowhere to go.
 m09	16.6	18.9	Dora	何とかイーティアに辿り着いたまでは良かったのですが、	I managed to make it as far as Etia,
-m09	19.0	21.3	Dora	ゲネス軍の政治犯狩りに巻き込まれ、	but the Genes Army was hunting down political prisoners,
+m09	19.0	21.3	Dora	ゲネス軍の政治犯狩りに巻き込まれ、	but a Genes hunt for dissidents swept me up,
 m09	21.4	24.0	Dora	アルガントに捕まってしまったのです	and I was captured by Argant.
 m09	24.5	26.5	Dolly	本当に良かった…	I am so, so glad…
-m10	2.9	4.6	Saide	あ、危ない！	Look out!
+m10	2.9	4.6	Saide	あ、危ない！	Ah! Look out!
 m11	5.1	9.8	attendant	アシュレイ陛下、式典の準備が整いましてございます	Your Majesty, King Ashley, all is ready for the ceremony.
-m11	11.2	13.0	Ashley	うん、すぐ行く	Good. I’ll be right there.
+m11	11.2	13.0	Ashley	うん、すぐ行く	Yes, I’ll be right there.
 m11	22.6	23.6	Ashley	これでいい、	This is right.
-m11	23.7	26.4	Ashley	これでいいんだ	This is how it has to be.
+m11	23.7	26.4	Ashley	これでいいんだ	This is how it should be.

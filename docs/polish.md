@@ -131,7 +131,7 @@
 - [ ] Suggested: `The Hero Falls`
 - [ ] `elf.46ef28` - two-handed axe - "Two-Hand Axe" doesn't match "Two-Handed Sword" (`elf.46ef08`).
 - [ ] Suggested: `Two-Handed Axe`, if it fits the box.
-- [ ] `elf.46f038` / `elf.46f040` - 残り / 人 ("N remaining") - rendered as `+` and `.`. This may be a deliberate layout workaround, but I couldn't tell from the text. Check it on screen.
+- [x] `elf.46f038` / `elf.46f040` - 残り / 人 ("N remaining") - rendered as `+` and `.`. This may be a deliberate layout workaround, but I couldn't tell from the text. Check it on screen.
 - [ ] Suggested, if it reads as "+3.": `Left:` and blank.
 - [ ] Not checked: who speaks each procurement result line (`elf.43e2b0`-`elf.43ebd8`). The chapter file gives no speakers, so I didn't judge them against character voices, only roughly for register within neighboring lines. I also didn't check on-screen width for any suggestion.
 - [ ] `WK0002.66` | 命を落とされました | "He is dead…": too blunt for Valmont's grave, very polite voice. → "…and so His Majesty lost his life…"
@@ -161,7 +161,7 @@
 - [ ] `elf.43fdc0` - 拠点 menu - "Base"; glossary says "location" - "@ 0: Location Menu"
 - [ ] `elf.442200` - "banishing dagger with Gialan's power" - not parallel with `4421d8` Sword of Gwyn - "A dagger of banishment bearing the god Gialan’s power."
 - [ ] `elf.46f878` - 耐魔 stat - "Ward" clashes with お守り "Ward" items - "Resist"
-- [ ] `elf.46f180` / `elf.46f188` - 第N章 - renders as "#N:" - "Ch. " if box allows
+- [x] `elf.46f180` / `elf.46f188` - 第N章 - renders as "#N:" - "Ch. " if box allows
 - [ ] `fs0900.149` - Sachs: Tringer is Charles's killer, yet don't chase too far. "He may be the man who..." can read as doubt. EN: "Even if Tringer is the one who took Charles-sama from us, we must not chase him too far! Let us put our hopes in Lucid's bow."
 - [ ] `fs0900.95` - Stanley: "why…?" "How come" sounds too light for the moment. EN: "Why…? We gotta take this killer down and go after Tringer, or we ain't ever gettin' the Glaesum back!"
 - [ ] `fs1000.124` - Ashley: vow against Magdaf. Voice sheet says no contractions in vows. EN: "Magdaf, I will never forgive you!!"
@@ -178,5 +178,19 @@
 - [ ] `elf.447ac0` - defeat of hero (game-over header) - can read as hero defeating someone - "The Hero Falls"
 - [ ] `elf.46ef28` - 両手斧 - "Two-Hand Axe" vs "Two-Handed Sword" - "Two-Handed Axe" (width permitting)
 - [ ] `elf.46f878` - 耐魔 stat - "Ward" clashes with "Ward" items - "Resist"
-- [ ] `elf.46f180` / `elf.46f188` - 第N章 - likely renders "#N:" (not checked on screen) - "Ch. " if box allows
-- [ ] `elf.46f038` / `elf.46f040` - 残り N 人 - likely renders "+N." (not checked on screen) - check in game; if odd, "Left:" + blank
+- [x] `elf.46f180` / `elf.46f188` - 第N章 - likely renders "#N:" (not checked on screen) - "Ch. " if box allows
+- [x] `elf.46f038` / `elf.46f040` - 残り N 人 - likely renders "+N." (not checked on screen) - check in game; if odd, "Left:" + blank
+
+## Phase 6 review (harness)
+
+- [ ] `WS0015.31` / `WS0022.30` - "Four Heavenly Kings: Tyrone / Destier" reads as a list - "Heavenly King Tyrone", "Enter Heavenly King Destier" (as WY0014); re-run `fit.py`, the chapter cards follow
+- [ ] `elf.46f178` - 周目 after a number may draw "2Playthrough" - look at the situation screen in a second playthrough; add a leading space if so
+- [ ] `elf.43ee50` - "maces" vs "club" everywhere else - "Weapon level with clubs."
+- [ ] `elf.443738`-`elf.443780` - "(M)" / "(S)" are abbreviations (D4), headings `4495f0` / `449690` spell "Medium" / "Small" - spell out, or record as a last resort
+- [ ] `elf.43dc80` - "Custom @ 0" reads as "Custom ○" - "Custom (@ 0)" if it fits
+- [ ] `elf.443918` - マス is "square" here, "space" in `442cc0` - "space"
+- [ ] Squeezed labels (`fit.squeezed`): 59 drawn narrower, 10 under 65%; "Resistance", "Dodge Critical", "Dagger" (`elf.46f820`, `46f830`, `46f8b0`) at 53% - check they are legible on screen
+- [ ] `gfx/telop/*.tsv` - 一行: "company", "party", "band" and "companions" alternate, sometimes on neighbouring cards - settle on "company" if it reads better; "band" for bandits
+- [ ] `gfx/telop/*.tsv`, `gfx/movies.tsv`, `gfx/credits.tsv` - the Minors of `work/review/gfx_*.md`:
+  `00_28` "fateful bond" should echo `00_01` ("fated enmity"); `00_05` "the road to Larpas" misparses; `00_07` "its" gives the mysterious power to Genes; `00_20` / `01_23` "mansion" vs "manor"; `01_16` 懐かしい is fond, not "long-awaited"; `02_13` "had too, unlooked for" is awkward; m04 12.1 Destier is blunter ("I'm Destier. Western front."); m07 7.3 "as best I can" sounds unsure; m09 0.8 "Dora! Sis!"; m09 9.9 / 24.5 both say "so glad"; m11 22.6 "It's better this way."; credits 80-86 "Direction" for ディレクション, 175 色指定 "Color Designation"
+- [ ] `gfx/credits.tsv` - 橘川 類 is "Rui Kitsukawa"; きっかわ is the commoner reading, no source found - change only with a source

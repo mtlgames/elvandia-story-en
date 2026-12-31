@@ -70,6 +70,22 @@ HEAP equ 0x00594000
 .org 0x00471B1B
 	.byte 0x7F
 
+; ---- "Chapter 28: Title": the save slot draws the four parts at fixed places, the goals screen's ribbon as one line
+.org 0x004719B8
+	.float 123.0                ; the number, was 76
+	.float 133.0                ; the colon after one digit, was 96
+	.float 143.0                ; after two, was 116
+.org 0x001AE420
+	jal   slot_title            ; its middle, 0x004719C4, places the level too
+.org 0x001AE394
+	jal   slot_number           ; one digit
+.org 0x001AE918
+	jal   slot_number           ; two
+.org 0x001A80A0
+	jal   ribbon_width
+.org 0x00449BD0                 ; the ribbon's digits, only read at 0x001A7F58: ASCII for the full-width ones
+	.word digits, digits+2, digits+4, digits+6, digits+8, digits+10, digits+12, digits+14, digits+16, digits+18
+
 ; ---- article popup (dictionary, lore): it cut lines after 48 bytes; its line buffer now holds 80, in a bigger frame
 .org 0x0018EA48
 	addiu sp, sp, -0x120
@@ -242,6 +258,78 @@ squeeze_ctl:
 @@blank:
 	j     0x00201674
 	nop
+
+; int slot_title(const char *s): str_width less 24, which centres the title 12 px further right
+slot_title:
+	addiu sp, sp, -0x10
+	sd    ra, 0(sp)
+	jal   str_width
+	nop
+	ld    ra, 0(sp)
+	addiu v0, v0, -24
+	jr    ra
+	addiu sp, sp, 0x10
+
+; void slot_number(layer, position, scale, colour, int n): draw_number (0x00184428) for n < 100 in proportional digits
+slot_number:
+	addiu sp, sp, -0x20
+	sd    ra, 0(sp)
+	addiu t4, zero, 10
+	divu  zero, t0, t4
+	mflo  t5
+	mfhi  t6
+	addiu t7, sp, 0x10
+	beqz  t5, @@ones
+	addiu t6, t6, 0x30
+	addiu t5, t5, 0x30
+	sb    t5, 0(t7)
+	addiu t7, t7, 1
+@@ones:
+	sb    t6, 0(t7)
+	sb    zero, 1(t7)
+	daddu t3, a2, zero          ; draw_text takes them the other way round; scale x, y is 64 bits, `move` keeps 32
+	daddu a2, a3, zero
+	daddu a3, t3, zero
+	addiu t0, sp, 0x10
+	jal   0x00167F28
+	move  t1, zero
+	ld    ra, 0(sp)
+	jr    ra
+	addiu sp, sp, 0x20
+digits:
+	.byte "0",0,"1",0,"2",0,"3",0,"4",0,"5",0,"6",0,"7",0,"8",0,"9",0
+
+; int ribbon_width(char *s): str_width, after squeezing a line wider than the ribbon by a control byte put before it
+; (the 48-byte buffer holds "Chapter 28: ", 31 bytes of title and this)
+RIBBON equ 316                  ; px between the ornaments
+ribbon_width:
+	addiu sp, sp, -0x20
+	sd    ra, 0(sp)
+	jal   str_width
+	sd    a0, 8(sp)
+	slti  t1, v0, RIBBON + 1
+	bnez  t1, @@done
+	addiu t0, zero, RIBBON * 32
+	divu  zero, t0, v0
+	mflo  t0
+	ld    t2, 8(sp)
+	addiu t0, t0, -1
+@@shift:                        ; nops: the EE can leave a short loop early
+	lbu   t1, 0(t2)
+	sb    t0, 0(t2)
+	addiu t2, t2, 1
+	move  t0, t1
+	nop
+	nop
+	bnez  t1, @@shift
+	nop
+	sb    zero, 0(t2)
+	jal   str_width
+	ld    a0, 8(sp)
+@@done:
+	ld    ra, 0(sp)
+	jr    ra
+	addiu sp, sp, 0x20
 
 ; stand-ins for strlen where the code turns bytes into pixels at 10 a byte (half a kanji)
 str_cells:                      ; width / 10, rounded

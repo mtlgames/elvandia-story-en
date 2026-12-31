@@ -69,7 +69,9 @@ shopcol2	px	52	work/qa/shots/box_shopcol2.png	number column	1	46f240-46f248 46f2
 shopbag	px	56	work/qa/shots/box_shopbag.png	bag label in the shop	1	46ed08-46ed08 46f1f8-46f1f8
 buyer	px	330	work/qa/shots/box_buyer.png	procurement question and result heading	1	43e150-43e178 43e208-43e208 43e278-43e288
 buying	px	205	work/qa/shots/box_buying.png	first line of the popup while procuring, from the middle to the right edge	1	46f220-46f220
-unit	px	20	work/qa/shots/box_unit.png	unit after a number, or a mark	1	46f030-46f040 46f150-46f150 46f180-46f190 46f2a0-46f2a0 46f208-46f218 46f590-46f590 46f068-46f068
+unit	px	20	work/qa/shots/box_unit.png	unit after a number, or a mark	1	46f030-46f030 46f040-46f040 46f150-46f150 46f188-46f190 46f2a0-46f2a0 46f208-46f218 46f590-46f590 46f068-46f068
+left	px	40	work/qa/shots/box_left.png	label before the number of units still to place	1	46f038-46f038
+chapter	px	67	work/qa/shots/box_chapter.png	word before the chapter number, save slot	1	46f180-46f180
 level	px	26	work/qa/shots/box_level.png	level and HP labels	1	46f158-46f160 470b90-470b90 46fc28-46fd40 46f260-46f260
 digit	px	20	work/qa/shots/box_digit.png	digits and ranks drawn one by one	1	4702c8-470320 471560-4715b8 46f900-46f920
 turn	px	150	work/qa/shots/box_turn.png	turn counter	1	43ec30-43ec30
