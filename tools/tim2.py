@@ -34,13 +34,15 @@ def swizzled(i, colours):
 
 
 def palette(data):
-    """RGBA with alpha 0..255 (the file's 128 is opaque)"""
+    """RGBA with alpha 0..255. 128 is opaque to the GS, but most of the game's text goes on to 255, twice as bright:
+    those keep their own alpha, for clamping it at 128 drew the English at half the brightness."""
     t, out = parts(data), []
     for i in range(t.colours):
         at = t.clut + 4 * swizzled(i, t.colours)
-        r, g, b, a = data[at:at + 4]
-        out.append((r, g, b, min(255, a * 255 // 128)))
-    return out
+        out.append(tuple(data[at:at + 4]))
+    if max(c[3] for c in out) > 128:
+        return out
+    return [(r, g, b, a * 255 // 128) for r, g, b, a in out]
 
 
 def decode(data):

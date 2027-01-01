@@ -1,7 +1,7 @@
 """English over the movies: subtitles for the spoken lines and the staff roll, drawn by the game itself.
 
 The pictures of a movie are never changed. movie_frame in tools/asm/hooks.asm draws each caption of a table built here
-from gfx/movies.tsv (movie, start, end, speaker, jp, en; seconds of the sound) and gfx/credits.tsv (start, end, kind,
+from gfx/movies.tsv (movie, start, end, speaker, jp, en; seconds of the sound at 44.1 kHz) and gfx/credits.tsv (start, end, kind,
 jp, en; seconds of the picture at 25 a second), and shrinks the staff roll (s02) to leave a black band below it.
     python -X utf8 tools/movies.py    list every caption with its frames, and check the table
 """

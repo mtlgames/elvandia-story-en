@@ -134,8 +134,8 @@ TOURS = [
     # --- Group 5: Redrawn Graphics & Movies (cold-boot shots) ---
     {"name": "gfx_prologue", "kind": "state", "scene": "ch1_intro_telop",
      "keys": "-:100 -:200 -:200 -:200 -:200 -:200", "sheet": "movie", "jp": True},
-    {"name": "gfx_ch10_dark_card", "kind": "state", "scene": "worldmap_ch10_dark",
-     "keys": "circle:180 -:150 -:150 -:200 circle:100", "sheet": "movie", "jp": True},
+    {"name": "gfx_ch1_card", "kind": "cold_warp", "scene": "ch1_intro_telop",
+     "frames": 7000, "shots": [5000, 5300, 5700, 6500, 6700, 6900], "sheet": "movie", "jp": True},
     {"name": "mov_staffroll", "kind": "cold_warp", "scene": "ending_staffroll",
      "frames": 3600, "shots": [700, 1000, 1500, 2100, 2800, 3500], "sheet": "movie", "jp": True},
     {"name": "mov_m00", "kind": "cold_warp", "scene": "ending_staffroll", "vars": ["MOVIE='m00'"],

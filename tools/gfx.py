@@ -89,7 +89,8 @@ def title_card(orig, chapter, title):
     """The number and title above the light streak; the streak and sparks below stay."""
     im = orig.copy()
     im.paste((*ink(orig), 0), (0, 0, im.width, 128))
-    im.alpha_composite(draw(im.size, f"Chapter {int(chapter)}", (256, 78), face(TEXT, 20), ink(orig), "ms"))
+    # baseline 83: the ink starts at row 68, the originals' highest; the game cuts off what is above
+    im.alpha_composite(draw(im.size, f"Chapter {int(chapter)}", (256, 83), face(TEXT, 20), ink(orig), "ms"))
     im.alpha_composite(draw(im.size, title, (256, 118), fitted(title, BOLD, 36, 470), ink(orig), "ms"))
     return im
 
@@ -109,7 +110,7 @@ def telops():
 
 def rows_of(im):
     """How many lines the Japanese has: runs of rows with ink."""
-    mask = im.getchannel("A").point(lambda a: 255 if a > 60 else 0)
+    mask = im.getchannel("A").point(lambda a: 255 if a > 30 else 0)
     filled = [mask.crop((0, y, im.width, y + 1)).getbbox() is not None for y in range(im.height)]
     return sum(a and not b for a, b in zip(filled, [False, *filled]))
 
@@ -128,7 +129,7 @@ def narration_card(orig, lines):
 
 def prologue(orig, text):
     """22 horizontal strips sliced by the game engine: keep each English line strictly inside its original band."""
-    mask = orig.getchannel("A").point(lambda a: 255 if a > 20 else 0)
+    mask = orig.getchannel("A").point(lambda a: 255 if a > 10 else 0)
     bands, in_b, y0 = [], False, 0
     for y in range(orig.height):
         filled = mask.crop((0, y, orig.width, y + 1)).getbbox() is not None
@@ -148,7 +149,8 @@ def prologue(orig, text):
     for line, (top, bot) in zip(lines, bands):
         h = bot - top
         strip = Image.new("RGBA", (orig.width, h), (*colour, 0))
-        strip.alpha_composite(draw((orig.width, h), line, (256, h - 4), font, colour, "ms"))
+        # h - 6 keeps the last two rows empty: the game stretches the last one over the gap between paragraphs
+        strip.alpha_composite(draw((orig.width, h), line, (256, h - 6), font, colour, "ms"))
         im.paste(strip, (0, top))
     return im
 
